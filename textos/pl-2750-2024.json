@@ -1,0 +1,102 @@
+{
+ "dispositivo": "PL 2.750/2024",
+ "slug": "pl-2750-2024",
+ "sigla": "PL",
+ "numero": 2750,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2024-08-27-camara-pl-2750-2024-2446768-44"
+ ],
+ "titulo_simples": "Altera a Lei nº 13.999, de 18 de maio de 2020, e a Lei nº 12.087, de 11 de novembro de 2009, para autorizar o aumento da participação da União no Fundo Garantidor de Operações - FG",
+ "ementa_oficial": "Altera as Leis nºs 13.999, de 18 de maio de 2020, e 12.087, de 11 de novembro de 2009, para autorizar o aumento da participação da União no Fundo Garantidor de Operações (FGO), com o objetivo de garantir as operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf); e dá outras providências.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-2750-2024",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 2750/2024 (05/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d0255c2b-276c-4b07-b7a8-2b4316dacd79"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF246572913323 (08/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d753e5dd-f513-4929-b302-af797f098901"
+  },
+  {
+   "rotulo": "PL 2750/2024 (30/08/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c8555402-c814-4c9b-bcbb-0696da48bdb7"
+  },
+  {
+   "rotulo": "OF. 129/2024 - Câmara dos Deputados (08/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a41c514b-45f4-4dd6-bc3d-78b494800130"
+  },
+  {
+   "rotulo": "P.S 107/2024 - CAE (29/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7c9e0dbd-1542-456a-8bdb-41f08249e999"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF241170431152 (29/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5382a282-61d2-4e72-ba78-ff9346361b55"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF245702518867 (29/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/afdbd6dd-9b13-4be7-ac8f-1d7827eff9ec"
+  },
+  {
+   "rotulo": "P.S 179/2024 - PLEN (30/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/33cdaaf8-71f3-43c1-960f-9d208bef63b4"
+  },
+  {
+   "rotulo": "Minuta - SF246288825812 (01/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/419fa069-0b08-44cf-9633-c012ed47ce38"
+  },
+  {
+   "rotulo": "OFSF 1261/2024 (05/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5988e1a6-cd84-4413-ba24-4815ccf9fa73"
+  },
+  {
+   "rotulo": "OFSF 1260/2024 (05/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/175606d1-0935-4065-b1cb-30df6cda6347"
+  },
+  {
+   "rotulo": "MPSF 229/2024 (05/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/09140779-9fe3-4726-8f5f-6fcb29c2c61d"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.034 de 27/11/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15034.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2024-08-27-camara-pl-2750-2024-2446768-44",
+   "data": "2024-08-27",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2446768",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "SENADO FEDERAL\nPROJETO DE LEI\nN° 2750, DE 2024\nAltera as Leis nºs 13.999, de 18 de maio de 2020, e 12.087, de 11 de novembro de 2009,\npara autorizar o aumento da participação da União no Fundo Garantidor de Operações\n(FGO), com o objetivo de garantir as operações contratadas no âmbito do Programa\nNacional de Fortalecimento da Agricultura Familiar (Pronaf); e dá outras providências.\n\nAUTORIA: Câmara dos Deputados\n\nDOCUMENTOS:\n- Texto do projeto de lei da Câmara\n- Legislação citada\n- Projeto original\nhttp://www.camara.gov.br/proposicoesWeb/prop_mostrarintegra?codteor=2449358&filename=PL-2750-2024\n\nPágina da matéria\n\nAvulso do PL 2750/2024 [1 de 6]\nAltera as Leis nºs 13.999, de 18 de\nmaio de 2020, e 12.087, de 11 de\nnovembro de 2009, para autorizar o\naumento da participação da União no\nFundo Garantidor de Operações (FGO),\ncom o objetivo de garantir as\noperações contratadas no âmbito do\nPrograma Nacional de Fortalecimento\nda Agricultura Familiar (Pronaf); e\ndá outras providências.\n\nO CONGRESSO NACIONAL decreta:\n\nArt. 1º A Lei nº 13.999, de 18 de maio de 2020, passa\na vigorar acrescida do seguinte art. 6º-B:\n“Art. 6º-B Fica a União autorizada a\naumentar, em até R$ 500.000.000,00 (quinhentos\nmilhões de reais), a sua participação no FGO por\nmeio da subscrição adicional de cotas para\nconstituição de patrimônio segregado no FGO, com\ndireitos e obrigações próprios, exclusivamente para\na cobertura das operações contratadas no âmbito do\nPrograma Nacional de Fortalecimento da Agricultura\nFamiliar (Pronaf), de que trata o Decreto nº 3.991,\nde 30 de outubro de 2001.\n§ 1º Fica autorizado o aumento de\nparticipação de que trata o caput deste artigo\nindependentemente do limite estabelecido no caput do\nart. 7º e no caput do art. 8º da Lei nº 12.087, de\n11 de novembro de 2009, por ato do Ministro de Estado\nda Fazenda.\n§ 2º Os valores compreendidos no limite de\nque trata o caput deste artigo não utilizados até 31\n\nAvulso do PL 2750/2024 [2 de 6]\n\nde dezembro de 2027 para garantia das operações\nativas serão devolvidos à União, por meio de resgate\nde cotas, até o sexagésimo dia seguinte à data de\nemissão do parecer da auditoria independente do FGO\nreferente ao ano de 2027, nos termos do estatuto do\nFundo.\n§ 3º A partir de 1º de janeiro de 2028, os\nvalores compreendidos no limite de que trata o caput\ndeste artigo não comprometidos com garantias\nconcedidas serão devolvidos anualmente à União, por\nmeio de resgate de cotas, até o sexagésimo dia\nseguinte à data de emissão do parecer da auditoria\nindependente do FGO referente ao exercício em que\nnão houver comprometimento com garantias concedidas,\nnos termos do estatuto do Fundo.\n§ 4º Ato conjunto do Ministro de Estado do\nDesenvolvimento Agrário e Agricultura Familiar e do\nMinistro de Estado da Fazenda disporá sobre a\nalocação dos recursos, as condições de crédito, os\nlimites máximos de garantia a ser prestada pelo FGO,\nos limites de renda ou faturamento dos\nbeneficiários, os critérios de participação das\ninstituições financeiras e outros critérios de\nelegibilidade das operações do Pronaf para garantia\ncom recursos do FGO.\n§ 5º As instituições financeiras\nautorizadas a contratar operações de crédito rural\nno âmbito do Pronaf poderão requerer a garantia do\n\nAvulso do PL 2750/2024 [3 de 6]\n\nFGO prevista neste artigo, na forma estabelecida no\nato conjunto de que trata o § 4º deste artigo.\n§ 6º As instituições financeiras a que se\nrefere o § 5º deste artigo poderão contar com\ngarantia a ser prestada pelo FGO de até 100% (cem\npor cento) do valor de cada operação garantida,\nlimitada ao percentual da carteira garantida de cada\ninstituição financeira, na forma estabelecida no ato\nconjunto de que trata o § 4º deste artigo.\n§ 7º Nas operações de que trata o § 6º\ndeste artigo, o valor total a ser honrado fica\nlimitado ao montante destinado pela União e pelos\ndemais cotistas ao FGO para a cobertura das operações\ncontratadas no âmbito do Pronaf.\n§ 8º Para as garantias concedidas no âmbito\ndo Pronaf, não será cobrada a comissão pecuniária a\nque se refere o § 3º do art. 9º da Lei nº 12.087, de\n11 de novembro de 2009.\n§ 9º A operação de integralização de cotas\na que se refere o caput deste artigo ficará sujeita\nà disponibilidade orçamentária e financeira.”\nArt. 2º O inciso I do caput do art. 7º da Lei nº\n12.087, de 11 de novembro de 2009, passa a vigorar acrescido\nda seguinte alínea f:\n“Art. 7º ................................\nI - .....................................\n...................................................\nf) beneficiários do Programa Nacional de\nFortalecimento da Agricultura Familiar (Pronaf), de\n\nAvulso do PL 2750/2024 [4 de 6]\n\nque trata o Decreto nº 3.991, de 30 de outubro de\n2001;\n..............................................”(NR)\nArt. 3º Sem prejuízo do disposto no art. 8º da Medida\nProvisória nº 1.213, de 22 de abril de 2024, e nos termos do\nestatuto do Fundo Garantidor de Operações (FGO) e da\nlegislação, fica autorizada a transferência para o FGO, na\nmodalidade prevista no art. 6º-E da Lei nº 13.999, de 18 de\nmaio de 2020, de valores não utilizados para garantia de\noperações com recursos do FGO a que se refere o caput do art.\n10 da Lei nº 14.690, de 3 de outubro de 2023, hipótese em que\nnão se aplica o disposto no § 2º do referido art. 10.\n§ 1º Os recursos previstos no caput deste artigo não\nincluem os recursos:\nI - comprometidos para honrar as operações de crédito\nde que trata a Lei nº 14.690, de 3 de outubro de 2023,\ncontratadas até a data de entrada em vigor desta Lei; e\nII - necessários para cobrir os custos de\noperacionalização do FGO Desenrola até o seu encerramento.\n§ 2º A integralização de cotas por meio da\ntransferência prevista no caput deste artigo fica condicionada\nà dotação orçamentária específica.\nArt. 4º Esta Lei entra em vigor na data de sua\npublicação.\nCÂMARA DOS DEPUTADOS, de de 2024.\n\nARTHUR LIRA\nPresidente\n\nAvulso do PL 2750/2024 [5 de 6]\nLEGISLAÇÃO CITADA\n- Decreto nº 3.991, de 30 de Outubro de 2001 - DEC-3991-2001-10-30 - 3991/01\nhttps://normas.leg.br/?urn=urn:lex:br:federal:decreto:2001;3991\n\n- Lei nº 12.087, de 11 de Novembro de 2009 - LEI-12087-2009-11-11 - 12087/09\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:2009;12087\n\n- art7_cpt\n- art7_cpt_inc1\n- art8_cpt\n- art9_par3\n- Lei nº 13.999, de 18 de Maio de 2020 - LEI-13999-2020-05-18 - 13999/20\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:2020;13999\n\n- art6-5\n- Lei nº 14.690, de 3 de Outubro de 2023 - LEI-14690-2023-10-03 - 14690/23\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:2023;14690\n\n- art10_cpt\n- Medida Provisória nº 1.213, de 22 de Abril de 2024 - MPV-1213-2024-04-22 - 1213/24\nhttps://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2024;1213\n\n- art8\n\nAvulso do PL 2750/2024 [6 de 6]",
+ "versao_selo": "Texto original/inicial da proposição — autógrafo/texto aprovado não localizado na fonte oficial acessível; não é necessariamente a versão votada",
+ "versao_classe": "original",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d753e5dd-f513-4929-b302-af797f098901",
+ "fonte_texto_rotulo": "Avulso inicial da matéria - SF246572913323 (08/10/2024)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 6737,
+ "sha256_texto": "9bf7b802b99072210e8ec4a46b45d2cd33d14e827fef01a8cbe96695ddfc69e1"
+}

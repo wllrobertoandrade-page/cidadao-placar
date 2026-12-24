@@ -1,0 +1,106 @@
+{
+ "dispositivo": "PL 1.269/2022",
+ "slug": "pl-1269-2022",
+ "sigla": "PL",
+ "numero": 1269,
+ "ano": 2022,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2024-02-28-camara-pl-1269-2022-2323391-73"
+ ],
+ "titulo_simples": "Acrescenta o Art. 16-A na Lei Federal nº 8.429 de 02 de junho de 1992, que dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, de que tr",
+ "ementa_oficial": "Acrescenta o art. 16-A à Lei nº 8.429 de 2 de junho de 1992, que dispõe sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, de que trata o § 4º do art. 37 da Constituição Federal, para disciplinar os efeitos jurídicos decorrentes das declarações de indisponibilidade de bens.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-1269-2022",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 1269/2022 (22/11/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fce5afd6-72fd-4388-90a4-ccfeae541ab3"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF234147278731 (25/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/84bf0d49-8992-4245-bfd4-9b586d6a90f8"
+  },
+  {
+   "rotulo": "PL 1269/2022 (24/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ef0f4503-1c47-4b72-a919-706673b41e4c"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF235535817323 (03/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8fc138bb-bf66-44a4-8d24-112ae0e99adf"
+  },
+  {
+   "rotulo": "REQ 38/2023 - CCJ (18/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/979e29fd-fa10-42fb-ac28-982552eed05c"
+  },
+  {
+   "rotulo": "P.S 77/2023 - CCJ (18/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/567c02f2-5ee5-44b5-a183-52d0818d21d2"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF239953973730 (18/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/44f62987-fcd7-48b4-9c62-7465be4b8231"
+  },
+  {
+   "rotulo": "Minuta - SF231217122682 (17/11/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d891348c-31a1-442e-9996-e9570d3dd6eb"
+  },
+  {
+   "rotulo": "P.S 182/2023 - PLEN (20/11/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/06c9c13a-cf24-4635-b5ff-5644afdd12c5"
+  },
+  {
+   "rotulo": "OFSF 1188/2023 (22/11/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c5d828db-0e1f-4d31-b69b-ed71f54db6ae"
+  },
+  {
+   "rotulo": "OFC 25/2024 - Câmara dos Deputados (04/03/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/50fe2ffc-9067-4f67-9238-9840ea36768a"
+  },
+  {
+   "rotulo": "OFC 509/2024 - Primeira Secretaria (24/09/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4582369f-bf86-4fdd-a4fc-5754d8445df1"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF258034989028 (19/05/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c34f9c5c-add8-4220-a7ce-a26618c3567e"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 14.825 de 20/03/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14825.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2024-02-28-camara-pl-1269-2022-2323391-73",
+   "data": "2024-02-28",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323391",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "L14825\n\nPresidência da República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n14.825, DE 20 DE MARÇO DE 2024\n\nAltera a Lei nº 13.097, de 19 de janeiro de 2015, para garantir a\neficácia dos negócios jurídicos relativos a imóveis em cuja matrícula\ninexista averbação, mediante decisão judicial, de qualquer tipo de\nconstrição judicial .\n\nO PRESIDENTE DA REPÚBLICA\nFaço\nsaber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:\n\nArt. 1º\n\nO\n\ncaput\ndo art. 54 da Lei nº\n13.097, de 19 de janeiro de 2015 , passa a vigorar acrescido do seguinte\ninciso V:\n\n“Art. 54.\n...........................................................................................................................\n\n....................................................................................................................................................\n\nV -\naverbação, mediante decisão judicial, de qualquer tipo de constrição\njudicial incidente sobre o imóvel ou sobre o patrimônio do titular\ndo imóvel, inclusive a proveniente de ação de improbidade\nadministrativa ou a oriunda de hipoteca judiciária.\n\n............................................................................................................................................\n” (NR)\n\nArt. 2º Esta Lei entra em vigor na data de sua publicação .\n\nBrasília, 20 de março de 2024; 203 o da Independência e 136 o\nda República.\n\nLUIZ\nINÁCIO LULA DA SILVA\n\nEnrique Ricardo Lewandowski\n\nEste texto não substitui o publicado no DOU de\n21.3.2024.\n\n*",
+ "versao_selo": "Lei nº 14.825 de 20/03/2024 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14825.htm",
+ "fonte_texto_rotulo": "Lei nº 14.825 de 20/03/2024",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1519,
+ "sha256_texto": "f14f5bc3ead47c1cf329668de6ae33015ad2ddfb67be37d3356a3f91499e7483"
+}

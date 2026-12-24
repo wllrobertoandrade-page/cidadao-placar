@@ -1,0 +1,106 @@
+{
+ "dispositivo": "PL 1.881/2025",
+ "slug": "pl-1881-2025",
+ "sigla": "PL",
+ "numero": 1881,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2025-10-28-camara-pl-1881-2025-2500510-35"
+ ],
+ "titulo_simples": "Encaminho para apreciação do Congresso Nacional o Projeto de Lei , que visa a instituir o Fundo de Fortalecimento do Acesso à Justiça. Promoção dos Direitos Fundamentais e Estrutur",
+ "ementa_oficial": "Cria e estrutura o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-1881-2025",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 1881/2025 (12/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/951de99b-036b-444f-9eb0-a0ecb4c46bd9"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF257858784110 (05/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f019102a-f30a-4fb5-95ea-eef9baeca60d"
+  },
+  {
+   "rotulo": "PL 1881/2025 (04/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a07c2e1c-060e-44ee-b98b-ae9ae8d29be4"
+  },
+  {
+   "rotulo": "RQS 951/2025 (16/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3a625f5e-fa28-4762-960c-500f4f4547ba"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF251899547587 (16/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/23b9241f-4227-407a-a36e-673a39c497f2"
+  },
+  {
+   "rotulo": "OFSF 1038/2026 (11/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d2c33434-6247-422f-b317-19fb941ca7e4"
+  },
+  {
+   "rotulo": "OF 4/2026 - Gabinete do Senador Sargento Reginauro (11/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a4302419-0e22-4905-abd8-86f55a743f60"
+  },
+  {
+   "rotulo": "MPSF 179/2026 (11/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bff6fe59-f4f2-4f36-9af9-6c74603d23d3"
+  },
+  {
+   "rotulo": "P.S 129/2026 - PLEN (11/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1379902b-ba9d-4c6c-9c0b-b84b28d8b544"
+  },
+  {
+   "rotulo": "OFSF 1037/2026 (11/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/deb907b9-5b7f-433f-b907-b9c7f5f555d1"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF261932178125 (11/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/db452822-ebb8-493c-b577-3406ddf6a05e"
+  },
+  {
+   "rotulo": "RQS 582/2026 (11/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c0a4d07a-6470-4bad-a208-51255b8d6f36"
+  },
+  {
+   "rotulo": "Minuta - SF268363171302 (12/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3b8992cd-7843-4ecb-88f7-08e986d4f34e"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.500 de 04/09/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15500.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2025-10-28-camara-pl-1881-2025-2500510-35",
+   "data": "2025-10-28",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500510",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Cria e estrutura o Fundo de Fortalecimento\ndo Acesso à Justiça, Promoção dos Direitos\nFundamentais e Estruturação da Defensoria\nPública da União.\n\nO Congresso Nacional decreta:\n\nArt. 1º Fica criado o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos\nDireitos Fundamentais e Estruturação da Defensoria Pública da União (FDPU) com o objetivo\nde fortalecer a atuação institucional da Defensoria Pública da União no cumprimento de suas\nfunções essenciais, como expressão e instrumento do regime democrático, promovendo\nmelhoria no atendimento à sociedade, inclusive para ações que visem à orientação jurídica, à\npromoção dos direitos humanos e à defesa, em todos os graus, judicial e extrajudicial, dos\ndireitos individuais e coletivos, de forma integral e gratuita, aos necessitados.\n§ 1º Ficam criados, no âmbito da Defensoria Pública da União:\nI – o Conselho Curador do FDPU;\nII – o Conselho Gestor do FDPU;\nIII – o Conselho Fiscal do FDPU; e\nIV – a Diretoria Executiva do FDPU.\n§ 2º A composição e forma de designação dos Conselhos previstos nos incisos II e\nIII devem ser definidas em regulamento expedido pelo Defensor Público-Geral Federal.\n§ 3º A composição, atribuições e forma de designação da Diretoria Executiva do\nFDPU devem ser definidas em regulamento expedido pelo Defensor Público-Geral Federal.\nArt. 2º O Conselho Curador do FDPU é composto:\nI – pelo Defensor Público-Geral Federal, que o presidirá e terá voto de qualidade\nem caso de empate;\nII – pelo Subdefensor Público-Geral Federal; e\nIII – pelo Secretário-Geral Executivo da Defensoria Pública da União.\nArt. 3º Compete ao Conselho Curador do FDPU:\nI – zelar pela aplicação dos recursos do Fundo na consecução das funções\ninstitucionais da Defensoria Pública da União previstas na Lei Complementar nº 80, de 12 de\njaneiro de 1994;\nII – aprovar o orçamento e as contas anuais do FDPU; e\nIII – cumprir as demais atribuições e encargos previstos em regulamento.\nArt. 4º Compete ao Conselho Gestor do FDPU:\nI – praticar atos de gestão administrativa e financeira do FDPU;\nII – propor ao Conselho Curador o orçamento anual do Fundo e apresentar-lhe suas\ncontas anuais;\nIII – aprovar e firmar convênios e contratos com o objetivo de atender às\nfinalidades do FDPU; e\n\nIV – cumprir as demais atribuições e encargos previstos em regulamento.\nArt. 5º Compete ao Conselho Fiscal do FDPU:\nI – acompanhar a execução do orçamento do Fundo e propor aos Conselhos\nCurador e Gestor eventuais adequações; e\nII – cumprir as demais atribuições e encargos previstos em regulamento.\nArt. 6º Além dos encargos que couberem à Defensoria Pública da União e recursos\nprovenientes de emendas parlamentares, ainda podem constituir receita do FDPU:\nI – dotações orçamentárias próprias;\nII – doações, contribuições em pecúnia, valores, bens móveis e imóveis;\nIII – 5% (cinco por cento) das custas recolhidas no âmbito da Justiça da União de\n1º e 2º graus;\nIV – 5% (cinco por cento) das multas aplicadas pelos magistrados em processos\ncíveis, em razão da prática de ato atentatório ao exercício da jurisdição;\nV – 5% (cinco por cento) dos recursos decorrentes de alienação de bens móveis e\nimóveis considerados abandonados, nos termos da lei que institui o Fundo de Custas da\nJustiça Federal;\nVI – recursos decorrentes de alienação de equipamentos, de veículos ou de outros\nmateriais permanentes da Defensoria Pública da União;\nVII – recursos decorrentes de alienação de material inservível ou dispensável da\nDefensoria Pública da União;\nVIII – valores de inscrições em concursos organizados pela Defensoria Pública da\nUnião; e\nIX – transferências de outros fundos com natureza pública ou privada.\n§ 1º A receita destinada ao FDPU deve ser recolhida em conta especial, sob o título\nde Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e\nEstruturação da Defensoria Pública da União, sob escrituração contábil própria.\n§ 2º O saldo financeiro positivo apurado em balanço anual deve ser transferido\nanualmente para o exercício seguinte, a crédito do próprio FDPU.\n§ 3º A execução orçamentária do FDPU deve ser divulgada em portal público de\ntransparência, a ser instituído pelo Conselho Gestor, contendo informações detalhadas sobre\na composição das receitas e a destinação das despesas do Fundo.\nArt. 7º Os recursos do FDPU devem ser destinados à execução de ações aprovadas\npelo Conselho Curador do FDPU para a consecução das funções institucionais da Defensoria\nPública da União, que visem à orientação jurídica, à promoção dos direitos humanos e à\ndefesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de\nforma integral e gratuita, aos necessitados, e a interação entre as instituições, bem como:\nI – ao desenvolvimento e à execução de programas e projetos voltados à melhoria\nda atuação institucional e ao atendimento à sociedade, em especial para a defesa de grupos e\nindivíduos vulneráveis que mereçam especial proteção do Estado;\nII – à construção, ampliação, reforma e adequação de prédios próprios da\nDefensoria Pública da União ou de imóveis cedidos sem ônus, ainda que por prazo certo, com\no objetivo de aprimorar suas instalações e infraestrutura e o atendimento ao cidadão;\n\nIII – à aquisição ou à contratação de veículos, equipamentos, softwares e bens\nnecessários ao fortalecimento da atuação institucional da Defensoria Pública da União na\npromoção dos direitos fundamentais; e\nIV – à execução de medidas voltadas ao cumprimento da obrigação constitucional\nprevista no art. 98 do Ato das Disposições Constitucionais Transitórias.\nParágrafo único. É vedada a aplicação da receita do FDPU na execução de\ndespesas com pessoal, inclusive seus encargos, exceto aquelas relacionadas às ações previstas\nno inciso IV do caput deste artigo, e de verbas indenizatórias, de qualquer natureza.\nArt. 8º Os bens adquiridos com recursos do FDPU devem ser incorporados ao\npatrimônio da Defensoria Pública da União, conforme a sua respectiva destinação.\nArt. 9º Cabe ao Defensor Público-Geral Federal regulamentar o disposto nesta Lei.\nArt. 10. Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/pl25-1881",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/951de99b-036b-444f-9eb0-a0ecb4c46bd9",
+ "fonte_texto_rotulo": "Autógrafo - PL 1881/2025 (12/08/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 6211,
+ "sha256_texto": "4aa4710247e5cafb3a29ad026c4df4dd0311f7722cb91bbf2aed1568a6f07a24"
+}

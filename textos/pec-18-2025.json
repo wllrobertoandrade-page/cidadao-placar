@@ -1,0 +1,523 @@
+{
+ "dispositivo": "PEC 18/2025",
+ "slug": "pec-18-2025",
+ "sigla": "PEC",
+ "numero": 18,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-11-03-senado-federal-pec-18-2025-emenda-85-nominal",
+  "2026-11-03-senado-federal-pec-18-2025-2o-turno-nominal",
+  "2026-11-03-senado-federal-pec-18-2025-1o-turno-nominal"
+ ],
+ "titulo_simples": "PEC da Segurança mexe nos fundos que pagam a segurança pública",
+ "ementa_oficial": "Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pec-18-2025",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e5475586-1999-43b5-b386-a7876649a4ca?ts=1797600130785"
+  },
+  {
+   "rotulo": "PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e6034c8c-f874-487c-9bd7-62c549e49253?ts=1797600130907"
+  },
+  {
+   "rotulo": "EMENDA 1 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/940f638d-618e-4cb7-abc3-2cf5f2d1a701?ts=1797600144147"
+  },
+  {
+   "rotulo": "EMENDA 2 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/12eabc94-7537-4fbd-af08-42372271f176?ts=1797600143860"
+  },
+  {
+   "rotulo": "EMENDA 3 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/84828537-a379-454e-9553-00d4a9a5ff07?ts=1797600136885"
+  },
+  {
+   "rotulo": "EMENDA 4 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c495fd5a-8dbd-416c-a765-ba199cb05e94?ts=1797600144041"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16f44c6e-1555-4fdd-a952-345d0794d00c?ts=1797600138816&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 5 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e101f218-5b5c-4564-b697-5a369aa885dc?ts=1797600141707"
+  },
+  {
+   "rotulo": "EMENDA 13 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c5ee9c1a-4eee-49af-a7af-978f5e82ff88?ts=1797600141779"
+  },
+  {
+   "rotulo": "EMENDA 6 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/332c441c-1caf-41fc-a102-9a54b408e9ed?ts=1797600144268"
+  },
+  {
+   "rotulo": "EMENDA 7 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2973d5c-92d5-495a-89db-3af8ba25a925?ts=1797600144346"
+  },
+  {
+   "rotulo": "EMENDA 8 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/14f5ff3d-c55b-43bb-b9ac-5eec66c5edd9?ts=1797600144457"
+  },
+  {
+   "rotulo": "EMENDA 9 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b9af579d-6aac-4c55-a12d-cd6f583dd869?ts=1797600144560"
+  },
+  {
+   "rotulo": "EMENDA 10 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/802d7d8c-544f-464c-98fb-1de26d11b348?ts=1797600144659"
+  },
+  {
+   "rotulo": "EMENDA 11 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3d44a8b1-e861-4ff0-8ff0-f27026a78667?ts=1797600144736"
+  },
+  {
+   "rotulo": "EMENDA 12 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2855983e-590c-43bb-bab4-abb26b99bcaa?ts=1797600144817"
+  },
+  {
+   "rotulo": "EMENDA 14 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a86c59cd-ef9a-44e9-ae5d-10896d312a32?ts=1797600141868"
+  },
+  {
+   "rotulo": "EMENDA 15 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/996e0cdb-370d-4207-9a87-8bbc26010c7f?ts=1797600141970"
+  },
+  {
+   "rotulo": "EMENDA 16 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9e008c7a-076e-435d-ac4d-3ad8eae8f58b?ts=1797600142038"
+  },
+  {
+   "rotulo": "EMENDA 17 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/da77a3e0-8249-4d72-a595-0a0dcb0c2da7?ts=1797600142121"
+  },
+  {
+   "rotulo": "EMENDA 18 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8831bff1-fe59-4aed-943a-856d3ec234fb?ts=1797600137603"
+  },
+  {
+   "rotulo": "EMENDA 19 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ea71248b-12b5-41e6-a406-9f4ae891f4f9?ts=1797600143669"
+  },
+  {
+   "rotulo": "EMENDA 20 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e7f866f6-9285-4c63-b8b1-5bad7119b3e4?ts=1797600131928"
+  },
+  {
+   "rotulo": "EMENDA 21 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0574638c-8a30-4f96-9212-75f287f0cfe2?ts=1797600134142"
+  },
+  {
+   "rotulo": "EMENDA 22 / CCJ - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/254d3b89-0895-48ca-90d8-82d63fc3508e?ts=1797600134238"
+  },
+  {
+   "rotulo": "EMENDA 23 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ec9fb00f-770f-4f16-8056-33f712ade00d?ts=1797600134330"
+  },
+  {
+   "rotulo": "EMENDA 26 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/496c3a6a-9b6f-464d-8b48-afbd55a01375?ts=1797600133352"
+  },
+  {
+   "rotulo": "EMENDA 33 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f6e7ad9b-8a54-45e3-b8b2-3ead6fa95ef7?ts=1797600133483"
+  },
+  {
+   "rotulo": "EMENDA 24 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7f05e95b-f7c7-4266-912f-e292bd434c3d?ts=1797600133933"
+  },
+  {
+   "rotulo": "EMENDA 32 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/92043354-ff7b-485b-80a1-cd69e1d10548?ts=1797600135145"
+  },
+  {
+   "rotulo": "EMENDA 35 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ed7a1f6a-ba86-4b3a-8f90-e23b91588ff9?ts=1797600136753"
+  },
+  {
+   "rotulo": "EMENDA 27 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/94877275-4b08-437c-b05c-7dadf9caa66f?ts=1797600141013"
+  },
+  {
+   "rotulo": "EMENDA 28 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/59310932-1b06-48c9-8df8-c91b6826e54b?ts=1797600141095"
+  },
+  {
+   "rotulo": "EMENDA 29 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/84cd89e5-bad4-4279-b789-fc03bc366009?ts=1797600141175"
+  },
+  {
+   "rotulo": "EMENDA 30 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cb2ee84e-81eb-447f-993c-92b26af7ebc7?ts=1797600141250"
+  },
+  {
+   "rotulo": "EMENDA 25 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/379fc42a-cc96-446a-9a6b-7f2e8fe576bb?ts=1797600142208"
+  },
+  {
+   "rotulo": "EMENDA 31 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/381e4e2b-1cf6-41ef-9be0-1389b7b05b1c?ts=1797600144986"
+  },
+  {
+   "rotulo": "EMENDA 34 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0e57dc66-5b2f-472c-a770-526246ec9d6b?ts=1797600145283"
+  },
+  {
+   "rotulo": "EMENDA 36 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dfa6bf41-d902-4d5d-b130-4661b7e41174?ts=1797600141343"
+  },
+  {
+   "rotulo": "EMENDA 37 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/56ed2191-325e-4ce9-902b-0c5dc8fa22a6?ts=1797600140015"
+  },
+  {
+   "rotulo": "EMENDA 38 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a32e71c8-4bbf-491b-a001-9c7a894dd62c?ts=1797600140108"
+  },
+  {
+   "rotulo": "EMENDA 39 / CCJ - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2cd62ed-006d-41f4-927d-f71ba3258060?ts=1797600144915"
+  },
+  {
+   "rotulo": "EMENDA 40 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4fe4f797-0a3b-4745-a65e-865281e22fea?ts=1797600140213"
+  },
+  {
+   "rotulo": "EMENDA 41 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fb6e37e4-a353-4311-80ab-ce26527276fe?ts=1797600138681"
+  },
+  {
+   "rotulo": "EMENDA 42 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2b05d417-d01f-4f2f-ba5f-85f769773023?ts=1797600140327"
+  },
+  {
+   "rotulo": "EMENDA 43 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/586d7755-ddd2-4c39-88cc-26ffb6f19762?ts=1797600134472"
+  },
+  {
+   "rotulo": "EMENDA 44 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b9f648f3-53b1-4cbf-9bc2-996b8a226bd6?ts=1797600142331"
+  },
+  {
+   "rotulo": "EMENDA 45 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b3c420fb-8d72-40c0-a099-44aee994f8bc?ts=1797600142428"
+  },
+  {
+   "rotulo": "EMENDA 46 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/59f15ef4-61fa-4245-95e5-e99752a5ba33?ts=1797600134884"
+  },
+  {
+   "rotulo": "EMENDA 47 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5086030f-445c-46d7-a879-472818be3b66?ts=1797600134957"
+  },
+  {
+   "rotulo": "EMENDA 48 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ac71587e-e8af-4b66-9808-3e3e8bd60786?ts=1797600135064"
+  },
+  {
+   "rotulo": "EMENDA 49 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/67b54aeb-d493-4f15-8931-92d93f1f3d46?ts=1797600133191"
+  },
+  {
+   "rotulo": "EMENDA 50 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6f3c594e-3b7e-41aa-9c67-7a28209e0116?ts=1797600139909"
+  },
+  {
+   "rotulo": "EMENDA 51 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cd6ec942-c59a-4f3f-aeb4-0649bbbd959f?ts=1797600143941"
+  },
+  {
+   "rotulo": "EMENDA 52 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/087c5ccd-2444-46a1-9931-30508d492345?ts=1797600132222"
+  },
+  {
+   "rotulo": "EMENDA 53 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/660b9401-1185-4be6-942c-fba599684657?ts=1797600132388"
+  },
+  {
+   "rotulo": "EMENDA 54 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b4f548f9-65d3-4c48-a50e-ca666dd500df?ts=1797600132470"
+  },
+  {
+   "rotulo": "EMENDA 55 / CCJ - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/355e0df8-7bc8-4db4-b67d-d9fea131f577?ts=1797600141429"
+  },
+  {
+   "rotulo": "EMENDA 56 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5c519263-7e2e-4001-aa56-0365f9869b46?ts=1797600143758"
+  },
+  {
+   "rotulo": "EMENDA 59 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a6a9b49-4df8-4ea3-b3ee-a64bf8a7062a?ts=1797600135457"
+  },
+  {
+   "rotulo": "EMENDA 57 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fd43ab74-196c-4e36-9b7c-f21c44362f58?ts=1797600138063"
+  },
+  {
+   "rotulo": "EMENDA 58 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/62352a63-9de1-415f-9e72-69eb5cb5ab70?ts=1797600145178"
+  },
+  {
+   "rotulo": "EMENDA 60 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d722d205-24da-4184-82e5-6e6113835bda?ts=1797600138447"
+  },
+  {
+   "rotulo": "EMENDA 61 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cb5d4704-c90c-41af-8b7c-41351d375671?ts=1797600139332"
+  },
+  {
+   "rotulo": "EMENDA 62 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/87966e2f-8d51-4f42-97ca-69b236e3dc4b?ts=1797600137728"
+  },
+  {
+   "rotulo": "EMENDA 63 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/325c34ce-a3b1-439c-bd9a-73518f086227?ts=1797600142949"
+  },
+  {
+   "rotulo": "EMENDA 64 / CCJ - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/26922197-9a7f-4b81-baef-a336cc188c63?ts=1797600142535"
+  },
+  {
+   "rotulo": "EMENDA 65 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ff86d2f3-9e38-4b9f-a501-b73a5293bae1?ts=1797600137988"
+  },
+  {
+   "rotulo": "EMENDA 66 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1b93ac34-5a98-43a6-9bfb-1e4613220f61?ts=1797600140898"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2ca0e90a-d058-4c32-82a8-06336b1e2254?ts=1797600141514&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 73 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/06482637-90c8-414a-81e0-f57f4fded982?ts=1797600136981"
+  },
+  {
+   "rotulo": "EMENDA 74 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e886ac05-4641-4519-b82a-8262dc18c0f9?ts=1797600137079"
+  },
+  {
+   "rotulo": "EMENDA 67 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6facbf85-5784-4f7a-9092-9f59f305cefc?ts=1797600140549"
+  },
+  {
+   "rotulo": "EMENDA 68 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0cbce776-f598-42b5-9dc0-8c9e672d875c?ts=1797600140639"
+  },
+  {
+   "rotulo": "EMENDA 69 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ab379af3-b395-42f1-8cd1-67a9da75ed7e?ts=1797600140739"
+  },
+  {
+   "rotulo": "EMENDA 70 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2dd29b60-a4b5-4484-bca8-1bcd7d4e82fe?ts=1797600140826"
+  },
+  {
+   "rotulo": "EMENDA 75 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5bc70bb4-01b3-45c1-8811-e6a4df5f96f1?ts=1797600142638"
+  },
+  {
+   "rotulo": "EMENDA 76 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/564b4bd1-c6ad-4253-ba90-a37540896d94?ts=1797600142717"
+  },
+  {
+   "rotulo": "EMENDA 77 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/525cc99b-70e6-4511-a0de-7e1b990149b3?ts=1797600142861"
+  },
+  {
+   "rotulo": "EMENDA 71 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0a6dcdad-21e8-47b2-b5bc-a609ca274b8f?ts=1797600143223"
+  },
+  {
+   "rotulo": "EMENDA 72 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8ed9a2a9-45ee-4262-af2f-ae096c8f8287?ts=1797600143307"
+  },
+  {
+   "rotulo": "EMENDA 78 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/752b8a93-7ae4-458d-b9c3-23927b4bc7d8?ts=1797600135305"
+  },
+  {
+   "rotulo": "EMENDA 79 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1fcb7770-d569-4fea-91c5-5c55e308fb9f?ts=1797600141601"
+  },
+  {
+   "rotulo": "EMENDA 80 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dc36d0d0-f976-45dd-99b0-3a36a52123b5?ts=1797600145088"
+  },
+  {
+   "rotulo": "EMENDA 81 - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/000cd682-3e5e-474b-93bc-9efc8bdb0837?ts=1797600143057"
+  },
+  {
+   "rotulo": "REQ 34/2026 - CCJ",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/08a290de-a71d-47d2-96c8-d17d8ff86acb?ts=1797600140469"
+  },
+  {
+   "rotulo": "Relatório Legislativo - Complementação",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ca5af4dc-c2d4-47aa-a947-6818a66caece?ts=1797600143136&rendition_principal=S"
+  },
+  {
+   "rotulo": "REQ 33/2026 - CCJ",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fa6fe89d-5644-4f18-b813-4934326aea17?ts=1797600143448"
+  },
+  {
+   "rotulo": "REQ 35/2026 - CCJ",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3d7d115f-e466-43ce-85c0-2a06ef21efd4?ts=1797600143591"
+  },
+  {
+   "rotulo": "P.S 61/2026 - CCJ",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6d95e961-fb10-4a5b-9b7c-dfaec52c4d59?ts=1797600131148&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 84 PLEN - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/be869855-3b9e-4434-aaa2-a97b00fe617d?ts=1797600132581"
+  },
+  {
+   "rotulo": "EMENDA 85 PLEN - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/996cc1f5-3d84-41d9-baae-cd8ab3d8f032?ts=1797600138346"
+  },
+  {
+   "rotulo": "RQS 711/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dcbb8f97-1ef9-410d-8b0d-52ac7426c53e?ts=1797600135679"
+  },
+  {
+   "rotulo": "RQS 712/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/26eedc87-2a89-4155-a538-7ae499f174c2?ts=1797600131354"
+  },
+  {
+   "rotulo": "RQS 713/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b27b574c-62ca-406d-9c39-c4feffd4c2f0?ts=1797600132710"
+  },
+  {
+   "rotulo": "EMENDA 86 PLEN - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/95afe246-4c65-4cb0-9e9d-cb9d73804cbc?ts=1797600131833"
+  },
+  {
+   "rotulo": "RQS 714/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6160f29d-dd8b-4989-9001-5aaa52082081?ts=1797600139733"
+  },
+  {
+   "rotulo": "EMENDA 87 PLEN - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/64451342-3903-4005-92f4-bfdb492d3558?ts=1797600132819"
+  },
+  {
+   "rotulo": "EMENDA 88 PLEN - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/af9be19b-77c3-487a-82a9-256a6bbb706a?ts=1797600137399"
+  },
+  {
+   "rotulo": "RQS 717/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c6775a0b-5ad9-4951-a604-e345ba5d01d6?ts=1797600136216"
+  },
+  {
+   "rotulo": "RQS 718/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d52fb098-19b2-471a-b01b-66320e919fc7?ts=1797600136481"
+  },
+  {
+   "rotulo": "RQS 719/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/914c0a6a-709d-42cb-a4fe-e6e198b58643?ts=1797600136350"
+  },
+  {
+   "rotulo": "EMENDA 89 PLEN - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4ab185a3-901d-45be-8c74-6df891b013b1?ts=1797600135857"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a49b2fa6-9df2-40af-ad61-4b384e287843?ts=1797600133064&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 90 PLEN - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ce278144-a98c-456b-90a5-665d8b4576e7?ts=1797600139058"
+  },
+  {
+   "rotulo": "RQS 740/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ca776b8b-b9b1-4f0b-b01e-df51618cb6aa?ts=1797600134629"
+  },
+  {
+   "rotulo": "P.S 214/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/763e8e44-a9c5-4bcd-be7a-8ef444910e21?ts=1797600131571&rendition_principal=S"
+  },
+  {
+   "rotulo": "P.S 212/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/778b70bb-7970-4586-b850-1c1f2fc72e6a?ts=1797600131734"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/065abd0b-05af-4387-aeb7-0683bf755a8b?ts=1797600132895"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b73cc5f8-2867-4523-a919-8b8928a2d2aa?ts=1797600132983"
+  },
+  {
+   "rotulo": "EMENDA 91 PLEN - PEC 18/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/df4687b9-d5ce-4036-9995-2b05f5e18b12?ts=1797600133706"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8b8a38d7-89ca-4a74-ab2e-6c302c636145?ts=1797600133786"
+  },
+  {
+   "rotulo": "P.S 213/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1ffc577a-6750-4c2f-a90f-afbb19763bf9?ts=1797600134758"
+  },
+  {
+   "rotulo": "Adendo de Plenário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8be99b91-030f-4360-bc7e-63e070e8174c?ts=1797600138960"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/03e0e172-adf7-44f3-b1a5-22568946476d?ts=1797600139811"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/46a6dc8e-687b-4667-8404-7d7cf1b7a4a0?ts=1797600134040"
+  },
+  {
+   "rotulo": "OF 16/2026 - Gabinete do Senador Carlos Portinho",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3e38e4e0-f626-4434-a9b6-89e16af83c99?ts=1797600136013&rendition_principal=S"
+  },
+  {
+   "rotulo": "OFCN 351/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0b4ecc3c-a799-4ede-85a3-6d1f5736cd5c?ts=1797600131661"
+  },
+  {
+   "rotulo": "OFCN 350/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/33e57c6d-7ae3-44e5-bef2-36934c0fa387?ts=1797600132118"
+  },
+  {
+   "rotulo": "MPCN 119/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/78b0253d-8b91-4d0c-9ff6-5896db3222a3?ts=1797600137491"
+  },
+  {
+   "rotulo": "OFCN 349/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3e59b9dc-746b-4703-a46a-c9702fd105b3?ts=1797600138157"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Emenda Constitucional nº 142 de 03/12/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Emenda Constitucional nº 142\n\nPresidência\nda República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nEMENDA CONSTITUCIONAL Nº 142, DE 3 DE DEZEMBRO\nDE 2026\n\nAltera os arts.\n5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o\nart. 76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts.\n144-A e 144-B à Constituição Federal e os arts. 139 e 140 ao Ato das Disposições\nConstitucionais Transitórias; e dá outras providências.\n\nAs Mesas da Câmara dos Deputados e do Senado\nFederal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a\nseguinte Emenda ao texto constitucional:\n\nArt. 1º A\nConstituição Federal passa a vigorar com as\nseguintes alterações:\n\n\"Art. 5º\n......................................................\n\n.........................................................................\n\nXLVI-A - a lei definirá as atividades ilícitas próprias de\norganizações criminosas de alta periculosidade ou lesividade, tais como\ncomando ou facção criminosos, organização paramilitar e milícia privada,\ne disciplinará sanções mais gravosas e regime legal especial aplicáveis\naos seus integrantes e líderes, proporcionais às posições hierárquicas\nque ocupem, bem como aos autores de crimes de alta lesividade, cometidos\nmediante emprego de violência ou grave ameaça à pessoa, em especial\ncontra a vida e a dignidade sexual de mulheres, crianças e adolescentes,\nno que couber, devendo dispor sobre:\n\na) a obrigatoriedade de prisão provisória ou\ndefinitiva em estabelecimento penal estadual ou federal de segurança\nmáxima ou de natureza especial e, se necessário, em regime disciplinar\ndiferenciado;\n\nb) a restrição ou vedação de concessão de\nprogressão de regime e de liberdade provisória, com ou sem fiança,\ninclusive em audiência de custódia, e de realização de acordo de não\npersecução penal, quando cabível, em razão da ocorrência de reiteração\ndelitiva e do perigo de manutenção de sua liberdade;\n\nc) a restrição ou vedação de conversão da\npena privativa de liberdade em penas restritivas de direito, de\nconcessão de suspensão condicional da pena e de livramento condicional,\nquando for o caso, de remição da pena e de concessão de saída\ntemporária;\n\nd) a imposição de medidas cautelares de\nnatureza patrimonial;\n\ne) a expropriação de todo e qualquer bem,\ndireito ou valor de conteúdo econômico envolvido com as atividades\ncriminosas, sem indenização, com destinação a fundo especial com\nfinalidade específica;\n\nf) a responsabilização civil, penal e\nadministrativa de pessoa jurídica envolvida, sem prejuízo da\nresponsabilidade individual de seus dirigentes;\n\ng) os meios, as ações e os programas para a\nproteção e compensação ao noticiante de atos ilícitos e aos seus\nfamiliares;\n\n.........................................................................\n\nLXXX - é assegurada às vítimas de infração penal a tutela judicial\nefetiva, compreendendo direitos à proteção, à informação, à assistência,\nao acesso à justiça e à participação no processo penal, especialmente às\nmulheres, na forma da lei;\n\nLXXXI - a pena será imposta e executada com\no rigor necessário para a prestação de justiça à vítima, a reparação do\ndano causado e a proteção da sociedade, com vistas à prevenção de novo\nilícito.\n\n................................................................\" (NR)\n\n\"Art. 15.\n.....................................................\n\n.........................................................................\n\nIII-A - prisão provisória, durante o período de recolhimento;\n\n................................................................\" (NR)\n\n\"Art. 22.\n.....................................................\n\n.........................................................................\n\nXXII - competência da polícia federal e da\npolícia rodoviária federal;\n\n.........................................................................\n\nXXXI -\nnormas gerais da atividade de\ninteligência.\n\n................................................................\" (NR)\n\n\"Art. 23.\n.....................................................\n\n.........................................................................\n\nXIII - prover os meios necessários à\nmanutenção da segurança pública e da defesa social;\n\nXIV - instituir os respectivos conselhos de\nsegurança pública e defesa social, órgãos colegiados de caráter\npermanente e consultivo;\n\nXV - estabelecer as respectivas políticas e\nplanos de segurança pública e defesa social, ouvidos os conselhos de\nsegurança pública.\n\n................................................................\" (NR)\n\n\"Art. 24.\n.....................................................\n\n.........................................................................\n\nXVII - segurança pública e defesa social;\n\nXVIII - forças-tarefa intergovernamentais e\ninterinstitucionais;\n\nXIX - organização, competências, integração\ncom os demais órgãos de segurança pública, parâmetros básicos de\nformação e treinamento continuado, garantias, direitos e deveres das\npolícias e das guardas municipais;\n\nXX - organização, garantias, direitos e\ndeveres dos órgãos do sistema socioeducativo.\n\n................................................................\" (NR)\n\n\"Art. 40.\n.....................................................\n\n.........................................................................\n\n§ 7º Observado o disposto no\n§ 2º do art.\n201 desta Constituição , o benefício de pensão por morte ou invalidez\nserá concedido nos termos de lei do respectivo ente federativo, a qual\npoderá tratar de forma mais favorável a hipótese de morte dos servidores\nde que trata o § 4º-B deste artigo, decorrente do exercício da função ou\nem razão dela.\n\n................................................................\" (NR)\n\n\"Art. 49.\n.....................................................\n\n.........................................................................\n\nV-A - sustar os atos normativos do Conselho\nNacional de Justiça e do Conselho Nacional do Ministério Público que\nexorbitem do poder regulamentar em matéria de segurança pública, de\ndireito penal, de direito processual penal e de direito penitenciário;\n\n.........................................................................\n\nX-A - fiscalizar e controlar a atividade de\ninteligência;\n\n................................................................\" (NR)\n\n\"Art. 84.\n.....................................................\n\n.........................................................................\n\nXXIX - fixar a Política Nacional de\nInteligência.\n\n................................................................\" (NR)\n\n\"Art. 103-B.\n...............................................\n\n.........................................................................\n\n§ 4º\n............................................................\n\nI - zelar pela autonomia do Poder Judiciário\ne pelo cumprimento do Estatuto da Magistratura, podendo expedir atos\nregulamentares, no âmbito de sua competência, ou recomendar\nprovidências, vedada a adoção de quaisquer medidas que atentem contra as\ncompetências do Congresso Nacional;\n\n................................................................\" (NR)\n\n\"Art. 130-A.\n...............................................\n\n.........................................................................\n\n§ 2º\n............................................................\n\nI - zelar pela autonomia funcional e\nadministrativa do Ministério Público, podendo expedir atos\nregulamentares, no âmbito de sua competência, ou recomendar\nprovidências, vedada a adoção de quaisquer medidas que atentem contra as\ncompetências do Congresso Nacional;\n\n................................................................\" (NR)\n\n\"Seção I\n\nDisposições Gerais\n\nArt. 144. A segurança pública, dever do\nEstado, direito e responsabilidade de todos, é exercida em regime de\ncooperação federativa, para a preservação da ordem pública, da\nincolumidade das pessoas e do patrimônio, por meio da atuação integrada\ne descentralizada dos seguintes órgãos:\n\n.........................................................................\n\nIII - (revogado);\n\n.........................................................................\n\nVII - polícias municipais.\n\n§ 1º\n............................................................\n\nI - apurar infrações penais:\n\na) contra a ordem política e social ou em\ndetrimento de bens, serviços e interesses da União, inclusive o meio\nambiente, ou de suas entidades autárquicas e empresas públicas,\nexcetuados aqueles sob administração militar, e sem prejuízo das\natribuições das polícias previstas nos\narts. 51, inciso IV , e\n52, inciso\nXIII, desta Constituição;\n\nb) cuja prática tenha repercussão\ninterestadual ou internacional e exija repressão uniforme, como aquelas\ncometidas por organizações criminosas e milícias privadas, sem prejuízo\ndas atribuições das polícias estaduais e do Ministério Público;\n\n.........................................................................\n\n§ 2º A polícia rodoviária federal, órgão\npermanente, organizado e mantido pela União e estruturado em carreira,\ndestina-se, na forma da lei, a exercer o policiamento ostensivo das\nrodovias, ferrovias e hidrovias federais, ressalvadas as competências\ndas Forças Armadas.\n\n§ 2º-A. O emprego da polícia rodoviária\nfederal poderá ser autorizado ou determinado pela União, nos termos da\nlei, para:\n\nI - exercer o policiamento ostensivo na\nproteção de bens, serviços e instalações federais e daqueles de\ninteresse da União, ressalvados aqueles sob administração militar;\n\nII - prestar auxílio aos órgãos de segurança\npública estaduais ou distritais, quando requerido por seus Governadores;\n\nIII - atuar em cooperação com os demais\nórgãos integrantes do Sistema Único de Segurança Pública em estado de\ncalamidade pública ou em caso de desastre.\n\n§ 3º (Revogado).\n\n.........................................................................\n\n§ 5º-A. Às polícias penais federal,\nestaduais e distrital, órgãos de natureza civil, estruturados em\ncarreiras, vinculados ao órgão administrador do sistema penal da unidade\nfederativa a que pertencem, cabem a custódia, a ordem e disciplina e a\nsegurança dos estabelecimentos penais, na forma da lei.\n\n§ 5º-B. Aos órgãos do sistema socioeducativo\ndos Estados e do Distrito Federal cabem a segurança e a gestão das\nunidades socioeducativas.\n\n§ 6º As polícias militares e os corpos de\nbombeiros militares, forças auxiliares e reserva do Exército,\nsubordinam-se, juntamente com as polícias civis, as polícias penais e os\nórgãos do sistema socioeducativo estaduais e distrital, aos Governadores\ndos Estados, do Distrito Federal e dos Territórios.\n\n.........................................................................\n\n§ 8º-A. Os Municípios poderão constituir\npolícias municipais, de natureza civil, organizadas em carreira, para a\nrealização de ações de policiamento ostensivo e comunitário, obedecido o\nseguinte:\n\nI - será realizada a acreditação periódica\npelo conselho estadual de segurança pública e defesa social, em\nconformidade com a padronização nacional prevista em lei federal;\n\nII - para a criação da polícia municipal,\nsão elegíveis os Municípios que:\n\na) demonstrem capacidade financeira, por\nmeio de receita própria, compatível com a manutenção da corporação;\n\nb) demonstrem o cumprimento integral da\nlegislação a que se refere o § 8º deste artigo, na hipótese de já\nexistir guarda municipal;\n\nc) realizem a formação de acordo com os\nparâmetros nacionais básicos;\n\nd) já tenham realizado a pactuação, prevista\nno inciso I deste parágrafo, que assegure a integração das ações de\npoliciamento ostensivo e comunitário;\n\nIII - é vedada a coexistência, no âmbito do\nmesmo Município, de órgão municipal de segurança pública com atribuições\nsobrepostas.\n\n§ 8º-B. As guardas e as polícias municipais\nestão sujeitas ao controle externo pelo Ministério Público.\n\n.........................................................................\n\n§ 11. A União instituirá o Fundo Nacional de\nSegurança Pública e o Fundo Penitenciário Nacional, em conformidade com\nas respectivas políticas de segurança pública e defesa social, cujos\nrecursos poderão ser distribuídos entre os Estados, o Distrito Federal e\nos Municípios, inclusive para fins de operações de garantia da lei e da\nordem, na forma da lei.\n\n§ 12. A União repassará aos Estados e ao\nDistrito Federal, a título de transferência obrigatória,\nindependentemente de convênio ou instrumento congênere:\n\nI - 50% (cinquenta por cento) dos recursos\ndo Fundo Nacional de Segurança Pública, de que trata o § 11 deste\nartigo; e\n\nII - 50% (cinquenta por cento) dos recursos\ndo Fundo Penitenciário Nacional, de que trata o § 11 deste artigo,\nexcluídas as despesas de custeio e de investimento do órgão executivo da\npolítica penitenciária nacional.\n\n§ 13. A apuração da responsabilidade\nfuncional dos profissionais dos órgãos de segurança pública e de defesa\nsocial caberá às respectivas corregedorias, dotadas de autonomia para o\nexercício de suas competências, sem prejuízo do poder disciplinar\nhierárquico em cada órgão.\n\n§ 14. A União, os Estados, o Distrito\nFederal e os Municípios que constituírem guardas ou polícias municipais\ninstituirão ouvidorias dotadas de autonomia no exercício de suas\ncompetências, responsáveis pela promoção da transparência e do controle\nsocial, na forma da lei.\n\n§ 15. São competências comuns, na forma da\nlei, de todos os órgãos de segurança pública:\n\nI - encaminhar, por meio de sistema\neletrônico integrado, o registro das infrações penais de menor potencial\nofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em\nflagrante ou da apuração pela polícia judiciária competente;\n\nII - conduzir à autoridade de polícia\njudiciária competente a pessoa presa em flagrante delito ou em razão de\ncumprimento de mandado de prisão;\n\nIII - conduzir à autoridade a pessoa em\ndescumprimento de medida cautelar de natureza penal, protetiva,\ndisciplinar, socioeducativa ou em cometimento de falta grave.\" (NR)\n\n\"Seção II\n\nDo Sistema Único de Segurança Pública\n\nArt. 144-A. Os órgãos de segurança pública\narticular-se-ão em regime de cooperação federativa, por meio do Sistema\nÚnico de Segurança Pública, destinado a assegurar a eficiência da\nprevenção, da persecução e da execução penal, sendo regido pelas\nseguintes diretrizes:\n\nI - atuação em força-tarefa\nintergovernamental ou interinstitucional, admitida a participação do\nMinistério Público, na forma da lei;\n\nII - interoperabilidade de sistemas;\n\nIII - compartilhamento de informações;\n\nIV - atuação articulada e cooperativa entre\ninstituições e órgãos federais, distritais, estaduais e municipais na\nprodução e no intercâmbio de provas e de informações de interesse da\nprevenção, da investigação ou da instrução criminal, nos termos da lei.\n\n§ 1º Os atos funcionais praticados pelos\nintegrantes de força-tarefa terão validade em todo o território de sua\natuação.\n\n§ 2º A lei prevista no\n§ 7º do art. 144\ndesta Constituição disciplinará a organização e o funcionamento do\nSistema Único de Segurança Pública, estabelecendo, no mínimo:\n\nI - as diretrizes de planejamento pactuado e\nde atuação descentralizada;\n\nII - o registro simplificado de infrações de\nmenor potencial ofensivo;\n\nIII - as regras para aquisição de material\nde natureza militar;\n\nIV - o regime jurídico especial para:\n\na) o tratamento e o compartilhamento de\ndados, inclusive os sigilosos, assegurada a finalidade pública e a\ninteroperabilidade;\n\nb) a regulação, a contratação e o\ndesenvolvimento de tecnologias avançadas;\n\nc) a proteção a agentes públicos e\ncolaboradores envolvidos no enfrentamento de organizações criminosas de\nalta periculosidade ou lesividade, extensiva a seus familiares.\n\n§ 3º A investidura em cargos de segurança\npública e inteligência observará requisitos especiais, tais como a\npesquisa social e o exame psicológico, nos termos da lei.\n\n§ 4º É dever de todos cooperar, na forma da\nlei, com procedimentos preventivos e de fiscalização da segurança\npública.\n\n§ 5º Os órgãos de segurança pública,\nprevistos nos incisos I a VI do caput do art. 144 desta Constituição ,\ndevem prevenir e reprimir as infrações praticadas por organizações\ncriminosas de qualquer natureza ou por milícias privadas, e contra o\nmeio ambiente, na forma da lei.\"\n\n\"Seção III\n\nDo Sistema de Políticas Penais\n\nArt. 144-B. O Sistema de Políticas Penais é\no conjunto de órgãos, instituições e políticas públicas destinadas à\ncustódia, à ordem e à disciplina, à correição, à reeducação e à\nintegração social das pessoas apenadas, cabendo ao Poder Executivo de\ncada ente federativo, por meio da respectiva polícia penal, observado o\ndisposto no § 5º-A do art. 144 desta Constituição:\n\nI - alocar e transferir presos por critérios\ntécnicos e legais;\n\nII - exercer as funções de polícia\nadministrativa no âmbito do Sistema de Execução Penal;\n\nIII - executar o regime disciplinar interno\ne aplicar sanções administrativas;\n\nIV - organizar visitas e o atendimento\njurídico e escolar;\n\nV - operar tecnologias de segurança.\"\n\nArt. 2º O quadro de servidores\ndas polícias municipais será preenchido, exclusivamente, por meio de concurso\npúblico e pela transformação dos cargos das respectivas carreiras das guardas\nmunicipais que já tiverem atendido ao previsto no\n§ 8º-A do art. 144 da\nConstituição Federal.\n\nArt. 3º Os profissionais de\nsegurança pública ferroviária relacionados na Portaria nº 76, de 13 de janeiro\nde 2012, do Ministério da Justiça, publicada no Diário Oficial da União de 17 de\njaneiro de 2012, e os demais que comprovarem a existência de vínculo de mesma\nnatureza até esta data serão transferidos para quadros da polícia rodoviária\nfederal, na forma da lei, assegurado o direito de opção pelo cargo ou pela\nfunção atual.\n\nArt. 4º O\nAto das Disposições\nConstitucionais Transitórias passa a vigorar com as seguintes alterações:\n\n\"Art. 76.\n.....................................................\n\n.........................................................................\n\n§ 6º A desvinculação de que trata o caput\ndeste artigo não se aplica às receitas destinadas ao fundo criado pelo\nart. 47 da Lei nº 12.351, de 22 de dezembro de 2010 , aos recursos a que\nse refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013 , e às\nreceitas destinadas aos fundos a que se refere o\n§ 11 do art. 144 da\nConstituição Federal .\" (NR)\n\n\"Art. 139. É vedada:\n\nI - a imposição de quaisquer limites à\nexecução da programação orçamentária e financeira relativa às fontes\nvinculadas aos fundos a que se refere o\n§ 11 do art. 144 da Constituição\nFederal e ao Fundo para Aparelhamento e Operacionalização das Atividades-fim da Polícia Federal (Funapol), de que trata a\nLei\nComplementar nº 89, de 18 de fevereiro de 1997 , exceto quando houver\nfrustração na arrecadação das receitas correspondentes;\n\nII - a alocação orçamentária dos valores\nprovenientes de fontes vinculadas aos fundos a que se refere o inciso I\ndeste caput em reservas de contingência de natureza primária ou\nfinanceira; e\n\nIII - a transposição dos recursos dos fundos\na que se refere o inciso I deste caput, inclusive equivalentes em âmbito\nestadual e distrital, para o Tesouro do respectivo ente federativo,\nficando o saldo creditado à conta do próprio fundo ao final do\nexercício.\n\n\" Art. 140 . Em cada exercício, o montante\nequivalente a 10% (dez por cento) do superávit financeiro do Fundo\nSocial, de que trata a\nLei nº 12.351, de 22 de dezembro de 2010 , apurado\naté 31 de dezembro do exercício anterior, será destinado aos fundos de\nque trata o § 11 do art. 144 da Constituição Federal na modalidade não\nreembolsável.\n\n§ 1º Aplica-se ao montante de que trata o\ncaput deste artigo a transferência obrigatória prevista no\n§ 12 do art.\n144 da Constituição Federal.\n\n§ 2º O disposto no caput deste artigo\nentrará em vigor à proporção de 1/3 (um terço) ao ano, a partir do\nexercício de 2027, atingindo sua integralidade no exercício de 2029.\"\n\nArt. 5º Revogam-se o\ninciso III\ndo caput e o § 3º do art. 144 da Constituição Federal.\n\nArt. 6º Esta Emenda\nConstitucional entra em vigor na data de sua publicação.\n\nBrasília, 3 de dezembro de 2026.\n\nMesa da Câmara dos Deputados\n\nMesa do Senado Federal\n\nDeputado Hugo Motta\n\nPresidente\n\nSenador Davi Alcolumbre\n\nPresidente\n\nDeputado Altineu Côrtes\n\n1º Vice-Presidente\n\nSenador Eduardo Gomes\n\n1º Vice-Presidente\n\nDeputado Elmar Nascimento\n\n2º Vice-Presidente\n\nSenador Humberto Costa\n\n2º Vice-Presidente\n\nDeputado Carlos Veras\n\n1º Secretário\n\nSenadora Daniella Ribeiro\n\n1ª Secretária\n\nDeputado Lula da Fonte\n\n2º Secretário\n\nSenador Confúcio Moura\n\n2º Secretário\n\nDeputada Delegada Katarina\n\n3ª Secretária\n\nSenadora Ana Paula Lobato\n\n3ª Secretária\n\nDeputado Sergio Souza\n\n4º Secretário\n\nSenador Laércio Oliveira\n\n4º Secretário\n\nEste texto não substitui o publicado\nno DOU 3.12.2026 - Edição extra\n\n*",
+ "versao_selo": "Emenda Constitucional nº 142 de 03/12/2026 — texto sancionado/promulgado (o que vale hoje); versão votada não coletada",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+ "fonte_texto_rotulo": "Emenda Constitucional nº 142 de 03/12/2026",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 20823,
+ "sha256_texto": "0fdba0e5e415e57adfab41a4434c80a90e3e34aaa545eafcdf48bc62dae93250"
+}

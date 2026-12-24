@@ -1,0 +1,66 @@
+{
+ "dispositivo": "PL 226/2026",
+ "slug": "pl-226-2026-alesp",
+ "sigla": "PL",
+ "numero": 226,
+ "ano": 2026,
+ "esfera": "estadual",
+ "casas_eventos": [
+  "ALESP"
+ ],
+ "eventos": [
+  "2026-03-31-alesp-pl-226-2026-pl-226-26-salvo-substitutivo-e-emendas"
+ ],
+ "titulo_simples": "Dispõe sobre a reclassificação dos vencimentos dos integrantes da carreira de Delegado de Polícia, das demais carreiras policiais civis e da Polícia Militar, na forma que especific",
+ "ementa_oficial": "Dispõe sobre a reclassificação dos vencimentos dos integrantes da carreira de Delegado de Polícia, das demais carreiras policiais civis e da Polícia Militar, na forma que especifica.",
+ "link_oficial": "https://www.al.sp.gov.br/propositura/1000682212",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo nº 34.434 (2026-04-02)",
+   "url": "https://www.al.sp.gov.br/spl/2026/04/Acessorio/1000684850_1000854479_Acessorio.pdf"
+  },
+  {
+   "rotulo": "Lei nº 18.441 (2026-04-02)",
+   "url": "https://www.al.sp.gov.br/spl/2026/04/Acessorio/1000684883_1000854503_Acessorio.pdf"
+  },
+  {
+   "rotulo": "Propositura (texto inicial)",
+   "url": "https://www.al.sp.gov.br/spl/2026/03/Propositura/1000682212_1000852388_Propositura.pdf"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 18.441",
+  "situacao_oficial": "Arquivo",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l18441.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-03-31-alesp-pl-226-2026-pl-226-26-salvo-substitutivo-e-emendas",
+   "data": "2026-03-31",
+   "casa": "ALESP",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.al.sp.gov.br/repositorio/ementario/votacoes/19333cab-b177-48f1-a55d-7fb6a6a7a390.pdf",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Assembleia Legislativa do Estado de São Paulo\n\nAutógrafo nº 34.434\n\nProjeto de lei nº 226, de 2026\n\nDispõe sobre a reclassificação dos vencimentos dos integrantes da carreira\nde Delegado de Polícia, das demais carreiras policiais civis e da Polícia\nMilitar, na forma que especifica.\n\nA ASSEMBLEIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA:\n\nArtigo 1º – Os valores dos vencimentos dos integrantes das carreiras adiante\nmencionadas, de que trata o artigo 2º da Lei Complementar nº 731, de 26 de outubro de\n1993, em decorrência de reclassificação, são os fixados nos Anexos I a III que integram esta\nlei, na seguinte conformidade:\nI – Anexo I, dos integrantes de carreira de Delegado de Polícia;\nII – Anexo II, dos integrantes das demais carreiras policiais civis;\nIII – Anexo III, dos integrantes de carreira da Polícia Militar.\n\nArtigo 2º – As despesas decorrentes da aplicação desta lei correrão à conta das\ndotações próprias consignadas no orçamento vigente, ficando o Poder Executivo autorizado\na abrir créditos suplementares, se necessário, mediante a utilização de recursos, nos termos\ndo § 1º do artigo 43 da Lei federal nº 4.320, de 17 de março de 1964.\n\nArtigo 3º – Esta lei entra em vigor na data de sua publicação, produzindo efeitos\na partir de 1º de abril de 2026.\n\nAssembleia Legislativa do Estado de São Paulo, em\nAssembleia Legislativa do Estado de São Paulo\n\nANEXO I\na que se refere o inciso I do artigo 1º desta lei\n\nANEXO II\na que se refere o inciso II do artigo 1º desta lei\nAssembleia Legislativa do Estado de São Paulo\nAssembleia Legislativa do Estado de São Paulo",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação (ALESP)",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://www.al.sp.gov.br/spl/2026/04/Acessorio/1000684850_1000854479_Acessorio.pdf",
+ "fonte_texto_rotulo": "Autógrafo nº 34.434 (2026-04-02)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1585,
+ "sha256_texto": "7aaeb612e9f9e7676a62ef2bbd80f58cbf2ab14aded79e330df9c60918ff52fd"
+}

@@ -1,0 +1,46 @@
+{
+ "dispositivo": "PDL 27/2025",
+ "slug": "pdl-27-2025-alesp",
+ "sigla": "PDL",
+ "numero": 27,
+ "ano": 2025,
+ "esfera": "estadual",
+ "casas_eventos": [
+  "ALESP"
+ ],
+ "eventos": [
+  "2025-09-23-alesp-pdl-27-2025-pdl-27-25"
+ ],
+ "titulo_simples": "Aprova a indicação do Senhor Wagner de Campos Rosário para nomeação no cargo de Conselheiro do Tribunal de Contas do Estado.",
+ "ementa_oficial": "Aprova a indicação do Senhor Wagner de Campos Rosário para nomeação no cargo de Conselheiro do Tribunal de Contas do Estado.",
+ "link_oficial": "https://www.al.sp.gov.br/propositura/1000622676",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Decreto Legislativo nº 2.564 (2025-09-24)",
+   "url": "https://www.al.sp.gov.br/spl/2025/09/Acessorio/1000630398_1000779926_Acessorio.pdf"
+  },
+  {
+   "rotulo": "Propositura (texto inicial)",
+   "url": "https://www.al.sp.gov.br/spl/2025/08/Propositura/1000622676_1000771904_Propositura.pdf"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Decreto Legislativo nº 2.564",
+  "situacao_oficial": "Conclusão",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "DECRETO LEGISLATIVO Nº 2.564, DE 23 DE SETEMBRO DE 2025\n\nAprova a indicação do Senhor Wagner de Campos Rosário para\nnomeação no cargo de Conselheiro do Tribunal de Contas do Estado.\n\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE\nSÃO PAULO, no uso da atribuição que lhe confere a alínea “h” do inciso II do artigo 18 do Regimento\nInterno, promulga o seguinte decreto legislativo:\n\nArtigo 1º – É aprovado o nome do Senhor WAGNER DE CAMPOS\nROSÁRIO para nomeação no cargo de Conselheiro do Tribunal de Contas do Estado, em vaga\ndecorrente da aposentadoria do Conselheiro Antonio Roque Citadini.\n\nArtigo 2º – A nomeação referida no artigo 1º será feita pelo Governador do\nEstado, assim que promulgado este Decreto Legislativo.\n\nArtigo 3º – Este Decreto Legislativo entra em vigor na data de sua\npublicação.\n\nAssembleia Legislativa do Estado de São Paulo, em 23/9/2025.\n\nANDRÉ DO PRADO – Presidente",
+ "versao_selo": "Decreto Legislativo nº 2.564 — norma promulgada/sancionada (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.al.sp.gov.br/spl/2025/09/Acessorio/1000630398_1000779926_Acessorio.pdf",
+ "fonte_texto_rotulo": "Decreto Legislativo nº 2.564 (2025-09-24)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 898,
+ "sha256_texto": "c9b04edb6057afadf161ad6c88fbb0c882251c879e11d96f7bbc23ad4e4c292f"
+}

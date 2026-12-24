@@ -1,0 +1,216 @@
+{
+ "dispositivo": "PEC 8/2021",
+ "slug": "pec-8-2021",
+ "sigla": "PEC",
+ "numero": 8,
+ "ano": 2021,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2023-11-22-senado-pec-8-2021-6781",
+  "2023-11-22-senado-pec-8-2021-6782",
+  "2023-11-21-senado-pec-8-2021-6780"
+ ],
+ "titulo_simples": "Altera a Constituição Federal para dispor sobre os pedidos de vista, declaração de inconstitucionalidade e concessão de medidas cautelares nos tribunais.",
+ "ementa_oficial": "Altera a Constituição Federal para dispor sobre os pedidos de vista, declaração de inconstitucionalidade e concessão de medidas cautelares nos tribunais.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pec-8-2021",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PEC 8/2021 (06/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cc4fec84-06e7-4acc-b4d5-fc97aad7d478"
+  },
+  {
+   "rotulo": "PEC 8/2021 (04/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/af390180-8fb0-45c3-921b-11254f017c98"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria (12/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/95ffed6c-3d92-468a-a969-da853a65bc4b"
+  },
+  {
+   "rotulo": "RQS 606/2020 (04/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e76291a9-9d2a-4375-9de7-aa0b1e68da94"
+  },
+  {
+   "rotulo": "RQS 608/2020 (04/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a2029222-9fb0-4367-95de-82c0227e0ad6"
+  },
+  {
+   "rotulo": "RQS 609/2020 (04/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d59939cc-3352-4cdd-bf57-b3e5ab5b8e5c"
+  },
+  {
+   "rotulo": "RQS 610/2020 (04/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d7ab26dc-6dc4-4170-8bb2-45bf86f4791a"
+  },
+  {
+   "rotulo": "RQS 616/2020 (05/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0ac2d207-00cb-4cb1-9fd2-3e2aaf78e105"
+  },
+  {
+   "rotulo": "RQS 618/2020 (05/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c10fa99c-30bd-4ccc-816a-19e03d9bd2e2"
+  },
+  {
+   "rotulo": "RQS 624/2020 (05/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dc72f8bb-aa31-4109-8aae-752602e7f9db"
+  },
+  {
+   "rotulo": "RQS 633/2020 (08/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3aca51dd-6bff-47a7-a961-59434927d55b"
+  },
+  {
+   "rotulo": "RQS 647/2020 (09/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8d414bbc-1b30-44de-89dc-bcc33e3416df"
+  },
+  {
+   "rotulo": "RQS 651/2020 (09/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3228e51a-ad47-442e-9412-f9803bfe3922"
+  },
+  {
+   "rotulo": "RQS 653/2020 (09/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/80ffe876-be52-4d97-8518-5e47c45ebd0b"
+  },
+  {
+   "rotulo": "RQS 655/2020 (09/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/99e65f6a-302c-4211-b318-2c9901d5c518"
+  },
+  {
+   "rotulo": "RQS 663/2020 (09/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8d66844f-be2c-4eaa-9341-720f380d1c0a"
+  },
+  {
+   "rotulo": "RQS 706/2020 (10/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/83f63c64-50de-463a-81e9-c5690393ca45"
+  },
+  {
+   "rotulo": "RQS 712/2020 (12/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/743ea85b-6a7d-4fa4-9617-6edfc9e4a916"
+  },
+  {
+   "rotulo": "RQS 745/2020 (17/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/45208bd0-f995-4352-bcc4-4263f2e86896"
+  },
+  {
+   "rotulo": "RQS 1141/2020 (26/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1518a976-08d1-4d9d-8622-13cab5a556c5"
+  },
+  {
+   "rotulo": "RQS 1146/2020 (26/06/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ac45444d-c1c0-4ec6-9466-0528be7ff432"
+  },
+  {
+   "rotulo": "RQS 1606/2020 (04/08/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/eb59c102-75f6-44b6-a648-56b9b8703127"
+  },
+  {
+   "rotulo": "RQS 1619/2020 (04/08/2020)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/316f6601-7a73-4a56-9cb7-f6bebb1dbd39"
+  },
+  {
+   "rotulo": "RQS 1058/2021 (17/03/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/075a29a3-8840-440f-a4b6-99aadd409fc1"
+  },
+  {
+   "rotulo": "RQS 1064/2021 (17/03/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4190418a-c497-4cd6-8b9f-06a9b773c7e6"
+  },
+  {
+   "rotulo": "RQS 1065/2021 (17/03/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b84bb9dd-5daa-410c-973e-26cd113e0e76"
+  },
+  {
+   "rotulo": "RQS 1098/2021 (22/03/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aa41b017-87a9-4e34-911f-e72ec062eedf"
+  },
+  {
+   "rotulo": "RQS 1153/2021 (22/03/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c4688b1b-d250-4e2b-accb-ee0bad39c690"
+  },
+  {
+   "rotulo": "Requerimento - SF210553982866 (08/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7b8209f5-e41f-4329-ada5-48d22a71dd7f"
+  },
+  {
+   "rotulo": "Requerimento - SF211891846290 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d3de54d2-8dcf-40af-9e20-62084ffdd33e"
+  },
+  {
+   "rotulo": "Requerimento - SF217533883223 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/51b69a91-4ab2-4e7a-ad74-446bb125e238"
+  },
+  {
+   "rotulo": "Requerimento - SF216243864931 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/faca8e5d-6d20-4828-84b4-1c2dac6d1643"
+  },
+  {
+   "rotulo": "Requerimento - SF218315441190 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ab097347-acb2-401e-822b-9cd4825539cb"
+  },
+  {
+   "rotulo": "Requerimento - SF212521746937 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/900be8a0-c1ed-4116-8df1-2f6b3e64dc4e"
+  },
+  {
+   "rotulo": "Requerimento - SF219891271234 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8260a2b5-c55f-4653-b43e-958ad83ee526"
+  },
+  {
+   "rotulo": "Requerimento - SF210621580249 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9f0306d9-5904-4669-a3c6-801dbb82f769"
+  },
+  {
+   "rotulo": "Requerimento - SF217146039340 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2ecbfc2f-e084-4744-942f-a615a3bd1b56"
+  },
+  {
+   "rotulo": "Requerimento - SF215407527450 (09/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/07fa55c2-0af0-42cf-b042-661d5d71e1d5"
+  },
+  {
+   "rotulo": "Requerimento - SF219552687361 (13/04/2021)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8d729aaa-8452-4010-8509-4f5c9293235d"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF236439868676 (22/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8e1e4b9b-50d1-41d0-8407-da3fdd79088b"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2023-11-22-senado-pec-8-2021-6781",
+   "data": "2023-11-22",
+   "casa": "Senado Federal",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/148030",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "PROPOSTA DE EMENDA À CONSTITUIÇÃO Nº , DE 2020\n\nSF/20924.08502-88\nAltera a Constituição Federal para dispor sobre os\npedidos de vista, declaração de inconstitucionalid ade\ne concessão de medidas cautelares nos tribunais.\n\nAs Mesas da Câmara dos Deputados e do Senado Federal, nos\ntermos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte\nEmenda ao texto constitucional:\n\nArt. 1º A Constituição Federal passa a vigorar com as seguintes\nmodificações:\n\n“Art. 93. ...........................................................................................\n........................................................................................................\nXVI – formulado pedido de vista, esta deve ser concedida\ncoletivamente a todos os membros do colegiado, pelo prazo estabelecido\nna lei processual, não superior a seis meses, assegurada uma única nova\nconcessão de vista pelo prazo de até três meses no curso dos julgame ntos\nem que houver divergência entre os votos já proferidos.\nParágrafo único. Em caso de não conclusão do julgamento no\nprazo do inciso XVI:\nI - o processo será incluído automaticamente em pauta,\nsobrestando o julgamento do colegiado sobre todos os demais da mesma\nnatureza, salvo por motivo justificado, assim reconhecido por dois\nterços de seus membros;\nII – serão sobrestados todos os julgamentos do colegiado após um\nano da expiração do prazo do inciso XVI do caput.” (NR)\n\n“Art. 97. ............................................................................\n§ 1º O disposto no caput aplica-se igualmente às cautelares ou\noutras decisões de qualquer natureza, sendo vedada a concessão de\ndecisão monocrática, que suspenda:\nI - a eficácia de lei ou ato normativo com efeitos erga omnes, com\nou sem redução de texto, sob pena de nulidade;\nII – ato do Presidente da República, do Presidente do Senado\nFederal, do Presidente da Câmara dos Deputados ou do Presidente do\nCongresso Nacional.\n§ 2º Formulado, durante período de recesso, pedido de cautelar ou\n\nSF/20924.08502-88\nde qualquer outra decisão cujo atendimento implique, com ou sem\nredução de texto, a suspensão da eficácia de lei ou ato normativo nos\ntermos do § 1º, o Presidente do Tribunal, no caso de grave urgência ou\nperigo de dano irreparável, poderá decidir monocraticamente, devendo\no Tribunal decidir sobre essa decisão no prazo de 30 dias corridos após\no reinício dos trabalhos judiciários, sob pena de perda de eficácia da\ndecisão concedida.” (NR)\n\n“Art. 102. ........................................................................\nI - ...................................................................................\n........................................................................................\np) o pedido de medida cautelar nas ações diretas de\ninconstitucionalidade, ações declaratórias de constitucionalidade,\narguições de descumprimento de preceito fundamental ou nas ações\ndiretas de inconstitucionalidade por omissão, observado o disposto nos\n§§ 1º e 2º do art. 97;\n..........................................................................................\n§ 4º Deferido o pedido de cautelar em ação direta de\ninconstitucionalidade, ação declaratória de constitucionalidade,\narguição de descumprimento de preceito fundamental ou ação direta de\ninconstitucionalidade por omissão, o respectivo mérito deve ser\napreciado em até seis meses.\n§ 5º Não concluído o julgamento no prazo de que trata o § 4º, o\nprocesso deve ser automaticamente incluído na pauta do Plenário, com\npreferência sobre todos os demais, respeitada a ordem cronológica para\napreciação, caso exista mais de um processo com prazo vencido, sob\npena de perda de eficácia da decisão cautelar.\n§ 6º Somente na forma dos §§ 1º e 2º do art. 97 pode ser proferida\ndecisão em processo em andamento no Supremo Tribunal Federal que,\nalternativamente:\nI – suspenda a tramitação de proposição legislativa que viole as\nnormas constitucionais do devido processo legislativo; ou\nII – em caráter geral:\na) afete políticas públicas; ou\nb) crie despesas para qualquer Poder, inclusive as decorrentes de\nconcessão de aumentos ou extensão de vantagens ou pagamentos de\nqualquer natureza.\n§ 7º Às decisões de que trata o § 6º aplica-se o disposto nos §§ 4º\ne 5º”. (NR)\n\nSF/20924.08502-88\n“Art. 125. .......................................................................\n.......................................................................................\n§ 2º Cabe aos Estados a instituição de representação de\ninconstitucionalidade de leis ou atos normativos estaduais ou municipa is\nem face da Constituição Estadual, vedada a atribuição da legitimação\npara agir a um único órgão, respeitadas, no que cabível, as regras do art.\n97 e dos parágrafos do art. 102.\n.......................................................” (NR)\n\nArt. 2º Esta Emenda à Constituição entra em vigor após cento e\noitenta dias da data de sua publicação, aplicando-se, inclusive, aos pedidos de\nvista pendentes e às decisões cautelares proferidas nos processos em que ainda\nnão houve julgamento de mérito.\n\nParágrafo único. No caso de pedidos de vista pendentes ou\ndecisões cautelares proferidas nos processos em que ainda não houve\njulgamento de mérito, os prazos de inclusão em pauta e julgamento de mérito\nprevistos nesta Emenda à Constituição serão reiniciados na data da sua entrada\nem vigor nos termos do caput.\n\nJUSTIFICAÇÃO\n\nÉ chegada a hora de rediscutir tema de grande importância para o\nequilíbrio das instituições no Brasil. Não se pode mais conviver com um modelo\nem que decisões judiciais individuais e precárias determinem o futuro de\nquestões de grande relevância nacional.\nA presente Proposta de Emenda à Constituição (PEC) é inspirada\nna PEC nº 82, de 2019, que foi – lamentavelmente – rejeitada no ano passado\npelo Plenário do Senado. Na Comissão de Constituição, Justiça e Cidadania\n(CCJ), a PEC foi aprimorada e aprovada. As alterações foram devidamente\nincorporadas no presente texto com ajustes de redação.\nNo Brasil, são enormes os riscos à separação de Poderes e ao\nEstado de Direito provocados pelo ativismo irrefletido, pela postura errática,\ndesconhecedora de limites e, sobretudo, pela atuação atentatória ao princípio da\ncolegialidade verificado no Supremo Tribunal Federal (STF).\nNão à toa, e com verdadeiro espanto, a academia se debruça, há\n\nSF/20924.08502-88\nalguns anos, na observação dos movimentos da Suprema Corte brasileira. Seu\ndiagnóstico não é nada animador. A supremocracia, termo cunhado por Oscar\nVilhena em 2008 (Revista Direito GV, v. 4, n. 2, p. 441-464), para designar o\naumento do protagonismo político do STF, dá hoje lugar a novas e maiores\npreocupações. Se essa perigosa assunção de papéis que deveriam ser\ndesempenhados por outros atores estatais já se revelava, por si só, perigosa, o\nque não dizer quando tudo isso passa a ser obra individual dos integrantes da\nCorte, cada qual com sua própria visão de mundo e convicções políticas, muitas\nvezes extraindo a fórceps da Constituição aquilo que só mesmo sob tortura o\ntexto poderia dizer. E, o que é pior, a supremocracia converte-se na\nministrocracia de que falam Diego Arguelhes e Leandro Ribeiro (Novos\nEstudos Cebrap, v. 37, n. 1, 13-32, 2018).\nOs números revelados por esses pesquisadores são surpreendentes,\nao indicarem o grau a que chegou a prática da substituição, no controle\nconcentrado de constitucionalidade, das decisões cautelares do Plenário pela\natuação do relator: no período de 2012 a 2016, foram tomadas 883 decisões\ncautelares monocráticas, numa média anual de 80 decisões por ministro. Na\núltima década, mais de 90% das decisões liminares em controle concentrado\nforam monocráticas. E, para agravar ainda a mais o quadro, considerado o\nperíodo de 2007 a 2016, o tempo médio entre a decisão individual concessiva\nde liminar em ações de controle concentrado de constitucionalidade e a primeira\noportunidade de manifestação do Plenário é de 797 dias. Ou seja, na média,\npassam-se mais de dois anos até que o relator submeta o processo ao Plenário,\napós ter concedido a cautelar. Muitas vezes, o tempo decorrido e a perspectiva\nde que um pronunciamento colegiado contrário à cautelar monocrática gere\ninstabilidade decisória e insegurança jurídica estimulam a criação de um fato\nconsumado. O colegiado composto por maioria que diverge do ponto de vista\ndo relator é por ele emparedado. Não é preciso muito refletir para perceber o\nabsurdo dessa situação, que contrasta com as práticas adotadas em outros países.\nNos principais países europeus objeto de estudo, simplesmente\ninexiste a possibilidade de concessão de medidas cautelares monocráticas, na\njurisdição constitucional, que suspendam a vigência ou eficácia de atos\nnormativos de estatura legal.\nO reconhecimento, na jurisdição constitucional, de poderes\ncautelares para a suspensão da eficácia de leis está longe de constituir algo\ncomum. Já a atribuição de tais poderes de forma individual aos integrantes da\ncorte constitucional é verdadeiro exotismo do Brasil, o qual talvez tenha\n\nSF/20924.08502-88\nchegado ao ápice com a suspensão, por decisão de um único Ministro do STF,\nda eficácia de uma Emenda Constitucional (EC). Trata-se da EC nº 73, de 2013,\nque criava 4 novos tribunais regionais federais. A liminar foi concedida em\n2013, durante o recesso regimental, apenas um dia após ter sido protocolada a\nADI nº 5.017. A agilidade que se teve ao proferir-se a decisão cautelar\ndesapareceu com relação à submissão da liminar a referendo do Plenário. Já são\npassados quase 6 anos sem que o Plenário do STF tenha tido a oportunidade de\nse pronunciar sobre a cautelar monocrática.\nA vigência indefinida de decisões monocráticas é um problema\nmesmo quando elas são colegiadamente tomadas. Medidas que deveriam ter um\ncaráter de garantia do processo ou do efeito útil de futura decisão final assumem\nfeições de verdadeira antecipação dos efeitos do julgamento de mérito. A\nperpetuação desses efeitos permite que inúmeras relações jurídicas sejam\nconstituídas sob a vigência da cautelar. O ônus de reverter esse estado de coisas\nem uma decisão final em sentido diverso da cautelar é tão grande que esta última\nacaba assumindo ares de decisão definitiva.\nEm seu III Relatório Supremo em Números – o Supremo e o Tempo,\nde 2013, a Escola de Direito do Rio de Janeiro da Fundação Getúlio Vargas, a\npartir de uma base de dados que abrangia o período desde a promulgação da\nConstituição de 1988 até 31 de dezembro de 2013, trouxe relevantes\ninformações sobre a duração média de eventos processuais no STF.\nEspecificamente quanto aos pedidos de vista, conquanto tenham eles sido feitos\nem apenas 2,2% dos processos, somente em 22,6% dos casos o prazo para\ndevolução dos autos foi cumprido. Sua duração média, considerados apenas\naqueles em que já havia ocorrido devolução na data da pesquisa, foi de 1.095\ndias. Em pedidos formulados no âmbito de ADIs, a vista teve duração média de\n1,2 ano. Considerando exclusivamente os casos em que o processo ainda não\nhavia sido devolvido para julgamento em 31 de dezembro de 2013, o prazo\nmédio da vista em ADIs era de 3,7 anos.\nOs pedidos de vista não podem servir a propósitos protelatórios das\ndecisões das cortes. A forma como o Poder Judiciário tem aplicado as normas\nprocessuais permite o uso estratégico, por membros dos tribunais, do pedido de\nvista, para impedir a conclusão de julgamentos nos quais integrarão a minoria.\nTrata-se de um expediente de gravidade ímpar, pois obstaculiza o regular\nfuncionamento do Tribunal no caso concreto em que é utilizado. A extrema\npermissividade nos pedidos de vista possibilita até mesmo que, conhecedor da\nposição de outros Ministros sobre uma dada matéria, o seu autor mantenha\nconsigo o processo durante período suficiente a que alterações na comp osição\n\nSF/20924.08502-88\nda corte criem condições para que a sua posição prevaleça. Noutros casos, o\nadiamento da decisão, dá ensejo a que fatores extraprocessuais liquidem\nqualquer possibilidade de uma decisão efetiva do colegiado. Com a perda de\nobjeto, não há mais o que a corte decidir. O pedido de vista representa\nverdadeiro poder de veto sobre a agenda do colegiado, que pode se prestar a\nfinalidades alheias àquela que motivaram a sua instituição. Políticos podem\nadotar comportamentos estratégicos. Nos processos judiciais, as partes também\no podem. Juiz não é parte. Manipular a pauta de julgamentos com motivações\ninconfessáveis é algo que deveria ser severamente punido. Deveria mesmo\nconstituir crime de responsabilidade do magistrado.\nEsse diagnóstico – que não se aplica apenas ao STF, mas também\nà maioria dos tribunais brasileiros, especialmente em relação aos pedidos de\nvista – nos dá a certeza de que alguma medida precisa ser adotada, com\nurgência, para coibir as distorções identificadas. Alterações na legislação\ninfraconstitucional podem não ser mais capazes de solucionar o problema.\nAdemais, é imprescindível estabelecer sanções para a inobservância dos prazos\nprocessuais e da colegialidade nos julgamentos. Tribunais existem para que as\ndecisões sejam tomadas coletivamente e não para que os seus integrantes se\nisolem em ilhas decisionais, cada qual fazendo as vezes do órgão colegiado para\nimpor, de forma individual, sem debate, sem justificação intersubjetiva, suas\npróprias posições.\nEntende-se que a proposição não atenta contra qualquer cláusula\npétrea. Ela trata de normas processuais, que não se sujeitam à reserva de\niniciativa, não se podendo então falar em ofensa ao princípio da separação de\nPoderes. A própria Constituição determina que, na elaboração de seus\nregimentos, os tribunais observem as normas de processo (art. 96, I, a). Se a lei\nprocessual deve ser observada, com maior razão ainda o deve ser a própria Carta\nMagna. De resto, no julgamento da medida cautelar na ADI nº 5.296 (DJ de\n11.11.2016), o STF concluiu que as regras de reserva de iniciativa não se\nimpõem ao poder constituinte derivado.\nAo dispor que decisões cautelares suspensivas da eficácia de lei só\npossam ser adotadas pelo plenário dos tribunais incumbidos do controle\nconcentrado de constitucionalidade (STF e tribunais de justiça dos Estados), a\nproposição, além de explicitar algo que já era extraível do art. 97 da Carta\nMagna, presta homenagem ao princípio democrático e à colegialidade, a qual\nconstitui manifestação do princípio do juiz natural.\nA imposição de maiores exigências com respeito ao prazo de\n\nSF/20924.08502-88\njulgamento de ações de controle de constitucionalidade ou nas quais seja\nconcedida tutela provisória em face de atos ou omissões dos órgãos e\nautoridades de cúpula do Estado se justifica dada a enorme repercussão das\ndecisões do Poder Judiciário em sede de controle concentrado, bem como as\nagudas implicações que as liminares podem ter sobre o funcionamento dos\noutros Poderes estatais ou sobre as políticas públicas.\nRecentemente, presenciamos novas decisões monocráticas do STF\nem diversos tipos de processo que efetivamente criaram grande insegurança\njurídica, por suspenderem atos de outros Poderes, sendo posteriormente objeto\nde controvérsia dentro do próprio Tribunal.\nEm caso recente e emblemático, houve decisão cautelar\nmonocrática na ADI nº 6.363 (DJ 06/04/2020), em que se deu interpretação\nconforme ao art. 11, § 4º, da Medida Provisória nº 932, de 2020, que instituiu o\nPrograma Emergencial de Manutenção do Emprego e da Renda, para fixar que\no sindicato da categoria deveria se manifestar previamente à entrada em vigor\ndo acordo para redução da jornada ou suspensão de contrato de trabalho durante\na presente crise do coronavírus. Durante mais de dez dias, viveu-se verdadeiro\ncaos trabalhista no Brasil: diversos acordos individuais foram firmados, sem\nsaber-se se seriam válidos ou não, em face da decisão monocrática do STF. Em\nsessão de 17 de abril de 2020, a decisão foi cassada pelo Pleno, tendo em vista\na situação absolutamente excepcional vivenciada e que exige medidas céleres\nde negociação entre empregadores e empregados, sem prejuízo da função\nfiscalizatória dos sindicatos.\nOutro exemplo recente foi a decisão monocrática que suspendeu a\neficácia de Decreto de 27 de abril de 2020, do Presidente da República, que\nnomeava um novo Diretor-Geral da Polícia Federal (Mandado de Segurança nº\n37.097). Uma decisão de um único Ministro do STF, na prática, suspendeu os\nefeitos de um ato do Presidente da República, sem ter havido a possibilidade de\nque os demais Ministros se manifestassem a respeito.\nDestaca-se que no próprio STF surgiu proposta de emenda do\nRegimento Interno do STF, para determinar que somente o Plenário tenha\ncompetência para conhecer de pedido de tutela de urgência em face de atos do\nPoder Executivo ou do Poder Legislativo. Nesse sentido, foi acrescentada\ndisposição no inciso II do parágrafo único do art. 97 da Constituição, de modo\na proibir-se, fora dos períodos de recesso, as medidas cautelares monocráticas\ncontra atos dos Presidentes dos Poderes.\n\nSF/20924.08502-88\nA proposta tem o cuidado de prever que as novas regras entrem em\nvigor em cento e oitenta dias. No caso de pedidos de vista ou decisões cautelares\npendentes, esse prazo será integralmente contado a partir da entrada em vigor\nda futura Emenda Constitucional.\nÉ chegada a hora de enfrentar com coragem esse importante tema\ne, em decorrência dos recentes e relevantes eventos ocorridos no Brasil, aprovar\na presente PEC significa o aperfeiçoamento das relações entre os Poderes com\ninegáveis ganhos de harmonia institucional e segurança jurídica.\nSala das Sessões,\n\nSenador ORIOVISTO GUIMARÃES\nLEGISLAÇÃO CITADA\nCONSTITUIÇÃO FEDERAL DE 1988\n\nArt. 93. Lei complementar, de iniciativa do Supremo Tribunal Federal, disporá sobre o Estatuto da Magistratura, observados\n\nSF/20924.08502-88\nos seguintes princípios:\n…........................................\nXV a distribuição de processos será imediata, em todos os graus de jurisdição.\n\nArt. 97. Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os\ntribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.\n\nArt. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:\nI - processar e julgar, originariamente:\na) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de\nconstitucionalidade de lei ou ato normativo federal;\n…................................................................\n…................................................................\n§ 3º No recurso extraordinário o recorrente deverá demonstrar a repercussão geral das questões constitucionais\ndiscutidas no caso, nos termos da lei, a fim de que o Tribunal examine a admissão do recurso, somente podendo recusá-lo\npela manifestação de dois terços de seus membros.\n\nArt. 125. Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição.\n…....................\n§ 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais\nou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão.\n…......................",
+ "versao_selo": "Texto original/inicial da proposição — autógrafo/texto aprovado não localizado na fonte oficial acessível; não é necessariamente a versão votada",
+ "versao_classe": "original",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/af390180-8fb0-45c3-921b-11254f017c98",
+ "fonte_texto_rotulo": "PEC 8/2021 (04/06/2020)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 19168,
+ "sha256_texto": "f0bcaceb34f6ae18d59f43c89b4dbcbf1dd0974785e0e16da1fb89d15cd36a3c"
+}

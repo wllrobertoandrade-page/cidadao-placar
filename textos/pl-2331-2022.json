@@ -1,0 +1,437 @@
+{
+ "dispositivo": "PL 2.331/2022",
+ "slug": "pl-2331-2022",
+ "sigla": "PL",
+ "numero": 2331,
+ "ano": 2022,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-12-09-senado-federal-pl-2-331-2022-regulacao-do-streaming-e-nova-condecine-simbolico"
+ ],
+ "titulo_simples": "Streaming passa a pagar contribuição para o audiovisual",
+ "ementa_oficial": "Altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, e a Lei nº 12.485, de 12 de setembro de 2011, para incluir a oferta de serviços de vídeo sob demanda ao público brasileiro como fato gerador da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional – CONDECINE.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-2331-2022",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/afc0a29c-9ed8-4a0f-8b23-f29a3aca0fc0?ts=1797337532016"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a02eb100-9446-425e-aa09-b31516776e89?ts=1797337532241"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/970e760b-d411-4861-8f49-ad8fb0ac27ce?ts=1797337532431&rendition_principal=S"
+  },
+  {
+   "rotulo": "REQ 81/2023 - CE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ba4621bb-58cc-44ea-bbb6-4e198c9552dc?ts=1797337532553"
+  },
+  {
+   "rotulo": "REQ 96/2023 - CE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c6b9c320-8126-437e-9ff4-693ff878ed04?ts=1797337532716"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/29956028-0e2c-4d82-8b20-e26becde1235?ts=1797337532809&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 1 / CE - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a347623-4403-4eb5-9b3a-e9eab6ac1140?ts=1797337535324"
+  },
+  {
+   "rotulo": "EMENDA 3 / CE - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/637fd1a5-aba9-4b60-bd15-ef97c1793fd5?ts=1797337534619"
+  },
+  {
+   "rotulo": "EMENDA 2 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/03afa51b-322f-454a-8de7-fb12b6b7526e?ts=1797337534758"
+  },
+  {
+   "rotulo": "EMENDA 4 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c6b977b3-99dc-4a83-b46b-f3ae81b5c472?ts=1797337533794"
+  },
+  {
+   "rotulo": "EMENDA 11 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7251dba3-1325-44d1-b353-324e03b53d62?ts=1797337533077"
+  },
+  {
+   "rotulo": "EMENDA 12 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/df9ece39-24ee-4e6e-9e3b-1b79845525d4?ts=1797337533189"
+  },
+  {
+   "rotulo": "EMENDA 5 / CE - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f305d9d6-dc48-4144-b961-b410cf55f527?ts=1797337533904"
+  },
+  {
+   "rotulo": "EMENDA 8 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/461c9747-232b-41f7-94a9-2d62c3343033?ts=1797337534059"
+  },
+  {
+   "rotulo": "EMENDA 10 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/63224d5c-f6a3-41cc-b3ce-d34b7b7a0252?ts=1797337534269"
+  },
+  {
+   "rotulo": "EMENDA 6 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/99408bde-afc5-4428-8f78-71f11fde59ea?ts=1797337534680"
+  },
+  {
+   "rotulo": "EMENDA 7 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/614ab6c5-49ab-4811-9cca-8e07f115f340?ts=1797337535009"
+  },
+  {
+   "rotulo": "EMENDA 9 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/519c9911-793a-4f5d-a802-933e717afef2?ts=1797337535105"
+  },
+  {
+   "rotulo": "Emenda",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3e215129-610e-4d5d-8ba6-19ace8198229?ts=1797337535423&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 13 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/afcfee56-61e6-41ef-92a9-9b2ebb6837f6?ts=1797337534179"
+  },
+  {
+   "rotulo": "EMENDA 14 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/99432fab-d805-4de3-bfe6-de6ffb8e01b8?ts=1797337533308"
+  },
+  {
+   "rotulo": "EMENDA 15 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/463f11ea-dfef-44b8-8811-4427715b5c2f?ts=1797337533418"
+  },
+  {
+   "rotulo": "EMENDA 16 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5820c6d6-b36e-4c26-b3b3-93b0b54a38fc?ts=1797337533552"
+  },
+  {
+   "rotulo": "EMENDA 17 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/21ab5e06-a1d4-44dc-a744-5985194c2349?ts=1797337534535"
+  },
+  {
+   "rotulo": "EMENDA 18 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/33f7105e-7b60-4c14-bd8d-7f3e16ee9456?ts=1797337535516"
+  },
+  {
+   "rotulo": "EMENDA 19 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cb47f884-b41e-4404-9e3a-5e1040d5b105?ts=1797337534845"
+  },
+  {
+   "rotulo": "EMENDA 20 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/acd566dd-4bab-48e1-a1ef-01ccdeebda6f?ts=1797337534935"
+  },
+  {
+   "rotulo": "Requerimento",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2007f044-b762-4529-9f36-27971eb09f6e?ts=1797337533700&rendition_principal=S"
+  },
+  {
+   "rotulo": "Relatório Legislativo - Complementação",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b7366490-c790-4eb7-892f-4f439c81ec5a?ts=1797337532965&rendition_principal=S"
+  },
+  {
+   "rotulo": "P.S 152/2023 - CE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3b0a89dc-f2ce-410e-81b1-bb85127cac91?ts=1797337534418"
+  },
+  {
+   "rotulo": "EMENDA 22 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fc270d1d-3644-4e45-b772-2185ce581e67?ts=1797337535232"
+  },
+  {
+   "rotulo": "EMENDA 23 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bd17c9e0-9b83-4e9a-a007-37059b584e12?ts=1797337536029"
+  },
+  {
+   "rotulo": "EMENDA 24 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b988febd-5bd3-4cc9-9f68-688b911ce4bd?ts=1797337536603"
+  },
+  {
+   "rotulo": "EMENDA 25 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d66bcde6-6ac0-490e-a207-1a32c50ee1b3?ts=1797337536696"
+  },
+  {
+   "rotulo": "EMENDA 26 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d038a2e9-589e-4d90-b8d9-cbf2605cbfe8?ts=1797337536794"
+  },
+  {
+   "rotulo": "EMENDA 27 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/32a035ac-1926-4392-9bd5-22059f2a2256?ts=1797337538519"
+  },
+  {
+   "rotulo": "EMENDA 28 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/078c1c7f-d2c8-4959-80b8-d28a586960e0?ts=1797337538600"
+  },
+  {
+   "rotulo": "EMENDA 29 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c46ce4e9-28d6-44d1-a1ff-3bc7557f9c78?ts=1797337538666"
+  },
+  {
+   "rotulo": "EMENDA 30 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5eb3bf4f-4d75-4a24-8b4a-0ca1bc09af6d?ts=1797337536970"
+  },
+  {
+   "rotulo": "EMENDA 32 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/015c4437-8b44-4b28-a864-9cb893bdded3?ts=1797337535628"
+  },
+  {
+   "rotulo": "EMENDA 34 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/da399ed6-2d02-4a58-8533-5cfacee7141e?ts=1797337536256"
+  },
+  {
+   "rotulo": "EMENDA 33 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5fac2e10-b3ae-4c92-b8bd-c541b48b8135?ts=1797337539133"
+  },
+  {
+   "rotulo": "EMENDA 35 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3fb31bb5-18d7-4a5c-93bf-3cedcb9fc813?ts=1797337537699"
+  },
+  {
+   "rotulo": "EMENDA 36 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7a3d7b47-e076-424c-9591-0e0f0ec2317e?ts=1797337537787"
+  },
+  {
+   "rotulo": "EMENDA 37 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cf41a155-c6d4-446a-acdc-06842d9b3d11?ts=1797337536354"
+  },
+  {
+   "rotulo": "EMENDA 38 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3091b354-d62c-4c76-ac81-d510afa93b50?ts=1797337536423"
+  },
+  {
+   "rotulo": "EMENDA 42 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/32e49720-6d78-443d-9490-156515e8b6ef?ts=1797337537120"
+  },
+  {
+   "rotulo": "EMENDA 46 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b20ae1c6-14e5-4ce9-9d9d-7069da9c8d05?ts=1797337537231"
+  },
+  {
+   "rotulo": "EMENDA 47 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b85ed227-c716-4f56-b021-70d4601c978a?ts=1797337537295"
+  },
+  {
+   "rotulo": "EMENDA 48 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ee321d3d-7015-4365-98db-2e6ee7059ebf?ts=1797337538096"
+  },
+  {
+   "rotulo": "EMENDA 49 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1c1acc8e-3f79-4973-8497-6e50b41fbae8?ts=1797337538200"
+  },
+  {
+   "rotulo": "EMENDA 41 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a6ac7eab-a670-43d1-b78c-bded649036bf?ts=1797337538307"
+  },
+  {
+   "rotulo": "EMENDA 43 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0ce942fc-3d89-4d48-b0d2-330639a7a21d?ts=1797337538415"
+  },
+  {
+   "rotulo": "EMENDA 44 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2239674-f851-411a-bbcd-3dbc091d1350?ts=1797337539286"
+  },
+  {
+   "rotulo": "EMENDA 39 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7a657b44-996b-40d3-a40d-ac1c98d02992?ts=1797337539666"
+  },
+  {
+   "rotulo": "EMENDA 40 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bd51fc24-daab-4a7a-b378-0336c36cafc1?ts=1797337539738"
+  },
+  {
+   "rotulo": "EMENDA 45 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/115919f8-bb94-4354-a190-8742e4043ca7?ts=1797337539869"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ed6ec0c4-bbe2-4527-aef8-5f371e2d9b58?ts=1797337538743&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 52 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a8784d07-52ca-4288-a53c-cc0e040a908c?ts=1797337536138"
+  },
+  {
+   "rotulo": "EMENDA 53 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0f0477d3-6cee-4835-9c4a-cff49b2eeb6f?ts=1797337535751"
+  },
+  {
+   "rotulo": "EMENDA 54 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4557ddb1-df32-4dd7-8756-b105c17e2c83?ts=1797337535843"
+  },
+  {
+   "rotulo": "REQ 205/2023 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/99eeac74-3b5b-4fc8-ae7d-238597989a23?ts=1797337536893"
+  },
+  {
+   "rotulo": "EMENDA 31 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/01d3ec9c-a4d3-497d-8992-27ea795f3b9f?ts=1797337537051"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e1cceb7b-8c66-4ed9-ae23-7987f5807c40?ts=1797337538923&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 55 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4864b2f1-fcc5-4644-8610-bb1fb636778a?ts=1797337539596"
+  },
+  {
+   "rotulo": "EMENDA 56 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ac48f97c-80da-4506-afdf-471f22eb9a90?ts=1797337540002"
+  },
+  {
+   "rotulo": "EMENDA 57 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/18ec03c0-c887-40af-b5a3-cf70268d22fb?ts=1797337537403"
+  },
+  {
+   "rotulo": "EMENDA 58 - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6c7a73aa-1864-449b-8b50-dcf684a7ba89?ts=1797337536515"
+  },
+  {
+   "rotulo": "REQ 214/2023 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4f7e9c66-c694-4733-82ed-d304a82e9685?ts=1797337538848"
+  },
+  {
+   "rotulo": "Redação para segundo turno - Projeto de Lei Ordinária",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0cd53afc-1d95-4b99-9b34-c035016043f1?ts=1797337537596"
+  },
+  {
+   "rotulo": "OFICIO 43/2023 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a450a390-f561-4fc0-b398-65d82eacae49?ts=1797337537889"
+  },
+  {
+   "rotulo": "P.S 133/2023 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/64e85380-8bb2-46eb-b298-e26ac2a87a9a?ts=1797337539020"
+  },
+  {
+   "rotulo": "EMENDA 60/S - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8bf9d0e0-b069-47fe-b31a-065d9417b8f4?ts=1797337540449"
+  },
+  {
+   "rotulo": "EMENDA 61/S - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a11380a7-3e59-4d5d-8282-47c4b56bb294?ts=1797337540696"
+  },
+  {
+   "rotulo": "REQ 222/2023 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/43588d3a-21af-4c92-8fb3-857dbfdf4591?ts=1797337540163"
+  },
+  {
+   "rotulo": "EMENDA 62/S - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c245b8d9-354d-4102-8842-052c562c700a?ts=1797337540331"
+  },
+  {
+   "rotulo": "Requerimento",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0377fa39-46f4-4997-befa-deb71507a100?ts=1797337540607"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0900a990-6de6-46de-9c2a-a0c6a162f89d?ts=1797337542125"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b933aeb6-c6df-4c82-9220-7a9c7a43bfac?ts=1797337541774&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 63/S - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6501fda4-cd34-42f9-97be-0d9c0a359189?ts=1797337541577"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0d297e57-b8c2-4c5d-bd06-c2ff861db654?ts=1797337540955&rendition_principal=S"
+  },
+  {
+   "rotulo": "P.S 21/2024 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c85971aa-bb02-4ace-87a9-01bd83137aee?ts=1797337541198&rendition_principal=S"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/691aef13-1e20-42b4-b11b-ead232d6affd?ts=1797337541311"
+  },
+  {
+   "rotulo": "Texto final da Comissão - Projeto de Lei Ordinária",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/26258330-d4e6-4869-9dd7-9ef9df782adb?ts=1797337541683"
+  },
+  {
+   "rotulo": "Texto final revisado - Projeto de Lei Ordinária",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/feb8e9aa-e10b-47b9-b315-32aabcb0c759?ts=1797337540857"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eefbc091-26de-4ce3-8ae2-7160cd15813b?ts=1797337541445"
+  },
+  {
+   "rotulo": "Autógrafo - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/456277e2-6aaf-4bf3-9a0c-480d6e133546?ts=1797337541948"
+  },
+  {
+   "rotulo": "OFSF 362/2024",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8ed28ee6-1b58-450f-93a3-588a457ca264?ts=1797337542027"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f62c96ba-9e09-49e0-a3f8-24be8df09be4?ts=1797341437635"
+  },
+  {
+   "rotulo": "PL 2331/2022 (Substitutivo-CD)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bb4f187e-942b-4302-bfea-5928cdf277d3?ts=1797341437856"
+  },
+  {
+   "rotulo": "OFSF 1226/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c4d2d47f-3820-4e63-9963-31364a935c9e?ts=1797341437784&rendition_principal=S"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c26bb111-3201-4f65-9439-effcbcd97c44?ts=1797341438337&rendition_principal=S"
+  },
+  {
+   "rotulo": "RQS 858/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9adf27e8-811b-4b8a-9608-4767b88fc151?ts=1797341438008"
+  },
+  {
+   "rotulo": "P.S 270/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e7c5438a-5323-4d4f-aabb-595ac6864975?ts=1797341438178&rendition_principal=S"
+  },
+  {
+   "rotulo": "P.S 269/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/336ceeb2-3db0-46e3-bf4d-2d294ab2248f?ts=1797341439009"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a321d06-c8c2-4b42-81ab-f93a4f4f8aba?ts=1797341438723"
+  },
+  {
+   "rotulo": "OFSF 1847/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3e47c5d0-2743-46d5-894d-73f4f3ffd58e?ts=1797341438466&rendition_principal=S"
+  },
+  {
+   "rotulo": "Autógrafo - PL 2331/2022",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1f0882ff-d68f-400d-9df2-d25fefa5b4fc?ts=1797341438854&rendition_principal=S"
+  },
+  {
+   "rotulo": "MPSF 297/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/62e96c0e-982a-49ef-9bd7-a8489e61f1d5?ts=1797341438927&rendition_principal=S"
+  },
+  {
+   "rotulo": "OFSF 1848/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3771099d-fdb2-4d49-9aaf-eb41a8f39f5d?ts=1797341438612&rendition_principal=S"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Dispõe sobre a oferta de serviços de vídeo sob\ndemanda ao mercado brasileiro e cria nova\nmodalidade de Contribuição para o\nDesenvolvimento da Indústria Cinematográfica\nNacional (Condecine).\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei dispõe sobre a oferta de serviços de vídeo sob demanda ao\nmercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da\nIndústria Cinematográfica Nacional (Condecine).\n§ 1º Submetem-se ao disposto nesta Lei os agentes econômicos provedores de\nserviços de vídeo sob demanda, de plataformas de compartilhamento de conteúdos\naudiovisuais e de televisão por aplicação de internet a usuários baseados no Brasil,\nindependentemente da localização da sua sede ou da infraestrutura para a prestação do\nserviço, observado o disposto no art. 3º.\n§ 2º Os serviços de vídeo sob demanda, de plataformas de compartilhamento de\nconteúdos audiovisuais e de televisão por aplicação de internet são considerados serviços de\nvalor adicionado, nos termos do art. 61 da Lei nº 9.472, de 16 de julho de 1997.\n§ 3º O agente econômico que prestar mais de um serviço previsto no § 1º deste\nartigo será considerado provedor de cada um deles, ainda que os serviços sejam\ndisponibilizados por meio de uma única plataforma ou aplicação de internet.\n§ 4º O agente econômico que prestar os serviços previstos no § 1º deste artigo em\nconjunto com outros serviços ou atividades deverá cumprir, de forma independente, as\ndisposições desta Lei no que se refere às atividades caracterizadas como serviços de vídeo\nsob demanda, de plataformas de compartilhamento de conteúdos audiovisuais e de televisão\npor aplicação de internet.\n\nCAPÍTULO I\nDAS DEFINIÇÕES\n\nArt. 2º Para os efeitos desta Lei, considera-se:\nI – conteúdo audiovisual: resultado da atividade de produção, que consiste na\nfixação ou transmissão de imagens, acompanhadas ou não de som, que tenha a finalidade de\ncriar a impressão de movimento, independentemente do processo de captação, do suporte\nutilizado inicial ou posteriormente para fixá-las ou transmiti-las, ou do meio utilizado para\nsua veiculação, reprodução, transmissão ou difusão;\nII – conteúdo brasileiro: conteúdo audiovisual produzido de acordo com os\ncritérios estabelecidos no inciso V do caput do art. 1º da Medida Provisória nº 2.228-1, de 6\nde setembro de 2001;\n\nIII – conteúdo brasileiro independente: obra cujos direitos patrimoniais pertençam\nmajoritariamente a produtora brasileira independente, conforme definição do inciso XIII deste\nartigo;\nIV – catálogo: conjunto de conteúdos audiovisuais organizados ou selecionados\npara acesso pelos usuários, a qualquer momento, resultante ou não de curadoria do provedor\ndo serviço de vídeo sob demanda;\nV – disponibilização: atividade de tornar o catálogo disponível aos usuários,\nonerosamente ou não, com ou sem cessão definitiva do suporte das obras, não se confundindo\ncom as atividades complementares descritas no inciso VII deste artigo;\nVI – serviço de vídeo sob demanda: disponibilização de catálogo para fruição pelo\nusuário a qualquer momento, de forma principal ou acessória a outro serviço, onerosa ou\ngratuitamente, excluídas atividades complementares como comercialização, atendimento ao\nusuário, faturamento, cobrança e disponibilização secundária por agente não responsável pelo\ncatálogo;\nVII – provedor de serviço de vídeo sob demanda: agente econômico constituído\nna forma de pessoa jurídica, responsável pela disponibilização de catálogo ao usuário,\npodendo ser, também, responsável final por atividades complementares, incluindo\ncomercialização, atendimento ao usuário, faturamento e cobrança;\nVIII – plataforma de compartilhamento de conteúdo audiovisual: aquela por meio\nda qual terceiros podem hospedar, gerenciar e compartilhar conteúdos audiovisuais, não\nsendo o provedor responsável pela seleção dos conteúdos disponibilizados;\nIX – provedor de televisão por aplicação de internet: agente econômico\nresponsável pela oferta de canais de televisão linear, de sua propriedade ou de terceiros, por\nmeio de aplicação de internet, com cobrança de assinatura ou financiado pela veiculação de\nconteúdos publicitários, salvo quando provido por concessionária do serviço de radiodifusão\nde sons e imagens ou por prestadoras das atividades da comunicação audiovisual de acesso\ncondicionado;\nX – usuário: pessoa física ou jurídica que utiliza serviço de vídeo sob demanda, de\nplataforma de compartilhamento de conteúdo audiovisual e de televisão por aplicação de\ninternet, como destinatário final;\nXI – produção: atividade de elaboração, composição, constituição ou criação de\nconteúdo audiovisual em qualquer meio de suporte;\nXII – produtora brasileira: empresa constituída nos termos do § 1º do art. 1º da\nMedida Provisória nº 2.228-1, de 6 de setembro de 2001;\nXIII – produtora brasileira independente: produtora brasileira que atenda aos\nseguintes requisitos, cumulativamente:\na) não ser controladora, controlada ou coligada a provedores de vídeo sob\ndemanda, plataformas de compartilhamento de conteúdo audiovisual, provedores de televisão\npor aplicação de internet, concessionárias de serviços de radiodifusão de sons e imagens ou\nprogramadoras, empacotadoras ou prestadoras de serviços de telecomunicações;\nb) não estar vinculada a instrumento que, direta ou indiretamente, confira ou\nobjetive conferir a sócios minoritários, quando esses forem provedores de vídeo sob demanda,\n\nplataformas de compartilhamento de conteúdo audiovisual, provedores de televisão por\naplicação de internet, concessionárias de serviços de radiodifusão de sons e imagens ou\nprogramadoras, empacotadoras ou prestadoras de serviços de telecomunicações, direito de\nveto comercial ou qualquer tipo de interferência comercial sobre os conteúdos produzidos; e\nc) não manter vínculo de exclusividade que a impeça de produzir ou comercializar\npara terceiros os conteúdos audiovisuais por ela produzidos;\nXIV – coligada: pessoa natural ou jurídica que detiver, direta ou indiretamente,\npelo menos 20% (vinte por cento) de participação no capital votante de outra pessoa ou se o\ncapital votante de ambas for detido, direta ou indiretamente, em pelo menos 20% (vinte por\ncento) por uma mesma pessoa natural ou jurídica;\nXV – conteúdo audiovisual de caráter jornalístico: conteúdo audiovisual com o\nobjetivo de noticiar ou de comentar eventos, como telejornais, debates, entrevistas e\nreportagens;\nXVI – jogo eletrônico: conteúdo audiovisual em que o usuário\npreponderantemente interage com a imagem e controla a ação, excluindo-se a escolha pontual\nsobre configuração narrativa e/ou ordem de exibição de excertos;\nXVII – conteúdo audiovisual de caráter religioso: conteúdo audiovisual\ndirecionado à difusão de fé, práticas, expressões, mensagens ou valores próprios de\ndeterminada religião ou crença, compreendidos manifestações de fé, eventos litúrgicos,\ncelebrações, cultos, sermões, pregações, estudos doutrinários, testemunhos, louvores,\nconsultas espirituais e demais atividades inerentes ao exercício da liberdade religiosa;\nXVIII – programação linear: formato de exibição de conteúdos audiovisuais em\nsequência contínua, vinculada a ordenamento fixo ou dinâmico;\nXIX – provedor de serviço de pequeno porte: provedor de serviços de vídeo sob\ndemanda, de plataformas de compartilhamento de conteúdos audiovisuais ou de televisão por\naplicação de internet com número de usuários e faturamento anual inferiores a limites\ndefinidos em regulamento.\nParágrafo único. Para efeitos desta Lei, a definição de aplicações de internet é\naquela estabelecida na Lei nº 12.965, de 23 de abril de 2014.\nArt. 3º Excluem-se do campo de aplicação desta Lei:\nI – os serviços que disponibilizam conteúdos audiovisuais sob demanda de forma\nincidental ou acessória, assim compreendida a disponibilidade de vídeos em caráter\nsecundário e complementar a outros conteúdos de imagem, texto ou áudio,\nindependentemente da organização em catálogo, e desde que a disponibilização de conteúdos\naudiovisuais não represente a oferta principal do serviço;\nII – a oferta ou transmissão simultânea de canais de serviços de radiodifusão de\nsons e imagens e de serviço de acesso condicionado previsto na Lei nº 12.485, de 12 de\nsetembro de 2011;\nIII – os conteúdos audiovisuais de caráter jornalístico e informativo, incluindo\ntelejornais, debates, entrevistas, reportagens ou outros programas que visem a noticiar ou a\ncomentar eventos;\n\nIV – os jogos eletrônicos, mesmo quando oferecidos por provedores de vídeo sob\ndemanda em seus catálogos;\nV – os conteúdos audiovisuais sob demanda que consistam em aulas de vídeo ou\noutros materiais com finalidade estritamente educacional, inclusive aqueles destinados a\nescolas e universidades, como material de suporte didático ou paradidático;\nVI – os conteúdos audiovisuais sob demanda ou lineares vinculados a empresas ou\na órgãos públicos dos Poderes Executivo, Legislativo e Judiciário, no que diz respeito a seus\naspectos tributários;\nVII – a disponibilização em serviço de vídeo sob demanda de conteúdo audiovisual\nexibido anteriormente, por período de até 1 (um) ano, sem alterações significativas, em canal\nde programação distribuído por meio do serviço de acesso condicionado, desde que o serviço\nde vídeo sob demanda:\na) constitua serviço incidental ou acessório, sem configurar atividade econômica\nautônoma ou preponderante; e\nb) disponibilize exclusivamente conteúdos audiovisuais que observem os critérios\nprevistos neste inciso;\nVIII – os conteúdos audiovisuais que consistam em eventos esportivos;\nIX – o conteúdo audiovisual de caráter religioso;\nX – o serviço de acesso condicionado, regulado pela Lei nº 12.485, de 12 de\nsetembro de 2011.\n§ 1º A Agência Nacional do Cinema (Ancine) regulamentará a disponibilização\ndos conteúdos referidos no inciso VI deste artigo pelos provedores de televisão por aplicação\nde internet.\n§ 2º O provedor de serviço de televisão por aplicação de internet deverá\ndisponibilizar, adicionalmente, os canais de programação referidos nos §§ 4º e 5º do art. 17 e\nnos incisos VIII e XI do caput do art. 32 da Lei nº 12.485, de 12 de setembro de 2011, bem\ncomo um canal de programação dedicado à saúde mantido pelo poder público.\n\nCAPÍTULO II\nDOS PRINCÍPIOS\n\nArt. 4º O serviço de vídeo sob demanda, em todas as suas atividades, nortear-se-á\npelos seguintes princípios, na forma desta Lei:\nI – liberdade de expressão artística, intelectual, científica e de comunicação;\nII – promoção da diversidade cultural e das fontes de informação e produção;\nIII – valorização do conteúdo audiovisual brasileiro e do conteúdo audiovisual\nbrasileiro independente;\nIV – estímulo ao desenvolvimento social, econômico e tecnológico e à inovação;\nV – liberdade de iniciativa, mínima intervenção da administração pública e defesa\nda concorrência;\nVI – defesa da complementaridade dos aspectos econômicos e culturais para o\ndesenvolvimento nacional;\n\nVII – abertura a outras culturas do mundo, para promoção do diálogo intercultural,\nmantendo-se o respeito às expressões culturais locais, regionais e nacionais;\nVIII – promoção da diversidade regional e cultural, e da não concentração;\nIX – proteção da privacidade e dos dados pessoais.\nParágrafo único. Na implementação das obrigações previstas no art. 13 desta Lei,\nos editais e políticas públicas relacionados deverão assegurar mecanismos de estímulo à\nparticipação e ao protagonismo de mulheres, de negros, de povos indígenas, de povos\ntradicionais, de ciganos, de pessoas com deficiência e de outras minorias, a partir de critérios\ndiferenciados de pontuação que garantam a participação e o protagonismo desses grupos,\nobservadas a realidade local, a organização social do grupo, quando aplicável, e a legislação\nespecífica sobre o tema.\nArt. 5º As normas gerais de proteção à ordem econômica, à livre iniciativa e ao\nlivre exercício de atividade econômica são aplicáveis aos serviços de vídeo sob demanda, de\nplataformas de compartilhamento de conteúdo audiovisual e de televisão por aplicação de\ninternet, e a todas as suas atividades.\n§ 1º O provedor de televisão por aplicação de internet não pode inserir ou sobrepor\nconteúdo, inclusive publicitário, nas telas e nos conteúdos audiovisuais dos canais dos\nprestadores dos serviços de radiodifusão de sons e imagens, do serviço de acesso\ncondicionado ou do serviço de televisão exclusivo por aplicação de internet, salvo mediante\nautorização específica.\n§ 2º O provedor de televisão por aplicação de internet que seja fabricante de\nequipamentos de televisão ou de dispositivos receptores que disponibilizam o serviço de\ntelevisão por aplicação de internet deve dar tratamento isonômico e evitar condutas lesivas à\nconcorrência na oferta de conteúdos em seu sistema operacional, sendo vedado:\nI – deixar de ofertar na interface inicial e no guia de programação o acesso direto\naos serviços de radiodifusão de sons e imagens;\nII – privilegiar a oferta de produtos, serviços ou conteúdos audiovisuais próprios;\nIII – limitar a livre competição por meio do abuso de posição dominante.\n§ 3º Os agentes econômicos provedores de serviços de vídeo sob demanda, de\nplataformas de compartilhamento de conteúdos audiovisuais e de televisão por aplicação de\ninternet que exercerem atividade no exterior direcionada ao público brasileiro deverão manter,\npermanentemente, representante legal no País, com poderes para receber, entre outros,\ncitações, intimações ou notificações, em quaisquer ações judiciais e procedimentos\nadministrativos e fiscais, bem como para responder perante órgãos e autoridades\ngovernamentais, do Poder Judiciário e do Ministério Público, e assumir, em nome da pessoa\njurídica estrangeira, suas responsabilidades perante os órgãos e entidades da administração\npública, inclusive a Ancine.\n\nCAPÍTULO III\nDAS COMPETÊNCIAS DA ANCINE\n\nArt. 6º A atividade de disponibilização de catálogo será objeto de regulamentação\ne fiscalização pela Ancine, nos termos desta Lei.\nParágrafo único. No desempenho das atividades de regulamentação e fiscalização\nmencionadas no caput, a Ancine observará a abordagem responsiva, que envolve, entre\noutros, os seguintes aspectos:\nI – transparência, participação e constante diálogo com os provedores e com as\nprodutoras audiovisuais brasileiras e as produtoras brasileiras independentes;\nII – possibilidade de adequação de falhas por parte dos provedores antes da\nimposição de sanções;\nIII – atividade sancionatória progressiva e proporcional.\nArt. 7º Os agentes econômicos provedores dos serviços de vídeo sob demanda, as\nplataformas de compartilhamento de conteúdos audiovisuais e os provedores de televisão por\naplicação de internet devem solicitar seu credenciamento perante a Ancine em até 180 (cento\ne oitenta) dias após o início da oferta do serviço ao mercado brasileiro.\n§ 1º A Ancine deverá pronunciar-se sobre a solicitação de credenciamento no prazo\nde até 30 (trinta) dias, contado da data de apresentação do requerimento, e, se não houver\nmanifestação contrária do órgão nesse período, o requerente ficará credenciado em caráter\nprovisório.\n§ 2º A Ancine fará o credenciamento dos agentes econômicos referidos no caput\ndeste artigo de modo a permitir a identificação deles como contribuintes, inclusive para fins\nde fiscalização do recolhimento da Condecine, de que trata o art. 12 desta Lei.\nArt. 8º A Ancine poderá solicitar aos agentes econômicos provedores de serviços\nde vídeo sob demanda, de plataformas de compartilhamento de conteúdos audiovisuais e de\ntelevisão por aplicação de internet as informações necessárias para fiscalizar o cumprimento\ndas obrigações relacionadas à disponibilização de catálogo.\n§ 1º Os agentes econômicos provedores de serviços de vídeo sob demanda, de\nplataformas de compartilhamento de conteúdos audiovisuais e de televisão por aplicação de\ninternet apresentarão à Ancine e à Secretaria Especial da Receita Federal do Brasil\ndocumentação relativa a receitas auferidas no desempenho das suas atividades e listagem de\nconteúdos audiovisuais brasileiros, com discriminação de obras audiovisuais realizadas por\nprodutoras brasileiras independentes, para as finalidades do caput deste artigo e para a\nfiscalização do recolhimento da Condecine e da correta aplicação dos investimentos da opção\nde que trata o art. 12 desta Lei, observadas a necessidade, a proporcionalidade e a\nconfidencialidade de segredos comercial e industrial.\n§ 2º A solicitação das informações de que trata o § 1º será realizada exclusivamente\npara averiguação do cumprimento das obrigações legais pela Ancine e pela Secretaria\nEspecial da Receita Federal do Brasil.\n§ 3º Os provedores de serviços de vídeo sob demanda e as plataformas de\ncompartilhamento de conteúdos audiovisuais ficam dispensados de informar à Ancine os\nconteúdos do catálogo inseridos e produzidos por terceiros que não sejam a eles direta ou\nindiretamente vinculados.\n\n§ 4º Os prazos e formatos de entrega das informações serão definidos pela Ancine\ne pela Secretaria Especial da Receita Federal do Brasil em regulamento, observados os limites\nprevistos nesta Lei.\n\nCAPÍTULO IV\nDO ESTÍMULO AO CONTEÚDO BRASILEIRO\n\nArt. 9º Com o objetivo de assegurar proeminência ao conteúdo audiovisual\nbrasileiro, os mecanismos de catalogação, oferta, busca e seleção de conteúdos audiovisuais\nutilizados pelos provedores de serviços de vídeo sob demanda, quando direcionados a\nusuários baseados no território brasileiro, deverão promover a visibilidade do conteúdo\naudiovisual brasileiro e brasileiro independente disponibilizado no catálogo, por meio de\nmecanismos como sugestões, busca, seções específicas e exposição destacada, inclusive na\npágina inicial.\n§ 1º O cumprimento da obrigação prevista no caput deste artigo levará em conta\nas particularidades técnicas de cada serviço de vídeo sob demanda, respeitada a capacidade\nde tal serviço de oferecer recomendações personalizadas com base nas escolhas de cada\nusuário.\n§ 2º As plataformas de compartilhamento de conteúdo audiovisual ficam\ndispensadas da obrigação de que trata o caput deste artigo quanto aos conteúdos audiovisuais\ndo catálogo inseridos e/ou produzidos pelos próprios usuários.\n§ 3º O provedor de serviços de vídeo sob demanda deverá entregar à Ancine, em\naté 1 (um) ano após a regulamentação deste dispositivo, relatório demonstrando o\ncumprimento da obrigação de que trata o caput deste artigo.\n§ 4º A Ancine exercerá fiscalização, por amostragem, dos mecanismos de\nproeminência, observados os segredos comercial e industrial.\n§ 5º Ficam desobrigados do cumprimento da obrigação prevista no caput:\nI – a oferta de conteúdos audiovisuais organizados em sequência linear temporal\ncom horários predeterminados ou que retratam eventos ao vivo, bem como a disponibilização\nde canais de serviços de radiodifusão de sons e imagens e de serviço de acesso condicionado\nprevisto pela Lei nº 12.485, de 12 de setembro de 2011; e\nII – provedores de serviços de vídeo sob demanda que se especializem na oferta\nde conteúdos audiovisuais cuja natureza temática impeça o cumprimento da obrigação\nprevista no caput, na forma de regulamento.\nArt. 10. O provedor de serviço de vídeo sob demanda deverá garantir a oferta de\ncota de conteúdos brasileiros.\n§ 1º O provedor deverá manter no catálogo, de forma contínua, no mínimo, 10%\n(dez por cento) de conteúdos brasileiros, definidos pelo inciso II do art. 2º desta Lei, ou de\nconteúdos audiovisuais realizados em prestação de serviços por produtoras brasileiras\nindependentes, calculados sobre a totalidade de conteúdos audiovisuais que componham o\ncatálogo, observado que, desse percentual, ao menos metade deverá corresponder a conteúdos\nbrasileiros independentes.\n\n§ 2º Fica dispensada a aplicação do percentual referido no § 1º deste artigo na\nhipótese de o catálogo disponibilizar quantidade superior a 700 (setecentas) obras de\nconteúdos brasileiros, ou de conteúdos audiovisuais realizados em prestação de serviços por\nprodutoras brasileiras independentes, ao menos metade das quais correspondendo a conteúdos\nbrasileiros independentes.\n§ 3º Para fins de cumprimento da obrigação prevista no § 1º deste artigo, será\ncontabilizada como 1 (uma) obra cada título não seriado ou capítulo ou episódio de obra\nseriada com duração igual ou superior a:\nI – 5 (cinco) minutos, em caso de obra de animação, ou 20 (vinte) minutos, no caso\nde temporada de obra seriada de animação composta de episódios com duração inferior a 5\n(cinco) minutos;\nII – 22 (vinte e dois) minutos, para os demais tipos de obras.\n§ 4º Compete à Ancine estabelecer a metodologia e a periodicidade de apuração\nda cota.\n§ 5º A Ancine deverá realizar estudos técnicos e consultas públicas, com vistas a\nsubsidiar a definição da metodologia referida no § 4º deste artigo.\n§ 6º As obrigações dispostas neste artigo não se aplicam ao provedor com menos\nde 200.000 (duzentos mil) usuários registrados no País e ao provedor cuja natureza temática\ndos conteúdos audiovisuais por ele disponibilizados não for compatível com a incidência\ndessas obrigações.\n§ 7º Para fins do disposto no § 6º deste artigo, não se admitirá a constituição de\npessoa jurídica com o objetivo de reduzir artificialmente a quantidade de usuários nele\nprevisto.\n§ 8º O provedor que esteja submetido à faixa de tributação inferior à alíquota\nmáxima da Condecine de que trata o inciso IV do caput do art. 32 da Medida Provisória\nnº 2.228-1, de 6 de setembro de 2001, poderá cumprir a cota a que se refere o § 1º deste artigo\nexclusivamente com conteúdos brasileiros.\n§ 9º Em caso de comprovada impossibilidade de cumprimento integral do disposto\nneste artigo, o agente econômico deverá solicitar dispensa à Ancine, a qual, caso reconheça a\nimpossibilidade alegada, pronunciar-se-á sobre as condições e os limites de cumprimento\ndeste artigo.\nArt. 11. A obrigação prevista no § 1º do art. 10 desta Lei será exigível de forma\nprogressiva, iniciando-se pelo percentual de 2% (dois por cento) após decorrido 1 (um) ano\nda publicação desta Lei, o qual será acrescido de 1,6% (um inteiro e seis décimos por cento)\na cada ano subsequente, até o limite de 10% (dez por cento).\nArt. 12. A Medida Provisória nº 2.228-1, de 6 de setembro de 2001, passa a vigorar\ncom as seguintes alterações:\n“Art. 7º ....................................................................................................\n..........................................................................................................................\nXXIV – regular e fiscalizar o cumprimento dos princípios, das\nobrigações e dos demais disciplinamentos estabelecidos pela lei que dispõe\nsobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro.\n\n...............................................................................................................” (NR)\n“Art. 29. ..................................................................................................\n§ 1º ..........................................................................................................\n§ 2º Não incide a obrigação prevista no caput quando a Condecine for\ndevida nos termos do inciso IV do art. 33 desta Medida Provisória.” (NR)\n“Art. 32. ..................................................................................................\n..........................................................................................................................\nIV – a prestação, ao mercado brasileiro, de serviço de vídeo sob\ndemanda, de plataforma de compartilhamento de conteúdo audiovisual e de\ntelevisão por aplicação de internet, não constituindo hipótese adicional de\nincidência da Condecine o pagamento, o crédito, o emprego, a remessa ou a\nentrega, aos produtores, distribuidores ou intermediários no exterior, de\nimportâncias relativas a rendimento decorrente da exploração desses\nserviços, inclusive nos casos de disponibilização secundária por agente não\nresponsável pelo catálogo.\n...............................................................................................................” (NR)\n“Art. 33. ..................................................................................................\n..........................................................................................................................\nIV – agentes econômicos provedores dos serviços a que se refere o\ninciso IV do art. 32 desta Medida Provisória.\n..........................................................................................................................\n§ 3º A Condecine será exigível, temporalmente:\n..........................................................................................................................\nIII – a cada ano, para os serviços a que se referem os incisos III e IV do\ncaput deste artigo.\n..........................................................................................................................\n§ 6º Observados os critérios temporais previstos no inciso III do § 3º\ndeste artigo e no inciso VIII do caput do art. 36, o lançamento da Condecine\nde que trata o inciso IV do caput do art. 32 desta Medida Provisória será feito\npor homologação, e caberão ao próprio sujeito passivo a apuração e o\nrecolhimento do tributo.” (NR)\n“Art. 33-B. Na hipótese do inciso IV do caput do art. 32, a base de\ncálculo da Condecine é a receita bruta anual decorrente da prestação dos\nserviços nele descritos, incluídas as receitas advindas da comercialização de\npublicidade no âmbito desses serviços, e o valor do tributo será calculado\ncom base nas alíquotas progressivas definidas na tabela do Anexo I desta\nMedida Provisória.\nParágrafo único. Não se incluem na receita bruta de que trata este artigo\nos tributos indiretos sobre ela incidentes, tampouco a receita relativa à\ndisponibilização secundária por agente não responsável pelos catálogos,\nrevenda ou distribuição do serviço das plataformas.”\n\n“Art. 33-C. Os contribuintes da Condecine de que trata o inciso IV do\ncaput do art. 32 desta Medida Provisória, quando provedores de serviços de\nvídeo sob demanda e de televisão por aplicação de internet, poderão deduzir,\naté o limite de 60% (sessenta por cento) do valor da contribuição devida em\nvirtude da prestação desses serviços, as despesas que tenham sido realizadas\nno ano calendário anterior ao do recolhimento do tributo, desde que\nempregadas:\nI – na contratação de direitos de exploração comercial, de licenciamento\nou de pré-licenciamento de conteúdos brasileiros independentes;\nII – na formação e na capacitação de mão de obra direcionada ao\necossistema audiovisual no País, devendo o valor deduzido corresponder a,\nno mínimo, 1% (um por cento) e, no máximo, 3% (três por cento) do valor\ntotal da dedução referida no caput.\n§ 1º Para fins de qualificação da despesa a ser deduzida na hipótese do\ninciso I do caput deste artigo, o conteúdo brasileiro objeto da despesa deverá\nter sido produzido nos 5 (cinco) anos anteriores ao da realização da despesa\nou ainda não ter sido produzido ou estar em fase de produção.\n§ 2º Os investimentos referidos nos incisos do caput deste artigo\npoderão ser realizados por controladoras, controladas ou coligadas, sejam\nelas nacionais ou estrangeiras, do agente econômico contribuinte da\nCondecine de que trata o inciso VI do caput do art. 35.”\n“Art. 33-D. Ficam os contribuintes da Condecine de que trata o inciso\nIV do caput do art. 32 desta Medida Provisória autorizados a realizar a\nseparação funcional e contábil entre os diferentes serviços que explorarem e\nobrigados a prestar informações à Ancine e à Secretaria Especial da Receita\nFederal do Brasil relativas à sua receita, bem como ao cumprimento das\ndemais obrigações acessórias, e caberá à administração pública o dever de\npreservar e de zelar pelo sigilo das informações financeiras, fiscais,\ncomerciais e industriais dos sujeitos passivos.\nParágrafo único. Caso o contribuinte não realize a separação funcional\ne contábil entre os diferentes serviços que prestar, a Ancine ou a Secretaria\nEspecial da Receita Federal do Brasil poderão arbitrar a quantificação da\nreceita de que trata o caput deste artigo, para fins de cálculo da Condecine.”\n“Art. 35. ..................................................................................................\n..........................................................................................................................\nVI – o agente econômico responsável pelo provimento ao usuário dos\nserviços previstos no inciso IV do caput do art. 32 desta Medida Provisória.\nParágrafo único. O representante legal no Brasil será o responsável pelo\ncumprimento das obrigações tributárias principais e acessórias do\ncontribuinte estrangeiro na hipótese do inciso IV do caput do art. 32 desta\nMedida Provisória.” (NR)\n“Art. 36. ..................................................................................................\n\n..........................................................................................................................\nVIII – até o dia 31 de março do ano subsequente ao da apuração da\nreceita com a prestação de serviços referida no inciso IV do caput do art. 32\ndesta Medida Provisória.” (NR)\n“Art. 38. ..................................................................................................\nI – Secretaria Especial da Receita Federal do Brasil, com o auxílio\ntécnico e administrativo da Ancine, nas hipóteses do inciso IV do caput e do\nparágrafo único do art. 32 desta Medida Provisória;\n...............................................................................................................” (NR)\n“Art. 39. ..................................................................................................\n..........................................................................................................................\nIII – as chamadas dos programas e a publicidade de obras\ncinematográficas e videofonográficas veiculadas nos serviços de\nradiodifusão de sons e imagens, no serviço de acesso condicionado, nos\nserviços de vídeo sob demanda e nos segmentos de mercado de salas de\nexibição e de vídeo doméstico em qualquer suporte;\n...............................................................................................................” (NR)\n“Art. 40. ..................................................................................................\n..........................................................................................................................\nV – 50% (cinquenta por cento), quando se tratar da prestação dos\nserviços a que se refere o inciso IV do art. 32 em que o catálogo ou a oferta\nseja formatada com mais de 50% (cinquenta por cento) de conteúdo\nclassificado como audiovisual brasileiro, considerando-se individualmente\ncada capítulo ou episódio das obras audiovisuais para fins de cômputo.” (NR)\n“Art. 47. ..................................................................................................\n..........................................................................................................................\nIII – o Programa de Apoio ao Desenvolvimento da Infraestrutura do\nCinema e do Audiovisual (Pró-Infra), destinado ao fomento de projetos de\ncapacitação profissional e infraestrutura técnica para a atividade\ncinematográfica e audiovisual e de desenvolvimento, ampliação e\nmodernização dos serviços e bens de capital de empresas brasileiras e\nprofissionais autônomos que atendam às necessidades tecnológicas das\nproduções audiovisuais brasileiras.\n...............................................................................................................” (NR)\n\n“ANEXO I\n\n..........................................................................................................................\n\nArt. 33, inciso IV, e art. 33-B:\nTabela Progressiva Anual\n\nParcela a Deduzir\nBase de Cálculo (R$) Alíquota (%)\n(R$)\nIgual ou superior a 20\n(vinte) vezes o valor\nmáximo previsto no art. 3º,\n3 1.200.000,00\ninciso II, da Lei\nComplementar nº 123, de\n14 de dezembro de 2006\nIgual ou superior ao valor\nmáximo previsto no art. 3º,\ninciso II, da Lei\nComplementar nº 123, de 1,5 60.000,00\n14 de dezembro de 2006, e\nServiço de vídeo inferior a esse valor\nsob demanda multiplicado por 20 (vinte)\nInferior ao valor máximo\nprevisto no art. 3º, inciso II,\nda Lei Complementar nº 0 -\n123, de 14 de dezembro de\nIgual ou superior a 20\n(vinte) vezes o valor\nmáximo previsto no art. 3º,\n3 1.200.000,00\ninciso II, da Lei\nComplementar nº 123, de\n14 de dezembro de 2006\nIgual ou superior ao valor\nmáximo previsto no art. 3º,\ninciso II, da Lei\nComplementar nº 123, de 1,5 60.000,00\nServiço de 14 de dezembro de 2006, e\ntelevisão por inferior a esse valor\naplicação de multiplicado por 20 (vinte)\ninternet Inferior ao valor máximo\nprevisto no art. 3º, inciso II,\nda Lei Complementar nº 0 -\n123, de 14 de dezembro de\n\nAté 4.800.000,00 - -\nDe 4.800.000,01 até\n0,1 4.800,00\n24.000.000,00\nDe 24.000.000,01 até\n0,2 28.800,00\n100.000.000,00\nServiço de\ncompartilhamento De 100.000.000,01 até\n0,4 228.800,00\nde conteúdos 250.000.000,00\naudiovisuais\nDe 250.000.000,01 até\n0,6 728.800,00\n350.000.000,00\nIgual ou superior a\n0,8 1.428.800,00\n350.000.000,01\n” (NR)\nArt. 13. A Lei nº 11.437, de 28 de dezembro de 2006, passa a vigorar com as\nseguintes alterações:\n“Art. 2º ....................................................................................................\n..........................................................................................................................\nParágrafo único. Os recursos a que se refere o caput deste artigo não\npoderão ser utilizados para despesas de manutenção administrativa do\nMinistério da Cultura ou da Agência Nacional do Cinema (Ancine) nem\npoderão ser utilizados, direta ou indiretamente, para financiar ou subsidiar a\nprodução de conteúdos audiovisuais de caráter pornográfico ou que violem\nas normas contidas nas Leis nº 8.069, de 13 de julho de 1990 (Estatuto da\nCriança e do Adolescente), 10.741, de 1º de outubro de 2003 (Estatuto da\nPessoa Idosa), e 15.211, de 17 de setembro de 2025 (Estatuto Digital da\nCriança e do Adolescente).” (NR)\n“Art. 4º ....................................................................................................\n..........................................................................................................................\n§ 5º As receitas de que trata o inciso IV do caput do art. 33 da Medida\nProvisória nº 2.228-1, de 6 de setembro de 2001, deverão ser utilizadas nas\nseguintes condições:\nI – no mínimo 30% (trinta por cento) deverão ser destinados às\nprodutoras brasileiras independentes estabelecidas nas regiões Norte,\nNordeste e Centro-Oeste e no mínimo 20% (vinte por cento), às estabelecidas\nna região Sul e nos Estados de Minas Gerais e do Espírito Santo, de acordo\ncom os critérios estabelecidos pela Ancine;\nII – no mínimo 10% (dez por cento) deverão ser destinados a atividades\nde capacitação técnica no setor audiovisual, inclusive aquelas realizadas por\nentidades com fins educacionais;\n\nIII – no mínimo 5% (cinco por cento) deverão ser destinados à produção\nde obras audiovisuais independentes produzidas e/ou dirigidas por pessoas\nintegrantes de grupos sociais minorizados, nos termos de regulamento;\nIV – 1% (um por cento) deverá ser destinado à atividade de proteção a\ndireitos autorais de obras audiovisuais exercida pela Ancine, podendo ser\nretido pela agência quando da arrecadação;\nV – no mínimo 5% (cinco por cento) deverão ser destinados a\nprogramas de fomento voltados ao desenvolvimento de provedores nacionais\nindependentes de vídeo sob demanda, definidos na forma de regulamento,\ncom faturamento bruto anual inferior a 20 (vinte) vezes o valor máximo\nprevisto no art. 3º, inciso II, da Lei Complementar nº 123, de 14 de dezembro\nde 2006 (Lei do Simples Nacional), podendo tais programas contemplar\napoio à manutenção e à operação de plataformas, investimento em\ntecnologia, entre outras ações;\nVI – 5% (cinco por cento) deverão ser destinados a programas de\natração de investimento visando ao incremento de produção audiovisual em\nterritório nacional e ao desenvolvimento da indústria, incluindo estruturação\ne desenvolvimento de film commission federal, cabendo ao Comitê Gestor\ndo Fundo Setorial do Audiovisual definir a repartição dos recursos\ndisponíveis para cada finalidade.\n§ 6º O disposto no § 5º não se aplica aos recursos destinados à produção\nou à contratação de direitos de licenciamento previstos no inciso I do art. 33-\nC da Medida Provisória nº 2.228-1, de 6 de setembro de 2001.\n§ 7º Os valores remanescentes das receitas a que se referem os §§ 3º e\n5º serão aplicados sem os condicionamentos dos respectivos incisos.\n§ 8º Aos agentes econômicos a que se refere o inciso V do § 5º é\npermitido:\nI – ser controlador, controlado ou coligado a programadoras,\nempacotadoras ou prestadoras de serviços de telecomunicações;\nII – estar vinculado a instrumento que, direta ou indiretamente, confira\nou objetive conferir a sócios minoritários, quando estes forem provedores de\nvídeo sob demanda, programadoras, empacotadoras ou prestadoras de\nserviços de telecomunicações, direito de veto comercial ou qualquer tipo de\ninterferência comercial sobre os conteúdos produzidos;\nIII – manter vínculo de exclusividade que os impeça de produzir ou\ncomercializar para terceiros os conteúdos audiovisuais por eles produzidos.”\n(NR)\nArt. 14. Regulamento poderá dispensar, no todo ou em parte, o cumprimento do\ndisposto no § 3º do art. 5º e nos arts. 7º, 9º e 10 desta Lei por provedor de serviço de pequeno\nporte e por agentes econômicos provedores de serviços de vídeo sob demanda, de plataformas\nde compartilhamento de conteúdos audiovisuais e de televisão por aplicação de internet cuja\n\nnatureza técnica do serviço ou temática dos conteúdos audiovisuais por eles disponibilizados\nnão forem compatíveis com a incidência dessas obrigações.\nParágrafo único. Em caso de comprovada impossibilidade de os provedores\nprevistos no caput deste artigo cumprirem integralmente as obrigações constantes do § 3º do\nart. 5º e dos arts. 7º, 9º e 10 desta Lei, o interessado deverá submeter solicitação de dispensa\nà Ancine, que, caso reconheça a impossibilidade alegada, pronunciar-se-á sobre as condições\ne os limites do cumprimento, tornando-os públicos.\n\nCAPÍTULO V\nDAS SANÇÕES E PENALIDADES\n\nArt. 15. Na condução dos processos administrativos, a Ancine obedecerá, entre\noutros, aos princípios da legalidade, da finalidade, da motivação, da razoabilidade, da\nproporcionalidade, da moralidade, da ampla defesa, do contraditório, da segurança jurídica,\ndo interesse público, da eficiência e da economicidade, e observará os critérios previstos no\nparágrafo único do art. 2º da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo\nAdministrativo Federal).\nArt. 16. Os agentes econômicos provedores de serviços de vídeo sob demanda, as\nplataformas de compartilhamento de conteúdos audiovisuais e os provedores de televisão por\naplicação de internet que, no exercício de suas atividades, descumprirem quaisquer das\nobrigações dispostas nesta Lei sujeitar-se-ão às seguintes sanções, sem prejuízo de outras\nprevistas em lei, inclusive as de natureza civil e penal:\nI – advertência;\nII – multa, inclusive diária;\nIII – suspensão temporária do credenciamento previsto no art. 7º desta Lei;\nIV – cancelamento do credenciamento previsto no art. 7º desta Lei;\nV – suspensão temporária da dedução de Condecine por investimentos em\ncapacitação técnica e em produção ou aquisição de licenciamento, prevista no art. 12 desta\nLei.\n§ 1º Na aplicação de sanções, serão considerados a natureza e a gravidade da\ninfração, os danos dela resultantes para os usuários, a vantagem auferida pelo infrator, as\ncircunstâncias agravantes, os antecedentes do infrator e a reincidência específica, entendida\ncomo a repetição de falta de igual natureza após decisão administrativa anterior.\n§ 2º A multa poderá ser imposta isoladamente ou em conjunto com outra sanção,\nnão devendo ser inferior a R$ 10.000,00 (dez mil reais) nem superior a R$ 50.000.000,00\n(cinquenta milhões de reais) para cada infração cometida, incluindo-se a multa diária nesse\nlimite.\n§ 3º Na aplicação de multa, serão considerados a condição econômica do infrator\ne o princípio da proporcionalidade entre a gravidade da falta e a intensidade da sanção.\n§ 4º As sanções referidas nos incisos I e II do caput deste artigo serão aplicadas\ndiretamente pela Ancine, após a regulamentação nos termos desta Lei, e as sanções referidas\nnos incisos III a V do caput dependerão de decisão em processo judicial ou administrativo,\n\napós demanda justificada da Ancine, garantida a ampla defesa, observado o disposto na Lei\nnº 12.965, de 23 de abril de 2014 (Marco Civil da Internet).\n§ 5º Além da atuação responsiva como agente fiscalizador, a Ancine poderá firmar\ncom agente econômico, com vistas à adequação de suas condutas a esta Lei, Termo de\nAjustamento de Conduta (TAC) cujos requerimento e celebração não devem importar\nconfissão do agente econômico quanto à matéria de fato nem reconhecimento de ilicitude da\nconduta em apuração.\n§ 6º O não recolhimento da Condecine no prazo legal estabelecido implicará, em\natendimento à legislação tributária federal, a instauração pela Ancine de processo\nadministrativo fiscal para fins de lançamento do respectivo crédito, acrescido de multa e juros\nna forma da lei.\n§ 7º A Ancine regulamentará a competência interna para a fiscalização e o\nlançamento dos créditos tributários e o detalhamento do procedimento administrativo fiscal\nde cobrança, observados os princípios e as regras aplicáveis ao processo administrativo fiscal\nfederal e, no que couberem, as disposições da Lei nº 5.172, de 25 de outubro de 1966 (Código\nTributário Nacional), e da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo\nAdministrativo Federal).\n\nCAPÍTULO VI\nDISPOSIÇÕES FINAIS\n\nArt. 17. Os provedores de serviços de vídeo sob demanda, as plataformas de\ncompartilhamento de conteúdos audiovisuais e os provedores de televisão por aplicação de\ninternet em atividade quando da publicação desta Lei deverão informar a oferta do serviço à\nAncine no prazo de 180 (cento e oitenta) dias, na forma prevista no art. 7º desta Lei.\nArt. 18. Esta Lei entra em vigor após decorrido 1 (um) ano de sua publicação\noficial.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/pl22-2331",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1f0882ff-d68f-400d-9df2-d25fefa5b4fc?ts=1797341438854&rendition_principal=S",
+ "fonte_texto_rotulo": "Autógrafo - PL 2331/2022",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 42374,
+ "sha256_texto": "2e68fc4e62bb7c50301d24dbf3c0ecf477e5d2ad0909822eec9fecfb24cfe6d4"
+}

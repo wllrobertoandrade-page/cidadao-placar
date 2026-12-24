@@ -1,0 +1,146 @@
+{
+ "dispositivo": "PL 278/2026",
+ "slug": "pl-278-2026",
+ "sigla": "PL",
+ "numero": 278,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2026-02-24-camara-pl-278-2026-2600838-42"
+ ],
+ "titulo_simples": "Altera a Lei nº 11.196, de 21 de novembro de 2005, para instituir o Regime Especial de Tributação para Serviços de Datacenter – REDATA, e a Lei nº 15.211, de 17 de setembro de 2025",
+ "ementa_oficial": "Altera a Lei nº 11.196, de 21 de novembro de 2005, para instituir o Regime Especial de Tributação para Serviços de Datacenter (Redata), e a Lei nº 15.211, de 17 de setembro de 2025.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-278-2026",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 278/2026 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/81cb1e71-4b0c-4555-a70c-e0015b85346c"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF269204523990 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b1d7576b-4d3b-4c39-a9bc-65fe36e79718"
+  },
+  {
+   "rotulo": "PL 278/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e5436a2e-6fe0-4409-bf9d-e7f44621bb61"
+  },
+  {
+   "rotulo": "RQS 112/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aeabde90-9f13-4595-aff6-947c7c1080bb"
+  },
+  {
+   "rotulo": "RQS 113/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bfb26e3f-7f6c-4740-8a41-b724a34a900e"
+  },
+  {
+   "rotulo": "RQS 114/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/38ec1ab5-dbc9-4746-9d3f-46d48cfadca0"
+  },
+  {
+   "rotulo": "RQS 119/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/803a961c-dc90-4df0-bf59-7572ef67a377"
+  },
+  {
+   "rotulo": "RQS 120/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e6a309c3-7e4d-48fb-b466-b8bc37438e95"
+  },
+  {
+   "rotulo": "P.S 177/2026 - PLEN (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ea268143-f3ce-483d-a51f-74f10ab2ff3a"
+  },
+  {
+   "rotulo": "P.S 176/2026 - PLEN (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3d57f9f1-2153-473e-9c5b-48cf24ec79e8"
+  },
+  {
+   "rotulo": "RQS 642/2026 (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4b468253-8b3c-4451-8b1b-2bb43a9270e2"
+  },
+  {
+   "rotulo": "RQS 643/2026 (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e13fb8a2-edc7-4000-bd36-6f9357dfe4c1"
+  },
+  {
+   "rotulo": "RQS 645/2026 (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/98a3cead-3591-42a6-b6bf-234314a58c6e"
+  },
+  {
+   "rotulo": "RQS 647/2026 (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b724ebc8-7c42-4c5d-b7ff-09cc174036fe"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF266901111456 (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f0db2fb4-6487-4d2a-bd62-1f5e9dcc7303"
+  },
+  {
+   "rotulo": "MPSF 213/2026 (02/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/682c0059-4569-4456-a76a-9c48e493b3ac"
+  },
+  {
+   "rotulo": "OFSF 1223/2026 (02/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dadf9d73-b829-4303-8aeb-c4fcbdb1d10a"
+  },
+  {
+   "rotulo": "OFSF 1224/2026 (02/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4e026bfb-7d69-4b47-aadd-a1b5e24c29b4"
+  },
+  {
+   "rotulo": "Minuta - SF263854477415 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2cf54a8c-b4c5-47ee-b186-6d8857a30c35"
+  },
+  {
+   "rotulo": "MSG 752/2026 - Presidência da República (15/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/936042de-d56f-4386-8e72-c67c295b93ab"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF261004175402 (15/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a7f0b10e-4859-43ac-99bd-f043f0b89c3d"
+  },
+  {
+   "rotulo": "OF. 841/2026 - Casa Civil (16/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/86dd838e-3a92-4289-9b99-dd62dff16aa8"
+  },
+  {
+   "rotulo": "OFSF 1385/2026 (18/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a909d042-1f44-4a25-8ca5-317f41cfdc50"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.504 de 15/09/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15504.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-02-24-camara-pl-278-2026-2600838-42",
+   "data": "2026-02-24",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600838",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 11.196, de 21 de\nnovembro de 2005, para instituir o\nRegime Especial de Tributação para\nServiços de Datacenter (Redata), e a Lei\nnº 15.211, de 17 de setembro de 2025\n(Estatuto Digital da Criança e do\nAdolescente).\n\nO Congresso Nacional decreta:\n\nArt. 1º A ementa da Lei nº 11.196, de 21 de novembro de 2005, passa a vigorar\ncom a seguinte redação:\n“Institui o Regime Especial de Tributação para a Plataforma de\nExportação de Serviços de Tecnologia da Informação (Repes), o Regime\nEspecial de Tributação para Serviços de Datacenter (Redata), o Regime\nEspecial de Aquisição de Bens de Capital para Empresas Exportadoras\n(Recap) e o Programa de Inclusão Digital; dispõe sobre incentivos fiscais\npara a inovação tecnológica; altera o Decreto-Lei nº 288, de 28 de fevereiro\nde 1967, o Decreto nº 70.235, de 6 de março de 1972, o Decreto-Lei nº 2.287,\nde 23 de julho de 1986, as Leis nºs 4.502, de 30 de novembro de 1964, 8.212,\nde 24 de julho de 1991, 8.245, de 18 de outubro de 1991, 8.387, de 30 de\ndezembro de 1991, 8.666, de 21 de junho de 1993, 8.981, de 20 de janeiro de\n1995, 8.987, de 13 de fevereiro de 1995, 8.989, de 24 de fevereiro de 1995,\n9.249, de 26 de dezembro de 1995, 9.250, de 26 de dezembro de 1995, 9.311,\nde 24 de outubro de 1996, 9.317, de 5 de dezembro de 1996, 9.430, de 27 de\ndezembro de 1996, 9.718, de 27 de novembro de 1998, 10.336, de 19 de\ndezembro de 2001, 10.438, de 26 de abril de 2002, 10.485, de 3 de julho de\n2002, 10.637, de 30 de dezembro de 2002, 10.755, de 3 de novembro de\n2003, 10.833, de 29 de dezembro de 2003, 10.865, de 30 de abril de 2004,\n10.925, de 23 de julho de 2004, 10.931, de 2 de agosto de 2004, 11.033, de\n21 de dezembro de 2004, 11.051, de 29 de dezembro de 2004, 11.053, de 29\nde dezembro de 2004, 11.101, de 9 de fevereiro de 2005, e 11.128, de 28 de\njunho de 2005, e a Medida Provisória nº 2.199-14, de 24 de agosto de 2001;\nrevoga a Lei nº 8.661, de 2 de junho de 1993, e dispositivos das Leis nºs\n8.668, de 25 de junho de 1993, 8.981, de 20 de janeiro de 1995, 10.637, de\n30 de dezembro de 2002, 10.755, de 3 de novembro de 2003, 10.865, de 30\nde abril de 2004, e 10.931, de 2 de agosto de 2004, e da Medida Provisória\nnº 2.158-35, de 24 de agosto de 2001; e dá outras providências.” (NR)\nArt. 2º A Lei nº 11.196, de 21 de novembro de 2005, passa a vigorar com as\nseguintes alterações:\n\n“‘CAPÍTULO I\nDO REGIME ESPECIAL DE TRIBUTAÇÃO PARA A\nPLATAFORMA DE EXPORTAÇÃO DE SERVIÇOS DE TECNOLOGIA\nDA INFORMAÇÃO (REPES) E DO REGIME ESPECIAL DE\nTRIBUTAÇÃO PARA SERVIÇOS DE DATACENTER (REDATA)’\n\n‘Art. 1º São instituídos o Regime Especial de Tributação para a\nPlataforma de Exportação de Serviços de Tecnologia da Informação (Repes)\ne o Regime Especial de Tributação para Serviços de Datacenter (Redata),\nnos termos do disposto nesta Lei.\nParágrafo único. O Poder Executivo federal disciplinará em\nregulamento as condições necessárias para a habilitação ao Repes e a\nhabilitação e a coabilitação ao Redata.’ (NR)\n‘Art. 2º É beneficiária do Repes a pessoa jurídica que exerça\npreponderantemente as atividades de desenvolvimento de software ou de\nprestação de serviços de tecnologia da informação, exceto serviços de\ndatacenter, e que, por ocasião da sua opção pelo Repes, assuma\ncompromisso de exportação igual ou superior a 50% (cinquenta por cento)\nde sua receita bruta anual decorrente da venda dos bens e serviços de que\ntrata este artigo.\n..........................................................................................................................\n§ 4º Não impedirá a fruição do Repes o pedido de habilitação no Redata\naté a data do deferimento nesse regime.’ (NR)\n..........................................................................................................................\n‘Art. 11-A. Poderá ser habilitada ao Redata a pessoa jurídica que\nimplemente projeto de instalação, de modernização ou de ampliação de\nserviços de datacenter no território nacional e atenda às condições previstas\nno art. 11-B desta Lei.\n§ 1º Para os fins desta Lei, consideram-se serviços de datacenter\naqueles providos por infraestrutura e recursos computacionais dedicados à\narmazenagem, ao processamento e à gestão de dados e aplicações digitais,\nincluídos computação em nuvem, processamento de alto desempenho,\ntreinamento e inferência de modelos de inteligência artificial e serviços\ncorrelatos, e estabelecidos em ato do Poder Executivo federal, de acordo com\na Nomenclatura Brasileira de Serviços, Intangíveis e Outras Operações que\nProduzam Variações no Patrimônio (NBS).\n§ 2º Poderá ser coabilitada ao Redata a pessoa jurídica que possua\nvínculo contratual para fornecimento de produtos de tecnologias da\ninformação e comunicação industrializados por ela, por iniciativa própria ou\npor encomenda, para incorporação ao ativo imobilizado de beneficiário\nhabilitado ao Redata.\n§ 3º Desfeito o vínculo contratual de que trata o § 2º deste artigo, fica\nextinta a condição de coabilitação ao Redata.\n\n§ 4º A adesão ao Redata fica condicionada à regularidade fiscal da\npessoa jurídica em relação aos tributos federais e à inexistência de registro\nno Cadastro Informativo de Créditos Não Quitados do Setor Público Federal\n(Cadin).\n§ 5º É vedada a adesão ao Redata de pessoa jurídica optante do Sistema\nIntegrado de Pagamento de Impostos e Contribuições das Microempresas e\ndas Empresas de Pequeno Porte (Simples).\n§ 6º A habilitação e a coabilitação ao Redata deverão ser concedidas\npela Secretaria Especial da Receita Federal do Brasil do Ministério da\nFazenda.’\n‘Art. 11-B. Para fruição dos benefícios do Redata, a pessoa jurídica\ninteressada deverá solicitar a habilitação ou a coabilitação nos termos\nestabelecidos em regulamento.\n§ 1º A habilitação referida no caput deste artigo somente será outorgada\nà pessoa jurídica que assumir cumulativamente os compromissos de:\nI – disponibilizar para o mercado interno, no mínimo, 10% (dez por\ncento) do fornecimento efetivo de processamento, armazenagem e tratamento\nde dados a ser instalado com os benefícios do Redata, vedada sua destinação\npara exportação ou uso próprio na ausência de demanda doméstica;\nII – atender aos critérios e aos indicadores de sustentabilidade definidos\nem regulamento;\nIII – atender à totalidade da sua demanda de energia elétrica por meio\nde contratos de suprimento ou autoprodução proveniente de geração a partir\nde fontes renováveis ou de baixa emissão, na forma de regulamento;\nIV – apresentar Índice de Eficiência Hídrica (Water Usage\nEffectiveness – WUE) igual ou inferior a 0,05 L/kWh (cinco centésimos de\nlitro por quilowatt-hora), com aferição anual; e\nV – realizar investimentos no País correspondentes a 2% (dois por\ncento) do valor dos produtos adquiridos no mercado interno ou importados\ncom benefício do Redata em projetos de pesquisa, desenvolvimento e\ninovação em programas prioritários de apoio ao desenvolvimento industrial\ne tecnológico da cadeia produtiva de economia digital, conforme disposto em\nregulamento, em parceria com:\na) Instituições Científicas, Tecnológicas e de Inovação (ICTs);\nb) entidades brasileiras de ensino, oficiais ou reconhecidas pelo poder\npúblico;\nc) empresas públicas dotadas de personalidade jurídica de direito\nprivado que mantenham fundos de investimento destinados a empresas de\nbase tecnológica; ou\nd) organizações sociais qualificadas conforme o disposto na Lei nº\n9.637, de 15 de maio de 1998, ou serviços sociais autônomos que mantenham\ncontrato de gestão com o governo federal e que promovam e incentivem a\nrealização de projetos de pesquisa aplicada, desenvolvimento e inovação.\n\n§ 2º O fornecimento efetivo de que trata o inciso I do § 1º deste artigo\npoderá ser destinado, isolada ou cumulativamente:\nI – à comercialização no mercado interno; e\nII – à cessão, sem ônus, a ICTs ou ao poder público para o\ndesenvolvimento de políticas públicas, inclusive de fomento a startups e ao\necossistema digital.\n§ 3º O fornecimento efetivo cedido sem ônus, nos termos do inciso II\ndo § 2º, será computado com fator multiplicador a ser definido em\nregulamento, para fins de atendimento do compromisso de que trata o inciso\nI do § 1º deste artigo.\n§ 4º A destinação do fornecimento efetivo de que trata o inciso I do\n§ 2º será apurada, para fins de atendimento do compromisso de que trata o\ninciso I do § 1º deste artigo, considerando-se a razão entre o faturamento\nanual bruto originado no mercado doméstico e o faturamento anual bruto\ntotal, ambos decorrentes da venda dos serviços de datacenter instalados com\nbenefícios do regime.\n§ 5º A destinação do fornecimento efetivo de que trata o inciso II do\n§ 2º deste artigo deverá ser comprovada anualmente por relatório consolidado\ne parecer conclusivo elaborados por auditoria independente, credenciada pelo\nPoder Executivo federal, que ateste a veracidade das informações prestadas,\nconforme disposto em regulamento.\n§ 6º O compromisso de que trata o inciso I do § 1º poderá ser substituído\npelo investimento adicional de 10% (dez por cento) do valor dos produtos\nadquiridos no mercado interno ou importados com benefício do Redata em\nprojetos de pesquisa, desenvolvimento e inovação em programas prioritários\nde apoio ao desenvolvimento industrial e tecnológico da cadeia produtiva de\neconomia digital, conforme disposto em regulamento, observado o\nestabelecido nas alíneas ‘a’, ‘b’, ‘c’ e ‘d’ do inciso V do § 1º deste artigo.\n§ 7º Na hipótese de o estabelecimento da pessoa jurídica habilitada\nlocalizar-se nas Regiões Norte, Nordeste e Centro-Oeste, incluídas as\nrespectivas áreas de abrangência das agências de desenvolvimento regional,\nos compromissos de que tratam os incisos I e V do § 1º deste artigo serão\nreduzidos em 20% (vinte por cento).\n§ 8º Caberá ao regulamento disciplinar os compromissos previstos no\n§ 1º deste artigo e estabelecer:\nI – o fator multiplicador de que trata o § 3º deste artigo;\nII – os termos e os prazos de comprovação e de cumprimento dos\ncompromissos de que trata este artigo; e\nIII – o procedimento de exclusão do Redata, em caso de\ndescumprimento das condições previstas nesta Lei ou nos compromissos\nassumidos.\n§ 9º O compromisso de aplicação dos valores previstos no inciso V do\n§ 1º e no § 6º deste artigo poderá ser cumprido por meio da centralização dos\n\naportes em fundo privado, conforme disposto em regulamento do Poder\nExecutivo federal.\n§ 10. A pessoa jurídica habilitada ao Redata deverá publicar, em sítio\neletrônico de fácil acesso, relatório de sustentabilidade das instalações ou\nunidades operacionais de datacenters habilitadas ao Redata, com, no\nmínimo, o Índice de Eficiência Hídrica (Water Usage Effectiveness –\nWUE), as fontes de energia elétrica utilizadas para atender a totalidade da\nsua demanda e os demais indicadores de sustentabilidade, nos termos de\nregulamento.\n§ 11. O Poder Executivo federal poderá criar repositório para consolidar\nas informações e os indicadores de sustentabilidade publicizados pelas\npessoas jurídicas habilitadas ao Redata.’\n‘Art. 11-C. Fica suspenso o pagamento dos seguintes tributos incidentes\nna venda no mercado interno e na importação de componentes eletrônicos e\nde outros produtos de tecnologias da informação e comunicação, quando\ndestinados ao ativo imobilizado de pessoa jurídica habilitada ao Redata:\nI – Contribuição para os Programas de Integração Social e de Formação\ndo Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e\nContribuição para o Financiamento da Seguridade Social (Cofins) incidentes\nsobre a receita;\nII – Contribuição para os Programas de Integração Social e de\nFormação do Patrimônio do Servidor Público incidente na Importação de\nProdutos Estrangeiros ou Serviços (Contribuição para o PIS/Pasep-\nImportação) e Contribuição Social para o Financiamento da Seguridade\nSocial devida pelo Importador de Bens Estrangeiros ou Serviços do Exterior\n(Cofins-Importação);\nIII – Imposto sobre Produtos Industrializados (IPI), incidente na\nimportação ou na saída do estabelecimento industrial ou equiparado; e\nIV – Imposto de Importação (II).\n§ 1º A suspensão de que trata este artigo aplica-se às aquisições no\nmercado interno e às importações efetuadas por pessoa jurídica:\nI – habilitada ao Redata; e\nII – coabilitada ao Redata, nos termos do § 2º do art. 11-A desta Lei.\n§ 2º As operações de importação com suspensão de tributos poderão ser\nrealizadas por conta e ordem de terceiro.\n§ 3º A suspensão do pagamento dos tributos para a pessoa jurídica\ncoabilitada ao Redata aplica-se somente a produtos empregados na\nindustrialização de produto de tecnologia da informação e comunicação a ser\nincorporado ao ativo imobilizado da pessoa jurídica habilitada ao Redata,\nrelacionados na forma do disposto nos §§ 4º, 5º e 6º deste artigo.\n§ 4º A suspensão de que trata este artigo aplica-se exclusivamente aos\nprodutos relacionados em ato do Poder Executivo federal.\n\n§ 5º A suspensão do IPI prevista no inciso III do caput deste artigo não\nse aplica a componentes eletrônicos e aos demais produtos de tecnologias da\ninformação e comunicação industrializados na Zona Franca de Manaus,\nrelacionados em ato do Poder Executivo federal.\n§ 6º A suspensão do Imposto de Importação somente se aplica a\ncomponentes eletrônicos e aos demais produtos de tecnologias da informação\ne comunicação sem produção nacional equivalente, desde que relacionados\nem ato do Poder Executivo federal.\n§ 7º Após a edição pelo Poder Executivo federal, os atos de que tratam\nos §§ 4º e 6º deste artigo somente poderão ser alterados para a inclusão de\nnovos bens.\n§ 8º Na hipótese de pessoa jurídica habilitada ao Redata, as suspensões\nde que trata o caput deste artigo convertem-se em alíquota 0 (zero) após:\nI – o cumprimento dos compromissos de que tratam os incisos II, III,\nIV e V do § 1º do art. 11-B desta Lei; e\nII – a incorporação do bem ao ativo imobilizado da pessoa jurídica\nbeneficiária habilitada como prestadora de serviços de datacenter.\n§ 9º Na hipótese de pessoa jurídica coabilitada, as suspensões de que\ntrata o caput deste artigo convertem-se em alíquota 0 (zero) após a conclusão\nda operação de venda e a entrega do produto de tecnologia da informação e\ncomunicação industrializado a pessoa jurídica habilitada ao Redata.’\n‘Art. 11-D. A pessoa jurídica habilitada ao Redata que não cumprir os\ncompromissos de que tratam os incisos II, III, IV e V do § 1º do art. 11-B\ndesta Lei no prazo estabelecido em regulamento fica obrigada a recolher os\ntributos suspensos, acrescidos de juros e multa de mora, calculados a partir\nda data de ocorrência dos respectivos fatos geradores, na condição de:\nI – contribuinte, em relação às operações de importação; e\nII – responsável, em relação às operações no mercado interno.’\n‘Art. 11-E. A pessoa jurídica coabilitada ao Redata que não cumprir as\ncondições de que trata o § 9º do art. 11-C desta Lei fica obrigada a recolher\nos tributos suspensos, acrescidos de juros e multa de mora, calculados a partir\nda data de ocorrência dos respectivos fatos geradores.’\n‘Art. 11-F. Os produtos adquiridos no mercado interno ou importados\ncom suspensão do pagamento de tributos na forma do disposto no art. 11-C\ndesta Lei, antes da conversão em alíquota 0 (zero), poderão ser vendidos para\no mercado interno para pessoa jurídica não habilitada, desde que a pessoa\njurídica habilitada ou coabilitada ao Redata efetue o pagamento dos referidos\ntributos suspensos, acrescidos de juros e multa de mora, e de todos os tributos\nnormalmente incidentes na operação de venda.’\n‘Art. 11-G. Na hipótese de não ser efetuado o recolhimento dos tributos\nsuspensos na forma do disposto nos arts. 11-D, 11-E ou 11-F desta Lei,\ncaberá lançamento de ofício, com aplicação de juros e da multa de que trata\no art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.’\n\n‘Art. 11-H. O descumprimento da condição de disponibilizar\nfornecimento efetivo, nos termos do inciso I do § 1º do art. 11-B desta Lei,\nimplicará suspensão dos benefícios em novas aquisições, na forma\nestabelecida em regulamento.\n§ 1º A suspensão referida no caput deste artigo será automaticamente\nconvertida em cancelamento da habilitação ao Redata, no caso de a pessoa\njurídica não sanar a infração no prazo de 180 (cento e oitenta) dias, contado\nda data da notificação de suspensão.\n§ 2º Da decisão administrativa que determinar a suspensão dos\nbenefícios do Redata ou o cancelamento da habilitação ao Redata cabe\nrecurso, sem efeito suspensivo.\n§ 3º O processo administrativo de que trata este artigo será regido pela\nLei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo\nFederal).\n§ 4º Durante o período em que perdurar a suspensão, a pessoa jurídica\ncom habilitação suspensa, ou o grupo econômico do qual ela participe, não\npoderá fruir dos benefícios do Redata.\n§ 5º Na hipótese de cancelamento da habilitação ao Redata na forma do\ndisposto neste artigo, a pessoa jurídica excluída e o grupo econômico do qual\nfaça parte somente poderão efetuar nova adesão ao Redata após o decurso do\nprazo de 2 (dois) anos, contado da data do cancelamento.’\n‘Art. 11-I. Os recursos referidos no inciso V do § 1º e no § 6º do\nart. 11-B desta Lei serão aplicados no financiamento de programas e projetos\nde fomento à cadeia produtiva da economia digital.\nParágrafo único. Do total de recursos de que trata o caput deste artigo\nserão aplicados, no mínimo, 40% (quarenta por cento) em programas e\nprojetos destinados às Regiões Norte, Nordeste e Centro-Oeste, incluídas as\nrespectivas áreas de abrangência das agências de desenvolvimento regional.’\n‘Art. 11-J. Os benefícios e os incentivos previstos no art. 11-C desta Lei\nterão prazo de vigência de 5 (cinco) anos, na forma do disposto no art. 139\nda Lei nº 15.080, de 30 de dezembro de 2024.\nParágrafo único. Os benefícios fiscais relativos aos tributos previstos\nnos incisos I, II e III do caput do art. 11-C desta Lei produzirão efeitos até\n31 de dezembro de 2026, observado o disposto na Emenda Constitucional\nnº 132, de 20 de dezembro de 2023, e na Lei Complementar nº 214, de 16 de\njaneiro de 2025.’”\nArt. 3º A Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança\ne do Adolescente), passa a vigorar acrescida do seguinte art. 36-A:\n“Art. 36-A. Os valores decorrentes das multas aplicadas com base nesta\nLei serão destinados, pelo prazo de 5 (cinco) anos, ao Fundo Nacional para a\nCriança e o Adolescente, instituído pela Lei nº 8.242, de 12 de outubro de\n1991, e serão utilizados necessariamente em políticas e projetos que tenham\npor objetivo a proteção de crianças e de adolescentes.”\n\nArt. 4º Os benefícios fiscais previstos no art. 11-C da Lei nº 11.196, de 21 de\nnovembro de 2005, serão objeto de acompanhamento e de avaliação pelo Ministério do\nDesenvolvimento, Indústria, Comércio e Serviços e pelo Ministério da Fazenda, quanto à\nconsecução dos objetivos estabelecidos, no âmbito de suas competências.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nivb/pl26-278sanção",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/81cb1e71-4b0c-4555-a70c-e0015b85346c",
+ "fonte_texto_rotulo": "Autógrafo - PL 278/2026 (03/09/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 18988,
+ "sha256_texto": "feeb5a17215f9b4588d7bc0e9ee905e53f2742930d254cff0eaed5f8617bf15d"
+}

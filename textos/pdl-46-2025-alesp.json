@@ -1,0 +1,46 @@
+{
+ "dispositivo": "PDL 46/2025",
+ "slug": "pdl-46-2025-alesp",
+ "sigla": "PDL",
+ "numero": 46,
+ "ano": 2025,
+ "esfera": "estadual",
+ "casas_eventos": [
+  "ALESP"
+ ],
+ "eventos": [
+  "2025-12-16-alesp-pdl-46-2025-pdl-46-25"
+ ],
+ "titulo_simples": "Considera regulares e aprova as contas anuais apresentadas pelo Senhor Chefe do Poder Executivo relativas ao exercício econômico-financeiro de 2024.",
+ "ementa_oficial": "Considera regulares e aprova as contas anuais apresentadas pelo Senhor Chefe do Poder Executivo relativas ao exercício econômico-financeiro de 2024.",
+ "link_oficial": "https://www.al.sp.gov.br/propositura/1000672526",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Decreto Legislativo nº 2.566 (2025-12-17)",
+   "url": "https://www.al.sp.gov.br/spl/2025/12/Acessorio/1000674122_1000843776_Acessorio.pdf"
+  },
+  {
+   "rotulo": "Propositura (texto inicial)",
+   "url": "https://www.al.sp.gov.br/spl/2025/12/Propositura/1000672526_1000842064_Propositura.pdf"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Decreto Legislativo nº 2.566",
+  "situacao_oficial": "Conclusão",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "DECRETO LEGISLATIVO Nº 2.566, DE 16 DE DEZEMBRO DE 2025\n\nConsidera regulares e aprova as contas anuais apresentadas pelo Senhor Chefe do\nPoder Executivo relativas ao exercício econômico-financeiro de 2024.\n\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE SÃO PAULO, no uso da\natribuição que lhe confere a alínea “h” do inciso II do artigo 18 do Regimento Interno,\npromulga o seguinte decreto legislativo:\n\nArtigo 1º - São consideradas regulares e ficam aprovadas as contas anuais apresentadas\npelo Senhor Chefe do Poder Executivo, relativas ao exercício econômico-financeiro de 2024,\nconsolidadas no Balanço Geral e nos documentos acessórios elaborados em conformidade\ncom o disposto na Lei Federal nº 4.320, de 17 de março de 1964, acompanhadas dos\nrelatórios da Contadoria Geral do Estado, compreendendo as atividades das Administrações\nDireta e Indireta Estadual, ressalvados os atos pendentes de julgamento por esta Assembleia\nLegislativa.\n\nArtigo 2º - Este Decreto Legislativo entra em vigor na data de sua publicação.\n\nAssembleia Legislativa do Estado de São Paulo, em 16/12/2025.\n\nANDRÉ DO PRADO – Presidente",
+ "versao_selo": "Decreto Legislativo nº 2.566 — norma promulgada/sancionada (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.al.sp.gov.br/spl/2025/12/Acessorio/1000674122_1000843776_Acessorio.pdf",
+ "fonte_texto_rotulo": "Decreto Legislativo nº 2.566 (2025-12-17)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1119,
+ "sha256_texto": "ad54c38ad5f666dd78fa55909120a9f4f84e5933d542061416d2dd94fb8c886f"
+}

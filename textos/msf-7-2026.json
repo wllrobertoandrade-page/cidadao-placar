@@ -1,0 +1,82 @@
+{
+ "dispositivo": "MSF 7/2026",
+ "slug": "msf-7-2026",
+ "sigla": "MSF",
+ "numero": 7,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-04-29-senado-msf-7-2026-7081"
+ ],
+ "titulo_simples": "Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea “a”, e o art. 101, parágrafo único, da Constituição, o nome do Senhor JORGE RODRIGO ARAÚJO MESSIAS",
+ "ementa_oficial": "Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea “a”, e o art. 101, parágrafo único, da Constituição, o nome do Senhor JORGE RODRIGO ARAÚJO MESSIAS, para exercer o cargo de Ministro do Supremo Tribunal Federal, na vaga decorrente da aposentadoria do Ministro Luís Roberto Barroso.",
+ "link_oficial": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173452",
+ "documentos_oficiais": [
+  {
+   "rotulo": "MSF 7/2026 (20/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e63c7a38-d2d4-448f-8ec5-85b5356472eb"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF262244382604 (01/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/14127a15-4bef-4ddb-84d2-78c3705fc611"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF264505014852 (14/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a69e308e-684f-4203-a7f9-9e36506cc38e"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF266536338902 (29/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f238114f-e42e-4d62-ace5-631d3371a34b"
+  },
+  {
+   "rotulo": "REQ 12/2026 - CCJ (29/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/01950997-6b63-4bfc-8589-993dc366186e"
+  },
+  {
+   "rotulo": "MPSF 86/2026 (29/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8640da78-f23f-422d-8663-8195a9063df2"
+  },
+  {
+   "rotulo": "P.S 30/2026 - CCJ (29/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/39dbbd29-4522-4a51-818b-a61a5eb9a3c1"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF260017302913 (29/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8a469454-5c51-43c7-acd1-c9cce7a697c1"
+  },
+  {
+   "rotulo": "OFSF 336/2026 (29/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/af37d640-3dff-445a-a32d-c40e9db0b297"
+  },
+  {
+   "rotulo": "MPSF 87/2026 (29/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/462c6463-5a7a-4f83-a7d0-6eda2c72ce2c"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF264793589902 (29/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/18175643-4a4c-4b7a-91f4-e7a14a4b9921"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "MENSAGEM Nº 1.714\n\nSenhores Membros do Senado Federal,\n\nNos termos do art. 52, inciso III, alínea “a”, e o art. 101, parágrafo único, da\nConstituição, submeto à consideração de Vossas Excelências o nome do Senhor JORGE RODRIGO\nARAÚJO MESSIAS, para exercer o cargo de Ministro do Supremo Tribunal Federal, na vaga\ndecorrente da aposentadoria do Ministro Luís Roberto Barroso.\n\nBelém, 20 de novembro de 2025.\n\n___________________________________\nInformações Pessoais\nInformações Pessoais\nInformações Pessoais\nInformações Pessoais\nInformações Pessoais\nInformações Pessoais\n\nInformações Pessoais\n\nInformações Pessoais\n\nInformações Pessoais",
+ "versao_selo": "Mensagem de indicação — texto submetido à apreciação do Senado Federal (votação secreta)",
+ "versao_classe": "mensagem",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e63c7a38-d2d4-448f-8ec5-85b5356472eb",
+ "fonte_texto_rotulo": "MSF 7/2026 (20/11/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 635,
+ "sha256_texto": "746d743e7bd926b0b10f090d7328df0be39b3153226aad78f9d1d25119e7a9da"
+}

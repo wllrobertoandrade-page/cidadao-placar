@@ -1,0 +1,675 @@
+{
+ "dispositivo": "PL 1.087/2025",
+ "slug": "pl-1087-2025",
+ "sigla": "PL",
+ "numero": 1087,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2025-11-05-senado-federal-pl-1-087-2025-metodo-nao-confirmado",
+  "2025-10-01-camara-dos-deputados-pl-1-087-2025-nominal"
+ ],
+ "titulo_simples": "Imposto de Renda zerado até R$ 5 mil e mínimo para alta renda",
+ "ementa_oficial": "Altera a legislação do imposto sobre a renda para instituir a redução do imposto devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas, e dá outras providências.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-1087-2025",
+ "documentos_oficiais": [
+  {
+   "rotulo": "PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/be1b0046-67aa-45a9-b228-8bc07160f9ae?ts=1793262095698"
+  },
+  {
+   "rotulo": "EMENDA 1 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9553364a-a508-44e1-bcce-2e8d1b91ac1f?ts=1793262100635"
+  },
+  {
+   "rotulo": "EMENDA 2 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/64d85764-512a-46f9-a949-79617f230e7d?ts=1793262095927"
+  },
+  {
+   "rotulo": "EMENDA 3 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ab7847b2-16b8-4b5e-aa1b-cf917a808c1d?ts=1793262086096"
+  },
+  {
+   "rotulo": "EMENDA 4 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4b70e4c6-2010-41e5-9ba5-94a27630dbd7?ts=1793262086173"
+  },
+  {
+   "rotulo": "EMENDA 6 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b926bd0d-e029-4dc5-befe-8cf10b998f3e?ts=1793262088067"
+  },
+  {
+   "rotulo": "EMENDA 5 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cc28dd3d-8c04-49e6-9ee4-7fe3c4b64096?ts=1793262094734"
+  },
+  {
+   "rotulo": "EMENDA 7 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/35cc32f2-38a6-4f71-b052-d698208ae84c?ts=1793262088166"
+  },
+  {
+   "rotulo": "EMENDA 8 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3840bd93-1083-42d2-b712-679bdb339936?ts=1793262094079"
+  },
+  {
+   "rotulo": "EMENDA 9 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1bf2fced-552b-4f9b-9ce0-0004abd7df3a?ts=1793262093249"
+  },
+  {
+   "rotulo": "EMENDA 10 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/176aa6b4-38df-48da-b13a-075bd2d347e3?ts=1793262093341"
+  },
+  {
+   "rotulo": "EMENDA 11 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0c3b909e-ba61-4858-bc3f-b85f01c73cd1?ts=1793262093441"
+  },
+  {
+   "rotulo": "EMENDA 12 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2d26ab3b-c752-483b-b19d-325bdc8c1d47?ts=1793262093544"
+  },
+  {
+   "rotulo": "EMENDA 13 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8a70efdd-ed00-4ddb-8ec5-ec4da2f0bc80?ts=1793262093634"
+  },
+  {
+   "rotulo": "EMENDA 14 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5146b433-7a2d-4df3-967a-d154bd18c85b?ts=1793262093717"
+  },
+  {
+   "rotulo": "EMENDA 15 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b695eb41-48aa-49f6-8089-530b9fa2e46a?ts=1793262093794"
+  },
+  {
+   "rotulo": "EMENDA 16 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bb5ca872-d35a-44a6-a312-703969d9896f?ts=1793262093882"
+  },
+  {
+   "rotulo": "EMENDA 17 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/28c70fed-bcae-4897-adff-90f3e84a9ddd?ts=1793262094816"
+  },
+  {
+   "rotulo": "EMENDA 18 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3ff41339-b97c-4d45-b0c1-3aab0ffd0211?ts=1793262094900"
+  },
+  {
+   "rotulo": "EMENDA 19 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1a32dc4f-c00c-467a-a4cc-ac26e58130a5?ts=1793262094980"
+  },
+  {
+   "rotulo": "EMENDA 22 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16659b71-d57b-4ce2-9f06-4cdf516a6338?ts=1793262084680"
+  },
+  {
+   "rotulo": "EMENDA 21 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6579dc8d-af8f-4a4a-a2b6-5587f30c71d0?ts=1793262085768"
+  },
+  {
+   "rotulo": "EMENDA 20 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fa763229-e027-41f7-b2a2-a3f9f5248cbb?ts=1793262091974"
+  },
+  {
+   "rotulo": "EMENDA 23 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ae7806ba-95b7-47fe-b248-06fdb89a8851?ts=1793262087887"
+  },
+  {
+   "rotulo": "REQ 106/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/203aa78a-a69e-47ce-b11e-ae70667599f8?ts=1793262089882"
+  },
+  {
+   "rotulo": "REQ 107/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9fdd462-2aeb-4bbc-92ab-70853da96540?ts=1793262094204"
+  },
+  {
+   "rotulo": "REQ 108/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cfa6e6c9-ef6e-4fec-8ae0-169539308930?ts=1793262095822"
+  },
+  {
+   "rotulo": "EMENDA 24 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/40230a70-b396-49cd-bbeb-240f500f06ea?ts=1793262098604"
+  },
+  {
+   "rotulo": "EMENDA 25 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/877c5653-36e5-4238-9e2e-dc2edb8b6b9a?ts=1793262097542"
+  },
+  {
+   "rotulo": "EMENDA 29 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b743cb2d-2ee0-4ea9-9d9b-c787e9a19cc1?ts=1793262087983"
+  },
+  {
+   "rotulo": "EMENDA 30 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8a8d0a53-7d2d-42f8-b25b-c74fe70bd2f0?ts=1793262089959"
+  },
+  {
+   "rotulo": "EMENDA 28 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e128a0bd-2c97-4c39-a7d2-4203d0657dce?ts=1793262090560"
+  },
+  {
+   "rotulo": "EMENDA 31 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/30a8510d-5909-4ab7-a11e-85cccf52e136?ts=1793262098076"
+  },
+  {
+   "rotulo": "EMENDA 26 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d7b6f41-c8fb-4eb8-9822-5f7fbd1ade71?ts=1793262098702"
+  },
+  {
+   "rotulo": "EMENDA 27 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83e46c4c-e8da-48ee-ba29-98e4acdbc687?ts=1793262098793"
+  },
+  {
+   "rotulo": "EMENDA 32 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/11264202-ce48-429a-bd52-e56f4b861ebe?ts=1793262086385"
+  },
+  {
+   "rotulo": "EMENDA 33 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6ab6dea4-e709-4123-89cf-66b449fea956?ts=1793262086467"
+  },
+  {
+   "rotulo": "EMENDA 34 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/307ccdc2-8d5d-44aa-b12c-a7ae6c8c0997?ts=1793262088446"
+  },
+  {
+   "rotulo": "EMENDA 40 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/53ad767a-5812-40f4-8453-6f8ba1c5287f?ts=1793262089491"
+  },
+  {
+   "rotulo": "EMENDA 41 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1c71510c-dd3e-476b-9f0c-9967f10e1fed?ts=1793262089574"
+  },
+  {
+   "rotulo": "EMENDA 36 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0adbf240-6019-4d78-81fa-dacc28ef1a2a?ts=1793262090647"
+  },
+  {
+   "rotulo": "EMENDA 35 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2049f8af-a11f-48ac-98bf-38c7bf2ecb84?ts=1793262091331"
+  },
+  {
+   "rotulo": "EMENDA 42 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a7c1d925-45a2-4efd-9c10-faa43a0efb31?ts=1793262096122"
+  },
+  {
+   "rotulo": "EMENDA 37 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cb552fbe-706c-49a9-9e47-3b42fe3899ab?ts=1793262096746"
+  },
+  {
+   "rotulo": "EMENDA 43 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cf55f7e6-5adc-4320-a45c-ccea53e730f7?ts=1793262096941"
+  },
+  {
+   "rotulo": "EMENDA 44 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f699db2a-ec8f-4ad8-b1ed-9d1b7333a4d2?ts=1793262097038"
+  },
+  {
+   "rotulo": "EMENDA 47 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c2a2c5c1-58c7-44fb-b1df-f7251f0e4842?ts=1793262097143"
+  },
+  {
+   "rotulo": "EMENDA 45 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fa7f7875-5be5-470c-b84e-d53c7fc8e9e6?ts=1793262097229"
+  },
+  {
+   "rotulo": "EMENDA 39 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/616b0638-e7f7-4cd1-ae2f-71db8e0ca3dd?ts=1793262098876"
+  },
+  {
+   "rotulo": "EMENDA 46 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2659ec96-93ef-40b6-9f5d-d8d5aed38d9c?ts=1793262099038"
+  },
+  {
+   "rotulo": "EMENDA 38 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c6241d41-4ec3-4076-a7dd-19bfd5758859?ts=1793262099245"
+  },
+  {
+   "rotulo": "EMENDA 49 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cf3195db-2b80-4368-9c28-6be7e72bc429?ts=1793262088364"
+  },
+  {
+   "rotulo": "EMENDA 48 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3dd41ce2-88a7-43dd-94f3-00e04ab01d68?ts=1793262089753"
+  },
+  {
+   "rotulo": "EMENDA 50 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3a4630ea-8e94-41d4-874d-5bd37af8908d?ts=1793262092897"
+  },
+  {
+   "rotulo": "EMENDA 51 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a8f932c2-48d6-4152-a7d6-fcfd34e57eb9?ts=1793262095088"
+  },
+  {
+   "rotulo": "EMENDA 52 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d26d0724-b9c3-4b16-87f6-ff25382b0ffc?ts=1793262095165"
+  },
+  {
+   "rotulo": "EMENDA 53 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1920d95d-5118-4017-bb6d-a9f1aaabf08a?ts=1793262095251"
+  },
+  {
+   "rotulo": "EMENDA 54 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/820a4883-972a-426b-87a3-e4d01ebc3c8b?ts=1793262094299"
+  },
+  {
+   "rotulo": "EMENDA 56 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c4cac1d9-75af-4dca-a084-3f6a194e4772?ts=1793262086569"
+  },
+  {
+   "rotulo": "EMENDA 55 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/75d61ae8-3cfa-4f02-a6e1-a444a51dfc17?ts=1793262096213"
+  },
+  {
+   "rotulo": "EMENDA 57 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/333d8f1c-2a6c-4769-ac2a-8d5bb73a4110?ts=1793262096294"
+  },
+  {
+   "rotulo": "EMENDA 58 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2fd8bf89-744b-474c-9c84-13d4ff31c259?ts=1793262097624"
+  },
+  {
+   "rotulo": "EMENDA 80 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b2d8b407-2e28-4961-a0c9-161ba52f5306?ts=1793262085030"
+  },
+  {
+   "rotulo": "EMENDA 81 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/87194bb9-abd9-4f58-bfbc-ae7f0fe8c6a0?ts=1793262085115"
+  },
+  {
+   "rotulo": "EMENDA 82 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a55b5482-e4e2-4eb6-8c1c-7452cc7f0d74?ts=1793262085208"
+  },
+  {
+   "rotulo": "EMENDA 83 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/77d06f7f-a7f3-403d-aa9e-427d68ccd3e0?ts=1793262085287"
+  },
+  {
+   "rotulo": "EMENDA 84 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c88b0a93-fd5d-4427-b46e-ce7bac4a816a?ts=1793262085371"
+  },
+  {
+   "rotulo": "EMENDA 85 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a38096ae-a4f1-40bc-a47c-d002c848af60?ts=1793262085459"
+  },
+  {
+   "rotulo": "EMENDA 74 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e62a4386-1e63-4d29-afc5-4624a2224a1e?ts=1793262090046"
+  },
+  {
+   "rotulo": "EMENDA 75 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/acd30aab-0969-43fd-9e74-08e69450b868?ts=1793262090821"
+  },
+  {
+   "rotulo": "EMENDA 77 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f354dd83-6f1a-4735-a0e7-f3d5728403d2?ts=1793262090899"
+  },
+  {
+   "rotulo": "EMENDA 78 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c0ead964-c601-4175-bcf9-7b63ed20be07?ts=1793262090976"
+  },
+  {
+   "rotulo": "EMENDA 68 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2dc893eb-0a38-409c-bb27-678146bdcf15?ts=1793262091057"
+  },
+  {
+   "rotulo": "EMENDA 72 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6fd2bd34-06cb-4b39-ba37-bc8bd77510cb?ts=1793262091150"
+  },
+  {
+   "rotulo": "EMENDA 73 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/05ef044a-c720-4209-9724-5770fd835680?ts=1793262091234"
+  },
+  {
+   "rotulo": "EMENDA 69 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7016239a-9ec9-4a4f-9fd4-c7bedd797c75?ts=1793262096389"
+  },
+  {
+   "rotulo": "EMENDA 70 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f381edb9-b609-43fc-a6e2-712f7e76c5f1?ts=1793262096479"
+  },
+  {
+   "rotulo": "EMENDA 71 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/adb6d1ef-91e8-423c-91f6-f97427ecce6d?ts=1793262096586"
+  },
+  {
+   "rotulo": "EMENDA 76 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b739a1a8-2228-4675-af41-4e85578b06ca?ts=1793262096664"
+  },
+  {
+   "rotulo": "EMENDA 79 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7161ab9e-3b17-4581-aa26-7047d5d72e89?ts=1793262097701"
+  },
+  {
+   "rotulo": "EMENDA 86 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c03120ba-5341-4fbd-b522-99f625bcfe16?ts=1793262090307"
+  },
+  {
+   "rotulo": "EMENDA 87 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c5dd5416-41b1-4455-9d1e-140dde9e8baf?ts=1793262090389"
+  },
+  {
+   "rotulo": "EMENDA 88 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/272efa03-b502-4b5b-8029-d34fd52721a9?ts=1793262090476"
+  },
+  {
+   "rotulo": "EMENDA 89 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9542c53c-9e08-468e-b9d6-8e8f56218ad5?ts=1793262097340"
+  },
+  {
+   "rotulo": "EMENDA 94 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0e53a827-aa18-474e-b33c-2d318919df5d?ts=1793262089668"
+  },
+  {
+   "rotulo": "EMENDA 90 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34fdcc79-65a1-4f86-8a14-0162f4b2d5a4?ts=1793262091415"
+  },
+  {
+   "rotulo": "EMENDA 91 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6f43b495-7190-4b09-9a5c-a91630b091bf?ts=1793262091496"
+  },
+  {
+   "rotulo": "EMENDA 92 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3d291ef5-d9df-4851-9fbf-cbc5fbd6d714?ts=1793262091590"
+  },
+  {
+   "rotulo": "EMENDA 93 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7c47b046-64e8-4499-96e6-e727e43defab?ts=1793262091675"
+  },
+  {
+   "rotulo": "EMENDA 95 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ec0e8404-16dd-4b6c-a438-a542eab7aa05?ts=1793262086860"
+  },
+  {
+   "rotulo": "EMENDA 96 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8cf34e2f-d229-4117-9f3b-887ea344acc9?ts=1793262086942"
+  },
+  {
+   "rotulo": "EMENDA 97 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2d08ee8c-0b25-4781-807e-d8eca3e0f607?ts=1793262087022"
+  },
+  {
+   "rotulo": "EMENDA 98 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1c997d52-d941-4ba3-afe7-67133af6c77b?ts=1793262087104"
+  },
+  {
+   "rotulo": "EMENDA 99 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83497c80-6013-4bd3-83d4-06da824c4836?ts=1793262087184"
+  },
+  {
+   "rotulo": "EMENDA 100 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7bbdaeb7-6d0e-42d0-ab17-af1ba3efa3c5?ts=1793262087255"
+  },
+  {
+   "rotulo": "EMENDA 101 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e4c5a4c5-ce0a-4036-a377-5c767c64e1e3?ts=1793262087340"
+  },
+  {
+   "rotulo": "EMENDA 102 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f9319ce4-d2ec-4683-ae29-c188b4fa8e1b?ts=1793262087420"
+  },
+  {
+   "rotulo": "EMENDA 103 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/45c0afb0-dfad-4c31-bdd4-b849107779cf?ts=1793262087500"
+  },
+  {
+   "rotulo": "EMENDA 104 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/07268ec7-9df0-48d4-b802-19dcbdd8f4bf?ts=1793262087591"
+  },
+  {
+   "rotulo": "EMENDA 110 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6834b395-465b-4db1-965d-fe80e9b1e824?ts=1793262088623"
+  },
+  {
+   "rotulo": "EMENDA 111 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34000485-3c36-4c6d-aabb-6cdfa6f40768?ts=1793262088701"
+  },
+  {
+   "rotulo": "EMENDA 112 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e48e7d98-5cc5-4210-aefd-d7ce470f1a89?ts=1793262088781"
+  },
+  {
+   "rotulo": "EMENDA 113 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4172bc34-f84b-407d-9cd7-1920f72cdfcc?ts=1793262088858"
+  },
+  {
+   "rotulo": "EMENDA 114 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cf490377-0dac-42d0-88cf-fbb70e4982b4?ts=1793262088941"
+  },
+  {
+   "rotulo": "EMENDA 115 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/10600f5b-7801-4f0f-8242-81fa5028f8f5?ts=1793262089036"
+  },
+  {
+   "rotulo": "EMENDA 116 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/907c8f03-eebd-4393-a0fd-374deeb0e49d?ts=1793262089126"
+  },
+  {
+   "rotulo": "EMENDA 117 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c3f39ecb-7b66-4f55-afbe-40aea319213d?ts=1793262089201"
+  },
+  {
+   "rotulo": "EMENDA 118 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c6d04191-f655-40a6-a6a0-542598903062?ts=1793262089286"
+  },
+  {
+   "rotulo": "EMENDA 119 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d4744053-bf5b-4fc3-b166-659f30139f38?ts=1793262089371"
+  },
+  {
+   "rotulo": "EMENDA 105 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d018c6d4-44df-44fd-8a25-0c7851ced3a1?ts=1793262094398"
+  },
+  {
+   "rotulo": "EMENDA 106 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4ba726ff-e3e2-43ad-b931-2efe0431ac7e?ts=1793262094478"
+  },
+  {
+   "rotulo": "EMENDA 107 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/30684f30-6d47-428b-9884-137962f4eb95?ts=1793262094557"
+  },
+  {
+   "rotulo": "EMENDA 108 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ee56bac5-4ce4-466c-bc4e-1aed83f7156e?ts=1793262094643"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1e07544c-3e19-4506-9c05-474c1b58f8a2?ts=1793262085566&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 123 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cf15d201-07f4-4195-8e57-bfa6c4599861?ts=1793262085678"
+  },
+  {
+   "rotulo": "EMENDA 122 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b1abf299-ce6a-4cf5-8bd5-4e41cc64de4f?ts=1793262088242"
+  },
+  {
+   "rotulo": "EMENDA 121 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3859351f-24c8-45e5-9d52-5c54b6d0836f?ts=1793262090136"
+  },
+  {
+   "rotulo": "EMENDA 120 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2e8c4d34-c1a7-408e-b0ca-55faa4cdca94?ts=1793262096017"
+  },
+  {
+   "rotulo": "EMENDA 133 / CAE - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f8d7bf19-cff7-4446-839d-bf495578ddac?ts=1793262084574"
+  },
+  {
+   "rotulo": "EMENDA 127 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/089176b8-e2b8-425e-afea-3f94a742168d?ts=1793262092071"
+  },
+  {
+   "rotulo": "EMENDA 128 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0e358269-f731-4300-bbd2-40f7f5d7cb33?ts=1793262092164"
+  },
+  {
+   "rotulo": "EMENDA 129 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6cfcdf03-2558-4b41-a07f-3f442a88c786?ts=1793262092248"
+  },
+  {
+   "rotulo": "EMENDA 130 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/74b2f190-fddf-434b-9f0e-af5db391d8ff?ts=1793262092326"
+  },
+  {
+   "rotulo": "EMENDA 131 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/94a24b14-3a85-4128-81ca-c003a2e65629?ts=1793262092419"
+  },
+  {
+   "rotulo": "EMENDA 132 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/09b789ed-95cc-4fcc-8d3a-91cb92e9af88?ts=1793262092501"
+  },
+  {
+   "rotulo": "EMENDA 124 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ccc3ebf5-a88b-40e2-9889-71197c47cbfe?ts=1793262100237"
+  },
+  {
+   "rotulo": "EMENDA 125 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/994899e5-cf0f-4b5f-a589-3b110bd63db2?ts=1793262100325"
+  },
+  {
+   "rotulo": "EMENDA 126 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/799ee6ec-6038-433f-9a36-30d8fd611a83?ts=1793262100418"
+  },
+  {
+   "rotulo": "EMENDA 135 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/494ca8de-c74b-4925-9b32-7394e71293f6?ts=1793262086674"
+  },
+  {
+   "rotulo": "EMENDA 134 - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/58d21eb3-21b6-46ee-b1c0-848940b16bfd?ts=1793262090216"
+  },
+  {
+   "rotulo": "REQ 125/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/af119db2-e769-44db-b6e9-71e692e48d03?ts=1793262092616"
+  },
+  {
+   "rotulo": "REQ 123/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/53c77df6-3313-4b3e-ab80-6a4561b8e0d1?ts=1793262096850"
+  },
+  {
+   "rotulo": "REQ 124/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b505ef1e-7575-4a22-8ebf-1686b19618f0?ts=1793262098188"
+  },
+  {
+   "rotulo": "REQ 122/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f77be2a8-1c3c-494c-bdf3-b4853dbd9879?ts=1793262100536"
+  },
+  {
+   "rotulo": "REQ 126/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d7c42703-de73-421b-a6a5-6ce3495967e5?ts=1793262098387"
+  },
+  {
+   "rotulo": "P.S 66/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8e93670b-4cb0-43c0-84e3-58d412f61800?ts=1793262085949&rendition_principal=S"
+  },
+  {
+   "rotulo": "REQ 127/2025 - CAE",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c32c96ba-60cb-4fda-8ef3-f9c58fc9028d?ts=1793262092724"
+  },
+  {
+   "rotulo": "EMENDA 142 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/85abe709-2dd2-4b06-9fd3-86219f77ca31?ts=1793262090742"
+  },
+  {
+   "rotulo": "EMENDA 141 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/217f95af-701e-4aed-b6c1-961a2c664285?ts=1793262097791"
+  },
+  {
+   "rotulo": "EMENDA 143 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3f5d5fc5-e311-48e1-95a5-790e8916dc64?ts=1793262100147"
+  },
+  {
+   "rotulo": "EMENDA 144 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4e827ae3-5630-4a39-9756-35a6a5fbd481?ts=1793262098497"
+  },
+  {
+   "rotulo": "EMENDA 145 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/138aa2f9-01ec-473a-9c53-ff612d690f9e?ts=1793262095380"
+  },
+  {
+   "rotulo": "EMENDA 146 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e6db584e-1221-4335-87d8-70967b61af98?ts=1793262091784"
+  },
+  {
+   "rotulo": "RQS 825/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6e6c0a3c-f3b1-48b6-9230-0658f68df7cc?ts=1793262084814"
+  },
+  {
+   "rotulo": "RQS 826/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b97e5b8d-ffbb-43a3-bd03-3fe9dfed40fa?ts=1793262095602"
+  },
+  {
+   "rotulo": "RQS 827/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7bf053b6-9452-4c96-ab55-bd2923953325?ts=1793262084933"
+  },
+  {
+   "rotulo": "EMENDA 147 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/00146577-d3eb-4aeb-862b-1fd2725dafe0?ts=1793262097443"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa7c8e31-6ef1-4302-a50f-a1e0a2743d0f?ts=1793262092994"
+  },
+  {
+   "rotulo": "EMENDA 150 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2786d4e5-70bf-4852-b45e-df111209928b?ts=1793262095478"
+  },
+  {
+   "rotulo": "EMENDA 148 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d85ed570-d63a-4930-b5b9-b85461662675?ts=1793262097900"
+  },
+  {
+   "rotulo": "EMENDA 149 PLEN - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2235f253-5f32-4952-9fdb-baa92812f1ee?ts=1793262097988"
+  },
+  {
+   "rotulo": "P.S 162/2025 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/71346302-8bae-47ec-b57e-e1153cc3e5d1?ts=1793262091899&rendition_principal=S"
+  },
+  {
+   "rotulo": "P.S 161/2025 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7655c1ed-dd0a-4330-8f46-020241215f3d?ts=1793262093979"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c46d6045-c102-4113-b231-d091fe747a7a?ts=1793262087697"
+  },
+  {
+   "rotulo": "Autógrafo - PL 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/71b0152f-89e1-4d59-a5dd-66bdc3075b2b?ts=1793262087791&rendition_principal=S"
+  },
+  {
+   "rotulo": "MPSF 265/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/63dc5938-0917-49ee-ba9f-1a808eb210e1?ts=1793262093068&rendition_principal=S"
+  },
+  {
+   "rotulo": "OFSF 1087/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/142712c9-add2-429a-bf53-8f0f52bb7c2e?ts=1793262098957&rendition_principal=S"
+  },
+  {
+   "rotulo": "OFSF 1088/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/76567ead-f90d-4087-9b13-aabc2c077a74?ts=1793262093148&rendition_principal=S"
+  },
+  {
+   "rotulo": "OFSF 1229/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e3d4261c-d002-406e-a53c-349013a7dfa1?ts=1793262100929&rendition_principal=S"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.270 de 26/11/2025",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 9.250, de 26 de dezembro de\n1995, e a Lei nº 9.249, de 26 de dezembro\nde 1995, para instituir a redução do imposto\nsobre a renda devido nas bases de cálculo\nmensal e anual e a tributação mínima para\nas pessoas físicas que auferem altas rendas;\ne dá outras providências.\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei altera a Lei nº 9.250, de 26 de dezembro de 1995, e a Lei nº 9.249,\nde 26 de dezembro de 1995, para instituir a redução do imposto sobre a renda devido nas\nbases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem\naltas rendas.\nArt. 2º A Lei nº 9.250, de 26 de dezembro de 1995, passa a vigorar com as\nseguintes alterações:\n“Art. 3º-A. A partir do mês de janeiro do ano-calendário de 2026, será\nconcedida redução do imposto sobre os rendimentos tributáveis sujeitos à\nincidência mensal do Imposto sobre a Renda das Pessoas Físicas, de acordo\ncom a seguinte tabela:\n\nTabela de redução do imposto mensal\nRENDIMENTOS REDUÇÃO DO\nTRIBUTÁVEIS SUJEITOS IMPOSTO DE RENDA\nAO AJUSTE MENSAL\naté R$ 5.000,00 até R$ 312,89\n(de modo que o imposto devido seja\nzero)\nde R$ 5.000,01 R$ 978,62 – (0,133145 x\naté R$ 7.350,00 rendimentos tributáveis sujeitos à\nincidência mensal)\n(de modo que a redução do imposto\nseja decrescente linearmente até\nzerar para rendimentos a partir de\nR$ 7.350,00)\n\n§ 1º O valor da redução de que trata o caput deste artigo fica limitado\nao valor do imposto determinado de acordo com a tabela progressiva mensal\ne com o disposto no art. 4º desta Lei.\n\n§ 2º Os contribuintes que tiverem rendimentos tributáveis sujeitos à\nincidência mensal superior a R$ 7.350,00 (sete mil, trezentos e cinquenta\nreais) não terão redução no imposto devido.\n§ 3º A redução do imposto de que trata este artigo também será aplicada\nno cálculo do imposto cobrado exclusivamente na fonte no pagamento do\ndécimo terceiro salário a que se refere o inciso VIII do caput do art. 7º da\nConstituição Federal.”\n\n“CAPÍTULO II-A\nDA TRIBUTAÇÃO MENSAL DE ALTAS RENDAS\n\nArt. 6º-A. A partir do mês de janeiro do ano-calendário de 2026, o\npagamento, o creditamento, o emprego ou a entrega de lucros e dividendos\npor uma mesma pessoa jurídica a uma mesma pessoa física residente no\nBrasil em montante superior a R$ 50.000,00 (cinquenta mil reais) em um\nmesmo mês fica sujeito à retenção na fonte do Imposto sobre a Renda das\nPessoas Físicas à alíquota de 10% (dez por cento) sobre o total do valor pago,\ncreditado, empregado ou entregue.\n§ 1º São vedadas quaisquer deduções da base de cálculo.\n§ 2º Caso haja mais de 1 (um) pagamento, crédito, emprego ou entrega\nde lucros e dividendos no mesmo mês, realizado por uma mesma pessoa\njurídica a uma mesma pessoa física residente no Brasil, o valor retido na fonte\nreferente ao Imposto sobre a Renda das Pessoas Físicas deve ser recalculado\nde modo a considerar o total dos valores pagos, creditados, empregados ou\nentregues no mês.\n§ 3º Não se sujeitam ao Imposto sobre a Renda das Pessoas Físicas de\nque trata este artigo os lucros e dividendos:\nI – relativos a resultados apurados até o ano-calendário de 2025;\nII – cuja distribuição tenha sido aprovada até 31 de dezembro de 2025; e\nIII – exigíveis nos termos da legislação civil ou empresarial, desde que\nseu pagamento, crédito, emprego ou entrega ocorra nos termos originalmente\nprevistos no ato de aprovação.”\n“Art. 10. ..................................................................................................\n..........................................................................................................................\nIX – R$ 16.754,34 (dezesseis mil, setecentos e cinquenta e quatro reais\ne trinta e quatro centavos) a partir do ano-calendário de 2015 até o ano-\ncalendário de 2025; e\nX – R$ 17.640,00 (dezessete mil, seiscentos e quarenta reais) a partir\ndo ano-calendário de 2026.\n...............................................................................................................” (NR)\n“Art. 11-A. A partir do exercício de 2027, ano-calendário de 2026, será\nconcedida redução do Imposto sobre a Renda das Pessoas Físicas anual,\n\napurado sobre os rendimentos tributáveis sujeitos ao ajuste anual, de acordo\ncom a seguinte tabela:\n\nTabela de redução do ajuste anual\nRENDIMENTOS\nREDUÇÃO DO\nTRIBUTÁVEIS SUJEITOS\nIMPOSTO DE RENDA\nAO AJUSTE ANUAL\naté R$ 60.000,00 até R$ 2.694,15\n(de modo que o imposto devido seja\nzero)\nde R$ 60.000,01 R$ 8.429,73 – (0,095575 x\naté R$ 88.200,00 rendimentos tributáveis sujeitos ao\najuste anual)\n(de modo que a redução do imposto\nseja decrescente linearmente até\nzerar para rendimentos a partir de\nR$ 88.200,00)\n\n§ 1º O valor da redução de que trata o caput deste artigo fica limitado\nao valor do imposto de renda anual calculado de acordo com a tabela\nprogressiva anual vigente no ano-calendário.\n§ 2º Os contribuintes que tiverem rendimentos tributáveis sujeitos ao\najuste anual superiores a R$ 88.200,00 (oitenta e oito mil e duzentos reais)\nnão terão redução no imposto devido.”\n“Art. 12. Do imposto apurado conforme a tabela progressiva anual,\npoderão ser deduzidos:\n...............................................................................................................” (NR)\n“Art. 13. A soma dos montantes determinados na forma prevista nos\narts. 12 e 16-A desta Lei constituirá, na declaração de ajuste anual, se\npositiva, saldo do imposto a pagar e, se negativa, valor a ser restituído.\n...............................................................................................................” (NR)\n\n“CAPÍTULO III-A\nDA TRIBUTAÇÃO ANUAL DE ALTAS RENDAS\n\nArt. 16-A. A partir do exercício de 2027, ano-calendário de 2026, a\npessoa física cuja soma de todos os rendimentos recebidos no ano-calendário\nseja superior a R$ 600.000,00 (seiscentos mil reais) fica sujeita à tributação\nmínima do Imposto sobre a Renda das Pessoas Físicas, nos termos deste\nartigo.\n§ 1º Para fins do disposto no caput deste artigo, serão considerados, na\ndefinição da base de cálculo da tributação mínima, o resultado da atividade\n\nrural, apurado na forma dos arts. 4º, 5º e 14 da Lei nº 8.023, de 12 de abril de\n1990, e os rendimentos recebidos no ano-calendário, inclusive os tributados\nde forma exclusiva ou definitiva e os isentos ou sujeitos à alíquota zero ou\nreduzida, deduzindo-se, exclusivamente:\nI – os ganhos de capital, exceto os decorrentes de operações realizadas\nem bolsa ou no mercado de balcão organizado sujeitas à tributação com base\nno ganho líquido no Brasil;\nII – os rendimentos recebidos acumuladamente tributados\nexclusivamente na fonte, de que trata o art. 12-A da Lei nº 7.713, de 22 de\ndezembro de 1988, desde que o contribuinte não tenha optado pelo ajuste\nanual de que trata o § 5º do referido artigo;\nIII – os valores recebidos por doação em adiantamento da legítima ou\nda herança;\nIV – os rendimentos auferidos em contas de depósitos de poupança;\nV – a remuneração produzida pelos seguintes títulos e valores\nmobiliários:\na) Letra Hipotecária, de que trata a Lei nº 7.684, de 2 de dezembro de\n1988;\nb) Letra de Crédito Imobiliário (LCI), de que tratam os arts. 12 a 17 da\nLei nº 10.931, de 2 de agosto de 2004;\nc) Certificado de Recebíveis Imobiliários (CRI), de que trata o art. 6º\nda Lei nº 9.514, de 20 de novembro de 1997;\nd) Letra Imobiliária Garantida (LIG), de que trata o art. 63 da Lei\nnº 13.097, de 19 de janeiro de 2015;\ne) Letra de Crédito do Desenvolvimento (LCD), de que trata a Lei\nnº 14.937, de 26 de julho de 2024;\nf) títulos e valores mobiliários relacionados a projetos de investimento\ne infraestrutura, de que trata o art. 2º da Lei nº 12.431, de 24 de junho de\n2011;\ng) fundos de investimento de que trata o art. 3º da Lei nº 12.431, de 24\nde junho de 2011, que estabeleçam em seu regulamento a aplicação de seus\nrecursos nos ativos de que trata a alínea “f” deste inciso em montante não\ninferior a 85% (oitenta e cinco por cento) do valor de referência do fundo;\nh) fundos de investimento de que trata o art. 1º da Lei nº 11.478, de 29\nde maio de 2007;\ni) os rendimentos distribuídos pelos Fundos de Investimento\nImobiliário (FIIs) cujas cotas sejam admitidas à negociação exclusivamente\nem bolsas de valores ou no mercado de balcão organizado e que possuam, no\nmínimo, 100 (cem) cotistas;\nj) os rendimentos distribuídos pelos Fundos de Investimento nas\nCadeias Produtivas Agroindustriais (Fiagro) cujas cotas sejam admitidas à\n\nnegociação exclusivamente em bolsas de valores ou no mercado de balcão\norganizado e que possuam, no mínimo, 100 (cem) cotistas;\nVI – a remuneração produzida pelos seguintes títulos e valores\nmobiliários, de que tratam os arts. 1º e 23 da Lei nº 11.076, de 30 de\ndezembro de 2004:\na) Certificado de Depósito Agropecuário (CDA);\nb) Warrant Agropecuário (WA);\nc) Certificado de Direitos Creditórios do Agronegócio (CDCA);\nd) Letra de Crédito do Agronegócio (LCA);\ne) Certificado de Recebíveis do Agronegócio (CRA);\nVII – a remuneração produzida por Cédula de Produto Rural (CPR),\ncom liquidação financeira, de que trata a Lei nº 8.929, de 22 de agosto de\n1994, desde que negociada no mercado financeiro;\nVIII – a parcela do Imposto sobre a Renda das Pessoas Físicas isenta\nrelativa à atividade rural;\nIX – os valores recebidos a título de indenização por acidente de\ntrabalho, por danos materiais, inclusive corporais, ou morais, ressalvados os\nlucros cessantes;\nX – os rendimentos isentos de que tratam os incisos XIV e XXI do\ncaput do art. 6º da Lei nº 7.713, de 22 de dezembro de 1988;\nXI – os rendimentos de títulos e valores mobiliários isentos ou sujeitos\nà alíquota zero do Imposto sobre a Renda, exceto os rendimentos de ações e\ndemais participações societárias;\nXII – os lucros e dividendos:\na) relativos a resultados apurados até o ano-calendário de 2025;\nb) cuja distribuição tenha sido aprovada até 31 de dezembro de 2025\npelo órgão societário competente para tal deliberação;\nc) desde que o pagamento, o crédito, o emprego ou a entrega:\n1. ocorra nos anos-calendário de 2026, 2027 e 2028; e\n2. observe os termos previstos no ato de aprovação realizado até 31 de\ndezembro de 2025.\n§ 2º A alíquota da tributação mínima do Imposto sobre a Renda das\nPessoas Físicas será fixada com base nos rendimentos apurados nos termos\ndo § 1º deste artigo, observado o seguinte:\nI – para rendimentos iguais ou superiores a R$ 1.200.000,00 (um\nmilhão e duzentos mil reais), a alíquota será de 10% (dez por cento); e\nII – para rendimentos superiores a R$ 600.000,00 (seiscentos mil reais)\ne inferiores a R$ 1.200.000,00 (um milhão e duzentos mil reais), a alíquota\ncrescerá linearmente de 0 (zero) a 10% (dez por cento), conforme a seguinte\nfórmula:\nAlíquota % = (REND/60.000) – 10, em que:\nREND = rendimentos apurados na forma prevista no § 1º deste artigo.\n\n§ 3º O valor devido da tributação mínima do Imposto sobre a Renda das\nPessoas Físicas será apurado a partir da multiplicação da alíquota pela base\nde cálculo, com a dedução:\nI – do Imposto sobre a Renda das Pessoas Físicas devido na declaração\nde ajuste anual, calculado nos termos do art. 12 desta Lei;\nII – do Imposto sobre a Renda das Pessoas Físicas retido\nexclusivamente na fonte incidente sobre os rendimentos incluídos na base de\ncálculo da tributação mínima do imposto;\nIII – do Imposto sobre a Renda das Pessoas Físicas apurado com\nfundamento nos arts. 1º a 13 da Lei nº 14.754, de 12 de dezembro de 2023;\nIV – do Imposto sobre a Renda das Pessoas Físicas pago\ndefinitivamente referente aos rendimentos computados na base de cálculo da\ntributação mínima do imposto e não considerado nos incisos I, II e III deste\nparágrafo; e\nV – do redutor apurado nos termos do art. 16-B desta Lei.\n§ 4º Caso o valor apurado nos termos do § 3º deste artigo seja negativo,\no valor devido a título de tributação mínima do Imposto sobre a Renda das\nPessoas Físicas será 0 (zero).\n§ 5º Do valor apurado na forma prevista nos §§ 3º e 4º deste artigo será\ndeduzido o montante do Imposto sobre a Renda das Pessoas Físicas na fonte\nantecipado nos termos do art. 6º-A desta Lei.\n§ 6º O resultado obtido nos termos do § 5º deste artigo será adicionado\nao saldo do Imposto sobre a Renda das Pessoas Físicas, a pagar ou a restituir,\napurado na declaração de ajuste anual, nos termos do art. 12 desta Lei.\n§ 7º No caso da atividade exercida pelos titulares dos serviços notariais\ne de registro de que trata o art. 236 da Constituição Federal, serão excluídos\nda base de cálculo da tributação mínima do Imposto sobre a Renda das\nPessoas Físicas os repasses obrigatórios efetuados previstos em lei,\nincidentes sobre os emolumentos.”\n“Art. 16-B. Caso se verifique que a soma da alíquota efetiva de\ntributação dos lucros da pessoa jurídica com a alíquota efetiva da tributação\nmínima do imposto de renda aplicável à pessoa física beneficiária ultrapassa\na soma das alíquotas nominais do imposto sobre a renda das pessoas jurídicas\ne da Contribuição Social sobre o Lucro Líquido (CSLL), será concedido\nredutor da tributação mínima do Imposto sobre a Renda das Pessoas Físicas\ncalculado sobre os referidos lucros e dividendos pagos, creditados,\nempregados ou entregues por cada pessoa jurídica à pessoa física sujeita ao\npagamento da tributação mínima do imposto de que trata o art. 16-A desta\nLei.\n§ 1º A soma das alíquotas nominais a serem consideradas para fins do\nlimite previsto no caput deste artigo correspondem a:\n\nI – 34% (trinta e quatro por cento), no caso de pagamento de lucros ou\ndividendos pelas pessoas jurídicas não alcançadas pelo disposto nos incisos\nII e III deste parágrafo;\nII – 40% (quarenta por cento), no caso de pagamento de lucros ou\ndividendos pelas pessoas jurídicas de seguros privados e de capitalização e\npor aquelas referidas nos incisos II, III, IV, V, VI, VII, IX e X do § 1º do\nart. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; e\nIII – 45% (quarenta e cinco por cento), no caso de pagamento de lucros\nou dividendos pelas pessoas jurídicas referidas no inciso I do § 1º do art. 1º\nda Lei Complementar nº 105, de 10 de janeiro de 2001.\n§ 2º O valor do redutor de que trata este artigo corresponderá ao\nresultado obtido por meio da multiplicação do montante dos lucros e\ndividendos pagos, creditados, empregados ou entregues à pessoa física pela\npessoa jurídica pela diferença entre:\nI – a soma da alíquota efetiva de tributação dos lucros da pessoa jurídica\ncom a alíquota efetiva da tributação mínima do imposto de renda aplicável à\npessoa física beneficiária; e\nII – o percentual previsto nos incisos I, II e III do § 1º deste artigo.\n§ 3º Para fins do disposto neste artigo, considera-se:\nI – alíquota efetiva de tributação dos lucros da pessoa jurídica, a razão\nobservada, no exercício a que se referem os lucros e dividendos distribuídos,\nentre:\na) o valor devido do imposto de renda e da CSLL da pessoa jurídica; e\nb) o lucro contábil da pessoa jurídica;\nII – alíquota efetiva da tributação mínima do Imposto sobre a Renda das\nPessoas Físicas, a razão entre:\na) o acréscimo do valor devido da tributação mínima do Imposto sobre\na Renda das Pessoas Físicas, antes da redução de que trata este artigo,\nresultante da inclusão dos lucros e dividendos na base de cálculo da\ntributação mínima do imposto; e\nb) o montante dos lucros e dividendos recebidos pela pessoa física no\nano-calendário; e\nIII – lucro contábil da pessoa jurídica: o resultado do exercício antes\ndos tributos sobre a renda e das respectivas provisões.\n§ 4º A concessão do redutor de que trata este artigo fica condicionada à\napresentação de demonstrações financeiras da pessoa jurídica, elaboradas de\nacordo com a legislação societária e com as normas contábeis em vigor, na\nforma de regulamento.\n§ 5º O cálculo da alíquota efetiva e do imposto devido pela pessoa\njurídica poderá ser realizado com base nas demonstrações financeiras\nconsolidadas da fonte pagadora, na forma de regulamento.\n\n§ 6º As empresas não sujeitas ao regime de tributação pelo lucro real\npoderão optar por cálculo simplificado do lucro contábil, o qual\ncorresponderá ao valor do faturamento com a dedução das seguintes\ndespesas:\nI – folha de salários, remuneração de administradores e gerentes e\nrespectivos encargos legais;\nII – preço de aquisição das mercadorias destinadas à venda, no caso de\natividade comercial;\nIII – matéria-prima agregada ao produto industrializado e material de\nembalagem, no caso de atividade industrial;\nIV – aluguéis de imóveis necessários à operação da empresa, desde que\ntenha havido retenção e recolhimento de imposto de renda pela fonte\npagadora quando a legislação o exigir;\nV – juros sobre financiamentos necessários à operação da empresa,\ndesde que concedidos por instituição financeira ou outra entidade autorizada\na operar pelo Banco Central do Brasil; e\nVI – depreciação de equipamentos necessários à operação da empresa,\nno caso de atividade industrial, observada a regulamentação sobre\ndepreciação a que se sujeitam as pessoas jurídicas submetidas ao regime do\nlucro real.\n§ 7º A Secretaria Especial da Receita Federal do Brasil do Ministério\nda Fazenda poderá fornecer os dados a que se refere este artigo e calcular o\nvalor do redutor na declaração pré-preenchida do Imposto sobre a Renda das\nPessoas Físicas, a partir das informações prestadas pelas pessoas jurídicas\npagadoras dos lucros e dividendos.\n§ 8º O valor das bolsas concedidas no âmbito do Programa\nUniversidade para Todos (Prouni), instituído pela Lei nº 11.096, de 13 de\njaneiro de 2005, será considerado como imposto pago no cálculo da alíquota\nefetiva das pessoas jurídicas que aderiram ao programa, nos termos de\nregulamento.”\nArt. 3º A Lei nº 9.249, de 26 de dezembro de 1995, passa a vigorar com as\nseguintes alterações:\n“Art. 10. Os lucros ou dividendos calculados com base nos resultados\napurados a partir do mês de janeiro de 1996, pagos ou creditados pelas\npessoas jurídicas tributadas com base no lucro real, presumido ou arbitrado,\nnão ficarão sujeitos à incidência do imposto de renda na fonte, nem integrarão\na base de cálculo do imposto de renda do beneficiário, pessoa física ou\njurídica, domiciliado no País, observado o disposto nos arts. 6º-A e 16-A da\nLei nº 9.250, de 26 de dezembro de 1995.\n..........................................................................................................................\n\n§ 4º Os lucros ou dividendos pagos, creditados, entregues, empregados\nou remetidos ao exterior ficarão sujeitos à incidência do imposto de renda na\nfonte à alíquota de 10% (dez por cento).\n§ 5º Não ficarão sujeitos à incidência do imposto de renda na fonte, nos\ntermos do caput deste artigo, os lucros e dividendos:\nI – relativos a resultados apurados até o ano-calendário de 2025:\na) cuja distribuição tenha sido aprovada até 31 de dezembro de 2025; e\nb) sejam exigíveis nos termos da legislação civil ou empresarial, desde\nque seu pagamento, crédito, emprego ou entrega ocorra nos termos\noriginalmente previstos no ato de aprovação;\nII – pagos, creditados, empregados, entregues ou remetidos a:\na) governos estrangeiros, desde que haja reciprocidade de tratamento\nem relação aos rendimentos auferidos em seus países pelo governo brasileiro;\nb) fundos soberanos, conforme definidos no § 5º do art. 3º da Lei\nnº 11.312, de 27 de junho de 2006; e\nc) entidades no exterior que tenham como principal atividade a\nadministração de benefícios previdenciários, tais como aposentadorias e\npensões, conforme definidas em regulamento.” (NR)\n“Art. 10-A. Caso se verifique que a soma da alíquota efetiva de\ntributação dos lucros da pessoa jurídica domiciliada no Brasil distribuidora\ndos lucros e dividendos com a alíquota prevista no § 4º do art. 10 desta Lei\nultrapassa a soma das alíquotas nominais do imposto sobre a renda das\npessoas jurídicas e da Contribuição Social sobre o Lucro Líquido (CSLL),\nserá concedido, por opção do beneficiário residente ou domiciliado no\nexterior, crédito calculado sobre o montante de lucros e dividendos pagos,\ncreditados, entregues, empregados ou remetidos que tenham sido tributados\ncom fundamento no § 4º do art. 10 desta Lei.\n§ 1º O valor do crédito de que trata este artigo corresponderá ao\nresultado obtido por meio da multiplicação do montante dos lucros e\ndividendos pagos, creditados, entregues, empregados ou remetidos pela\npessoa jurídica pela diferença entre:\nI – a alíquota efetiva de tributação dos lucros da pessoa jurídica, apurada\nnos termos do art. 16-B da Lei nº 9.250, de 26 de dezembro de 1995,\nacrescida de 10 (dez) pontos percentuais; e\nII – o percentual previsto nos incisos I, II e III do § 1º do art. 16-B da\nLei nº 9.250, de 26 de dezembro de 1995.\n§ 2º O Poder Executivo regulamentará o modo pelo qual será\nformalizada a opção referida no caput deste artigo, bem como a maneira pela\nqual o residente ou o domiciliado no exterior pleiteará, em até 360 (trezentos\ne sessenta) dias, contados de cada exercício, o crédito de que trata este\nartigo.”\n\nArt. 4º Os Estados, o Distrito Federal e os Municípios serão compensados pela\nredução de receitas em razão do disposto nos arts. 3º-A e 11-A da Lei nº 9.250, de 26 de\ndezembro de 1995, com o aumento de receitas dos respectivos Fundos de Participação\ndecorrente do disposto no § 4º do art. 10 da Lei nº 9.249, de 26 de dezembro de 1995, e no\nart. 16-A da Lei nº 9.250, de 26 de dezembro de 1995.\nParágrafo único. Caso o aumento das receitas de que trata o caput deste artigo seja\ninsuficiente para a promoção da compensação, ela será realizada trimestralmente pela União\ncom o valor equivalente às receitas decorrentes da aprovação desta Lei que excedam as\nestimativas de impacto orçamentário e financeiro desta Lei.\nArt. 5º A parcela da arrecadação da União resultante desta Lei que exceder o\nmontante necessário para compensar a redução do imposto devido, prevista nos arts. 3º-A e\n11-A da Lei nº 9.250, de 26 de dezembro de 1995, e a compensação de que trata o art. 4º desta\nLei serão consideradas como fonte de compensação para o cálculo da alíquota de referência\nda Contribuição Social sobre Bens e Serviços (CBS) do ano subsequente de que tratam os\narts. 352 a 359 da Lei Complementar nº 214, de 16 de janeiro de 2025, nos termos do\nparágrafo único do art. 18 da Emenda Constitucional nº 132, de 20 de dezembro de 2023.\nParágrafo único. Para os fins do disposto neste artigo, será considerada a\narrecadação líquida da União das entregas previstas no inciso I do caput do art. 159 da\nConstituição Federal, para cálculo do valor destinado como fonte de compensação para o\ncálculo da alíquota de referência da CBS.\nArt. 6º No prazo de 1 (um) ano, o Poder Executivo enviará ao Congresso Nacional\nprojeto de lei com a previsão de política nacional de atualização dos valores previstos na\nlegislação do Imposto sobre a Renda das Pessoas Físicas.\nArt. 7º Revoga-se o art. 11 da Lei nº 9.250, de 26 de dezembro de 1995.\nArt. 8º Esta Lei entra em vigor na data de sua publicação e produzirá efeitos a\npartir de 1º de janeiro de 2026.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/pl25-1087",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/71b0152f-89e1-4d59-a5dd-66bdc3075b2b?ts=1793262087791&rendition_principal=S",
+ "fonte_texto_rotulo": "Autógrafo - PL 1087/2025",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 22979,
+ "sha256_texto": "0fb90fdb36ac6235fc5c87167f749d5fc18a21484d7a10b8904152ad24664a58"
+}

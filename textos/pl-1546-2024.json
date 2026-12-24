@@ -1,0 +1,114 @@
+{
+ "dispositivo": "PL 1.546/2024",
+ "slug": "pl-1546-2024",
+ "sigla": "PL",
+ "numero": 1546,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2025-09-03-camara-pl-1546-2024-2430953-251",
+  "2025-09-03-camara-pl-1546-2024-2430953-254"
+ ],
+ "titulo_simples": "Altera a Lei nº 8.213, de 24 de julho de 1991, para dispor sobre exigência de escritura pública, instrumento particular com firma reconhecida ou assinatura eletrônica qualificada,",
+ "ementa_oficial": "Veda descontos relativos a mensalidades associativas nos benefícios administrados pelo Instituto Nacional do Seguro Social (INSS); estabelece busca ativa a beneficiários lesados em decorrência de descontos indevidos e prevê o seu ressarcimento; e altera o Decreto-Lei nº 3.240, de 8 de maio de 1941, para disciplinar o sequestro de bens por crimes que envolvam descontos indevidos nos benefícios do INSS, a Lei nº 8.213, de 24 de julho de 1991, para assegurar a proteção de dados pessoais, e as Leis nºs 10.820, de 17 de dezembro de 2003, e 12.213, de 20 de janeiro de 2010.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-1546-2024",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 1546/2024 (13/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3177e7f6-bcda-4aec-a8c7-5d74e2ee5a29"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF258707139683 (08/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c4fb087d-9128-48d7-b2d3-482070b89aad"
+  },
+  {
+   "rotulo": "PL 1546/2024 (05/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/029f053a-4930-452d-8f6d-f8161d733b57"
+  },
+  {
+   "rotulo": "RQS 838/2025 (11/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4a899b4f-c84c-4720-ade1-58b4d2526f85"
+  },
+  {
+   "rotulo": "P.S 167/2025 - PLEN (12/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2720921a-dd4c-4766-aa76-d3545feefdad"
+  },
+  {
+   "rotulo": "P.S 166/2025 - PLEN (12/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/35182dff-d9fb-46d4-935c-6254d98a322f"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF255655637758 (12/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a93cc42e-572b-44db-80c6-cb06c2fb7cae"
+  },
+  {
+   "rotulo": "OFSF 1130/2025 (13/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7483191d-2863-41ab-8cd5-192f23de4729"
+  },
+  {
+   "rotulo": "OFSF 1131/2025 (13/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e1374b44-8c17-4916-adef-6bdaadb54c78"
+  },
+  {
+   "rotulo": "MPSF 281/2025 (13/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ffc90b8f-2940-4326-a513-3e061993dd9d"
+  },
+  {
+   "rotulo": "Minuta - SF255399993836 (13/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/34bcc489-a84d-4e5c-81a9-932a9e929774"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.327 de 06/01/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15327.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2025-09-03-camara-pl-1546-2024-2430953-251",
+   "data": "2025-09-03",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430953",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  },
+  {
+   "evento_id": "2025-09-03-camara-pl-1546-2024-2430953-254",
+   "data": "2025-09-03",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430953",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Veda descontos relativos a mensalidades\nassociativas nos benefícios administrados\npelo Instituto Nacional do Seguro Social\n(INSS); estabelece busca ativa a\nbeneficiários lesados em decorrência de\ndescontos indevidos e prevê o seu\nressarcimento; e altera o Decreto-Lei\nnº 3.240, de 8 de maio de 1941, para\ndisciplinar o sequestro de bens por crimes\nque envolvam descontos indevidos nos\nbenefícios do INSS, a Lei nº 8.213, de 24 de\njulho de 1991, para assegurar a proteção de\ndados pessoais, e as Leis nºs 10.820, de 17\nde dezembro de 2003, e 12.213, de 20 de\njaneiro de 2010.\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei veda descontos relativos a mensalidades associativas nos\nbenefícios administrados pelo Instituto Nacional do Seguro Social (INSS), estabelece busca\nativa a beneficiários lesados em decorrência de descontos indevidos e prevê o seu\nressarcimento, bem como altera o Decreto-Lei nº 3.240, de 8 de maio de 1941, para disciplinar\no sequestro de bens por crimes que envolvam descontos indevidos nos benefícios do INSS, a\nLei nº 8.213, de 24 de julho de 1991, para assegurar a proteção de dados pessoais, e as Leis\nnºs 10.820, de 17 de dezembro de 2003, e 12.213, de 20 de janeiro de 2010.\nArt. 2º Verificada a ocorrência de desconto indevido de mensalidade associativa\nou referente a pagamento de crédito consignado em benefício administrado pelo INSS, será\ndevida a devolução integral do valor ao lesado, na forma do art. 3º desta Lei, sem prejuízo\ndas sanções civis, penais ou administrativas cabíveis.\nParágrafo único. A ocorrência de fraude deverá ser comunicada ao Ministério\nPúblico para eventuais providências.\nArt. 3º A entidade associativa, a instituição financeira ou a sociedade de\narrendamento mercantil que realizem desconto indevido de mensalidade associativa ou\nreferente a pagamento de crédito consignado em benefício administrado pelo INSS serão\nobrigadas a restituir o valor integral atualizado ao beneficiário em até 30 (trinta) dias,\ncontados da notificação da irregularidade ainda não comunicada ou da decisão administrativa\ndefinitiva que venha a reconhecer o desconto como indevido.\n§ 1º Não efetuada a restituição no prazo estabelecido no caput deste artigo, caberá\nao INSS efetuar diretamente o ressarcimento ao beneficiário, sem prejuízo da apuração de\n\nresponsabilidade civil, penal e administrativa da instituição financeira ou da entidade\nenvolvida.\n§ 2º Caso o INSS, em ação de regresso, não obtenha êxito na cobrança dos valores\nperante a instituição financeira em decorrência de intervenção ou de liquidação extrajudicial,\no Fundo Garantidor de Crédito de que trata o art. 4º da Lei nº 9.710, de 19 de novembro de\n1998, será utilizado como mecanismo de ressarcimento, nos termos de resolução do Conselho\nMonetário Nacional.\n§ 3º Para fins de aplicação do prazo previsto no caput deste artigo, ficarão\nressalvados os casos de restituição em andamento na data de publicação desta Lei.\nArt. 4º O INSS deverá realizar busca ativa a beneficiários lesados em decorrência\nde descontos indevidos, compreendida como o conjunto de medidas destinadas a localizá-los\ne a identificá-los, de forma proativa.\n§ 1º A identificação das situações de irregularidade considerará, entre outros\nelementos, auditorias realizadas por órgãos de controle e volume relevante de reclamações,\ndenúncias, ações judiciais e solicitações de exclusão de descontos indevidos.\n§ 2º As ações de que trata o caput deste artigo deverão priorizar grupos de\npopulações vulneráveis e localidades de difícil acesso.\nArt. 5º O Decreto-Lei nº 3.240, de 8 de maio de 1941, passa a vigorar com as\nseguintes alterações:\n“Art. 1º Ficam sujeitos a sequestro os bens do investigado ou acusado\npor infração penal:\nI – de que resulte prejuízo, direto ou indireto, para a Fazenda Pública;\nII – contra a administração pública;\nIII – contra a fé pública;\nIV – que envolva descontos indevidos em benefícios administrados pelo\nInstituto Nacional do Seguro Social (INSS).” (NR)\n“Art. 2º O sequestro é decretado pela autoridade judiciária, sem\naudiência da parte, mediante representação da autoridade policial durante a\ninvestigação ou a requerimento do Ministério Público durante a investigação\nou a instrução processual penal.\n...............................................................................................................” (NR)\n“Art. 4º O sequestro pode recair sobre todos os bens do investigado ou\nacusado, compreendendo aqueles:\nI – de sua titularidade, ou em relação aos quais ele tenha o domínio e o\nbenefício direto ou indireto, na data da infração penal ou recebidos\nposteriormente;\nII – transferidos a terceiros a título gratuito ou mediante contraprestação\nirrisória, a partir do início da atividade criminal; e\nIII – pertencentes a pessoa jurídica da qual o investigado ou acusado\nseja sócio, associado, diretor ou representante legal, se houver indícios de\nque tenha sido usada para a prática delitiva ou tenha se beneficiado\neconomicamente do ilícito.\n\n§ 1º A autoridade judiciária poderá nomear pessoa física ou jurídica\nqualificada para a administração dos bens, direitos ou valores sujeitos à\nmedida prevista neste Decreto-Lei, mediante termo de compromisso,\naplicando-se no que couber o regime de administração previsto na Lei\nnº 9.613, de 3 de março de 1998.\n§ 2º Quando se tratar de imóveis:\n1) (revogado);\n2) (revogado);\nI – o juiz determinará a inscrição do sequestro no registro de imóveis;\nII – o Ministério Público promoverá a hipoteca legal em favor da\nFazenda Pública.\n§ 3º À custa dos bens sequestrados, poderão ser fornecidos os recursos,\narbitrados pelo juiz, indispensáveis à sobrevivência do investigado ou\nacusado e de sua família.” (NR)\n“Art. 5º Além dos demais atos relativos ao encargo, incumbe à pessoa\nresponsável pela administração dos bens:\n1) (revogado);\n2) (revogado);\n3) (revogado);\nI – informar à autoridade judiciária a existência de bens ainda não\ncompreendidos no sequestro;\nII – fornecer os recursos previstos no § 3º do art. 4º deste Decreto-Lei,\nà custa dos bens sequestrados;\nIII – prestar mensalmente contas da administração.” (NR)\n“Art. 6º Cessa o sequestro ou a hipoteca:\n1) (revogado);\n2) (revogado);\nI – se a ação penal não é iniciada ou reiniciada no prazo do § 1º do art. 2º\ndeste Decreto-Lei;\nII – se, por sentença transitada em julgado, a ação é extinta ou o réu é\nabsolvido.” (NR)\n“Art. 7º A cessação do sequestro ou da hipoteca não exclui o\nperdimento dos bens de proveniência ilícita em favor da Fazenda Pública ou\no direito dela de pleitear a reparação do dano de acordo com a lei civil.\n1) (revogado);\n2) (revogado).” (NR)\n“Art. 7º-A. Proceder-se-á à alienação antecipada para preservação do\nvalor dos bens quando eles estiverem sujeitos a qualquer grau de deterioração\nou de depreciação ou quando houver dificuldade para sua manutenção.\nParágrafo único. Para os fins do disposto neste artigo, aplicar-se-á o\nprocedimento previsto no Decreto-Lei nº 3.689, de 3 de outubro de 1941\n(Código de Processo Penal).”\n\nArt. 6º A Lei nº 8.213, de 24 de julho de 1991, passa a vigorar com as seguintes\nalterações:\n“Art. 115. ................................................................................................\n..........................................................................................................................\nV – (revogado);\n..........................................................................................................................\nVII – amortização de operações de consignação do benefício\nprevidenciário.\n..........................................................................................................................\n§ 2º Na hipótese dos incisos II, VI e VII, haverá prevalência do desconto\nprevisto no inciso II do caput deste artigo.\n..........................................................................................................................\n§ 8º É vedada a realização de descontos, nos benefícios administrados\npelo INSS, referentes a mensalidades, a contribuições ou a quaisquer outros\nvalores destinados a associações, a sindicatos, a entidades de classe ou a\norganizações de aposentados e pensionistas, ainda que com a autorização\nexpressa do beneficiário.\n§ 9º Todos os benefícios são bloqueados para descontos relativos às\noperações de que trata o inciso VI do caput deste artigo e somente serão\ndesbloqueados se houver autorização prévia, pessoal e específica por parte\ndo beneficiário, mediante termo de autorização autenticado, exclusivamente,\npor meio de:\nI – biometria, com reconhecimento facial ou impressão digital; e\nII – assinatura eletrônica qualificada de que trata a Lei nº 14.063, de 23\nde setembro de 2020, ou autenticação de múltiplos fatores.\n§ 10. Além da autorização de que trata o § 9º deste artigo, para que os\ndescontos relativos ao crédito consignado possam ser efetivamente iniciados,\no beneficiário deverá ser informado sobre a contratação, podendo contestá-la\npor meio dos canais de atendimento do INSS, presenciais ou remotos,\nconforme ato do Poder Executivo.\n§ 11. O INSS deverá disponibilizar em todas as suas unidades de\natendimento presencial, independentemente de agendamento, o uso de\nterminais com tecnologia de autenticação biométrica para viabilizar o\ndesbloqueio e a contratação de crédito consignado de forma presencial,\nespecialmente aos beneficiários pessoas idosas ou com deficiência que\nenfrentem barreiras tecnológicas ou de acessibilidade.\n§ 12. Após cada contratação de crédito consignado, o benefício será\nbloqueado para novas operações, exigido novo procedimento de desbloqueio.\n§ 13. É vedada a contratação de crédito consignado ou o desbloqueio\npor procuração ou por central telefônica.” (NR)\n“Art. 124-G. O tratamento de dados pessoais pelo INSS deverá observar\nas disposições da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de\n\nProteção de Dados Pessoais), inclusive quanto às sanções administrativas, à\nsegurança e à vedação de compartilhamento não autorizado de dados dos\nbeneficiários, sem prejuízo das responsabilidades penal e civil.”\nArt. 7º O art. 6º da Lei nº 10.820, de 17 de dezembro de 2003, passa a vigorar\nacrescido do seguinte § 9º:\n“Art. 6º ....................................................................................................\n..........................................................................................................................\n§ 9º As taxas máximas de juros para operações de crédito consignado\nprevistas neste artigo serão fixadas exclusivamente pelo Conselho Monetário\nNacional, conforme critérios de proteção dos beneficiários e de viabilidade\ndas contratações.” (NR)\nArt. 8º O art. 4º da Lei nº 12.213, de 20 de janeiro de 2010, passa a vigorar\nacrescido do seguinte parágrafo único:\n“Art. 4º ....................................................................................................\nParágrafo único. Na fixação dos critérios de que trata o caput deste\nartigo, o CNDI deverá dar prioridade a projetos que promovam saúde, bem-\nestar, lazer, inclusão digital e educação, especialmente financeira, com foco\nna autonomia, na prevenção de golpes e na gestão de rendas e de patrimônio.”\n(NR)\nArt. 9º O ressarcimento de que trata esta Lei será realizado com recursos\noriginários de dotações orçamentárias da União, vedada a utilização de receitas da seguridade\nsocial.\nArt. 10. É considerada discriminatória à pessoa idosa a estipulação de exigências\nnão extensivas a outros públicos, ressalvados casos específicos de políticas públicas que\ndemandem tratamento especial.\nArt. 11. O disposto nos §§ 8º e 9º do art. 115 da Lei nº 8.213, de 24 de julho de\n1991, não se aplica às operações de crédito consignado contratadas até a data de entrada em\nvigor desta Lei, exceto os casos de refinanciamento, de repactuação ou de portabilidade do\nempréstimo.\nArt. 12. Ato do Poder Executivo disporá sobre os procedimentos necessários à\nexecução desta Lei.\nArt. 13. Revogam-se:\nI – do Decreto-Lei nº 3.240, de 8 de maio de 1941:\na) os itens 1 e 2 do § 2º do art. 4º;\nb) os itens 1, 2 e 3 do caput do art. 5º;\nc) os itens 1 e 2 do caput do art. 6º;\nd) os itens 1 e 2 do caput do art. 7º;\n\nII – o inciso V do caput do art. 115 da Lei nº 8.213, de 24 de julho de 1991.\nArt. 14. Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/pl24-1546",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3177e7f6-bcda-4aec-a8c7-5d74e2ee5a29",
+ "fonte_texto_rotulo": "Autógrafo - PL 1546/2024 (13/11/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 12380,
+ "sha256_texto": "bd73eb4217b3fbfb65f94c0b85edf1b51ac47c740f1027387113648d681fe677"
+}

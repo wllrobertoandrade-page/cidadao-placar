@@ -1,0 +1,102 @@
+{
+ "dispositivo": "PDL 242/2025",
+ "slug": "pdl-242-2025",
+ "sigla": "PDL",
+ "numero": 242,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2025-10-14-camara-pdl-242-2025-2517547-55"
+ ],
+ "titulo_simples": "Aprova o texto de adesão da República Federativa do Brasil ao Convênio Constitutivo do Fundo Multilateral de Investimentos IV – FUMIN IV e ao Convênio de Administração do Fundo Mul",
+ "ementa_oficial": "Aprova o texto de adesão da República Federativa do Brasil ao Convênio Constitutivo e ao Convênio de Administração do Fundo Multilateral de Investimentos IV (Fumin IV), assinados em Punta Cana, República Dominicana, em 10 de março de 2024.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pdl-242-2025",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PDL 242/2025 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b27d3645-af32-49da-a255-e21bd0f9429c"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF256722348334 (20/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d938a49b-6d32-4f97-9be5-1c966e4dee61"
+  },
+  {
+   "rotulo": "PDL 242/2025 (20/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/46fbed65-93ef-4112-bdc3-012320a3eda7"
+  },
+  {
+   "rotulo": "Mensagem - SF257362882759 (20/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/078f276f-e598-4a30-855a-85aace670713"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF252060308831 (28/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/02c94e4b-fa66-4bac-8e6a-4753b206a488"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF256801984506 (09/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/57c4765a-f110-4f38-9993-721c23bd9fed"
+  },
+  {
+   "rotulo": "P.S 101/2025 - CRE (09/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1a61e7c9-177b-4105-996a-eff6faac9264"
+  },
+  {
+   "rotulo": "OFSF 1334/2025 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b40628cf-adb8-4413-95d3-8357e0351f90"
+  },
+  {
+   "rotulo": "OFSF 1335/2025 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a729edd3-583f-493b-8e02-6170c9e6a4e6"
+  },
+  {
+   "rotulo": "OFSF 1333/2025 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/740d2a2e-fa11-4686-a7a6-bddfb6b142ab"
+  },
+  {
+   "rotulo": "MPSF 325/2025 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/211036d8-9e7f-47a0-ab0b-8d8e3389723d"
+  },
+  {
+   "rotulo": "Minuta - SF251042441680 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/385c7d7c-f134-471e-abe3-02ba90afd0bc"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Decreto Legislativo nº 285 de 19/12/2025",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2025-10-14-camara-pdl-242-2025-2517547-55",
+   "data": "2025-10-14",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2517547",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Faço saber que o Congresso Nacional aprovou, e eu, Davi Alcolumbre, Presidente\ndo Senado Federal, nos termos do parágrafo único do art. 52 do Regimento Comum e do\ninciso XXVIII do art. 48 do Regimento Interno do Senado Federal, promulgo o seguinte\n\nDECRETO LEGISLATIVO Nº 285, DE 2025 (*)\n\nAprova o texto de adesão da República\nFederativa do Brasil ao Convênio\nConstitutivo e ao Convênio de\nAdministração do Fundo Multilateral de\nInvestimentos IV (Fumin IV), assinados em\nPunta Cana, República Dominicana, em 10\nde março de 2024.\n\nO Congresso Nacional decreta:\n\nArt. 1º Fica aprovado o texto de adesão da República Federativa do Brasil ao\nConvênio Constitutivo e ao Convênio de Administração do Fundo Multilateral de\nInvestimentos IV (Fumin IV), assinados em Punta Cana, República Dominicana, em 10 de\nmarço de 2024.\n§ 1º Nos termos do inciso I do caput do art. 49 da Constituição Federal, ficam\nsujeitos à aprovação do Congresso Nacional quaisquer atos que possam resultar em denúncia\nou revisão dos referidos Convênios, bem como quaisquer ajustes complementares que\nacarretem encargos ou compromissos gravosos ao patrimônio nacional.\n§ 2º A aprovação a que se refere o caput deste artigo é concedida sob o\nentendimento de que a expressão “igualdade de gênero”, inscrita na Seção 1 do Artigo I e nas\nalíneas “c” e “i” da Seção 3 do Artigo III do Convênio Constitutivo do Fumin IV, e a\nexpressão “equidade de gênero”, inscrita na alínea “g” da Seção 2 do Artigo I do referido\nConvênio, devem ser compreendidas, para os fins deste Decreto Legislativo, respectivamente,\ncomo “igualdade entre homens e mulheres” e “equidade entre homens e mulheres”.\nArt. 2º Este Decreto Legislativo entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\n(*) Os textos dos Convênios acima citados estão publicados no Diário do Senado Federal de\n21 de outubro de 2025.\nHall/pdl25-242",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b27d3645-af32-49da-a255-e21bd0f9429c",
+ "fonte_texto_rotulo": "Autógrafo - PDL 242/2025 (17/12/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1938,
+ "sha256_texto": "f47f760136b014ed5dfa7033ae7c8e48983df651679c50d6dc0bf269ba5ef12f"
+}

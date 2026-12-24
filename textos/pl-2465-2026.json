@@ -1,0 +1,110 @@
+{
+ "dispositivo": "PL 2.465/2026",
+ "slug": "pl-2465-2026",
+ "sigla": "PL",
+ "numero": 2465,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2026-07-07-camara-pl-2465-2026-2625767-37"
+ ],
+ "titulo_simples": "Altera a Lei nº 8.036, de 11 de maio de 1990, que dispõe sobre o Fundo de Garantia do Tempo de Serviço.",
+ "ementa_oficial": "Altera a Lei nº 8.036, de 11 de maio de 1990, para prorrogar o prazo de aplicação de recursos do Fundo de Garantia do Tempo de Serviço em operações de crédito destinadas às entidades hospitalares filantrópicas e às instituições sem fins lucrativos; e dispõe sobre a aplicação do § 2º do art. 38 da Lei Complementar nº 187, de 16 de dezembro de 2021.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-2465-2026",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 2465/2026 (15/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/36ca1f84-e3c9-4811-b61b-9bee6c721760"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF263286646341 (09/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fc5c17e7-f386-4b3b-bcdd-09bc7988e80d"
+  },
+  {
+   "rotulo": "PL 2465/2026 (08/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ab2dbcbd-3130-41c5-9315-806f0b6250df"
+  },
+  {
+   "rotulo": "RQS 521/2026 (09/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/899f3796-5c95-4250-9ad9-2f5612581b39"
+  },
+  {
+   "rotulo": "P.S 119/2026 - PLEN (15/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0bfa5f3f-b1af-4243-80c2-937bca4616b6"
+  },
+  {
+   "rotulo": "OFSF 942/2026 (15/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d701dc8e-617d-41c8-a1ec-5f3d7def91ef"
+  },
+  {
+   "rotulo": "OFSF 943/2026 (15/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/623790ed-1abe-45ca-9f26-359219f134d0"
+  },
+  {
+   "rotulo": "MPSF 173/2026 (15/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f3826be4-84bc-42d4-9b45-be6a51054ce5"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF261061390300 (15/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f73ac927-8ccc-4fcf-aa04-115935d8de93"
+  },
+  {
+   "rotulo": "Minuta - SF267601307462 (15/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/43501ccd-4390-4614-a18c-6adca7b73552"
+  },
+  {
+   "rotulo": "MSG 680/2026 - Presidência da República (06/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a20a0c6e-2aa9-4c9f-9f2c-7bac58c0a4d9"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF266185237069 (06/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/97ab7f11-ba44-42d1-b859-64dbc56dda2d"
+  },
+  {
+   "rotulo": "OF. 753/2026 - Casa Civil (07/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bee90fbe-24fd-42ef-b099-1d3f224b1d16"
+  },
+  {
+   "rotulo": "OFSF 1110/2026 (17/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/973a14a1-4500-472f-9a16-d2778f601e6d"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.486 de 06/08/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15486.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-07-07-camara-pl-2465-2026-2625767-37",
+   "data": "2026-07-07",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625767",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 8.036, de 11 de maio de\n1990, para prorrogar o prazo de aplicação de\nrecursos do Fundo de Garantia do Tempo de\nServiço em operações de crédito destinadas\nàs entidades hospitalares filantrópicas e às\ninstituições sem fins lucrativos; e dispõe\nsobre a aplicação do § 2º do art. 38 da Lei\nComplementar nº 187, de 16 de dezembro\nde 2021.\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei altera a Lei nº 8.036, de 11 de maio de 1990, para prorrogar o\nprazo de aplicação de recursos do Fundo de Garantia do Tempo de Serviço em operações de\ncrédito destinadas às entidades hospitalares filantrópicas e às instituições sem fins lucrativos,\ne dispõe sobre a aplicação do § 2º do art. 38 da Lei Complementar nº 187, de 16 de dezembro\nde 2021.\nArt. 2º O art. 9º-C da Lei nº 8.036, de 11 de maio de 1990, passa a vigorar com a\nseguinte redação:\n“Art. 9º-C. As aplicações do FGTS em operações de crédito destinadas\nàs entidades hospitalares filantrópicas, bem como às instituições que atuem\nno campo para pessoas com deficiência, sem fins lucrativos e que participem\nde forma complementar do SUS, ocorrerão até o final do exercício de 2030.”\n(NR)\nArt. 3º A interpretação do disposto no § 2º do art. 38 da Lei Complementar nº 187,\nde 16 de dezembro de 2021, aplica-se ao crédito tributário não definitivamente constituído,\nainda que referente a fatos geradores anteriores a 16 de dezembro de 2021.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nHTL/pl26-2465",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/36ca1f84-e3c9-4811-b61b-9bee6c721760",
+ "fonte_texto_rotulo": "Autógrafo - PL 2465/2026 (15/07/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1561,
+ "sha256_texto": "8ce5c446eb099e1b1c8ef4bd3ca2f73dce55074d93fff5bff15a8a5ec191d58b"
+}
