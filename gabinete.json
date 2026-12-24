@@ -1,0 +1,1353 @@
+{
+ "meta": {
+  "gerado_em": "2026-12-19",
+  "periodo": "2025 (jan–dez), ano fechado; gasto efetivo, não teto/cota",
+  "cobertura_por_casa": {
+   "ALESP": "92/94 com valor; 2 sem registro de despesa em 2025 (Rui Alves, Valeria Bolsonaro)",
+   "Câmara dos Deputados": "63/70 com valor; 4 com mês retido para revisão no espelho (Alfredinho, David Soares, Kiko Celeguim, Marangoni) e 3 sem registro de CEAP em 2025 (Marina Silva, Milton Vieira, Sônia Guajajara)",
+   "Senado Federal": "3/3 com valor"
+  },
+  "fontes": [
+   {
+    "casa": "ALESP",
+    "url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+    "descricao": "Fonte oficial direta: Dados Abertos da ALESP, despesas de gabinete (arquivo despesas.json, atualizado diariamente; baixado em 2026-12-19, Last-Modified 2026-12-19). Soma dos registros com ano=2025 por deputado."
+   },
+   {
+    "casa": "Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+    "descricao": "Fonte oficial da Câmara (CEAP, arquivo anual 2025), inacessível nesta máquina (HTTP 403 em camara.leg.br e dadosabertos.camara.leg.br em 2026-12-19). Valores lidos do espelho declarado Clareia, publicação ab0064ee538d/2025 (coletada em 2026-11-19, publicada em 2026-12-10), que republica arquivo anual + API oficiais com SHA-256 e metodologia: https://clareia.org/dados-abertos e https://clareia.org/data/ab0064ee538d/2025/summary.json"
+   },
+   {
+    "casa": "Senado Federal",
+    "url": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/senadores/{codigo}/recursos-utilizados?ano=2025&formato=json",
+    "descricao": "Fonte oficial direta: Dados Abertos Administrativos do Senado, relatório 'Todos os recursos utilizados' por senador, ano 2025; usado só o total das cotas (CEAPS), sem os gastos fora das cotas."
+   }
+  ],
+  "notas": [
+   "valor_periodo = gasto efetivo total em 2025; valor_mensal = média mensal (valor_periodo ÷ 12), rotulada como média, não teto.",
+   "Quem não tem valor_periodo não tem gasto zero comprovado: é ausência de registro no período ou total incompleto retido, conforme a descricao individual.",
+   "Nenhum valor inclui subsídio/salário do parlamentar nem folha de pessoal do gabinete; é só a verba/cota de custeio (ALESP: verba de gabinete; Câmara: CEAP; Senado: CEAPS)."
+  ]
+ },
+ "parlamentares": {
+  "agente-federal-danilo-balas": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 520992.47,
+   "valor_mensal": 43416.04,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 293 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "alex-madureira": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 257939.92,
+   "valor_mensal": 21494.99,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 241 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "altair-moraes": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 547153.96,
+   "valor_mensal": 45596.16,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 194 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "ana-carolina-serra": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 154451.02,
+   "valor_mensal": 12870.92,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 109 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "ana-perugini": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 438166.68,
+   "valor_mensal": 36513.89,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 560 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "analice-fernandes": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 511188.29,
+   "valor_mensal": 42599.02,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 519 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "andre-bueno": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 370291.77,
+   "valor_mensal": 30857.65,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 281 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "andre-do-prado": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 248786.82,
+   "valor_mensal": 20732.24,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 188 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "andrea-werner": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 220851.18,
+   "valor_mensal": 18404.27,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 203 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "atila-jacomussi": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 548177.29,
+   "valor_mensal": 45681.44,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 137 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "barros-munhoz": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 553807.26,
+   "valor_mensal": 46150.61,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 492 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "beth-sahao": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 344209.2,
+   "valor_mensal": 28684.1,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 90 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "bruna-furlan": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 111727.24,
+   "valor_mensal": 9310.6,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 153 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "bruno-zambelli": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 521609.93,
+   "valor_mensal": 43467.49,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 195 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "caio-franca": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 359983.24,
+   "valor_mensal": 29998.6,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 270 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "capitao-telhada": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 435528.68,
+   "valor_mensal": 36294.06,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 639 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "carla-morando": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 345278.35,
+   "valor_mensal": 28773.2,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 128 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "carlos-giannazi": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 407974.66,
+   "valor_mensal": 33997.89,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 90 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "carlao-pignatari": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 536877.43,
+   "valor_mensal": 44739.79,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 447 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "clarice-ganem": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 353036.16,
+   "valor_mensal": 29419.68,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 297 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "conte-lopes": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 138828.18,
+   "valor_mensal": 11569.02,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 113 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "dani-alonso": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 498680.38,
+   "valor_mensal": 41556.7,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 293 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "daniel-soares": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 285823.1,
+   "valor_mensal": 23818.59,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 205 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "delegada-graciela": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 378446.11,
+   "valor_mensal": 31537.18,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 437 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "delegado-olim": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 493107.07,
+   "valor_mensal": 41092.26,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 308 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "dirceu-dalben": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 514779.92,
+   "valor_mensal": 42898.33,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 476 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "donato": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 373832.49,
+   "valor_mensal": 31152.71,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 156 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "dr-eduardo-nobrega": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 524174.8,
+   "valor_mensal": 43681.23,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 192 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "dr-elton": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 544708.05,
+   "valor_mensal": 45392.34,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 80 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "dr-jorge-do-carmo": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 502610.88,
+   "valor_mensal": 41884.24,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 140 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "dra-damaris-moura": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 86966.74,
+   "valor_mensal": 7247.23,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 47 registros oficiais da ALESP, com despesa em 3 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "ediane-maria": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 300590.7,
+   "valor_mensal": 25049.23,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 154 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "edna-macedo": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 516859.71,
+   "valor_mensal": 43071.64,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 189 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "edson-giriboni": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 408947.27,
+   "valor_mensal": 34078.94,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 503 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "eduardo-suplicy": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 254201.25,
+   "valor_mensal": 21183.44,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 116 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "emidio-de-souza": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 546905.08,
+   "valor_mensal": 45575.42,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 325 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "enio-tatto": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 553807.26,
+   "valor_mensal": 46150.61,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 489 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "fabiana-bolsonaro": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 170700.58,
+   "valor_mensal": 14225.05,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 164 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "felipe-franco": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 536935.8,
+   "valor_mensal": 44744.65,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 142 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "fabio-faria-de-sa": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 347740.3,
+   "valor_mensal": 28978.36,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 126 registros oficiais da ALESP, com despesa em 11 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "gil-diniz-bolsonaro": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 251262.79,
+   "valor_mensal": 20938.57,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 148 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "gilmaci-santos": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 334519.26,
+   "valor_mensal": 27876.61,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 307 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "guilherme-cortez": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 399786.85,
+   "valor_mensal": 33315.57,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 300 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "guto-zacarias": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 143887.98,
+   "valor_mensal": 11990.67,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 84 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "itamar-borges": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 553807.26,
+   "valor_mensal": 46150.61,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 155 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "jorge-caruso": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 110727.16,
+   "valor_mensal": 9227.26,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 78 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "jorge-wilson-xerife-do-consumidor": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 543802.35,
+   "valor_mensal": 45316.86,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 386 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "leci-brandao": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 458191.27,
+   "valor_mensal": 38182.61,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 148 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "leonardo-siqueira": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 81401.43,
+   "valor_mensal": 6783.45,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 217 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "leticia-aguiar": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 449821.07,
+   "valor_mensal": 37485.09,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 302 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "lucas-bove": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 542622.85,
+   "valor_mensal": 45218.57,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 271 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "luiz-claudio-marcolino": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 540113.14,
+   "valor_mensal": 45009.43,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 177 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "luiz-fernando-t-ferreira": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 450750.56,
+   "valor_mensal": 37562.55,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 321 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "leo-oliveira": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 151400.0,
+   "valor_mensal": 12616.67,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 34 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "major-mecca": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 207406.03,
+   "valor_mensal": 17283.84,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 404 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "marcelo-aguiar": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 309513.33,
+   "valor_mensal": 25792.78,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 148 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "marcio-nakashima": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 428836.11,
+   "valor_mensal": 35736.34,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 122 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "marcos-damasio": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 375665.04,
+   "valor_mensal": 31305.42,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 171 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "maria-lucia-amary": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 497705.75,
+   "valor_mensal": 41475.48,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 713 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "marina-helou": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 216270.62,
+   "valor_mensal": 18022.55,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 323 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "marta-costa": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 356860.73,
+   "valor_mensal": 29738.39,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 97 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "maurici": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 553803.91,
+   "valor_mensal": 46150.33,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 84 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "mauro-bragato": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 540080.21,
+   "valor_mensal": 45006.68,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 426 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "milton-leite-filho": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 189142.55,
+   "valor_mensal": 15761.88,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 178 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "monica-seixas-do-movimento-pretas": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 438920.23,
+   "valor_mensal": 36576.69,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 81 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "marcia-lia": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 553722.26,
+   "valor_mensal": 46143.52,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 560 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "oseias-de-madureira": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 417495.61,
+   "valor_mensal": 34791.3,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 74 registros oficiais da ALESP, com despesa em 11 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "paula-da-bancada-feminista": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 475247.42,
+   "valor_mensal": 39603.95,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 144 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "paulo-correa-jr": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 368478.0,
+   "valor_mensal": 30706.5,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 125 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "paulo-fiorilo": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 493824.71,
+   "valor_mensal": 41152.06,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 174 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "paulo-mansur": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 541934.41,
+   "valor_mensal": 45161.2,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 261 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "professora-bebel": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 377699.42,
+   "valor_mensal": 31474.95,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 120 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "profa-camila-godoi": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 116201.29,
+   "valor_mensal": 9683.44,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 41 registros oficiais da ALESP, com despesa em 6 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "rafa-zimbaldi": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 489854.23,
+   "valor_mensal": 40821.19,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 297 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "rafael-saraiva": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 509379.75,
+   "valor_mensal": 42448.31,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 196 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "rafael-silva": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 202590.48,
+   "valor_mensal": 16882.54,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 226 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "reis": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 483457.06,
+   "valor_mensal": 40288.09,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 176 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "ricardo-franca": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 553772.77,
+   "valor_mensal": 46147.73,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 116 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "ricardo-madalena": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 169251.24,
+   "valor_mensal": 14104.27,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 199 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "rodrigo-moraes": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 508644.3,
+   "valor_mensal": 42387.03,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 143 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "rogerio-nogueira": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 390270.98,
+   "valor_mensal": 32522.58,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 256 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "rogerio-santos": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 343304.31,
+   "valor_mensal": 28608.69,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 787 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "rui-alves": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "descricao": "Sem valor: nenhum registro de despesa de gabinete em 2025 no arquivo oficial da ALESP (há registros em 2026); não é gasto zero comprovado, é ausência de registro no período."
+  },
+  "romulo-fernandes": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 435670.14,
+   "valor_mensal": 36305.85,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 173 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "sebastiao-santos": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 553421.24,
+   "valor_mensal": 46118.44,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 975 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "solange-freitas": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 548395.0,
+   "valor_mensal": 45699.58,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 76 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "tenente-coimbra": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 544567.7,
+   "valor_mensal": 45380.64,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 239 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "teonilio-barba": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 462383.62,
+   "valor_mensal": 38531.97,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 201 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "thainara-faria": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 527704.7,
+   "valor_mensal": 43975.39,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 196 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "thiago-auricchio": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 552788.44,
+   "valor_mensal": 46065.7,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 250 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "tome-abduch": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 373978.39,
+   "valor_mensal": 31164.87,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 180 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "valdomiro-lopes": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 430409.38,
+   "valor_mensal": 35867.45,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 151 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "valeria-bolsonaro": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "descricao": "Sem valor: nenhum registro de despesa de gabinete em 2025 no arquivo oficial da ALESP (há registros em 2026); não é gasto zero comprovado, é ausência de registro no período."
+  },
+  "vitao-do-cachorrao": {
+   "casa": "ALESP",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www3.al.sp.gov.br/repositorio/dados-abertos/output/json/despesas.json",
+   "valor_periodo": 462858.63,
+   "valor_mensal": 38571.55,
+   "descricao": "Gasto efetivo (despesas de gabinete reembolsadas, verba de gabinete) em 2025, soma de 338 registros oficiais da ALESP, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui subsídio nem folha do gabinete."
+  },
+  "adilson-barroso": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 511859.03,
+   "valor_mensal": 42654.92,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 531 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "adriana-ventura": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 104693.75,
+   "valor_mensal": 8724.48,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 415 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "alencar-santana": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 522833.81,
+   "valor_mensal": 43569.48,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 288 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "alex-manente": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 476162.2,
+   "valor_mensal": 39680.18,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 342 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "alexandre-leite": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 39194.42,
+   "valor_mensal": 3266.2,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 28 registros, com despesa em 2 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "alfredinho": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "descricao": "Sem valor: o espelho declarado Clareia dos dados oficiais da Câmara reteve o(s) mês(es) [6] de 2025 para revisão, então o total anual publicado está incompleto e não foi usado. Fonte oficial: https://www.camara.leg.br/cotas/Ano-2025.csv.zip (403 nesta máquina); espelho: https://clareia.org/data/ab0064ee538d/2025/summary.json."
+  },
+  "antonio-carlos-rodrigues": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 434817.35,
+   "valor_mensal": 36234.78,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 401 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "arlindo-chinaglia": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 488992.24,
+   "valor_mensal": 40749.35,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 433 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "arnaldo-jardim": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 520750.22,
+   "valor_mensal": 43395.85,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 475 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "baleia-rossi": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 377205.06,
+   "valor_mensal": 31433.76,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 350 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "bruno-ganem": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 498294.36,
+   "valor_mensal": 41524.53,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 155 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "capitao-augusto": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 553972.3,
+   "valor_mensal": 46164.36,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 550 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "carlos-sampaio": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 520409.83,
+   "valor_mensal": 43367.49,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 593 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "carlos-zarattini": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 545896.96,
+   "valor_mensal": 45491.41,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 955 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "celso-russomanno": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 316900.37,
+   "valor_mensal": 26408.36,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 827 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "cezinha-de-madureira": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 513356.1,
+   "valor_mensal": 42779.68,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 304 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "david-soares": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "descricao": "Sem valor: o espelho declarado Clareia dos dados oficiais da Câmara reteve o(s) mês(es) [11] de 2025 para revisão, então o total anual publicado está incompleto e não foi usado. Fonte oficial: https://www.camara.leg.br/cotas/Ano-2025.csv.zip (403 nesta máquina); espelho: https://clareia.org/data/ab0064ee538d/2025/summary.json."
+  },
+  "delegado-bruno-lima": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 517811.33,
+   "valor_mensal": 43150.94,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 274 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "delegado-da-cunha": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 509563.54,
+   "valor_mensal": 42463.63,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 298 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "delegado-palumbo": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 507144.47,
+   "valor_mensal": 42262.04,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 636 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "delegado-paulo-bilynskyj": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 529143.14,
+   "valor_mensal": 44095.26,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 719 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "erika-hilton": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 506616.91,
+   "valor_mensal": 42218.08,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 551 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "fausto-pinato": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 522819.46,
+   "valor_mensal": 43568.29,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 381 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "felipe-becari": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 524415.55,
+   "valor_mensal": 43701.3,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 393 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "fabio-teruel": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 278459.79,
+   "valor_mensal": 23204.98,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 444 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "gilberto-nascimento": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 543407.63,
+   "valor_mensal": 45283.97,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 228 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "guilherme-derrite": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 19743.17,
+   "valor_mensal": 1645.26,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 14 registros, com despesa em 2 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "jefferson-campos": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 513757.03,
+   "valor_mensal": 42813.09,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 453 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "jilmar-tatto": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 516968.81,
+   "valor_mensal": 43080.73,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 216 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "jonas-donizette": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 534635.83,
+   "valor_mensal": 44552.99,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 1000 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "joao-cury": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 506324.93,
+   "valor_mensal": 42193.74,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 589 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "juliana-cardoso": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 528901.13,
+   "valor_mensal": 44075.09,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 782 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "kiko-celeguim": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "descricao": "Sem valor: o espelho declarado Clareia dos dados oficiais da Câmara reteve o(s) mês(es) [7] de 2025 para revisão, então o total anual publicado está incompleto e não foi usado. Fonte oficial: https://www.camara.leg.br/cotas/Ano-2025.csv.zip (403 nesta máquina); espelho: https://clareia.org/data/ab0064ee538d/2025/summary.json."
+  },
+  "kim-kataguiri": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 151751.34,
+   "valor_mensal": 12645.95,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 189 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "luiz-carlos-motta": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 343597.58,
+   "valor_mensal": 28633.13,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 265 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "luiz-philippe-de-orleans-e-braganca": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 517874.96,
+   "valor_mensal": 43156.25,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 692 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "luiza-erundina": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 507827.12,
+   "valor_mensal": 42318.93,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 643 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "marangoni": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "descricao": "Sem valor: o espelho declarado Clareia dos dados oficiais da Câmara reteve o(s) mês(es) [7] de 2025 para revisão, então o total anual publicado está incompleto e não foi usado. Fonte oficial: https://www.camara.leg.br/cotas/Ano-2025.csv.zip (403 nesta máquina); espelho: https://clareia.org/data/ab0064ee538d/2025/summary.json."
+  },
+  "marcio-alvino": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 57345.48,
+   "valor_mensal": 4778.79,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 307 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "marcos-pereira": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 520815.36,
+   "valor_mensal": 43401.28,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 175 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "maria-rosas": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 501290.53,
+   "valor_mensal": 41774.21,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 571 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "marina-silva": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "descricao": "Sem valor: nenhum registro de CEAP em 2025 na publicação do espelho declarado Clareia dos dados oficiais da Câmara; não é gasto zero comprovado. Fonte oficial: https://www.camara.leg.br/cotas/Ano-2025.csv.zip (403 nesta máquina); espelho: https://clareia.org/data/ab0064ee538d/2025/summary.json."
+  },
+  "mario-frias": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 522870.62,
+   "valor_mensal": 43572.55,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 331 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "mauricio-neves": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 506682.06,
+   "valor_mensal": 42223.51,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 233 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "miguel-lombardi": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 353569.01,
+   "valor_mensal": 29464.08,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 530 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "milton-vieira": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "descricao": "Sem valor: nenhum registro de CEAP em 2025 na publicação do espelho declarado Clareia dos dados oficiais da Câmara; não é gasto zero comprovado. Fonte oficial: https://www.camara.leg.br/cotas/Ano-2025.csv.zip (403 nesta máquina); espelho: https://clareia.org/data/ab0064ee538d/2025/summary.json."
+  },
+  "missionario-jose-olimpio": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 240620.6,
+   "valor_mensal": 20051.72,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 195 registros, com despesa em 9 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "nilto-tatto": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 523608.16,
+   "valor_mensal": 43634.01,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 546 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "orlando-silva": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 500948.88,
+   "valor_mensal": 41745.74,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 285 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "paulinho-da-forca": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 521392.87,
+   "valor_mensal": 43449.41,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 415 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "paulo-alexandre-barbosa": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 265113.08,
+   "valor_mensal": 22092.76,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 276 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "paulo-freire-costa": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 480512.59,
+   "valor_mensal": 40042.72,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 285 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "paulo-teixeira": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 0.24,
+   "valor_mensal": 0.02,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 1 registros, com despesa em 1 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "pr-marco-feliciano": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 508248.34,
+   "valor_mensal": 42354.03,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 196 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "professora-luciene-cavalcante": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 497868.55,
+   "valor_mensal": 41489.05,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 432 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "renata-abreu": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 546191.44,
+   "valor_mensal": 45515.95,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 314 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "ribamar-silva": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 509995.13,
+   "valor_mensal": 42499.59,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 461 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "ricardo-salles": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 522678.85,
+   "valor_mensal": 43556.57,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 410 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "rodrigo-gambale": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 515461.59,
+   "valor_mensal": 42955.13,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 354 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "rosana-valle": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 470909.49,
+   "valor_mensal": 39242.46,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 586 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "rosangela-moro": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 429093.46,
+   "valor_mensal": 35757.79,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 392 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "rui-falcao": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 497854.25,
+   "valor_mensal": 41487.85,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 417 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "saulo-pedroso": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 513697.61,
+   "valor_mensal": 42808.13,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 396 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "simone-marquetto": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 510669.85,
+   "valor_mensal": 42555.82,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 486 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "samia-bomfim": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 517101.9,
+   "valor_mensal": 43091.83,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 289 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "sonia-guajajara": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "descricao": "Sem valor: nenhum registro de CEAP em 2025 na publicação do espelho declarado Clareia dos dados oficiais da Câmara; não é gasto zero comprovado. Fonte oficial: https://www.camara.leg.br/cotas/Ano-2025.csv.zip (403 nesta máquina); espelho: https://clareia.org/data/ab0064ee538d/2025/summary.json."
+  },
+  "tabata-amaral": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 531518.93,
+   "valor_mensal": 44293.24,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 517 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "tiririca": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 509165.29,
+   "valor_mensal": 42430.44,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 207 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "vinicius-carvalho": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 488353.48,
+   "valor_mensal": 40696.12,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 454 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "vitor-lippi": {
+   "casa": "Câmara dos Deputados",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
+   "valor_periodo": 521105.74,
+   "valor_mensal": 43425.48,
+   "descricao": "Gasto efetivo da CEAP (cota parlamentar) em 2025, valor líquido de 897 registros, com despesa em 12 de 12 meses; valor_mensal é a média mensal no ano (total ÷ 12), não é o teto da cota. Fonte oficial da Câmara (arquivo anual Ano-2025.csv.zip + API) via espelho declarado Clareia (https://clareia.org/data/ab0064ee538d/2025/summary.json), porque camara.leg.br responde 403 nesta máquina. Não inclui subsídio nem verba de gabinete (folha de secretários parlamentares)."
+  },
+  "astronauta-marcos-pontes": {
+   "casa": "Senado Federal",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/senadores/6009/recursos-utilizados?ano=2025&formato=json",
+   "valor_periodo": 452626.27,
+   "valor_mensal": 37718.86,
+   "descricao": "Gasto efetivo das cotas parlamentares (CEAPS) em 2025, total oficial agrupado do Senado (campo cotas.totalValor); valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui gastos fora das cotas (diárias, correios etc.), subsídio nem folha do gabinete."
+  },
+  "giordano": {
+   "casa": "Senado Federal",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/senadores/6008/recursos-utilizados?ano=2025&formato=json",
+   "valor_periodo": 507257.63,
+   "valor_mensal": 42271.47,
+   "descricao": "Gasto efetivo das cotas parlamentares (CEAPS) em 2025, total oficial agrupado do Senado (campo cotas.totalValor); valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui gastos fora das cotas (diárias, correios etc.), subsídio nem folha do gabinete."
+  },
+  "mara-gabrilli": {
+   "casa": "Senado Federal",
+   "periodo": "2025 (jan–dez)",
+   "fonte_url": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/senadores/5376/recursos-utilizados?ano=2025&formato=json",
+   "valor_periodo": 343816.31,
+   "valor_mensal": 28651.36,
+   "descricao": "Gasto efetivo das cotas parlamentares (CEAPS) em 2025, total oficial agrupado do Senado (campo cotas.totalValor); valor_mensal é a média mensal no ano (total ÷ 12), não é o teto/cota. Não inclui gastos fora das cotas (diárias, correios etc.), subsídio nem folha do gabinete."
+  }
+ }
+}

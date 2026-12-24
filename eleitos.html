@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eleitos de SP 2027 — Placar da Cobrança</title>
+<meta name="description" content="Ficha dos eleitos de São Paulo que assumem em 2027: 94 deputados estaduais, 70 federais e 2 senadores — votos, partido e bens declarados ao TSE em 2026 e 2022, com fonte oficial.">
+<link rel="canonical" href="https://placar.wllandrade.page/eleitos.html">
+<link rel="icon" href="logo.svg">
+<meta property="og:title" content="Eleitos de SP 2027 — Placar da Cobrança">
+<meta property="og:description" content="Quem assume em 2027 por São Paulo: votos, partido e bens declarados ao TSE (2026 × 2022), com ressalvas e fonte oficial.">
+<meta property="og:image" content="https://placar.wllandrade.page/og.png">
+<meta property="og:url" content="https://placar.wllandrade.page/eleitos.html">
+<meta name="theme-color" content="#14532d">
+<script>
+(function(){try{var t=localStorage.getItem('cidadao-tema');
+if(!t){var m=document.cookie.match(/(?:^|;\s*)cidadao-tema=([^;]+)/);t=m&&m[1];}
+if(t==='escuro'||t==='claro')document.documentElement.dataset.tema=t;
+else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.tema='escuro';
+}catch(e){}})();
+</script>
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--texto:#14201a;--muted:#44564c;--linha:#d7ded8;
+--acento:#166534;--acento2:#104925;--acento-texto:#166534;--on-accent:#fff;
+--selo-bg:#eef4ee;--foco:#b45309;--raio:14px;--sombra:0 1px 4px rgba(20,32,26,.10)}
+html[data-tema="escuro"]{--bg:#0d1511;--card:#16211a;--texto:#eef4ee;--muted:#b9c9bd;
+--linha:#2b3d31;--acento-texto:#7fb996;--on-accent:#071e10;--selo-bg:#1d2f23;--foco:#fbbf24;
+--sombra:0 1px 4px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--texto);
+font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acento-texto)}
+:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--card);padding:12px;z-index:9}
+.skip:focus{left:8px;top:8px}
+.faixa{background:#14532d;color:#fff;font-size:.9rem}
+.faixa .in{max-width:1100px;margin:auto;padding:8px 16px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.faixa a{color:#fff;min-height:44px;display:inline-flex;align-items:center}
+header.site{max-width:1100px;margin:auto;padding:18px 16px 6px;display:flex;gap:14px;align-items:center}
+header.site img{width:52px;height:52px}
+header.site h1{font-size:1.55rem;font-weight:800;margin:0;line-height:1.2}
+header.site p{margin:2px 0 0;color:var(--muted)}
+.tema{margin-left:auto;flex:none;white-space:nowrap;min-height:44px;min-width:44px;padding:8px 14px;border:1px solid var(--linha);
+border-radius:999px;background:var(--card);color:var(--texto);cursor:pointer;font:inherit}
+main{max-width:1100px;margin:auto;padding:10px 16px 40px}
+.numeros{display:flex;gap:10px;overflow-x:auto;padding:12px 0}
+.num{background:var(--card);border:1px solid var(--linha);border-radius:var(--raio);
+padding:12px 16px;min-width:150px;box-shadow:var(--sombra)}
+.num b{display:block;font-size:1.7rem;font-weight:800;font-variant-numeric:tabular-nums}
+.num span{color:var(--muted);font-size:.9rem}
+.aviso{background:var(--card);border:1px solid var(--linha);border-left:5px solid var(--acento);
+border-radius:var(--raio);padding:14px 16px;margin:8px 0 18px}
+.barra{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
+.barra input[type=search]{width:100%;min-height:48px;padding:10px 14px;font:inherit;
+border:1px solid var(--muted);border-radius:999px;background:var(--card);color:var(--texto)}
+details.filtros{background:var(--card);border:1px solid var(--linha);border-radius:var(--raio);margin:10px 0}
+details.filtros summary{min-height:48px;display:flex;align-items:center;gap:8px;
+padding:10px 16px;cursor:pointer;font-weight:700}
+.filtros-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;padding:0 16px 16px}
+.filtros-grid label{display:block;font-weight:600;margin-bottom:4px}
+.filtros-grid select{width:100%;min-height:48px;font:inherit;padding:8px;
+border:1px solid var(--muted);border-radius:10px;background:var(--card);color:var(--texto)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.chip{min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--linha);
+background:var(--selo-bg);color:var(--texto);cursor:pointer;font:inherit}
+.contagem{color:var(--muted);margin:10px 0}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+@media(max-width:640px){.grade{grid-template-columns:1fr}header.site{gap:10px}header.site img{width:44px;height:44px}header.site h1{font-size:1.18rem}header.site p{font-size:.88rem}.tema{padding:8px 10px;font-size:.85rem}}
+.card{background:var(--card);border:1px solid var(--linha);border-radius:var(--raio);
+padding:16px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:1.15rem;font-weight:800}
+.card .sub{color:var(--muted);font-size:.92rem}
+.selos{display:flex;gap:6px;flex-wrap:wrap}
+.selo{background:var(--selo-bg);border:1px solid var(--linha);border-radius:999px;
+padding:3px 10px;font-size:.82rem;font-weight:600}
+.votos{font-size:1.25rem;font-weight:800;font-variant-numeric:tabular-nums}
+.bens{border-top:1px solid var(--linha);padding-top:8px;font-size:.95rem}
+.bens b{font-variant-numeric:tabular-nums}
+.lacuna{color:var(--muted)}
+.mais{display:block;margin:20px auto;min-height:48px;padding:10px 26px;font:inherit;font-weight:700;
+border:0;border-radius:999px;background:var(--acento-texto);color:var(--on-accent);cursor:pointer}
+section.bloco{margin-top:34px}
+footer{border-top:1px solid var(--linha);color:var(--muted);font-size:.92rem}
+footer .in{max-width:1100px;margin:auto;padding:18px 16px 34px}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<a class="skip" href="#lista">Pular para a lista de eleitos</a>
+<div class="faixa"><div class="in">
+<a href="https://cidadao.wllandrade.page">Cidadão — todos os portais</a>
+<a href="https://whatsapp.com/channel/0029VbEV5CUHAdNdAoKOf82u">WhatsApp</a>
+<a href="https://t.me/consultasdocidadao">Telegram</a>
+</div></div>
+<header class="site">
+<img src="logo.svg" alt="">
+<div>
+<h1>Eleitos de SP que assumem em 2027</h1>
+<p>Placar da Cobrança · conferido em 21/12/2026 · fonte: TSE Dados Abertos</p>
+</div>
+<button class="tema" id="tema" type="button">Tema claro/escuro</button>
+</header>
+<main>
+<p>Na eleição de <strong>04/10/2026</strong>, São Paulo elegeu quem vai ocupar a
+ALESP, as cadeiras paulistas da Câmara e <strong>2 das 3 vagas do Senado</strong>
+a partir da posse em <strong>01/02/2027</strong>. A terceira vaga de senador não
+foi disputada em 2026 (mandato 2023–2031). Esta é a ficha de cada eleito — votos,
+partido e bens declarados ao TSE — e a ponte para o Placar: quem já é cobrado
+hoje e quem entra na base na posse.</p>
+
+<div class="numeros" aria-label="Números derivados da base do TSE">
+<div class="num"><b>166</b><span>titulares eleitos por SP</span></div>
+<div class="num"><b>94</b><span>deputados estaduais (ALESP)</span></div>
+<div class="num"><b>70</b><span>deputados federais (Câmara)</span></div>
+<div class="num"><b>2 de 3</b><span>vagas do Senado disputadas</span></div>
+<div class="num"><b>92</b><span>voltam à mesma casa</span></div>
+<div class="num"><b>67</b><span>novos na base do Placar</span></div>
+<div class="num"><b>44</b><span>mulheres entre os 166</span></div>
+<div class="num"><b>129 de 166</b><span>com bens comparáveis 2022 × 2026</span></div>
+</div>
+
+<div class="aviso">
+<strong>Como ler os bens:</strong> são os valores <em>declarados pelo próprio
+candidato</em> ao TSE no registro da candidatura — não é patrimônio auditado nem
+avaliação de mercado. A comparação 2022 × 2026 é <strong>nominal, sem correção
+pela inflação</strong>, e compara declarações de candidaturas diferentes: pode ter
+mudado o que foi declarado, não só o patrimônio. Quem não tem candidatura
+localizada em 2022 (conferido por CPF nas bases do TSE de todas as UFs) aparece
+sem comparação, dito no card — isso <strong>não</strong> significa que não tinha bens.
+</div>
+
+<div class="barra">
+<label class="sr" for="busca">Buscar eleito pelo nome</label>
+<input type="search" id="busca" placeholder="Buscar pelo nome do eleito…" autocomplete="off">
+</div>
+
+<details class="filtros" id="painel-filtros">
+<summary>Filtros <span id="filtros-ativos" aria-hidden="true"></span></summary>
+<div class="filtros-grid">
+<div><label for="f-casa">Casa</label>
+<select id="f-casa"><option value="">Todas</option>
+<option value="DEPUTADO ESTADUAL">Deputado estadual (ALESP)</option>
+<option value="DEPUTADO FEDERAL">Deputado federal (Câmara)</option>
+<option value="SENADOR">Senador</option></select></div>
+<div><label for="f-partido">Partido</label>
+<select id="f-partido"><option value="">Todos</option><option value="PL">PL (47)</option><option value="PT">PT (27)</option><option value="PSOL">PSOL (15)</option><option value="PSD">PSD (15)</option><option value="PODE">PODE (12)</option><option value="REPUBLICANOS">REPUBLICANOS (12)</option><option value="PP">PP (9)</option><option value="MDB">MDB (9)</option><option value="UNIÃO">UNIÃO (6)</option><option value="PSB">PSB (5)</option><option value="NOVO">NOVO (3)</option><option value="MISSÃO">MISSÃO (2)</option><option value="PSDB">PSDB (2)</option><option value="PRD">PRD (2)</option></select></div>
+<div><label for="f-placar">No Placar hoje</label>
+<select id="f-placar"><option value="">Todos</option>
+<option value="mesma">Já está, na mesma casa</option>
+<option value="outra">Já está, em outra casa</option>
+<option value="novo">Novo na base (entra na posse)</option></select></div>
+<div><label for="f-ordem">Ordenar por</label>
+<select id="f-ordem">
+<option value="votos">Mais votos</option>
+<option value="bens">Maior bem declarado em 2026</option>
+<option value="variacao">Maior variação nominal 2022→2026</option>
+<option value="nome">Nome (A–Z)</option></select></div>
+</div>
+</details>
+<div class="chips" id="chips"></div>
+<p class="contagem" id="contagem" aria-live="polite">Carregando eleitos…</p>
+<div class="grade" id="lista" tabindex="-1"></div>
+<button class="mais" id="mais" type="button" hidden>Mostrar mais</button>
+
+<section class="bloco" aria-labelledby="suplentes-t">
+<h2 id="suplentes-t">Suplentes dos senadores eleitos</h2>
+<p>Suplente não recebe votos próprios — os votos são do titular. Eles assumem
+se o senador se afastar ou deixar o cargo.</p>
+<div class="grade" id="suplentes"></div>
+</section>
+
+<section class="bloco" aria-labelledby="metodo-t">
+<h2 id="metodo-t">Como contamos, o que falta e fontes</h2>
+<ul>
+<li>Eleitos, partido e situação (eleito por QP ou por média): TSE Dados Abertos,
+<code>consulta_cand_2026</code> (arquivo gerado em 21/12/2026).</li>
+<li>Votos válidos nominais somados por candidato: TSE,
+<code>votacao_candidato_munzona_2026</code> (SP).</li>
+<li>Bens: soma dos itens de <code>bem_candidato_2026</code> e
+<code>bem_candidato_2022</code>; a ligação entre 2026 e 2022 é por CPF na base
+oficial (o CPF não é publicado aqui) — homônimo não entra na conta.</li>
+<li>129 dos 166 titulares têm candidatura localizada em 2022 e
+portanto comparação de bens; 4 não declararam nenhum bem em 2026
+(0 itens na base do TSE).</li>
+<li>Ponte com o Placar: nome conferido contra a base atual de 167 parlamentares
+de SP. Na posse, a base do Placar é renovada com esta lista.</li>
+<li>Baixe os dados desta página: <a href="eleitos.csv">eleitos.csv</a> ·
+<a href="eleitos.json">eleitos.json</a> (CC BY 4.0, como o restante da família).</li>
+<li>Fonte oficial: <a href="https://dadosabertos.tse.jus.br">dadosabertos.tse.jus.br</a>.
+Achou erro? Veja <a href="https://cidadao.wllandrade.page/metodo.html">método e correções</a>.</li>
+</ul>
+<p><a href="index.html">← Voltar ao Placar da Cobrança</a></p>
+</section>
+</main>
+<footer><div class="in">
+Placar da Cobrança · placar.wllandrade.page · conferido em 21/12/2026 ·
+fonte oficial TSE Dados Abertos ·
+<a href="https://cidadao.wllandrade.page/metodo.html">Método e correções</a> ·
+<a href="https://cidadao.wllandrade.page">Sites irmãos</a>
+</div></footer>
+<script>
+"use strict";
+var LIMITE=24, mostrados=LIMITE, DADOS=[], filtrados=[];
+function semAcento(s){return (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();}
+function brl(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});}
+function num(v){return v.toLocaleString("pt-BR");}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){
+return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+var $=function(id){return document.getElementById(id);};
+
+function card(r){
+  var selos='<span class="selo">'+esc(r.situacao)+'</span>';
+  if(r.placar_casa_atual) selos+='<span class="selo">Já no Placar: '+esc(r.placar_casa_atual)+'</span>';
+  else selos+='<span class="selo">Novo na base do Placar</span>';
+  var votos = r.cargo_tse.indexOf("SUPLENTE")>=0
+    ? '<div class="sub">Sem votos próprios (votos do titular)</div>'
+    : '<div class="votos">'+num(r.votos_validos)+' votos</div>';
+  var bens;
+  if(r.bens_2026_itens===0) bens='<div class="bens">Bens declarados em 2026: <b>nenhum item</b> na base do TSE.</div>';
+  else bens='<div class="bens">Bens declarados em 2026: <b>'+brl(r.bens_2026_total)+'</b> ('+r.bens_2026_itens+' itens)</div>';
+  if(r.bens_2022_total==null){
+    bens+='<div class="bens lacuna">2022: sem candidatura localizada na base do TSE — sem comparação (não significa sem bens).</div>';
+  }else{
+    var d=r.bens_2026_total-r.bens_2022_total;
+    var pct=r.bens_2022_total>0?(" ("+(d>=0?"+":"")+ (100*d/r.bens_2022_total).toLocaleString("pt-BR",{maximumFractionDigits:0})+"% nominal)"):"";
+    bens+='<div class="bens">Em 2022 ('+esc(r.candidatura_2022.cargo)+', '+esc(r.candidatura_2022.partido)+'): <b>'
+      +brl(r.bens_2022_total)+'</b> ('+r.bens_2022_itens+' itens)<br>Variação nominal: <b>'
+      +(d>=0?"+":"−")+brl(Math.abs(d)).replace("R$","R$ ")+'</b>'+pct+'</div>';
+  }
+  var fed=r.federacao_coligacao?'<div class="sub">'+esc(r.federacao_coligacao)+'</div>':"";
+  return '<article class="card"><h3>'+esc(r.nome_urna)+'</h3>'
+    +'<div class="sub">'+esc(r.cargo)+' · '+esc(r.partido)+' · nº '+esc(r.numero)+'</div>'
+    +fed+'<div class="selos">'+selos+'</div>'+votos+bens
+    +'<div class="sub">'+esc(r.nome_civil)+' · '+esc(r.ocupacao)+'</div></article>';
+}
+
+function aplicar(){
+  var q=semAcento($("busca").value.trim()), casa=$("f-casa").value,
+      partido=$("f-partido").value, placar=$("f-placar").value, ordem=$("f-ordem").value;
+  filtrados=DADOS.filter(function(r){
+    if(r.cargo_tse.indexOf("SUPLENTE")>=0) return false;
+    if(casa&&r.cargo_tse!==casa) return false;
+    if(partido&&r.partido!==partido) return false;
+    if(placar==="mesma"&&!r.mesma_casa) return false;
+    if(placar==="outra"&&!(r.placar_casa_atual&&!r.mesma_casa)) return false;
+    if(placar==="novo"&&r.placar_casa_atual) return false;
+    if(q&&semAcento(r.nome_urna+" "+r.nome_civil).indexOf(q)<0) return false;
+    return true;
+  });
+  filtrados.sort(function(a,b){
+    if(ordem==="nome") return a.nome_urna.localeCompare(b.nome_urna,"pt-BR");
+    if(ordem==="bens") return b.bens_2026_total-a.bens_2026_total;
+    if(ordem==="variacao"){
+      var va=a.bens_2022_total==null?-Infinity:a.bens_2026_total-a.bens_2022_total;
+      var vb=b.bens_2022_total==null?-Infinity:b.bens_2026_total-b.bens_2022_total;
+      return vb-va;}
+    return b.votos_validos-a.votos_validos;
+  });
+  render(); chips();
+}
+function render(){
+  var vis=filtrados.slice(0,mostrados);
+  $("lista").innerHTML=vis.length?vis.map(card).join("")
+    :'<p>Nenhum eleito com esses filtros. <button class="chip" type="button" id="limpar-vazio">Limpar filtros</button></p>';
+  var lv=$("limpar-vazio"); if(lv) lv.addEventListener("click",limpar);
+  $("contagem").textContent=filtrados.length+" eleitos encontrados"
+    +(filtrados.length>vis.length?" — mostrando "+vis.length:"");
+  $("mais").hidden=filtrados.length<=mostrados;
+}
+function chips(){
+  var defs=[["busca","Busca"],["f-casa","Casa"],["f-partido","Partido"],["f-placar","Placar"]];
+  var ativos=defs.filter(function(d){return $(d[0]).value;});
+  $("filtros-ativos").textContent=ativos.length?"("+ativos.length+" ativos)":"";
+  $("chips").innerHTML=ativos.map(function(d){
+    var el=$(d[0]), rot=el.tagName==="SELECT"?el.options[el.selectedIndex].text:el.value;
+    return '<button class="chip" type="button" data-limpa="'+d[0]+'">'+esc(d[1])+": "+esc(rot)+" ×</button>";
+  }).join("")+(ativos.length?'<button class="chip" type="button" id="limpar">Limpar filtros</button>':"");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-limpa]"),function(b){
+    b.addEventListener("click",function(){$(b.dataset.limpa).value="";mostrados=LIMITE;aplicar();});});
+  var l=$("limpar"); if(l) l.addEventListener("click",limpar);
+}
+function limpar(){
+  ["busca","f-casa","f-partido","f-placar"].forEach(function(id){$(id).value="";});
+  mostrados=LIMITE; aplicar();
+}
+["busca","f-casa","f-partido","f-placar","f-ordem"].forEach(function(id){
+  $(id).addEventListener("input",function(){mostrados=LIMITE;aplicar();});
+  $(id).addEventListener("change",function(){mostrados=LIMITE;aplicar();});
+});
+$("mais").addEventListener("click",function(){mostrados+=LIMITE;render();});
+/* Filtros modelo Consultas: clicar/selecionar nunca fecha o painel;
+   só o summary abre/fecha, e Esc fecha devolvendo o foco. */
+var painel=$("painel-filtros");
+painel.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&painel.open){painel.open=false;painel.querySelector("summary").focus();}
+});
+if(matchMedia("(min-width:641px)").matches) painel.open=true;
+$("tema").addEventListener("click",function(){
+  var atual=document.documentElement.dataset.tema==="escuro"?"claro":"escuro";
+  document.documentElement.dataset.tema=atual;
+  try{localStorage.setItem("cidadao-tema",atual);
+  document.cookie="cidadao-tema="+atual+";Domain=.wllandrade.page;Path=/;Max-Age=31536000;SameSite=Lax";}catch(e){}
+});
+fetch("eleitos.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+.then(function(d){
+  DADOS=d.eleitos; aplicar();
+  $("suplentes").innerHTML=DADOS.filter(function(r){return r.cargo_tse.indexOf("SUPLENTE")>=0;})
+    .map(card).join("");
+}).catch(function(){
+  $("contagem").innerHTML='Não foi possível carregar os dados. '
+    +'<button class="chip" type="button" onclick="location.reload()">Tentar de novo</button>';
+});
+</script>
+</body>
+</html>

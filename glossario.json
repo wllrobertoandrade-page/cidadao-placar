@@ -1,0 +1,482 @@
+{
+ "atualizado_em": "2026-12-19",
+ "nota": "fonte: glossario-siglas.csv; ocorrências recalculadas em index.html, jabutis.csv, jabutis.json, votacoes-escopo-legislatura.csv, previa-lacunas-dezembro.csv, previa-amostra-2025.csv",
+ "grupos": [
+  "Tipos de proposta",
+  "Orçamento",
+  "Casas, comissões e ritos",
+  "Impostos, fundos e regimes",
+  "Órgãos e documentos"
+ ],
+ "siglas": [
+  {
+   "sigla": "ADI",
+   "significado": "Ação Direta de Inconstitucionalidade",
+   "explicacao": "Processo no STF para derrubar lei contrária à Constituição. A ADI 5127 proibiu jabuti em MP.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 2
+  },
+  {
+   "sigla": "ALESP",
+   "significado": "Assembleia Legislativa do Estado de São Paulo",
+   "explicacao": "Onde votam os 94 deputados estaduais de SP.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 1002
+  },
+  {
+   "sigla": "ANP",
+   "significado": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis",
+   "explicacao": "Reguladora de combustíveis; multas por preço abusivo entraram de carona no Desenrola.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 15
+  },
+  {
+   "sigla": "Anvisa",
+   "significado": "Agência Nacional de Vigilância Sanitária",
+   "explicacao": "Reguladora de remédios, alimentos e vapes; tirar poder dela era o jabuti do PL 6.155.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 11
+  },
+  {
+   "sigla": "BID",
+   "significado": "Banco Interamericano de Desenvolvimento",
+   "explicacao": "Banco internacional que empresta para obras e programas na América Latina",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 28
+  },
+  {
+   "sigla": "BNDES",
+   "significado": "Banco Nacional de Desenvolvimento Econômico e Social",
+   "explicacao": "Banco público federal que financia obras, empresas e projetos de longo prazo.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 23
+  },
+  {
+   "sigla": "CAE",
+   "significado": "Comissão de Assuntos Econômicos (Senado)",
+   "explicacao": "Comissão do Senado para economia e finanças.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 11
+  },
+  {
+   "sigla": "CBS",
+   "significado": "Contribuição sobre Bens e Serviços",
+   "explicacao": "Novo imposto federal da reforma tributária, substitui PIS/Cofins aos poucos.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 38
+  },
+  {
+   "sigla": "CCJ",
+   "significado": "Comissão de Constituição e Justiça",
+   "explicacao": "Comissão que confere se o projeto respeita a Constituição.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 22
+  },
+  {
+   "sigla": "CCJR",
+   "significado": "Comissão de Constituição, Justiça e Redação (ALESP)",
+   "explicacao": "Comissão da ALESP que confere se o projeto respeita a Constituição e dá a redação final.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 12
+  },
+  {
+   "sigla": "CFOP",
+   "significado": "Comissão de Finanças, Orçamento e Planejamento (ALESP)",
+   "explicacao": "Comissão da ALESP que examina o orçamento estadual e as emendas antes do plenário.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 25
+  },
+  {
+   "sigla": "Cide",
+   "significado": "Contribuição de Intervenção no Domínio Econômico",
+   "explicacao": "Tributo com destino carimbado. A Cide-Digital taxa grandes empresas de serviços digitais.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 30
+  },
+  {
+   "sigla": "CLT",
+   "significado": "Consolidação das Leis do Trabalho",
+   "explicacao": "Lei que reúne as regras do trabalho com carteira assinada no Brasil.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 18
+  },
+  {
+   "sigla": "CMO",
+   "significado": "Comissão Mista de Orçamento",
+   "explicacao": "Comissão de deputados e senadores que examina LDO, LOA e créditos antes do plenário.",
+   "grupo": "Orçamento",
+   "ocorrencias": 226
+  },
+  {
+   "sigla": "CNH",
+   "significado": "Carteira Nacional de Habilitação",
+   "explicacao": "Documento para dirigir.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 12
+  },
+  {
+   "sigla": "Cofins",
+   "significado": "Contribuição para o Financiamento da Seguridade Social",
+   "explicacao": "Contribuição federal sobre faturamento das empresas.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 29
+  },
+  {
+   "sigla": "Condecine",
+   "significado": "Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional",
+   "explicacao": "Taxa do audiovisual; streaming passou a pagar.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 11
+  },
+  {
+   "sigla": "CSLL",
+   "significado": "Contribuição Social sobre o Lucro Líquido",
+   "explicacao": "Contribuição federal sobre o lucro das empresas (não é imposto, mas pesa como um).",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 25
+  },
+  {
+   "sigla": "CVM",
+   "significado": "Comissão de Valores Mobiliários",
+   "explicacao": "Reguladora da bolsa e dos investimentos.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 28
+  },
+  {
+   "sigla": "DOU",
+   "significado": "Diário Oficial da União",
+   "explicacao": "Jornal oficial onde leis, vetos e atos do governo federal são publicados para valer.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 10
+  },
+  {
+   "sigla": "DPU",
+   "significado": "Defensoria Pública da União",
+   "explicacao": "Advocacia gratuita federal para quem não pode pagar.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 10
+  },
+  {
+   "sigla": "DTQ",
+   "significado": "Destaque para votação em separado",
+   "explicacao": "Pedido para votar um trecho separado do resto. Foi assim que o jabuti do vape caiu do PL 6.155.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 3
+  },
+  {
+   "sigla": "EC",
+   "significado": "Emenda Constitucional",
+   "explicacao": "Resultado de uma PEC aprovada e promulgada; passa a fazer parte da Constituição.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 49
+  },
+  {
+   "sigla": "FCVS",
+   "significado": "Fundo de Compensação de Variações Salariais",
+   "explicacao": "Fundo antigo do financiamento habitacional; dívidas dele viraram conta da União.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 18
+  },
+  {
+   "sigla": "FGHab",
+   "significado": "Fundo Garantidor da Habitação Popular",
+   "explicacao": "Fundo que garante financiamento de moradia popular (Minha Casa, Minha Vida).",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 5
+  },
+  {
+   "sigla": "FGO",
+   "significado": "Fundo Garantidor de Operações",
+   "explicacao": "Fundo que garante empréstimos a pequenos negócios e produtores.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 22
+  },
+  {
+   "sigla": "FNDCT",
+   "significado": "Fundo Nacional de Desenvolvimento Científico e Tecnológico",
+   "explicacao": "Fundo federal de ciência e tecnologia.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 10
+  },
+  {
+   "sigla": "Fundaf",
+   "significado": "Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização",
+   "explicacao": "Fundo da Receita Federal; jabuti tentou usar para auxílio-saúde.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 8
+  },
+  {
+   "sigla": "Fust",
+   "significado": "Fundo de Universalização dos Serviços de Telecomunicações",
+   "explicacao": "Dinheiro da telefonia/internet para levar conexão a escolas e áreas sem serviço.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 13
+  },
+  {
+   "sigla": "IBS",
+   "significado": "Imposto sobre Bens e Serviços",
+   "explicacao": "Novo imposto estadual/municipal da reforma tributária, substitui ICMS e ISS aos poucos.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 68
+  },
+  {
+   "sigla": "ICMS",
+   "significado": "Imposto sobre Circulação de Mercadorias e Serviços",
+   "explicacao": "Imposto estadual sobre compra e venda de produtos e alguns serviços. É a maior receita dos estados.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 42
+  },
+  {
+   "sigla": "INSS",
+   "significado": "Instituto Nacional do Seguro Social",
+   "explicacao": "Órgão federal que paga aposentadorias e benefícios previdenciários.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 42
+  },
+  {
+   "sigla": "IPVA",
+   "significado": "Imposto sobre a Propriedade de Veículos Automotores",
+   "explicacao": "Imposto estadual anual de quem tem carro, moto ou outro veículo.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 15
+  },
+  {
+   "sigla": "IR",
+   "significado": "Imposto de Renda",
+   "explicacao": "Imposto sobre renda de pessoa física e lucro de empresa.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 25
+  },
+  {
+   "sigla": "IS",
+   "significado": "Imposto Seletivo",
+   "explicacao": "Imposto novo da reforma tributária sobre produtos prejudiciais à saúde e ao meio ambiente, como cigarro e bebida açucarada.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 20
+  },
+  {
+   "sigla": "ISS",
+   "significado": "Imposto sobre Serviços de Qualquer Natureza",
+   "explicacao": "Imposto municipal sobre serviços. Na reforma tributária, será substituído aos poucos pelo IBS.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 20
+  },
+  {
+   "sigla": "LC",
+   "significado": "Lei Complementar",
+   "explicacao": "Lei aprovada por maioria absoluta para temas reservados. A LC 95/1998 manda cada lei tratar de um só assunto - base contra jabuti.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 38
+  },
+  {
+   "sigla": "LCA",
+   "significado": "Letra de Crédito do Agronegócio",
+   "explicacao": "Investimento de renda fixa ligado ao agronegócio, isento de Imposto de Renda para pessoa física.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 7
+  },
+  {
+   "sigla": "LCI",
+   "significado": "Letra de Crédito Imobiliário",
+   "explicacao": "Investimento de renda fixa ligado a financiamento de imóveis, isento de Imposto de Renda para pessoa física.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 12
+  },
+  {
+   "sigla": "LDO",
+   "significado": "Lei de Diretrizes Orçamentárias",
+   "explicacao": "Regras e meta fiscal para montar o orçamento do ano seguinte. Vem antes da LOA.",
+   "grupo": "Orçamento",
+   "ocorrencias": 39
+  },
+  {
+   "sigla": "LOA",
+   "significado": "Lei Orçamentária Anual",
+   "explicacao": "O orçamento do ano: quanto entra, quanto sai e para onde. Anexos têm milhares de tabelas.",
+   "grupo": "Orçamento",
+   "ocorrencias": 48
+  },
+  {
+   "sigla": "MEI",
+   "significado": "Microempreendedor Individual",
+   "explicacao": "Pequeno negócio formalizado com imposto fixo mensal e teto de faturamento.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 25
+  },
+  {
+   "sigla": "MPU",
+   "significado": "Ministério Público da União",
+   "explicacao": "Promotores/procuradores federais.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 15
+  },
+  {
+   "sigla": "MPV",
+   "significado": "Medida Provisória",
+   "explicacao": "Lei que o presidente edita e já vale, mas o Congresso precisa aprovar em até 120 dias ou ela cai.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 388
+  },
+  {
+   "sigla": "MSC",
+   "significado": "Mensagem do Poder Executivo",
+   "explicacao": "Mensagem oficial do presidente ao Congresso, por exemplo para pedir reconhecimento de calamidade ou aprovar acordo internacional.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 12
+  },
+  {
+   "sigla": "MSF",
+   "significado": "Mensagem do Senado Federal",
+   "explicacao": "Mensagem oficial que acompanha proposta do presidente ao Senado, ex.: indicação ou projeto.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 550
+  },
+  {
+   "sigla": "PDL",
+   "significado": "Projeto de Decreto Legislativo",
+   "explicacao": "Texto do Legislativo que não vai à sanção do governador/presidente.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 162
+  },
+  {
+   "sigla": "PEC",
+   "significado": "Proposta de Emenda à Constituição",
+   "explicacao": "Muda a Constituição. Precisa de 3/5 nas duas casas, em dois turnos.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 317
+  },
+  {
+   "sigla": "PIS/Pasep",
+   "significado": "Programa de Integração Social / Patrimônio do Servidor",
+   "explicacao": "Contribuições federais sobre faturamento/folha, em extinção na reforma tributária.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 22
+  },
+  {
+   "sigla": "PL",
+   "significado": "Projeto de Lei",
+   "explicacao": "Proposta de lei comum. Precisa passar nas duas casas e sanção para valer.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 1686
+  },
+  {
+   "sigla": "PLC",
+   "significado": "Projeto de Lei Complementar (ALESP)",
+   "explicacao": "Na ALESP, projeto de lei complementar estadual.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 161
+  },
+  {
+   "sigla": "PLN",
+   "significado": "Projeto de Lei do Congresso Nacional",
+   "explicacao": "Projeto votado em sessão conjunta de deputados e senadores, quase sempre orçamento e créditos.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 646
+  },
+  {
+   "sigla": "PLP",
+   "significado": "Projeto de Lei Complementar",
+   "explicacao": "Lei para temas que a Constituição manda regular com maioria absoluta (257 deputados e 41 senadores).",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 640
+  },
+  {
+   "sigla": "PLV",
+   "significado": "Projeto de Lei de Conversão",
+   "explicacao": "Texto que o Congresso faz a partir de uma MP, podendo mudar o original. É nele que jabuti costuma entrar.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 120
+  },
+  {
+   "sigla": "PR",
+   "significado": "Projeto de Resolução",
+   "explicacao": "Regra interna da casa legislativa.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 24
+  },
+  {
+   "sigla": "PRC",
+   "significado": "Projeto de Resolução da Câmara",
+   "explicacao": "Regra interna da Câmara dos Deputados: regimento, cargos e funcionamento da casa.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 17
+  },
+  {
+   "sigla": "PRS",
+   "significado": "Projeto de Resolução do Senado",
+   "explicacao": "Regra que só o Senado aprova, ex.: autorizar dívida externa e teto de títulos.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 44
+  },
+  {
+   "sigla": "Redata",
+   "significado": "Regime Especial de Tributação para Serviços de Datacenter",
+   "explicacao": "Benefício fiscal para centros de dados; adicionalidade foi discutida como carona.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 6
+  },
+  {
+   "sigla": "Reidi",
+   "significado": "Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura",
+   "explicacao": "Benefício fiscal para obras de infraestrutura; exigência de baterias foi mexida no PL das Baterias.",
+   "grupo": "Impostos, fundos e regimes",
+   "ocorrencias": 6
+  },
+  {
+   "sigla": "RQS",
+   "significado": "Requerimento",
+   "explicacao": "Pedido formal dentro da tramitação, ex.: urgência ou destaque.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 9
+  },
+  {
+   "sigla": "SABESP",
+   "significado": "Companhia de Saneamento Básico do Estado de São Paulo",
+   "explicacao": "Empresa de água e esgoto de São Paulo, desestatizada a partir de lei estadual de 2023.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 15
+  },
+  {
+   "sigla": "STF",
+   "significado": "Supremo Tribunal Federal",
+   "explicacao": "Tribunal máximo; julga se lei fere a Constituição.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 17
+  },
+  {
+   "sigla": "SUS",
+   "significado": "Sistema Único de Saúde",
+   "explicacao": "Saúde pública gratuita.",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 53
+  },
+  {
+   "sigla": "TCU",
+   "significado": "Tribunal de Contas da União",
+   "explicacao": "Fiscaliza gasto federal e julga contas de gestores.",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 38
+  },
+  {
+   "sigla": "TDAH",
+   "significado": "Transtorno do Déficit de Atenção com Hiperatividade",
+   "explicacao": "Transtorno do neurodesenvolvimento que afeta atenção e impulsividade",
+   "grupo": "Órgãos e documentos",
+   "ocorrencias": 19
+  },
+  {
+   "sigla": "TSE",
+   "significado": "Tribunal Superior Eleitoral",
+   "explicacao": "Tribunal máximo das eleições",
+   "grupo": "Casas, comissões e ritos",
+   "ocorrencias": 17
+  },
+  {
+   "sigla": "VET",
+   "significado": "Veto",
+   "explicacao": "Trecho que o presidente/governador barrou. O Congresso pode manter ou derrubar; veto é voto aberto desde a EC 76/2013.",
+   "grupo": "Tipos de proposta",
+   "ocorrencias": 187
+  }
+ ]
+}
