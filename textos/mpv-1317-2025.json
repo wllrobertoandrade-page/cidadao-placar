@@ -1,0 +1,182 @@
+{
+ "dispositivo": "MPV 1.317/2025",
+ "slug": "mpv-1317-2025",
+ "sigla": "MPV",
+ "numero": 1317,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2026-02-09-camara-mpv-1317-2025-2562173-30"
+ ],
+ "titulo_simples": "Altera a Lei nº 13.709, de 14 de agosto de 2018, para tratar da Agência Nacional de Proteção de Dados, a Lei nº 10.871, de 20 de maio de 2004, para criar a Carreira de Regulação e",
+ "ementa_oficial": "Altera a Lei nº 13.709, de 14 de agosto de 2018, para tratar da Agência Nacional de Proteção de Dados, a Lei nº 10.871, de 20 de maio de 2004, para criar a Carreira de Regulação e Fiscalização de Proteção de Dados, transforma cargos no âmbito do Poder Executivo federal, e dá outras providências.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/170520",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLV 13/2025 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9b5ec8d1-521f-4ba3-aa0f-5a653fe4d22e"
+  },
+  {
+   "rotulo": "Autógrafo aprovado na Câmara - Projeto de Lei de Conversão - SF267477502421 (13/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8a0f8872-c0a5-4d6a-a087-4d31ea7ea10d"
+  },
+  {
+   "rotulo": "Texto final da Comissão - PLV 13/2025 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/69cb0c4e-1df7-4d8f-8f95-2a1bb28b1708"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF250494484223 (18/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a0dec83f-ffd9-4ff2-b7ed-e95c9c55e566"
+  },
+  {
+   "rotulo": "MPV 1317/2025 (18/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3912aec2-d27e-499b-9e98-30b0570bc5b8"
+  },
+  {
+   "rotulo": "Calendário - SF259073229312 (18/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4c0bf468-614b-4be5-8447-be14f1df01ec"
+  },
+  {
+   "rotulo": "Ofício - SF259037009041 (25/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b8a958db-1ba8-49f8-8969-77ffaf7cd21e"
+  },
+  {
+   "rotulo": "Quadro Comparativo - SF251140663697 (25/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f8013d9e-76fc-4f7c-b005-6e51afbbf1ee"
+  },
+  {
+   "rotulo": "Nota Técnica - SF252098261492 (26/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/86e7f16c-6dd6-4abc-9602-512bd462432d"
+  },
+  {
+   "rotulo": "ATCN 75/2025 (03/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/75302718-51da-4ee6-8254-b978e2bbed19"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF257270265800 (04/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/654a0a40-4c77-43e5-a7e1-721be9aa9e52"
+  },
+  {
+   "rotulo": "Ata - SF251952495716 (04/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d4da79ec-723f-41da-b342-1647f823139c"
+  },
+  {
+   "rotulo": "Ofício - SF252668348340 (04/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fcd679d9-14a1-4b48-96c1-fd1c69a71e70"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF254309407075 (16/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/25a7da52-b52b-413d-b6af-2f0af424f5a5"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF257712160408 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/97e94c84-e48e-484a-a7e2-b01da6e22752"
+  },
+  {
+   "rotulo": "Ata - SF254295954361 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2d3e76bc-6ad9-4ba9-a386-006e1762bffa"
+  },
+  {
+   "rotulo": "PAR 1/2025 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/933cfe69-24a3-4c5b-854f-a77919b3fc70"
+  },
+  {
+   "rotulo": "OFCN 316/2025 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/62d46c60-cc5e-4884-8515-f71c064c7d77"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF255584852967 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/12ae0bed-0344-43cf-ae6f-8140fa7ec575"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF251212929835 (17/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2b8a7414-53f8-49f1-b268-081207c81652"
+  },
+  {
+   "rotulo": "Quadro Comparativo - SF253362731330 (22/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a1616deb-6d35-42e0-a8d9-dda80c7a588f"
+  },
+  {
+   "rotulo": "Avulso de PLV - SF267085695655 (13/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/674a41af-6696-4fda-81ad-b331d8b005d2"
+  },
+  {
+   "rotulo": "OF 22/2026 - Gabinete do Senador Eduardo Girão (24/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c9bb55dd-7af3-44b3-8cac-d4f654bd6f13"
+  },
+  {
+   "rotulo": "MSG 138/2026 - Presidência da República (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8930657f-5c1e-4740-9490-c2d7edffba7e"
+  },
+  {
+   "rotulo": "OFCN 33/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/210485a2-c9ac-4758-be9d-1eb1ed7d2caf"
+  },
+  {
+   "rotulo": "MPCN 10/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3914c22c-c916-469b-9098-e7d6a5ed5cd4"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF268140861832 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/16fd8db8-a2d2-451d-b692-827a15557844"
+  },
+  {
+   "rotulo": "OFCN 34/2026 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dbcfee82-a7f2-46bd-aaaa-f53e4d3d70ed"
+  },
+  {
+   "rotulo": "Minuta - SF268783025574 (25/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ecd52950-de78-483d-92e5-3694d19ba906"
+  },
+  {
+   "rotulo": "OF. 155/2026 - Casa Civil (26/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/92b10355-590a-4eec-9c7f-39fd4b904188"
+  },
+  {
+   "rotulo": "OFCN 43/2026 (03/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2ca40b8b-f8e4-46e0-88d9-65e82ae78efa"
+  },
+  {
+   "rotulo": "OFCN 66/2026 (27/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/afc8129a-16cc-43b7-a520-e82c59e53c30"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.352 de 25/02/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15352.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-02-09-camara-mpv-1317-2025-2562173-30",
+   "data": "2026-02-09",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562173",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Transforma cargos no âmbito do Poder\nExecutivo federal; altera a Lei nº 13.709, de\n14 de agosto de 2018 (Lei Geral de Proteção\nde Dados Pessoais), para dispor sobre a\nAgência Nacional de Proteção de Dados\n(ANPD), a Lei nº 10.871, de 20 de maio de\n2004, para criar a Carreira de Regulação e\nFiscalização de Proteção de Dados, a Lei\nnº 15.211, de 17 de setembro de 2025\n(Estatuto Digital da Criança e do\nAdolescente), para dispor sobre o início da\nvigência da referida Lei; altera as Leis\nnºs 9.008, de 21 de março de 1995, 11.890,\nde 24 de dezembro de 2008, 13.326, de 29\nde julho de 2016, 13.848, de 25 de junho de\n2019, e 14.600, de 19 de junho de 2023;\nrevoga a Medida Provisória nº 1.319, de 17\nde setembro de 2025; e dá outras\nprovidências.\n\nO Congresso Nacional decreta:\n\nArt. 1º A Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados\nPessoais), passa a vigorar com as seguintes alterações:\n“Art. 5º ....................................................................................................\n..........................................................................................................................\nVIII – encarregado: pessoa indicada pelo controlador e operador para\natuar como canal de comunicação entre o controlador, os titulares dos dados\ne a Agência Nacional de Proteção de Dados (ANPD);\n..........................................................................................................................\nXIX – autoridade nacional: entidade da administração pública\nresponsável por zelar, implementar e fiscalizar o cumprimento desta Lei em\ntodo o território nacional.” (NR)\n\n“‘CAPÍTULO IX\nDA AGÊNCIA NACIONAL DE PROTEÇÃO DE DADOS E DO CONSELHO\nNACIONAL DE PROTEÇÃO DE DADOS PESSOAIS E DA PRIVACIDADE’\n\n‘Seção I\nDa Agência Nacional de Proteção de Dados’\n..........................................................................................................................\n‘Art. 55-A. Fica criada a Agência Nacional de Proteção de Dados\n(ANPD), autarquia de natureza especial vinculada ao Ministério da Justiça e\n\nSegurança Pública, dotada de autonomia funcional, técnica, decisória,\nadministrativa e financeira, com patrimônio próprio e com sede e foro no\nDistrito Federal, nos termos da Lei nº 13.848, de 25 de junho de 2019.’ (NR)\n..........................................................................................................................\n‘Art. 55-C. ...............................................................................................\n..........................................................................................................................\nV-A – Procuradoria;\nV-B – Auditoria; e\nVI – unidades administrativas e unidades especializadas.’ (NR)\n........................................................................................................................”\nArt. 2º A Lei nº 10.871, de 20 de maio de 2004, passa a vigorar com as seguintes\nalterações:\n“Art. 1º Ficam criados, para exercício exclusivo nas autarquias\nespeciais denominadas Agências Reguladoras, os cargos que compõem as\ncarreiras de:\n..........................................................................................................................\nXXI – Regulação e Fiscalização de Proteção de Dados, composta de\ncargos de nível superior de Especialista em Regulação de Proteção de Dados,\ncom atribuições direcionadas às atividades especializadas de regulação,\ninspeção, fiscalização e controle de proteção dos dados pessoais, à\nimplementação de políticas e à realização de estudos e pesquisas respectivos\na essas atividades.” (NR)\n“Art. 2º São atribuições específicas dos cargos de nível superior de que\ntratam os incisos I a IX, XIX e XXI do caput do art. 1º desta Lei:\n...............................................................................................................” (NR)\n“Art. 3º São atribuições comuns dos cargos de que tratam os incisos I a\nXVI e XIX a XXI do caput do art. 1º desta Lei:\n..........................................................................................................................\nParágrafo único. No exercício das atribuições de natureza fiscal ou\ndecorrentes do poder de polícia, são asseguradas aos ocupantes dos cargos de\nque tratam os incisos I a XVI e XIX a XXI do caput do art. 1º desta Lei as\nprerrogativas de promover a interdição de estabelecimentos, instalações ou\nequipamentos e a apreensão de bens ou produtos e de requisitar, quando\nnecessário, o auxílio de força policial federal ou estadual, em caso de\ndesacato ou embaraço ao exercício de suas funções.” (NR)\n“Art. 14. ..................................................................................................\n..........................................................................................................................\n§ 6º Fará parte obrigatória do concurso, para os cargos de que tratam os\nincisos I a IX, XIX e XXI do caput do art. 1º desta Lei, curso de formação\nespecífica, com efeito eliminatório e classificatório.” (NR)\nArt. 3º O Anexo III da Lei nº 10.871, de 20 de maio de 2004, passa a vigorar na\nforma do Anexo I desta Lei.\n\nArt. 4º O caput do art. 2º da Lei nº 9.008, de 21 de março de 1995, passa a vigorar\nacrescido do seguinte inciso IX:\n“Art. 2º ....................................................................................................\n..........................................................................................................................\nIX – um representante da Agência Nacional de Proteção de\nDados.” (NR)\nArt. 5º O caput do art. 154 da Lei nº 11.890, de 24 de dezembro de 2008, passa a\nvigorar acrescido do seguinte inciso XLI:\n“Art. 154. ................................................................................................\n..........................................................................................................................\nXLI – Especialista em Regulação de Proteção de Dados, integrante da\ncarreira de Regulação e Fiscalização de Proteção de Dados.\n...............................................................................................................” (NR)\nArt. 6º A Lei nº 13.326, de 29 de julho de 2016, passa a vigorar com as seguintes\nalterações:\n“Art. 12. ..................................................................................................\n..........................................................................................................................\nXXIV – Regulação e Fiscalização de Proteção de Dados.” (NR)\n“Art. 14. Além das parcelas remuneratórias de que trata o art. 13, não\nsão devidas aos ocupantes dos cargos que integram as carreiras a que se refere\nos incisos I a XXIV do caput do art. 12 desta Lei, a partir de 1º de janeiro de\n2017, as seguintes espécies remuneratórias:\n...............................................................................................................” (NR)\n“Art. 15. Os servidores integrantes das carreiras de que tratam os incisos\nI a XXIV do caput do art. 12 desta Lei não poderão perceber\ncumulativamente com o subsídio quaisquer valores ou vantagens\nincorporadas à remuneração por decisão administrativa ou judicial ou por\nextensão administrativa de decisão judicial, de natureza geral ou individual,\nainda que decorrentes de sentença judicial transitada em julgado.” (NR)\n“Art. 16. O subsídio dos servidores integrantes das carreiras de que\ntratam os incisos I a XXIV do caput do art. 12 desta Lei não exclui o direito\nà percepção, nos termos da legislação e de regulamentação específica, das\nseguintes espécies remuneratórias:\n...............................................................................................................” (NR)\nArt. 7º O Anexo XXVIII da Lei nº 13.326, de 29 de julho de 2016, passa a vigorar\nna forma do Anexo II desta Lei.\nArt. 8º O caput do art. 2º da Lei nº 13.848, de 25 de junho de 2019, passa a vigorar\nacrescido do seguinte inciso XII:\n“Art. 2º ....................................................................................................\n..........................................................................................................................\nXII – a Agência Nacional de Proteção de Dados (ANPD).\n...............................................................................................................” (NR)\n\nArt. 9º Ficam transformados, na forma do Anexo III desta Lei, no âmbito do Poder\nExecutivo federal, 797 (setecentos e noventa e sete) cargos efetivos vagos em:\nI – 200 (duzentos) cargos efetivos vagos de Especialista em Regulação de Proteção\nde Dados; e\nII – 18 (dezoito) cargos em comissão e funções de confiança.\nParágrafo único. A transformação de cargos a que se refere o caput deste artigo\nserá realizada sem aumento de despesa, mediante compensação financeira entre os valores\ncorrespondentes à totalidade da remuneração dos cargos e das funções que estão sendo criados\ne os valores correspondentes à totalidade da remuneração dos cargos que estão sendo\ntransformados, vedada a produção de efeitos retroativos.\nArt. 10. Ficam criados, no âmbito do Poder Executivo federal, para alocação na\nANPD, os seguintes Cargos Comissionados Executivos (CCE) e Funções Comissionadas\nExecutivas (FCE):\nI – 4 (quatro) CCE-17;\nII – 6 (seis) CCE-13;\nIII – 10 (dez) CCE-10; e\nIV – 6 (seis) FCE-10.\nArt. 11. O provimento e a designação dos cargos efetivos e em comissão e das\nfunções de confiança de que tratam os arts. 9º e 10 desta Lei serão realizados nos termos do\n§ 1º do art. 169 da Constituição Federal, conforme as necessidades do serviço.\nArt. 12. Os mandatos dos membros do Conselho Diretor da ANPD em curso na\ndata de entrada em vigor desta Lei serão mantidos e exercidos até o seu término original, e as\nnomeações subsequentes à extinção desses mandatos deverão observar o disposto nas Leis\nnºs 9.986, de 18 de julho de 2000, 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de\nDados Pessoais), e 13.848, de 25 de junho de 2019.\nArt. 13. Os agentes públicos em atividade na ANPD na data de entrada em vigor\ndesta Lei poderão permanecer em exercício na Agência, independentemente de nova\nautorização do seu órgão de origem, nos termos da legislação aplicável.\nArt. 14. Ato do Presidente da República definirá a nova Estrutura Regimental da\nANPD e o seu Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança,\nem razão das novas competências e atribuições assumidas.\nParágrafo único. Ficam mantidos a Estrutura Regimental e o Quadro\nDemonstrativo dos Cargos em Comissão e das Funções de Confiança estabelecidos pelo\nDecreto nº 10.474, de 26 de agosto de 2020, enquanto não for editado o ato a que se refere o\ncaput deste artigo.\nArt. 15. Ficam transferidos para a ANPD os acervos técnico, documental e\npatrimonial da Autoridade Nacional de Proteção de Dados.\nParágrafo único. A ANPD será sucessora das obrigações, dos direitos, das receitas\nda Autoridade Nacional de Proteção de Dados, das lides em curso e daquelas ajuizadas\nposteriormente à data de entrada em vigor desta Lei, afastada a legitimidade passiva da União.\n\nArt. 16. A ANPD deverá divulgar, no prazo de até 30 (trinta) dias, contado da data\nde publicação do ato de que trata o art. 14 desta Lei, o planejamento de adequação de sua\nregulamentação aos preceitos contidos nesta Lei.\nArt. 17. Tendo em vista a regra da não coincidência dos mandatos disposta no\nart. 4º da Lei nº 9.986, de 18 de julho de 2000, a duração dos mandatos dos membros do\nConselho Diretor da ANPD nomeados a partir da data de entrada em vigor desta Lei observará\na regra de transição prevista no art. 50 da Lei nº 13.848, de 25 de junho de 2019.\nArt. 18. O inciso II do caput do art. 56 da Lei nº 14.600, de 19 de junho de 2023,\npassa a vigorar com a seguinte redação:\n“Art. 56. ..................................................................................................\n..........................................................................................................................\nII – até 31 de dezembro de 2028, a Agência Nacional de Proteção de\nDados (ANPD);\n...............................................................................................................” (NR)\nArt. 19. A Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança\ne do Adolescente), passa a vigorar acrescida do seguinte art. 41-A:\n“Art. 41-A. Esta Lei entra em vigor em 17 de março de 2026.”\nArt. 20. Fica revogada a Medida Provisória nº 1.319, de 17 de setembro de 2025.\nArt. 21. Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\ngsl/plv25-013sanção\n\nANEXO I\n(Anexo III da Lei nº 10.871, de 20 de maio de 2004)\n“ESTRUTURA DE CLASSES E PADRÕES DOS CARGOS DE QUE TRATA O ART. 1º\n..................................................................................................................................................\nTabela II – Vigente a partir de 1º de janeiro de 2025\nCARGOS CLASSE PADRÃO\nEspecialista em Regulação de Serviços Públicos de V\nTelecomunicações\nEspecialista em Regulação de Serviços Públicos de Energia IV\nEspecialista em Regulação e Vigilância Sanitária\nESPECIAL III\nEspecialista em Regulação de Saúde Suplementar\nEspecialista em Geologia e Geofísica do Petróleo e Gás II\nNatural\nEspecialista em Regulação de Petróleo e Derivados, Álcool I\nCombustível e Gás Natural\nEspecialista em Regulação de Serviços de Transportes V\nTerrestres IV\nEspecialista em Regulação de Serviços de Transportes\nAquaviários C III\nEspecialista em Regulação da Atividade\nII\nCinematográfica e Audiovisual\nEspecialista em Regulação de Aviação Civil I\nEspecialista em Regulação de Proteção de Dados\nTécnico em Regulação de Serviços Públicos de V\nTelecomunicações\nIV\nTécnico em Regulação de Petróleo e Derivados, Álcool\nCombustível e Gás Natural B III\nTécnico em Regulação e Vigilância Sanitária\nTécnico em Regulação de Saúde Suplementar II\nTécnico em Regulação de Serviços de Transportes Terrestres I\nTécnico em Regulação de Serviços de Transportes\nAquaviários V\nTécnico em Regulação da Atividade Cinematográfica e\nAudiovisual IV\nTécnico em Regulação de Aviação Civil\nAnalista Administrativo III\nTécnico Administrativo II\nA\n\nI\n\n” (NR)\n\nANEXO II\n(Anexo XXVIII da Lei nº 13.326, de 29 de julho de 2016)\n\n“TABELAS DE SUBSÍDIOS PARA AS CARREIRAS DE NÍVEL SUPERIOR DAS AGÊNCIAS\nREGULADORAS\n\n...............................................................................................................................................................\n\nd) Valor do subsídio das Carreiras de Regulação da Anac, Aneel, ANS, Anatel, Antaq, ANTT,\nAnvisa, Ancine, ANP e ANPD, e de Especialista da ANP a partir de 1º de janeiro de 2025:\nEm R$\nSUBSÍDIO\nEFEITOS FINANCEIROS\nA PARTIR DE\nCARGOS CLASSE PADRÃO\n1º DE\n1º DE ABRIL\nJANEIRO DE\nDE 2026\nV 26.962,70 29.119,71\nEspecialista em Regulação de Aviação\nCivil IV 26.253,84 28.354,15\nEspecialista em Regulação de\nServiços Públicos de Energia ESPECIAL III 25.563,63 27.608,72\nEspecialista em Regulação de Saúde\nSuplementar II 24.891,55 26.882,88\nEspecialista em Regulação de\nI 24.237,15 26.176,12\nServiços Públicos de\nTelecomunicações V 23.304,95 25.169,35\nEspecialista em Regulação de\nServiços de Transportes Aquaviários IV 22.736,54 24.555,46\nEspecialista em Regulação de III 22.181,99 23.956,55\nServiços de Transportes Terrestres\nEspecialista em Regulação e II 21.640,96 23.372,24\nC\nVigilância Sanitária\nI 21.113,14 22.802,19\nEspecialista em Regulação da\nAtividade Cinematográfica e V 20.291,34 21.914,64\nAudiovisual\nEspecialista em Geologia e IV 19.796,43 21.380,14\nGeofísica do Petróleo e Gás Natural\nB III 19.313,59 20.858,67\nEspecialista em Regulação de\nPetróleo e Derivados, Álcool II 18.842,52 20.349,93\nCombustível e Gás Natural\nEspecialista em Regulação de I 18.382,95 19.853,59\nProteção de Dados V 17.766,34 19.187,65\nA\n\nIV 17.417,98 18.811,42\nIII 17.076,45 18.442,57\nII 16.741,62 18.080,95\nI 16.413,35 17.726,42\n” (NR)\n\nANEXO III\nDEMONSTRATIVO DE CARGOS EFETIVOS VAGOS TRANSFORMADOS EM CARGOS\nEFETIVOS, CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA\n\na) Cargos efetivos vagos a serem transformados:\nCÓDIGO DENOMINAÇÃO CÓDIGO NOME DO NÍVEL\nQTD.\nDO ÓRGÃO DO GRUPO DO CARGO CARGO ESCOLAR\nCarreira da\nPrevidência, da Agente\n25000 422203 NI 797\nSaúde e do Administrativo\nTrabalho\n\nb) Cargos efetivos, cargos em comissão e funções de confiança criados:\nCÓDIGO DO DENOMINAÇÃO CÓDIGO DO NOME DO NÍVEL\nQTD.\nÓRGÃO DO GRUPO CARGO CARGO ESCOLAR\nCarreira de Especialista em\nRegulação e Regulação de\n- - Proteção de NS 200\nFiscalização de\nDados\nProteção de Dados\n- - Não se aplica CCE-15 - 3\n- - Não se aplica CCE-5 - 1\n- - Não se aplica FCE-13 - 7\n- - Não se aplica FCE-10 - 7\nTOTAL 218",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9b5ec8d1-521f-4ba3-aa0f-5a653fe4d22e",
+ "fonte_texto_rotulo": "Autógrafo - PLV 13/2025 (25/02/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 16771,
+ "sha256_texto": "dbb72abe047e6e516dd1d109909614582ac828d253adcd98a21d5c46fbf51d85"
+}

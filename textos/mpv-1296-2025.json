@@ -1,0 +1,513 @@
+{
+ "dispositivo": "MPV 1.296/2025",
+ "slug": "mpv-1296-2025",
+ "sigla": "MPV",
+ "numero": 1296,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2025-08-07-camara-dos-deputados-mpv-1-296-2025-plv-3-2025-nominal"
+ ],
+ "titulo_simples": "Bônus para servidor do INSS revisar benefício e zerar fila",
+ "ementa_oficial": "Institui o Programa de Gerenciamento de Benefícios no âmbito do Instituto Nacional do Seguro Social e do Departamento de Perícia Médica Federal da Secretaria de Regime Geral de Previdência Social do Ministério da Previdência Social.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/168119",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Medida Provisória (15/04/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/510fb28e-fa02-43e9-bee0-83e2de7ec118?ts=1793259996135&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de Emendas (23/04/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0c9413de-ea9a-48e3-8d90-72cccc9aab16?ts=1793259994836&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer (15/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d90e27f0-bf39-4c1f-84c7-10d50b996220?ts=1793259996795&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo (15/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a45a81b0-0119-4132-ab1c-416f475b365a?ts=1793259996360&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (11/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8860cb7d-326c-40f9-a0f5-598ff1b3957b?ts=1793259993441&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (21/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d322cc7-2c46-40a0-aeee-10ef41355548?ts=1793259996550&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/510fb28e-fa02-43e9-bee0-83e2de7ec118?ts=1793259996135&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8eccd77e-fb2b-4402-ade2-122ce5e03a1a?ts=1793259995786&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c9fa5662-c228-4837-81b0-9b64d0dd58b7?ts=1793259996734&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5c75428f-c969-411f-adc7-df0f6d232d18?ts=1793259997403&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8860cb7d-326c-40f9-a0f5-598ff1b3957b?ts=1793259993441&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d322cc7-2c46-40a0-aeee-10ef41355548?ts=1793259996550&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/db24723f-020c-4c2a-9155-75d69d891151?ts=1793259996279&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d90e27f0-bf39-4c1f-84c7-10d50b996220?ts=1793259996795&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7fe46f77-ab05-4302-8ed7-c551b11cfc1d?ts=1793259995863&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5dcc26e2-01ab-425e-a8b7-a1fc8708adcb?ts=1793259995930&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16ff504f-7a06-40c0-b5ba-8817eef4fa42?ts=1793259995997&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/af58a99d-d9c8-4e1a-9cb0-bf4f93d84d43?ts=1793259994900&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/edaacf1a-4547-4b61-808c-43d654307ab0?ts=1793259994983&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4bf0e083-c2e0-429f-a07d-a849387edae7?ts=1793259996069&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3ddef5bc-423a-4d9d-916d-e9c6a1ed555c?ts=1793259996200&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8201c824-98b8-42ea-a138-79253d0d6ffa?ts=1793259993809&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/be5111de-ec15-416f-9bd9-6c9087194ea2?ts=1793259993880&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/72c910c2-2a0c-4ea8-ad95-550b7eda8879?ts=1793259993955&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ac4cf37d-218a-4d9d-b6e7-bd317677c696?ts=1793259994027&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/80b50236-0bee-4691-bbe8-86cfa78e6131?ts=1793259994109&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bae1b19f-c80f-4e54-9a67-bd730744e331?ts=1793259994184&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/353b9ef9-2e66-49d1-b8c0-11b8cd2aed4c?ts=1793259994257&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e830406d-7a20-42d5-80f7-0b562919dae1?ts=1793259994327&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7bbb0a52-383e-43bd-b4aa-a4b22c859224?ts=1793259994396&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a77d488f-81c3-4039-a125-bb04825037a9?ts=1793259994470&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c0f59871-3d4f-456c-93bc-95f5b04366cb?ts=1793259994548&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1b728d8a-f74f-496b-8806-24fcca49eeed?ts=1793259995055&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5ca1cf6d-8006-40b9-9c93-72ab886e4a76?ts=1793259995131&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2fe897da-3b47-4ddf-a9b0-192871275ceb?ts=1793259995202&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e84bf118-e4c0-4846-803b-ff10fac379bf?ts=1793259995278&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d6a0c372-a5a3-4bd2-8efa-ecc458a53728?ts=1793259994617&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dffd3bcb-6082-4c17-afbf-52135cb2d60a?ts=1793259994689&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/539ab165-b73f-4181-aab1-b960ca28cf4b?ts=1793259995356&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cfc5fdb6-8c90-4d94-925e-b1e12dc024d8?ts=1793259995426&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4625c352-b6e3-4a47-a2ad-8bd32cf80bb3?ts=1793259995491&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d437ed4e-bdf0-46f3-b90c-d6fb72369300?ts=1793259995561&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d1c9497f-0005-4bdb-a3d8-502c74358323?ts=1793259995629&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4be387b3-80fa-4ddb-9696-44cf0110f73d?ts=1793259995700&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0c9413de-ea9a-48e3-8d90-72cccc9aab16?ts=1793259994836&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/570c6245-9b21-4e02-aadb-b742bbdb15d4?ts=1793259997196&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/693e4f88-f2d1-4c16-b2a6-8c2c1c5a8484?ts=1793259993740&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0b3c0e86-3452-484f-a317-300923504d09?ts=1793259994757&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cc0411d6-0116-41aa-868b-ab73dc5caeac?ts=1793259996994&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9f488853-56ec-4a49-9d70-4d47e6fcec9e?ts=1793259997316&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e4c2b8bb-7dc8-4cb9-8b3b-bed79c56c996?ts=1793259996868&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2278180f-be57-448f-9776-90b1dc67434a?ts=1793259996449&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5db39148-9bf4-470b-b3a8-22292740f7cc?ts=1793259996641&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/582e11de-ab3d-4c19-b6e9-651b2e97f6d1?ts=1793259997257&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a38410cd-52b1-4e67-aa20-96d93fc9c13e?ts=1793259997087&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a45a81b0-0119-4132-ab1c-416f475b365a?ts=1793259996360&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/874eb51c-7ae9-449c-92fe-5a3573e74018?ts=1793259997623&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d50c8529-28b1-4dd8-8628-df9c04546ffe?ts=1793259997693&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4dc72f7c-502f-4b19-b929-9fb0470b7025?ts=1793259996932&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9229e104-221b-4598-9b91-b15a3c14dc0a?ts=1793259997470&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/781de77c-4f72-49b8-8ee6-74ae6d51f3f4?ts=1793259997549&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1f411f7c-f6cf-40fb-b6c6-1f6711dc7890?ts=1793259993295&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bc530389-b377-4714-ac76-c8c30979f5a1?ts=1793259993643&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/09af4f1e-462e-4638-9453-533cfa801382?ts=1793259993579&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/49292684-d9a1-4714-b019-2390e92574da?ts=1793259993523&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/757b7b58-259e-4439-93fd-7bcb0f0d10c2?ts=1793259993365&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "EMENDA 1 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7fe46f77-ab05-4302-8ed7-c551b11cfc1d?ts=1793259997735&disposition=inline&ts=1793259997735"
+  },
+  {
+   "rotulo": "EMENDA 2 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5dcc26e2-01ab-425e-a8b7-a1fc8708adcb?ts=1793259997743&disposition=inline&ts=1793259997743"
+  },
+  {
+   "rotulo": "EMENDA 3 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16ff504f-7a06-40c0-b5ba-8817eef4fa42?ts=1793259997754&disposition=inline&ts=1793259997754"
+  },
+  {
+   "rotulo": "EMENDA 4 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/af58a99d-d9c8-4e1a-9cb0-bf4f93d84d43?ts=1793259997763&disposition=inline&ts=1793259997763"
+  },
+  {
+   "rotulo": "EMENDA 5 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/edaacf1a-4547-4b61-808c-43d654307ab0?ts=1793259997771&disposition=inline&ts=1793259997771"
+  },
+  {
+   "rotulo": "EMENDA 6 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4bf0e083-c2e0-429f-a07d-a849387edae7?ts=1793259997779&disposition=inline&ts=1793259997779"
+  },
+  {
+   "rotulo": "EMENDA 7 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3ddef5bc-423a-4d9d-916d-e9c6a1ed555c?ts=1793259997787&disposition=inline&ts=1793259997787"
+  },
+  {
+   "rotulo": "EMENDA 8 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8201c824-98b8-42ea-a138-79253d0d6ffa?ts=1793259997796&disposition=inline&ts=1793259997796"
+  },
+  {
+   "rotulo": "EMENDA 9 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/be5111de-ec15-416f-9bd9-6c9087194ea2?ts=1793259997805&disposition=inline&ts=1793259997805"
+  },
+  {
+   "rotulo": "EMENDA 10 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/72c910c2-2a0c-4ea8-ad95-550b7eda8879?ts=1793259997815&disposition=inline&ts=1793259997815"
+  },
+  {
+   "rotulo": "EMENDA 11 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ac4cf37d-218a-4d9d-b6e7-bd317677c696?ts=1793259997823&disposition=inline&ts=1793259997823"
+  },
+  {
+   "rotulo": "EMENDA 12 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/80b50236-0bee-4691-bbe8-86cfa78e6131?ts=1793259997831&disposition=inline&ts=1793259997831"
+  },
+  {
+   "rotulo": "EMENDA 13 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bae1b19f-c80f-4e54-9a67-bd730744e331?ts=1793259997840&disposition=inline&ts=1793259997840"
+  },
+  {
+   "rotulo": "EMENDA 14 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/353b9ef9-2e66-49d1-b8c0-11b8cd2aed4c?ts=1793259997848&disposition=inline&ts=1793259997848"
+  },
+  {
+   "rotulo": "EMENDA 15 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e830406d-7a20-42d5-80f7-0b562919dae1?ts=1793259997856&disposition=inline&ts=1793259997856"
+  },
+  {
+   "rotulo": "EMENDA 16 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7bbb0a52-383e-43bd-b4aa-a4b22c859224?ts=1793259997864&disposition=inline&ts=1793259997864"
+  },
+  {
+   "rotulo": "EMENDA 17 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a77d488f-81c3-4039-a125-bb04825037a9?ts=1793259997873&disposition=inline&ts=1793259997873"
+  },
+  {
+   "rotulo": "EMENDA 18 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c0f59871-3d4f-456c-93bc-95f5b04366cb?ts=1793259997881&disposition=inline&ts=1793259997881"
+  },
+  {
+   "rotulo": "EMENDA 19 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d6a0c372-a5a3-4bd2-8efa-ecc458a53728?ts=1793259997890&disposition=inline&ts=1793259997890"
+  },
+  {
+   "rotulo": "EMENDA 20 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1b728d8a-f74f-496b-8806-24fcca49eeed?ts=1793259997899&disposition=inline&ts=1793259997899"
+  },
+  {
+   "rotulo": "EMENDA 21 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5ca1cf6d-8006-40b9-9c93-72ab886e4a76?ts=1793259997908&disposition=inline&ts=1793259997908"
+  },
+  {
+   "rotulo": "EMENDA 22 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2fe897da-3b47-4ddf-a9b0-192871275ceb?ts=1793259997917&disposition=inline&ts=1793259997917"
+  },
+  {
+   "rotulo": "EMENDA 23 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e84bf118-e4c0-4846-803b-ff10fac379bf?ts=1793259997925&disposition=inline&ts=1793259997925"
+  },
+  {
+   "rotulo": "EMENDA 24 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/539ab165-b73f-4181-aab1-b960ca28cf4b?ts=1793259997934&disposition=inline&ts=1793259997934"
+  },
+  {
+   "rotulo": "EMENDA 25 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cfc5fdb6-8c90-4d94-925e-b1e12dc024d8?ts=1793259997943&disposition=inline&ts=1793259997943"
+  },
+  {
+   "rotulo": "EMENDA 26 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4625c352-b6e3-4a47-a2ad-8bd32cf80bb3?ts=1793259997952&disposition=inline&ts=1793259997952"
+  },
+  {
+   "rotulo": "EMENDA 27 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d437ed4e-bdf0-46f3-b90c-d6fb72369300?ts=1793259997960&disposition=inline&ts=1793259997960"
+  },
+  {
+   "rotulo": "EMENDA 28 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d1c9497f-0005-4bdb-a3d8-502c74358323?ts=1793259997969&disposition=inline&ts=1793259997969"
+  },
+  {
+   "rotulo": "EMENDA 29 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dffd3bcb-6082-4c17-afbf-52135cb2d60a?ts=1793259997978&disposition=inline&ts=1793259997978"
+  },
+  {
+   "rotulo": "EMENDA 30 - MPV 1296/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4be387b3-80fa-4ddb-9696-44cf0110f73d?ts=1793259997987&disposition=inline&ts=1793259997987"
+  },
+  {
+   "rotulo": "OFCN 270/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/757b7b58-259e-4439-93fd-7bcb0f0d10c2?ts=1793259993365&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 239/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/49292684-d9a1-4714-b019-2390e92574da?ts=1793259993523&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MSG 1260/2025 - Presidência da República",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1f411f7c-f6cf-40fb-b6c6-1f6711dc7890?ts=1793259993295&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 226/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/781de77c-4f72-49b8-8ee6-74ae6d51f3f4?ts=1793259997549&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 80/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4dc72f7c-502f-4b19-b929-9fb0470b7025?ts=1793259996932&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 225/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9229e104-221b-4598-9b91-b15a3c14dc0a?ts=1793259997470&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - PLV 3/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d322cc7-2c46-40a0-aeee-10ef41355548?ts=1793259996550&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d50c8529-28b1-4dd8-8628-df9c04546ffe?ts=1793259997693&disposition=inline"
+  },
+  {
+   "rotulo": "RQS 598/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/570c6245-9b21-4e02-aadb-b742bbdb15d4?ts=1793259997196&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de PLV",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5c75428f-c969-411f-adc7-df0f6d232d18?ts=1793259997403&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 212/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/874eb51c-7ae9-449c-92fe-5a3573e74018?ts=1793259997623&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a45a81b0-0119-4132-ab1c-416f475b365a?ts=1793259996360&disposition=inline"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/582e11de-ab3d-4c19-b6e9-651b2e97f6d1?ts=1793259997257&disposition=inline"
+  },
+  {
+   "rotulo": "Texto final da Comissão - PLV 3/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c9fa5662-c228-4837-81b0-9b64d0dd58b7?ts=1793259996734&disposition=inline"
+  },
+  {
+   "rotulo": "Ata",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a38410cd-52b1-4e67-aa20-96d93fc9c13e?ts=1793259997087&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 1/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d90e27f0-bf39-4c1f-84c7-10d50b996220?ts=1793259996795&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/db24723f-020c-4c2a-9155-75d69d891151?ts=1793259996279&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e4c2b8bb-7dc8-4cb9-8b3b-bed79c56c996?ts=1793259996868&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2278180f-be57-448f-9776-90b1dc67434a?ts=1793259996449&disposition=inline"
+  },
+  {
+   "rotulo": "Ata",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5db39148-9bf4-470b-b3a8-22292740f7cc?ts=1793259996641&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0c9413de-ea9a-48e3-8d90-72cccc9aab16?ts=1793259994836&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/693e4f88-f2d1-4c16-b2a6-8c2c1c5a8484?ts=1793259993740&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8eccd77e-fb2b-4402-ade2-122ce5e03a1a?ts=1793259995786&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Institui o Programa de Gerenciamento de\nBenefícios (PGB) no âmbito do Instituto\nNacional do Seguro Social (INSS) e do\nDepartamento de Perícia Médica Federal da\nSecretaria de Regime Geral de Previdência\nSocial do Ministério da Previdência Social.\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei institui o Programa de Gerenciamento de Benefícios (PGB) no\nâmbito do Instituto Nacional do Seguro Social (INSS) e do Departamento de Perícia Médica\nFederal da Secretaria de Regime Geral de Previdência Social do Ministério da Previdência\nSocial.\nArt. 2º O PGB tem como objetivo prioritário viabilizar a realização das\nreavaliações e das revisões de benefícios previdenciários e assistenciais previstas no art. 69\nda Lei nº 8.212, de 24 de julho de 1991 (Lei Orgânica da Seguridade Social), no art. 101 da\nLei nº 8.213, de 24 de julho de 1991, e no art. 21 da Lei nº 8.742, de 7 de dezembro de 1993\n(Lei Orgânica da Assistência Social).\nParágrafo único. Integrarão também o PGB:\nI – os processos e os serviços administrativos cujo prazo de análise tenha superado\n45 (quarenta e cinco) dias ou que estejam com prazo judicial expirado;\nII – as avaliações sociais que compõem a avaliação biopsicossocial do Benefício\nde Prestação Continuada (BPC); e\nIII – os serviços médico-periciais:\na) realizados nas unidades de atendimento da Previdência Social sem oferta regular\nde serviço médico-pericial;\nb) realizados nas unidades de atendimento da Previdência Social em que o prazo\nmáximo para agendamento seja superior a 30 (trinta) dias;\nc) com prazo judicial expirado; e\nd) relativos a análise documental, desde que realizados em dias úteis após as 18h\n(dezoito horas) e em dias não úteis.\nArt. 3º Poderão participar do PGB, no âmbito de suas atribuições:\nI – os servidores ocupantes de cargos integrantes da Carreira do Seguro Social, de\nque trata a Lei nº 10.855, de 1º de abril de 2004; e\nII – os servidores ocupantes de cargos das carreiras de Perito Médico Federal, de\nSupervisor Médico-Pericial e de Perito Médico da Previdência Social, de que tratam as Leis\nnºs 11.907, de 2 de fevereiro de 2009, 9.620, de 2 de abril de 1998, e 10.876, de 2 de junho\nde 2004.\n\nParágrafo único. A execução de atividades no âmbito do PGB não poderá afetar a\nregularidade dos atendimentos e dos agendamentos nas agências da Previdência Social.\nArt. 4º Para a execução do PGB, são instituídos:\nI – o Pagamento Extraordinário do Programa de Gerenciamento de Benefícios do\nInstituto Nacional do Seguro Social (PEPGB-INSS), no valor de R$ 68,00 (sessenta e oito\nreais); e\nII – o Pagamento Extraordinário do Programa de Gerenciamento de Benefícios da\nPerícia Médica Federal (PEPGB-PMF), no valor de R$ 75,00 (setenta e cinco reais).\nParágrafo único. O PEPGB-INSS e o PEPGB-PMF serão pagos conforme tabela\nde correlação de processos ou serviços concluídos, na forma prevista no ato de que trata o\nart. 6º desta Lei.\nArt. 5º O PEPGB-INSS e o PEPGB-PMF observarão as seguintes regras:\nI – não serão incorporados aos vencimentos, à remuneração ou aos proventos das\naposentadorias e das pensões;\nII – não servirão de base de cálculo para benefícios ou vantagens;\nIII – não integrarão a base de contribuição previdenciária do servidor; e\nIV – não serão devidos nas hipóteses de:\na) pagamento de adicional pela prestação de serviço extraordinário ou de adicional\nnoturno referente à mesma hora de trabalho; e\nb) compensação de horas, inclusive por participação em movimento grevista.\nArt. 6º Ato conjunto dos Ministros de Estado do Ministério da Previdência Social,\ndo Ministério da Gestão e da Inovação em Serviços Públicos e da Casa Civil da Presidência\nda República disporá sobre os procedimentos para operacionalização do PGB, especialmente\nsobre os critérios a serem observados para:\nI – a adesão dos servidores de que trata o art. 3º desta Lei ao PGB;\nII – o monitoramento e o controle do atingimento das metas estabelecidas de\nanálise de processos e de realização de perícias médicas e análises documentais;\nIII – a definição da ordem de prioridade para a análise de processos e para a\nrealização de perícias médicas e análises documentais; e\nIV – a fixação de limite de pagamento das parcelas previstas nos incisos I e II do\ncaput do art. 4º desta Lei.\n§ 1º O ato conjunto previsto no caput estabelecerá meta específica de desempenho\npara os servidores públicos de que trata o art. 3º desta Lei, com o propósito de atender à\ndemanda ordinária e regular do INSS e do Ministério da Previdência Social, e o seu alcance\nconstitui requisito para que o servidor possa realizar atividades no âmbito do PGB.\n§ 2º O Ministério da Previdência Social e o INSS publicarão em seus sítios\neletrônicos oficiais relatórios trimestrais dos quais constem os resultados do PGB, com\ninformações sobre o número de processos analisados, perícias realizadas, valores\neconomizados, tempo médio de atendimento e impacto social estimado.\nArt. 7º A implementação e o pagamento do PEPGB-INSS e do PEPGB-PMF\nficarão condicionados à expressa autorização na lei orçamentária anual e na lei de diretrizes\norçamentárias.\n\nParágrafo único. O INSS ficará responsável pela descentralização do crédito\norçamentário para as atividades sujeitas ao PGB, no limite das dotações orçamentárias.\nArt. 8º O PGB terá prazo de duração de 12 (doze) meses, contado da data de\npublicação da Medida Provisória nº 1.296, de 15 de abril de 2025, e poderá ser prorrogado,\numa única vez, desde que a sua vigência não ultrapasse a data de 31 de dezembro de 2026.\nParágrafo único. Ato conjunto dos Ministros de Estado do Ministério da\nPrevidência Social, do Ministério da Gestão e da Inovação em Serviços Públicos e da Casa\nCivil da Presidência da República disporá sobre a prorrogação de que trata o caput deste\nartigo.\nArt. 9º Fica instituído o Comitê de Acompanhamento do PGB, órgão colegiado de\nnatureza consultiva e deliberativa, com a competência de:\nI – avaliar e monitorar periodicamente as atividades, os processos de trabalho, a\ngestão e o alcance dos objetivos estabelecidos no âmbito do PGB;\nII – identificar e recomendar eventuais melhorias nos processos de trabalho e nos\nprocedimentos aplicados para a execução do PGB;\nIII – contribuir para a governança e o aperfeiçoamento dos processos de trabalho,\ncom vistas a garantir o acréscimo de capacidade operacional para viabilizar a realização de\nreavaliações e de revisões de benefícios previdenciários e assistenciais;\nIV – analisar e opinar acerca:\na) dos relatórios periódicos de acompanhamento do PGB; e\nb) do relatório final do PGB; e\nV – elaborar parecer fundamentado sobre a prorrogação do PGB a que se refere o\nparágrafo único do art. 8º desta Lei.\nParágrafo único. O Comitê de Acompanhamento do PGB terá suas atividades\nencerradas em até 1 (um) mês após o término do PGB no âmbito do INSS e do Departamento\nde Perícia Médica Federal.\nArt. 10. O Comitê de Acompanhamento do PGB é composto de 1 (um)\nrepresentante da carreira de Perícia Médica Federal e de representantes dos seguintes órgãos:\nI – Ministério da Previdência Social, que o coordenará;\nII – Casa Civil da Presidência da República;\nIII – Ministério da Gestão e da Inovação em Serviços Públicos; e\nIV – INSS.\n§ 1º Cada membro titular terá 1 (um) suplente, que o substituirá em suas ausências\ne em seus impedimentos.\n§ 2º Os membros do Comitê de Acompanhamento do PGB e os respectivos\nsuplentes serão indicados pelos titulares dos órgãos e entidades que representam e designados\nem ato do Ministro de Estado da Previdência Social.\nArt. 11. São atribuições do Coordenador do Comitê de Acompanhamento do PGB:\nI – convocar reuniões;\nII – providenciar a pauta das reuniões;\nIII – iniciar e encerrar as reuniões;\n\nIV – assinar e despachar os comunicados, os expedientes e os demais atos do\nComitê de Acompanhamento do PGB;\nV – designar membro responsável para as atividades a serem desenvolvidas e fixar\nprazo para a sua execução e conclusão.\nParágrafo único. A Secretaria Executiva do Comitê de Acompanhamento do PGB\nserá exercida pelo Ministério da Previdência Social.\nArt. 12. O Comitê de Acompanhamento do PGB reunir-se-á bimestralmente em\ncaráter ordinário e, em caráter extraordinário, mediante convocação de quaisquer dos seus\nmembros.\n§ 1º O quórum de reunião e de aprovação do Comitê de Acompanhamento do PGB\né a maioria dos seus membros.\n§ 2º Na hipótese de empate, além do voto ordinário, o Coordenador terá o voto de\nqualidade.\nArt. 13. O Comitê de Acompanhamento do PGB poderá:\nI – convidar servidores ou especialistas para auxiliar nas deliberações, sem direito\na voto; e\nII – instituir grupos de trabalho com atribuições específicas.\nParágrafo único. Os grupos de trabalho serão instituídos e compostos na forma de\nato do Comitê de Acompanhamento do PGB.\nArt. 14. Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/plv25-003",
+ "versao_selo": "Texto aprovado (versão votada)",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d322cc7-2c46-40a0-aeee-10ef41355548?ts=1793259996550&rendition_principal=S&disposition=inline",
+ "fonte_texto_rotulo": "Texto Aprovado (21/08/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 8873,
+ "sha256_texto": "010e0da94a8586ac64e4431f6a8b11db31dfae63f49efd331d56a46545fc3dd9"
+}

@@ -1,0 +1,671 @@
+{
+ "dispositivo": "MPV 1.291/2025",
+ "slug": "mpv-1291-2025",
+ "sigla": "MPV",
+ "numero": 1291,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2025-07-01-senado-federal-mpv-1-291-2025-plv-2-2025-nominal",
+  "2025-06-25-camara-dos-deputados-mpv-1-291-2025-plv-2-2025-metodo-nao-confirmado"
+ ],
+ "titulo_simples": "Dinheiro do pré-sal para casa popular, calamidade e infraestrutura social",
+ "ementa_oficial": "Altera a Lei nº 12.351, de 22 de dezembro de 2010, para aperfeiçoar os mecanismos disponíveis ao Fundo Social para enfrentar os desafios socioeconômicos do País.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/167447",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Medida Provisória (06/03/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6e3cf9b9-2e68-43b3-bb1f-1cedf9bb8141?ts=1793259957999&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo (06/03/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/af61e1a7-ed64-4ccc-8a5e-b1d8b769f384?ts=1793259956800&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de Emendas (13/03/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8cf6844e-35e4-48ec-b8a2-332fcdda4774?ts=1793259959997&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer (24/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c50aedbe-10a0-4df6-b2e1-f160f54edeac?ts=1793259962039&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo (24/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9f5fc95-e0f6-4f09-8df3-7fe502bd658b?ts=1793259962120&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (27/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eeecb546-5b66-4c9f-b01a-9281a2deda3f?ts=1793259962341&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (07/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/305c1556-e6e3-4465-8f96-4da1e6d529ee?ts=1793259962429&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6e3cf9b9-2e68-43b3-bb1f-1cedf9bb8141?ts=1793259957999&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f41ff4ac-8090-4b5f-ad92-00c518473da5?ts=1793259958299&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0e1e6ee9-752b-4c05-9d1f-3e94626c4dd2?ts=1793259961178&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eeecb546-5b66-4c9f-b01a-9281a2deda3f?ts=1793259962341&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9df544b6-4a60-4c2b-ab5e-4a4a724ed27f?ts=1793259961884&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/305c1556-e6e3-4465-8f96-4da1e6d529ee?ts=1793259962429&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a669981b-03e2-4d2e-8a7b-e89c6f655701?ts=1793259961335&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8187fd14-9b18-4e8a-983e-df82fba4e868?ts=1793259962192&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c50aedbe-10a0-4df6-b2e1-f160f54edeac?ts=1793259962039&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/be1cecc3-61ed-4a86-b9d2-ecd1b5727b8c?ts=1793259958873&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b1ce6923-40b7-4fe3-a1ee-937f1c1f9b8c?ts=1793259958952&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5bf6bff9-88d1-4813-8353-a0fc3da54d8d?ts=1793259959028&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a73e9d84-f8f0-4248-b076-40d953aa2552?ts=1793259959106&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f4456e30-b278-4572-bf60-0cc72dba7ad0?ts=1793259959182&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d694d48f-7a3b-4890-b01f-7b7a184e436e?ts=1793259959263&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a68fbefc-2120-4df2-ba22-4e47c87dbf82?ts=1793259959338&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/90848a09-6188-4272-981f-d7038e19e4ba?ts=1793259959426&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eb1f8264-daee-404c-8e8a-3adc75bddf8e?ts=1793259958790&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e9f0b301-60fc-40dd-ba4e-5485989307d1?ts=1793259958374&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9588b6ef-a9a3-4508-b1c2-48081c4c55d3?ts=1793259956647&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b1aba3ad-b772-4fa7-994d-4f2e30226675?ts=1793259956723&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a901b546-1f7a-4b8b-b635-3f4b9cef845a?ts=1793259958455&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b6aebbce-3a4b-4764-a3dd-17f18b7542a7?ts=1793259957308&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4456a4d7-cc32-43a5-95ac-8140c2d2b560?ts=1793259957387&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/62600913-862d-40f6-a53b-762a471ec43d?ts=1793259956439&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/44679918-a332-4a90-9e3a-4c7e7e414388?ts=1793259956507&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8acb6a1f-0004-4f8a-94a5-2250a69f274a?ts=1793259960741&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e491b21b-a750-4a14-9d1d-1cc619592d4c?ts=1793259956575&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a91e06db-71cf-4306-ac16-52cb82078fa7?ts=1793259956948&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/940081b0-e63c-44af-89be-cb9fdd0b0cd0?ts=1793259960070&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/215529c8-0fde-4a08-9fac-e3456dce79d4?ts=1793259960147&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c0e19fb7-13fa-45e2-82e3-db7c5ebd03cb?ts=1793259960227&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3932acb9-1b80-4703-af8a-d428849dec9b?ts=1793259960300&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d182cabd-2842-4bcd-99b0-48ee7dded9e2?ts=1793259960588&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9bc3d3c6-770a-4107-a0b9-c9b67831e50b?ts=1793259957018&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a988e8c4-21f1-4669-bd80-e22a3b8973ff?ts=1793259957615&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d3e03cf-3825-411e-9d89-22f6ba5eaa76?ts=1793259959678&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0e1625c4-dd27-4061-a3aa-088229661364?ts=1793259957463&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa2b259c-4684-43d5-b525-12621a962f59?ts=1793259957538&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fa630cf0-3ff6-4107-be15-d9cd268b7a39?ts=1793259958536&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6fcb17d3-0775-4ec7-8e23-d3f13a4acdf4?ts=1793259960823&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0420e04b-8897-43f2-8ec8-5b796cde5c32?ts=1793259958618&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3718bb81-9028-4da0-b089-3df9d4a55187?ts=1793259956871&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/da6958b3-1cd0-4c62-a67c-185703e6cac4?ts=1793259957697&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/59694ff6-8cbd-46a4-88fd-207fbfcb6a53?ts=1793259958702&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83ef7ebe-245c-4311-8e32-7cfb9a5ff1cb?ts=1793259959603&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d4922f90-9b28-4360-a52f-fc0b54140cfb?ts=1793259959512&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/33c457c5-8256-48e1-9ad9-06822847b03b?ts=1793259959756&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a82f8f6b-fce4-407a-a2bd-d4a227d04d24?ts=1793259959832&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa6b499a-7e93-416f-b297-eced2e21acb8?ts=1793259957776&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5f202945-123f-46cd-9e08-e9e9bf3570ab?ts=1793259957158&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/43625f7b-8b21-45b9-b030-4281556c378f?ts=1793259957845&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9f0669e-c22a-4566-9edc-6058abece9af?ts=1793259957089&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e6c11a20-4f5c-4285-ab6d-0d994d08973f?ts=1793259957922&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/95a80456-cbe6-4617-92ee-96d330f71c8e?ts=1793259958146&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9134722e-9be0-4ac3-b9f8-f7bd561d3ffd?ts=1793259958228&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3905035b-c690-4c99-9f82-438199a61bbb?ts=1793259959910&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a4ade3e5-a2a0-4e14-920d-531c47a7fac3?ts=1793259958068&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8cf6844e-35e4-48ec-b8a2-332fcdda4774?ts=1793259959997&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/92471f51-16f8-471d-92fe-230a8cd1700c?ts=1793259962619&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fd98e434-831f-48e6-8eda-bc3adebc89f4?ts=1793259960926&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/af61e1a7-ed64-4ccc-8a5e-b1d8b769f384?ts=1793259956800&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3476480a-6127-4179-8be5-a7b83d877b24?ts=1793259960669&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f693b54c-c33e-4f29-8fd5-fcab515055eb?ts=1793259956367&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/26160fcc-4040-4eec-8c7b-7493a53563c9?ts=1793259957241&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83af40f9-9d83-4cd7-a16d-a1ad4f66c80e?ts=1793259961540&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/73bdc245-12cc-4cfa-81cc-ae39663650a5?ts=1793259961409&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f61b1b70-5d3c-4b18-9dc1-ba5348d7089a?ts=1793259961013&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bad1b15e-5ede-4048-a393-24b3cacfd73f?ts=1793259961110&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/677e7926-cc32-4d1a-a9f2-dfd94faa664b?ts=1793259961248&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9f5fc95-e0f6-4f09-8df3-7fe502bd658b?ts=1793259962120&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8f9130ce-e462-4577-911a-d04dca3d6412?ts=1793259961633&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/385ab329-a588-41dd-855f-39ab57160b90?ts=1793259961975&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3861283c-9944-4a3a-b747-9a9afe1cf0ec?ts=1793259961477&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/870cbe0b-b022-4389-b06b-75054eae0706?ts=1793259962275&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/50c3f170-a306-4cd4-a7ee-1fb00f6b9c64?ts=1793259961722&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0b36e9b2-0936-4d3e-b099-8ae3949d4315?ts=1793259961788&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7076c1b7-b303-4c13-8a16-d9203e3c6713?ts=1793259962501&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4bb02b2f-d729-4c33-a180-7a3eb350bdbf?ts=1793259956293&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "EMENDA 1 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/be1cecc3-61ed-4a86-b9d2-ecd1b5727b8c?ts=1793259962659&disposition=inline&ts=1793259962659"
+  },
+  {
+   "rotulo": "EMENDA 2 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b1ce6923-40b7-4fe3-a1ee-937f1c1f9b8c?ts=1793259962667&disposition=inline&ts=1793259962667"
+  },
+  {
+   "rotulo": "EMENDA 3 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5bf6bff9-88d1-4813-8353-a0fc3da54d8d?ts=1793259962680&disposition=inline&ts=1793259962680"
+  },
+  {
+   "rotulo": "EMENDA 4 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a73e9d84-f8f0-4248-b076-40d953aa2552?ts=1793259962688&disposition=inline&ts=1793259962688"
+  },
+  {
+   "rotulo": "EMENDA 5 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f4456e30-b278-4572-bf60-0cc72dba7ad0?ts=1793259962697&disposition=inline&ts=1793259962697"
+  },
+  {
+   "rotulo": "EMENDA 6 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d694d48f-7a3b-4890-b01f-7b7a184e436e?ts=1793259962706&disposition=inline&ts=1793259962706"
+  },
+  {
+   "rotulo": "EMENDA 7 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a68fbefc-2120-4df2-ba22-4e47c87dbf82?ts=1793259962714&disposition=inline&ts=1793259962714"
+  },
+  {
+   "rotulo": "EMENDA 8 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/90848a09-6188-4272-981f-d7038e19e4ba?ts=1793259962722&disposition=inline&ts=1793259962722"
+  },
+  {
+   "rotulo": "EMENDA 9 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eb1f8264-daee-404c-8e8a-3adc75bddf8e?ts=1793259962732&disposition=inline&ts=1793259962732"
+  },
+  {
+   "rotulo": "EMENDA 10 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e9f0b301-60fc-40dd-ba4e-5485989307d1?ts=1793259962741&disposition=inline&ts=1793259962741"
+  },
+  {
+   "rotulo": "EMENDA 11 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9588b6ef-a9a3-4508-b1c2-48081c4c55d3?ts=1793259962751&disposition=inline&ts=1793259962751"
+  },
+  {
+   "rotulo": "EMENDA 12 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b1aba3ad-b772-4fa7-994d-4f2e30226675?ts=1793259962759&disposition=inline&ts=1793259962759"
+  },
+  {
+   "rotulo": "EMENDA 13 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a901b546-1f7a-4b8b-b635-3f4b9cef845a?ts=1793259962767&disposition=inline&ts=1793259962767"
+  },
+  {
+   "rotulo": "EMENDA 14 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b6aebbce-3a4b-4764-a3dd-17f18b7542a7?ts=1793259962776&disposition=inline&ts=1793259962776"
+  },
+  {
+   "rotulo": "EMENDA 15 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4456a4d7-cc32-43a5-95ac-8140c2d2b560?ts=1793259962786&disposition=inline&ts=1793259962786"
+  },
+  {
+   "rotulo": "EMENDA 16 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8acb6a1f-0004-4f8a-94a5-2250a69f274a?ts=1793259962795&disposition=inline&ts=1793259962795"
+  },
+  {
+   "rotulo": "EMENDA 17 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/62600913-862d-40f6-a53b-762a471ec43d?ts=1793259962807&disposition=inline&ts=1793259962807"
+  },
+  {
+   "rotulo": "EMENDA 18 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/44679918-a332-4a90-9e3a-4c7e7e414388?ts=1793259962816&disposition=inline&ts=1793259962816"
+  },
+  {
+   "rotulo": "EMENDA 19 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e491b21b-a750-4a14-9d1d-1cc619592d4c?ts=1793259962825&disposition=inline&ts=1793259962825"
+  },
+  {
+   "rotulo": "EMENDA 20 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a91e06db-71cf-4306-ac16-52cb82078fa7?ts=1793259962834&disposition=inline&ts=1793259962834"
+  },
+  {
+   "rotulo": "EMENDA 21 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/940081b0-e63c-44af-89be-cb9fdd0b0cd0?ts=1793259962845&disposition=inline&ts=1793259962845"
+  },
+  {
+   "rotulo": "EMENDA 22 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/215529c8-0fde-4a08-9fac-e3456dce79d4?ts=1793259962854&disposition=inline&ts=1793259962854"
+  },
+  {
+   "rotulo": "EMENDA 23 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c0e19fb7-13fa-45e2-82e3-db7c5ebd03cb?ts=1793259962863&disposition=inline&ts=1793259962863"
+  },
+  {
+   "rotulo": "EMENDA 24 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3932acb9-1b80-4703-af8a-d428849dec9b?ts=1793259962873&disposition=inline&ts=1793259962873"
+  },
+  {
+   "rotulo": "EMENDA 25 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d182cabd-2842-4bcd-99b0-48ee7dded9e2?ts=1793259962881&disposition=inline&ts=1793259962881"
+  },
+  {
+   "rotulo": "EMENDA 26 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9bc3d3c6-770a-4107-a0b9-c9b67831e50b?ts=1793259962891&disposition=inline&ts=1793259962891"
+  },
+  {
+   "rotulo": "EMENDA 27 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a988e8c4-21f1-4669-bd80-e22a3b8973ff?ts=1793259962900&disposition=inline&ts=1793259962900"
+  },
+  {
+   "rotulo": "EMENDA 28 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d3e03cf-3825-411e-9d89-22f6ba5eaa76?ts=1793259962910&disposition=inline&ts=1793259962910"
+  },
+  {
+   "rotulo": "EMENDA 29 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0e1625c4-dd27-4061-a3aa-088229661364?ts=1793259962920&disposition=inline&ts=1793259962920"
+  },
+  {
+   "rotulo": "EMENDA 30 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa2b259c-4684-43d5-b525-12621a962f59?ts=1793259962929&disposition=inline&ts=1793259962929"
+  },
+  {
+   "rotulo": "EMENDA 31 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fa630cf0-3ff6-4107-be15-d9cd268b7a39?ts=1793259962938&disposition=inline&ts=1793259962938"
+  },
+  {
+   "rotulo": "EMENDA 32 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3718bb81-9028-4da0-b089-3df9d4a55187?ts=1793259962948&disposition=inline&ts=1793259962948"
+  },
+  {
+   "rotulo": "EMENDA 33 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6fcb17d3-0775-4ec7-8e23-d3f13a4acdf4?ts=1793259962958&disposition=inline&ts=1793259962958"
+  },
+  {
+   "rotulo": "EMENDA 34 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0420e04b-8897-43f2-8ec8-5b796cde5c32?ts=1793259962967&disposition=inline&ts=1793259962967"
+  },
+  {
+   "rotulo": "EMENDA 35 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/59694ff6-8cbd-46a4-88fd-207fbfcb6a53?ts=1793259962976&disposition=inline&ts=1793259962976"
+  },
+  {
+   "rotulo": "EMENDA 36 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/da6958b3-1cd0-4c62-a67c-185703e6cac4?ts=1793259962986&disposition=inline&ts=1793259962986"
+  },
+  {
+   "rotulo": "EMENDA 37 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa6b499a-7e93-416f-b297-eced2e21acb8?ts=1793259962997&disposition=inline&ts=1793259962997"
+  },
+  {
+   "rotulo": "EMENDA 38 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5f202945-123f-46cd-9e08-e9e9bf3570ab?ts=1793259963007&disposition=inline&ts=1793259963007"
+  },
+  {
+   "rotulo": "EMENDA 39 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/43625f7b-8b21-45b9-b030-4281556c378f?ts=1793259963017&disposition=inline&ts=1793259963017"
+  },
+  {
+   "rotulo": "EMENDA 40 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83ef7ebe-245c-4311-8e32-7cfb9a5ff1cb?ts=1793259963026&disposition=inline&ts=1793259963026"
+  },
+  {
+   "rotulo": "EMENDA 41 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9f0669e-c22a-4566-9edc-6058abece9af?ts=1793259963036&disposition=inline&ts=1793259963036"
+  },
+  {
+   "rotulo": "EMENDA 42 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e6c11a20-4f5c-4285-ab6d-0d994d08973f?ts=1793259963045&disposition=inline&ts=1793259963045"
+  },
+  {
+   "rotulo": "EMENDA 43 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/95a80456-cbe6-4617-92ee-96d330f71c8e?ts=1793259963054&disposition=inline&ts=1793259963054"
+  },
+  {
+   "rotulo": "EMENDA 44 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d4922f90-9b28-4360-a52f-fc0b54140cfb?ts=1793259963065&disposition=inline&ts=1793259963065"
+  },
+  {
+   "rotulo": "EMENDA 45 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9134722e-9be0-4ac3-b9f8-f7bd561d3ffd?ts=1793259963074&disposition=inline&ts=1793259963074"
+  },
+  {
+   "rotulo": "EMENDA 46 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/33c457c5-8256-48e1-9ad9-06822847b03b?ts=1793259963083&disposition=inline&ts=1793259963083"
+  },
+  {
+   "rotulo": "EMENDA 47 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a82f8f6b-fce4-407a-a2bd-d4a227d04d24?ts=1793259963093&disposition=inline&ts=1793259963093"
+  },
+  {
+   "rotulo": "EMENDA 48 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3905035b-c690-4c99-9f82-438199a61bbb?ts=1793259963102&disposition=inline&ts=1793259963102"
+  },
+  {
+   "rotulo": "EMENDA 49 - MPV 1291/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a4ade3e5-a2a0-4e14-920d-531c47a7fac3?ts=1793259963110&disposition=inline&ts=1793259963110"
+  },
+  {
+   "rotulo": "OFCN 240/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4bb02b2f-d729-4c33-a180-7a3eb350bdbf?ts=1793259956293&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 205/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7076c1b7-b303-4c13-8a16-d9203e3c6713?ts=1793259962501&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 77/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/50c3f170-a306-4cd4-a7ee-1fb00f6b9c64?ts=1793259961722&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 204/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0b36e9b2-0936-4d3e-b099-8ae3949d4315?ts=1793259961788&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - PLV 2/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/305c1556-e6e3-4465-8f96-4da1e6d529ee?ts=1793259962429&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/870cbe0b-b022-4389-b06b-75054eae0706?ts=1793259962275&disposition=inline"
+  },
+  {
+   "rotulo": "RQS 505/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/92471f51-16f8-471d-92fe-230a8cd1700c?ts=1793259962619&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de PLV",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9df544b6-4a60-4c2b-ab5e-4a4a724ed27f?ts=1793259961884&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 199/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8f9130ce-e462-4577-911a-d04dca3d6412?ts=1793259961633&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9f5fc95-e0f6-4f09-8df3-7fe502bd658b?ts=1793259962120&disposition=inline"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bad1b15e-5ede-4048-a393-24b3cacfd73f?ts=1793259961110&disposition=inline"
+  },
+  {
+   "rotulo": "Texto final da Comissão - PLV 2/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0e1e6ee9-752b-4c05-9d1f-3e94626c4dd2?ts=1793259961178&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo - Complementação",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8187fd14-9b18-4e8a-983e-df82fba4e868?ts=1793259962192&disposition=inline"
+  },
+  {
+   "rotulo": "Ata",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/677e7926-cc32-4d1a-a9f2-dfd94faa664b?ts=1793259961248&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 1/2025",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c50aedbe-10a0-4df6-b2e1-f160f54edeac?ts=1793259962039&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a669981b-03e2-4d2e-8a7b-e89c6f655701?ts=1793259961335&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83af40f9-9d83-4cd7-a16d-a1ad4f66c80e?ts=1793259961540&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/73bdc245-12cc-4cfa-81cc-ae39663650a5?ts=1793259961409&disposition=inline"
+  },
+  {
+   "rotulo": "Ata",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f61b1b70-5d3c-4b18-9dc1-ba5348d7089a?ts=1793259961013&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8cf6844e-35e4-48ec-b8a2-332fcdda4774?ts=1793259959997&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fd98e434-831f-48e6-8eda-bc3adebc89f4?ts=1793259960926&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f41ff4ac-8090-4b5f-ad92-00c518473da5?ts=1793259958299&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/af61e1a7-ed64-4ccc-8a5e-b1d8b769f384?ts=1793259956800&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 12.351, de 22 de dezembro de\n2010, a fim de aperfeiçoar os mecanismos\ndisponíveis ao Fundo Social (FS) para\nenfrentamento dos desafios socioeconômicos do\nPaís; autoriza a União a alienar seus direitos e\nobrigações decorrentes de acordos de\nindividualização da produção em áreas não\nconcedidas ou não partilhadas na área do pré-sal\ne em áreas estratégicas; e altera as Leis nºs\n14.620, de 13 de julho de 2023, e 11.977, de 7 de\njulho de 2009.\n\nO Congresso Nacional decreta:\n\nArt. 1º A Lei nº 12.351, de 22 de dezembro de 2010, passa a vigorar com as\nseguintes alterações:\n“Art. 47. ..................................................................................................\n..........................................................................................................................\nVII – de mitigação e adaptação às mudanças climáticas e a seus efeitos\ne de enfrentamento das consequências sociais e econômicas de calamidades\npúblicas;\nVIII – da infraestrutura social;\nIX – da habitação de interesse social;\nX – da infraestrutura hídrica;\nXI – da segurança alimentar e nutricional;\nXII – da defesa dos direitos e dos interesses dos povos indígenas.\n..........................................................................................................................\n§ 4º Além das hipóteses de que trata o caput deste artigo, é autorizada\na destinação de recursos para:\nI – a disponibilização de linhas de financiamento a pessoas jurídicas e\nfísicas localizadas em ente federativo em estado de calamidade pública, nos\ntermos do art. 47-A desta Lei; e\nII – a gestão do Sistema Único de Assistência Social (Suas).\n§ 5º Para fins desta Lei, as famílias elegíveis ao Programa Minha Casa,\nMinha Vida, instituído pela Lei nº 14.620, de 13 de julho de 2023, estão\ncontempladas nos programas e projetos previstos no inciso IX do caput deste\nartigo.\n§ 6º Dos recursos do FS destinados aos programas e projetos de que\ntratam os incisos VIII e XI do caput deste artigo, deverão ser aplicados, no\n\nmínimo, 30% (trinta por cento) na região Nordeste, 15% (quinze por cento)\nna região Norte e 10% (dez por cento) na região Centro-Oeste.” (NR)\n“Art. 58. O FS será administrado pelo Conselho Deliberativo do Fundo\nSocial (CDFS), ao qual compete:\nI – propor a alocação e os órgãos destinatários dos recursos do FS no\nprojeto de lei orçamentária anual, ouvidos os órgãos competentes e\nobservados a destinação prevista no art. 47 desta Lei e o disposto no inciso\nIII do caput do art. 2º da Lei nº 12.858, de 9 de setembro de 2013, e nas\nregras fiscais vigentes; e\nII – publicar o plano anual de aplicação dos recursos e o relatório anual\ndo FS com informações sobre todas as fontes a ele vinculadas e a sua\nexecução orçamentária e financeira, nos termos do regimento interno.\n§ 1º Regulamento disporá sobre a composição, as demais competências\ne o funcionamento do CDFS e sobre condições e diretrizes para aplicação dos\nrecursos do FS.\n§ 1º-A. Para fins do disposto neste artigo, fica autorizada a contratação,\nmediante dispensa de licitação, de instituição financeira oficial federal para\ndar apoio operacional e gerir os recursos do FS, nos termos de regulamento.\n§ 2º A participação no CDFS será considerada prestação de serviço\npúblico relevante, não remunerada.\n§ 3º (Revogado).\n..........................................................................................................................\n§ 5º Os recursos do FS destinados aos programas e projetos de que trata\no art. 47 desta Lei deverão observar critérios de redução das desigualdades\nsociais e regionais.” (NR)\n“Art. 59-A. A União poderá destinar recursos do FS com o fim de\nconstituir fonte para disponibilização de linhas de financiamento relativas a\nfundos públicos ou a políticas públicas previstas em lei, desde que:\nI – os recursos não sejam utilizados, direta ou indiretamente, para\nconcessão de garantias; e\nII – os riscos das operações de crédito não sejam assumidos pela União.\n§ 1º Na hipótese deste artigo, caso não haja na legislação específica\ndisposições sobre as condições financeiras das linhas de financiamento,\ncaberá ao CDFS propor e ao Conselho Monetário Nacional, nos termos do\nart. 4º da Lei nº 4.595, de 31 de dezembro de 1964, aprovar resolução que\nestabeleça os encargos financeiros, os prazos de financiamento e as\ncomissões devidas pelo tomador de financiamento com recursos do FS, a\ntítulo de administração e risco das operações.\n§ 2º Os agentes financeiros apresentarão ao CDFS relatório\ncircunstanciado sobre as operações de financiamento com recursos do FS.\n§ 3º Ato do Poder Executivo regulamentará o disposto neste artigo.”\n\n“Art. 60-A. Os atos e as operações decorrentes das transferências de\nrecursos do FS para operações reembolsáveis ficam isentos do Imposto sobre\na Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro\nLíquido (CSLL), inclusive no que se refere aos ganhos líquidos mensais e à\nretenção na fonte sobre os rendimentos auferidos de aplicação financeira de\nrenda fixa e de renda variável com recursos do Fundo na aplicação desses\nrecursos.\n§ 1º Ficam reduzidas a 0 (zero) as alíquotas da Contribuição para os\nProgramas de Integração Social e de Formação do Patrimônio do Servidor\nPúblico (Contribuição para o PIS/Pasep) e da Contribuição para o\nFinanciamento da Seguridade Social (Cofins) incidentes sobre as receitas e\nos ganhos líquidos de que trata o caput deste artigo.\n§ 2º Fica a Casa Civil da Presidência da República designada como\nórgão gestor responsável pelo acompanhamento e pela avaliação do benefício\nde que trata este artigo.”\n“Art. 65-A. Para fins de cumprimento da legislação orçamentária e\nfiscal, o Poder Executivo federal incluirá a renúncia de receita prevista no\nart. 60-A desta Lei na estimativa de receita da lei orçamentária anual a partir\ndo exercício de 2026.\nParágrafo único. A renúncia fiscal prevista no art. 60-A desta Lei\nvigorará de 1º de janeiro de 2026 a 31 de dezembro de 2030.”\nArt. 2º A Lei nº 12.351, de 22 de dezembro de 2010, passa a vigorar acrescida do\nseguinte Capítulo VI-A:\n\n“CAPÍTULO VI-A\nDA ALIENAÇÃO DE DIREITOS E OBRIGAÇÕES DECORRENTES DE\nACORDOS DE INDIVIDUALIZAÇÃO DA PRODUÇÃO EM ÁREAS\nNÃO CONCEDIDAS OU NÃO PARTILHADAS NA ÁREA DO\nPRÉ-SAL E EM ÁREAS ESTRATÉGICAS\n\nArt. 46-A. Fica a União autorizada a alienar seus direitos e obrigações\ndecorrentes da celebração de acordos de individualização da produção em\náreas não concedidas ou não partilhadas na área do pré-sal e em áreas\nestratégicas, de que trata o art. 36 desta Lei, mediante licitação na modalidade\nleilão.\n§ 1º O edital da licitação definirá, entre outras regras, o valor mínimo a\nser pago à União pela alienação de que trata o caput deste artigo.\n§ 2º Caberá à Empresa Brasileira de Administração de Petróleo e Gás\nNatural S.A. – Pré-Sal Petróleo S.A. (PPSA) elaborar o edital da licitação e\nrealizar o leilão de que trata o caput deste artigo.\n§ 3º O vencedor da licitação de que trata o caput deste artigo sub-rogar-\nse-á nos direitos e obrigações assumidos pela União nos acordos de\n\nindividualização de produção a ele transferidos e nos contratos\ncomplementares aos acordos de individualização da produção, nos termos\ndefinidos pelo edital da licitação.\n§ 4º Realizada a transferência de direitos e obrigações, a União não\npoderá conceder ou contratar a exploração e a produção da sua parcela de\nparticipação na jazida compartilhada durante a vigência dos acordos de\nindividualização da produção.\n§ 5º As prerrogativas exclusivas da PPSA, decorrentes de sua condição\nde representante da União nos acordos de individualização da produção, não\nserão transferidas aos vencedores da licitação de que trata o caput deste\nartigo.\n§ 6º Os vencedores da licitação de que trata o caput deste artigo\nassumirão direitos e obrigações equivalentes aos dos demais não operadores\ndas áreas concedidas ou partilhadas adjacentes, respeitadas as participações\ndefinidas nos respectivos acordos de individualização da produção.\nArt. 46-B. Compete ao Ministério de Minas e Energia, com apoio da\nPPSA, propor ao CNPE o valor mínimo de que trata o § 1º do art. 46-A desta\nLei para cada acordo de individualização da produção.\nParágrafo único. O CNPE aprovará o valor mínimo de que trata o caput\ndeste artigo e os parâmetros técnicos e econômicos da licitação.\nArt. 46-C. O julgamento da licitação identificará a proposta mais\nvantajosa segundo o critério do maior lance ofertado, cujo valor deverá ser\npago em parcela única no ato da celebração do contrato de alienação ou, nos\ntermos do edital de licitação, no prazo máximo de 90 (noventa) dias, contado\nda celebração do contrato de alienação.\n§ 1º O contrato referido no caput deste artigo não preverá, em qualquer\nhipótese, cláusula de garantia ou assunção de risco pela União.\n§ 2º A PPSA poderá fornecer aos licitantes os dados de que dispõe\nrelativos a cada área não contratada para que os licitantes estimem a produção\nque cabe à União nessas áreas, mediante prévia celebração de acordo de\nconfidencialidade.\n§ 3º As partes originais dos acordos de individualização da produção\ndeverão fornecer informações e autorizações necessárias para que a PPSA,\nseus representantes e contratados possam acessar os dados necessários à\nelaboração de estimativas de produção e custos.\n§ 4º O edital de que trata o § 1º do art. 46-A desta Lei e o contrato de\nalienação a ser firmado terão previsão expressa de que não haverá garantia,\nressarcimento ou assunção de risco pela União em caso de produção realizada\nem volumes menores que o estimado.\nArt. 46-D. Excepcionalmente, o CNPE poderá prever a aplicação do\ndisposto neste Capítulo a determinados contratos de partilha de produção,\n\ncom vistas à alienação do direito à apropriação do excedente em óleo da\nUnião, mediante licitação na modalidade leilão.\nParágrafo único. As prerrogativas exclusivas da PPSA, decorrentes de\nsua condição de representante da União, não serão transferidas aos\nvencedores da licitação de que trata o caput deste artigo.”\nArt. 3º A Lei nº 14.620, de 13 de julho de 2023, passa a vigorar com as seguintes\nalterações:\n“Art. 5º ....................................................................................................\n..........................................................................................................................\n§ 1º-A. Ato do Ministro de Estado das Cidades poderá adicionar faixas\naos incisos I e II do caput deste artigo e atualizar os valores de renda bruta\nfamiliar correspondentes.\n§ 2º A atualização de valores a que se refere o § 1º-A deste artigo deverá\nser realizada anualmente.” (NR)\n“Art. 6º ....................................................................................................\n..........................................................................................................................\nVII-A – Fundo Social (FS), criado pela Lei nº 12.351, de 22 de\ndezembro de 2010;\n...............................................................................................................” (NR)\nArt. 4º A Lei nº 11.977, de 7 de julho de 2009, passa a vigorar com as seguintes\nalterações:\n“Art. 6º-C. Em situação de emergência ou estado de calamidade pública\nreconhecidos pela União, será garantida a cobertura de danos físicos ao\nimóvel contratado com recursos advindos da integralização de cotas no\nFundo de Arrendamento Residencial (FAR) e recursos transferidos ao Fundo\nde Desenvolvimento Social (FDS), para reparação dos danos decorrentes do\ndesastre originador da emergência ou calamidade.\n§ 1º A cobertura de que trata o caput deste artigo:\nI – terá validade por 120 (cento e vinte) meses contados da data da\nassinatura do contrato, para contratos vigentes e quitados;\nII – será aplicada apenas no caso de acionamento da cobertura pelo\nbeneficiário original da operação e não se estenderá a terceiros;\nIII – não será aplicada aos contratos em que tenha havido\nreconhecimento, em procedimento administrativo, de utilização do imóvel\npara finalidade diversa da definida nesta Lei;\nIV – será estendida aos contratos a que se referem os incisos I, II, III e\nIV do § 3º do art. 6º-A desta Lei.”\n“Art. 20. ..................................................................................................\n..........................................................................................................................\nIV – garantir, direta ou indiretamente, parte do risco em operações de\ncrédito para melhorias habitacionais em áreas urbanas, com mutuários com a\n\nrenda familiar mensal de que tratam as alíneas “a” e “b” do inciso I do caput\ndo art. 5º da Lei nº 14.620, de 13 de julho de 2023.\n..........................................................................................................................\n§ 1º-A. As contratações realizadas a partir de 1º de junho de 2022\nsomente poderão contar com as coberturas de que tratam os incisos I, III e IV\ndo caput deste artigo para as quais as condições e os limites tenham sido\nestabelecidos no estatuto do FGHab.\n..........................................................................................................................\n§ 4º Os agentes financeiros que optarem por aderir à cobertura do\nFGHab deverão integralizar cotas proporcionais ao valor do financiamento\npara o mutuário final, na forma definida pelo estatuto, podendo ser\ndispensados dessa obrigação nos casos de operações de crédito para\nmelhorias habitacionais.\n...............................................................................................................” (NR)\n“Art. 24. ..................................................................................................\n..........................................................................................................................\n§ 2º ..........................................................................................................\n..........................................................................................................................\nII – receber comissão pecuniária, em cada operação, podendo ser\ndispensada nos casos de operações de crédito para melhorias habitacionais,\ndo agente financeiro concedente do crédito, que poderá exigi-la do mutuário,\ndesde que o valor cobrado do mutuário, somado a outras eventuais cobranças\nde caráter securitário, não ultrapasse 10% (dez por cento) da prestação\nmensal.\n...............................................................................................................” (NR)\n“Art. 27-A. As garantias de que tratam os incisos III e IV do caput do\nart. 20 desta Lei serão prestadas por meio de condições e de limites a serem\nestabelecidos no estatuto do FGHab.” (NR)\n“Art. 30-A. As coberturas do FGHab serão prestadas às operações de\ncrédito para melhorias habitacionais, conforme estatuto do Fundo.”\nArt. 5º As receitas auferidas pelo Fundo Rio Doce, gerido nos termos do Decreto\nnº 12.412, de 18 de março de 2025, ficam isentas do Imposto sobre a Renda das Pessoas\nJurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL), inclusive no que se\nrefere aos ganhos líquidos mensais e à retenção na fonte sobre os rendimentos de aplicação\nfinanceira de renda fixa e de renda variável.\n§ 1º Ficam reduzidas a 0 (zero) as alíquotas da Contribuição para os Programas de\nIntegração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o\nPIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) incidentes\nsobre as receitas e os ganhos líquidos de que trata o caput deste artigo.\n§ 2º O benefício tributário de que trata este artigo tem o objetivo de propiciar a\nconsecução das medidas reparatórias e das medidas compensatórias coletivas de natureza\nsocioeconômica e socioambiental relacionadas ao rompimento da barragem de Fundão,\n\nintegrante do Complexo Minerário de Germano, localizada no Município de Mariana, Estado\nde Minas Gerais, que ocorreu em 5 de novembro de 2015, nos termos do Decreto nº 12.412,\nde 18 de março de 2025.\n§ 3º A renúncia fiscal prevista no caput e no § 1º deste artigo vigorará de 1º de\njaneiro de 2026 a 31 de dezembro de 2030.\n§ 4º Para fins de cumprimento da legislação orçamentária e fiscal, o Poder\nExecutivo federal incluirá a renúncia de receita de que trata este artigo na estimativa de receita\nda lei orçamentária anual a partir do exercício de 2026.\n§ 5º Fica a Casa Civil da Presidência da República designada como órgão gestor\nresponsável pelo acompanhamento e pela avaliação do benefício de que trata este artigo.\nArt. 6º A lei orçamentária anual da União destinará à educação pública e à saúde,\nutilizando como fonte recursos do Fundo Social (FS), o equivalente a 5% (cinco por cento)\ndo montante do respectivo exercício, sem prejuízo do disposto na Lei nº 12.858, de 9 de\nsetembro de 2013, nos termos de lei específica.\n§ 1º A vinculação prevista no caput vigorará por 5 (cinco) exercícios financeiros,\ncontados da data de publicação da lei específica a que se refere o caput deste artigo.\n§ 2º A lei específica a que se refere o caput deste artigo deverá ser publicada no\nprazo de 120 (cento e vinte) dias, contado da data de publicação desta Lei.\nArt. 7º Ficam revogados os seguintes dispositivos da Lei nº 12.351, de 22 de\ndezembro de 2010:\nI – art. 48;\nII – arts. 50 a 57;\nIII – § 3º do art. 58;\nIV – art. 59; e\nV – art. 60.\nArt. 8º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/mpv25-1291 (plv 25-002)",
+ "versao_selo": "Texto aprovado (versão votada)",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/305c1556-e6e3-4465-8f96-4da1e6d529ee?ts=1793259962429&rendition_principal=S&disposition=inline",
+ "fonte_texto_rotulo": "Texto Aprovado (07/07/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 17553,
+ "sha256_texto": "f0226737b177310b80d849e58b937b53619f113c9e2c3a5a8059d19e15101980"
+}

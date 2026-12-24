@@ -1,0 +1,696 @@
+{
+ "dispositivo": "MPV 1.375/2026",
+ "slug": "mpv-1375-2026",
+ "sigla": "MPV",
+ "numero": 1375,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-10-28-senado-federal-mpv-1-375-2026-plv-12-2026-simbolico",
+  "2026-10-27-camara-dos-deputados-mpv-1-375-2026-plv-12-2026-simbolico"
+ ],
+ "titulo_simples": "Mais carreiras federais recebem adicional de fronteira",
+ "ementa_oficial": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/174944",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Medida Provisória (03/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b1795db7-3896-4e52-8c2f-d863263bcbe0?ts=1796401815937&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo (03/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4c355367-1d68-4ebd-aac1-6ea70f39f94a?ts=1796401817359&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de Emendas (10/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/38bbb394-fca5-474b-a882-befb4f36dbbd?ts=1796401813386&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9a210e31-cc99-4595-b268-fcb93a616f11?ts=1796401812053&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo (01/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/722cf482-0069-488f-82a8-87b2ed64dc9d?ts=1796401814646&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (28/10/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7a0a87a9-fd90-49a2-980b-8373a846e943?ts=1796401810998&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (11/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fe60a061-91f1-430d-ab25-7e009025cb76?ts=1796401813299&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b1795db7-3896-4e52-8c2f-d863263bcbe0?ts=1796401815937&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bae56c14-112c-4006-99e1-76593d9ac561?ts=1796401812789&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/252df4ae-6542-46ea-b03c-24cfcbc3489f?ts=1796401813595&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7a0a87a9-fd90-49a2-980b-8373a846e943?ts=1796401810998&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8ce99303-4a9c-414c-95de-efa8debbc056?ts=1796401811482&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fe60a061-91f1-430d-ab25-7e009025cb76?ts=1796401813299&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/74775af9-a233-47ad-b755-4290be5d0a3b?ts=1796401813850&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/64fc35c1-f2e6-4e1e-bc60-4d4c4ab08f0c?ts=1796401812676&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/86d0ad41-c8e2-4ea0-a976-651fff5e5438?ts=1796401812350&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9a210e31-cc99-4595-b268-fcb93a616f11?ts=1796401812053&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/63cd07ad-d89c-46b6-a07d-aa28a9d07753?ts=1796401813531&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2b0e94ba-8a2e-4731-b644-9c6170205008?ts=1796401812433&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b31c964b-6026-483d-a368-c969360507e7?ts=1796401811306&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3bcf92ad-066c-420b-b94d-4cfe3a2ddb91?ts=1796401814323&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2ff6e756-b751-4b96-b8fc-82033ebaed27?ts=1796401811789&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/57ef6112-aa09-4adf-9024-47eed3c4a526?ts=1796401816458&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2ef867b-a661-4cad-b027-2d8fc6069928?ts=1796401814849&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a4cf73c5-434d-4eb3-bf9d-50d6a37bf063?ts=1796401814945&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ac942bd1-c09c-492c-934e-10986b8418a7?ts=1796401815039&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c8de144b-c731-4c6c-abab-f58733303c77?ts=1796401812514&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d655c9e3-3302-4ae1-b145-9f3aec24f8dc?ts=1796401815117&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d31a744e-4722-4b26-b889-9f7885ade613?ts=1796401815201&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4ad7a0c2-c140-451c-9b00-f0672029f99e?ts=1796401815277&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ecff2f79-6dc0-4b4b-8f32-580e2cadfc1c?ts=1796401815351&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/41ab7fb2-0330-4f73-aab7-8cfcd9d40b6d?ts=1796401815448&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ae17d9da-b1c3-46aa-89b6-634a3111c11a?ts=1796401815529&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9bd13ad3-012f-4451-bf31-32c42b466e98?ts=1796401815605&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/95c2683b-17db-4a0d-bcde-cb1b41d29959?ts=1796401815683&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6c21093c-4e44-4505-abd7-f8c9317fe945?ts=1796401816722&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/51a4e71b-f11f-44f0-812e-c63279f1b108?ts=1796401814399&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6f39fe83-6ad9-40b7-98bb-03b54777e306?ts=1796401812879&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c7295184-3147-4070-a703-3234250be612?ts=1796401814026&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d15beac-fd73-4857-a091-e57fefe04075?ts=1796401814109&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/09b0bc82-85d2-4ab4-832e-031fd45a519b?ts=1796401815797&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/04cddb5d-d2c8-40f5-90d5-f2a0d41d59c7?ts=1796401815869&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e95959db-26f5-4210-850a-7101d1da3b37?ts=1796401811219&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa35ff78-55a8-409c-aa2a-096f4b841834?ts=1796401813939&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/63834b92-c0e7-4124-9027-1efab8a01789?ts=1796401816817&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f4938109-483b-4d21-bad4-769b7229e528?ts=1796401816906&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dcb07516-f620-48f4-9b71-830c64546091?ts=1796401816992&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/78dd0e0e-b4e2-45ee-bcc4-af68da7fe468?ts=1796401817282&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/692ba1c2-5995-4a5a-a6f4-574b77941e9a?ts=1796401811381&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ebdc6e7b-65b9-4a5b-bbf7-9bd09b933489?ts=1796401816014&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4054271d-ae30-4c26-a22e-f0a7711d0308?ts=1796401816091&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b89f573a-35fd-4d02-9137-452c5980e8e0?ts=1796401814466&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9085413a-4275-45a7-8ccc-7f23af4dca99?ts=1796401816285&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e2871c1e-7969-4da3-902c-e6abcedbe34e?ts=1796401817099&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d45c68fd-470d-49df-8822-fa37d7df3970?ts=1796401817194&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/541f8ccf-ac6e-4c37-b6c1-e712fa0eb4e1?ts=1796401816553&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a4ff6b77-154d-4f02-b735-2ea41d0dda43?ts=1796401812957&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/38bbb394-fca5-474b-a882-befb4f36dbbd?ts=1796401813386&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6e4f6002-11d7-40a0-9cc4-31d8faf5f303?ts=1796401817499&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4c355367-1d68-4ebd-aac1-6ea70f39f94a?ts=1796401817359&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a9f34e3-1f8d-48cd-a0c9-407a2434f72f?ts=1796401814248&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/15925df3-522a-43cd-8b6c-e77bcaf2472b?ts=1796401813691&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0a9e0db7-6227-4dc5-9c06-1437d89ab002?ts=1796401816629&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d8263412-9ef9-4122-ae85-3344918ee968?ts=1796401813764&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/501815e6-6779-4c48-b16b-f633dd30bd79?ts=1796401816389&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a5f0e4e-6c60-4a78-8aad-3be9a2d7320c?ts=1796401811940&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ebd1c819-e420-44b8-8199-011c46d95c04?ts=1796401813464&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/10bd4a54-5dee-4308-a4fa-9c7b10c0e93f?ts=1796401816201&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/722cf482-0069-488f-82a8-87b2ed64dc9d?ts=1796401814646&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/65431734-1fa5-4814-9e0c-39fe177953bb?ts=1796401814576&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f8241b48-1688-4af9-b948-0ec6a3bfb2f2?ts=1796401812603&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b0fd04a5-226e-458b-b691-9e11ce71fa27?ts=1796401814744&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eafe1d12-7765-48a3-a2a0-a09837b08a71?ts=1796401812260&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/99e8d2d0-ec57-415b-9be4-9f948b818760?ts=1796401813029&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f2f895a0-336b-438d-a8e8-b6fd854b86cf?ts=1796401811110&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bc517103-ebba-4968-9741-b86a8fa217fb?ts=1796401812150&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ebbe5c16-9c72-47ee-8d4f-ca2eed22676c?ts=1796401811601&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bf59cb10-1027-4874-b624-8178deb577f6?ts=1796401811691&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "EMENDA 1 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/63cd07ad-d89c-46b6-a07d-aa28a9d07753?ts=1796401817547&disposition=inline&ts=1796401817547"
+  },
+  {
+   "rotulo": "EMENDA 2 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2b0e94ba-8a2e-4731-b644-9c6170205008?ts=1796401817732&disposition=inline&ts=1796401817732"
+  },
+  {
+   "rotulo": "EMENDA 3 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b31c964b-6026-483d-a368-c969360507e7?ts=1796401817899&disposition=inline&ts=1796401817899"
+  },
+  {
+   "rotulo": "EMENDA 4 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3bcf92ad-066c-420b-b94d-4cfe3a2ddb91?ts=1796401818049&disposition=inline&ts=1796401818049"
+  },
+  {
+   "rotulo": "EMENDA 5 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2ff6e756-b751-4b96-b8fc-82033ebaed27?ts=1796401818070&disposition=inline&ts=1796401818070"
+  },
+  {
+   "rotulo": "EMENDA 6 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/57ef6112-aa09-4adf-9024-47eed3c4a526?ts=1796401818081&disposition=inline&ts=1796401818081"
+  },
+  {
+   "rotulo": "EMENDA 7 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c8de144b-c731-4c6c-abab-f58733303c77?ts=1796401818092&disposition=inline&ts=1796401818092"
+  },
+  {
+   "rotulo": "EMENDA 8 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2ef867b-a661-4cad-b027-2d8fc6069928?ts=1796401818106&disposition=inline&ts=1796401818106"
+  },
+  {
+   "rotulo": "EMENDA 9 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a4cf73c5-434d-4eb3-bf9d-50d6a37bf063?ts=1796401818119&disposition=inline&ts=1796401818119"
+  },
+  {
+   "rotulo": "EMENDA 10 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ac942bd1-c09c-492c-934e-10986b8418a7?ts=1796401817559&disposition=inline&ts=1796401817559"
+  },
+  {
+   "rotulo": "EMENDA 11 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d655c9e3-3302-4ae1-b145-9f3aec24f8dc?ts=1796401817575&disposition=inline&ts=1796401817575"
+  },
+  {
+   "rotulo": "EMENDA 12 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d31a744e-4722-4b26-b889-9f7885ade613?ts=1796401817596&disposition=inline&ts=1796401817596"
+  },
+  {
+   "rotulo": "EMENDA 13 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4ad7a0c2-c140-451c-9b00-f0672029f99e?ts=1796401817621&disposition=inline&ts=1796401817621"
+  },
+  {
+   "rotulo": "EMENDA 14 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ecff2f79-6dc0-4b4b-8f32-580e2cadfc1c?ts=1796401817636&disposition=inline&ts=1796401817636"
+  },
+  {
+   "rotulo": "EMENDA 15 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/41ab7fb2-0330-4f73-aab7-8cfcd9d40b6d?ts=1796401817650&disposition=inline&ts=1796401817650"
+  },
+  {
+   "rotulo": "EMENDA 16 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ae17d9da-b1c3-46aa-89b6-634a3111c11a?ts=1796401817671&disposition=inline&ts=1796401817671"
+  },
+  {
+   "rotulo": "EMENDA 17 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9bd13ad3-012f-4451-bf31-32c42b466e98?ts=1796401817683&disposition=inline&ts=1796401817683"
+  },
+  {
+   "rotulo": "EMENDA 18 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/95c2683b-17db-4a0d-bcde-cb1b41d29959?ts=1796401817696&disposition=inline&ts=1796401817696"
+  },
+  {
+   "rotulo": "EMENDA 19 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6c21093c-4e44-4505-abd7-f8c9317fe945?ts=1796401817710&disposition=inline&ts=1796401817710"
+  },
+  {
+   "rotulo": "EMENDA 20 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/51a4e71b-f11f-44f0-812e-c63279f1b108?ts=1796401817754&disposition=inline&ts=1796401817754"
+  },
+  {
+   "rotulo": "EMENDA 21 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6f39fe83-6ad9-40b7-98bb-03b54777e306?ts=1796401817775&disposition=inline&ts=1796401817775"
+  },
+  {
+   "rotulo": "EMENDA 22 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c7295184-3147-4070-a703-3234250be612?ts=1796401817793&disposition=inline&ts=1796401817793"
+  },
+  {
+   "rotulo": "EMENDA 23 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d15beac-fd73-4857-a091-e57fefe04075?ts=1796401817813&disposition=inline&ts=1796401817813"
+  },
+  {
+   "rotulo": "EMENDA 24 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/09b0bc82-85d2-4ab4-832e-031fd45a519b?ts=1796401817824&disposition=inline&ts=1796401817824"
+  },
+  {
+   "rotulo": "EMENDA 25 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/04cddb5d-d2c8-40f5-90d5-f2a0d41d59c7?ts=1796401817835&disposition=inline&ts=1796401817835"
+  },
+  {
+   "rotulo": "EMENDA 26 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/63834b92-c0e7-4124-9027-1efab8a01789?ts=1796401817846&disposition=inline&ts=1796401817846"
+  },
+  {
+   "rotulo": "EMENDA 27 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e95959db-26f5-4210-850a-7101d1da3b37?ts=1796401817855&disposition=inline&ts=1796401817855"
+  },
+  {
+   "rotulo": "EMENDA 28 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa35ff78-55a8-409c-aa2a-096f4b841834?ts=1796401817874&disposition=inline&ts=1796401817874"
+  },
+  {
+   "rotulo": "EMENDA 29 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/692ba1c2-5995-4a5a-a6f4-574b77941e9a?ts=1796401817886&disposition=inline&ts=1796401817886"
+  },
+  {
+   "rotulo": "EMENDA 30 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f4938109-483b-4d21-bad4-769b7229e528?ts=1796401817912&disposition=inline&ts=1796401817912"
+  },
+  {
+   "rotulo": "EMENDA 31 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dcb07516-f620-48f4-9b71-830c64546091?ts=1796401817923&disposition=inline&ts=1796401817923"
+  },
+  {
+   "rotulo": "EMENDA 32 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/78dd0e0e-b4e2-45ee-bcc4-af68da7fe468?ts=1796401817936&disposition=inline&ts=1796401817936"
+  },
+  {
+   "rotulo": "EMENDA 33 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ebdc6e7b-65b9-4a5b-bbf7-9bd09b933489?ts=1796401817954&disposition=inline&ts=1796401817954"
+  },
+  {
+   "rotulo": "EMENDA 34 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4054271d-ae30-4c26-a22e-f0a7711d0308?ts=1796401817966&disposition=inline&ts=1796401817966"
+  },
+  {
+   "rotulo": "EMENDA 35 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b89f573a-35fd-4d02-9137-452c5980e8e0?ts=1796401817981&disposition=inline&ts=1796401817981"
+  },
+  {
+   "rotulo": "EMENDA 36 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9085413a-4275-45a7-8ccc-7f23af4dca99?ts=1796401817993&disposition=inline&ts=1796401817993"
+  },
+  {
+   "rotulo": "EMENDA 37 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e2871c1e-7969-4da3-902c-e6abcedbe34e?ts=1796401818008&disposition=inline&ts=1796401818008"
+  },
+  {
+   "rotulo": "EMENDA 38 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d45c68fd-470d-49df-8822-fa37d7df3970?ts=1796401818026&disposition=inline&ts=1796401818026"
+  },
+  {
+   "rotulo": "EMENDA 39 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/541f8ccf-ac6e-4c37-b6c1-e712fa0eb4e1?ts=1796401818038&disposition=inline&ts=1796401818038"
+  },
+  {
+   "rotulo": "EMENDA 40 - MPV 1375/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a4ff6b77-154d-4f02-b735-2ea41d0dda43?ts=1796401818059&disposition=inline&ts=1796401818059"
+  },
+  {
+   "rotulo": "OFCN 236/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bf59cb10-1027-4874-b624-8178deb577f6?ts=1796401811691&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 73/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bc517103-ebba-4968-9741-b86a8fa217fb?ts=1796401812150&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 235/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ebbe5c16-9c72-47ee-8d4f-ca2eed22676c?ts=1796401811601&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - PLV 12/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fe60a061-91f1-430d-ab25-7e009025cb76?ts=1796401813299&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f2f895a0-336b-438d-a8e8-b6fd854b86cf?ts=1796401811110&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de PLV",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8ce99303-4a9c-414c-95de-efa8debbc056?ts=1796401811482&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/99e8d2d0-ec57-415b-9be4-9f948b818760?ts=1796401813029&disposition=inline"
+  },
+  {
+   "rotulo": "ATCN 82/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b0fd04a5-226e-458b-b691-9e11ce71fa27?ts=1796401814744&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 184/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eafe1d12-7765-48a3-a2a0-a09837b08a71?ts=1796401812260&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/65431734-1fa5-4814-9e0c-39fe177953bb?ts=1796401814576&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f8241b48-1688-4af9-b948-0ec6a3bfb2f2?ts=1796401812603&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/722cf482-0069-488f-82a8-87b2ed64dc9d?ts=1796401814646&disposition=inline"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ebd1c819-e420-44b8-8199-011c46d95c04?ts=1796401813464&disposition=inline"
+  },
+  {
+   "rotulo": "Texto final - PLV 12/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/252df4ae-6542-46ea-b03c-24cfcbc3489f?ts=1796401813595&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo - Complementação",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/86d0ad41-c8e2-4ea0-a976-651fff5e5438?ts=1796401812350&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Ata",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/10bd4a54-5dee-4308-a4fa-9c7b10c0e93f?ts=1796401816201&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 1/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9a210e31-cc99-4595-b268-fcb93a616f11?ts=1796401812053&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo - Complementação",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/64fc35c1-f2e6-4e1e-bc60-4d4c4ab08f0c?ts=1796401812676&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/74775af9-a233-47ad-b755-4290be5d0a3b?ts=1796401813850&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d8263412-9ef9-4122-ae85-3344918ee968?ts=1796401813764&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/501815e6-6779-4c48-b16b-f633dd30bd79?ts=1796401816389&disposition=inline"
+  },
+  {
+   "rotulo": "Ata",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a5f0e4e-6c60-4a78-8aad-3be9a2d7320c?ts=1796401811940&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/38bbb394-fca5-474b-a882-befb4f36dbbd?ts=1796401813386&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/15925df3-522a-43cd-8b6c-e77bcaf2472b?ts=1796401813691&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a9f34e3-1f8d-48cd-a0c9-407a2434f72f?ts=1796401814248&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bae56c14-112c-4006-99e1-76593d9ac561?ts=1796401812789&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4c355367-1d68-4ebd-aac1-6ea70f39f94a?ts=1796401817359&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-10-28-senado-federal-mpv-1-375-2026-plv-12-2026-simbolico",
+   "data": "2026-10-28",
+   "casa": "Senado Federal",
+   "estado_radar": "suspeito",
+   "descricao_radar": "Dispositivos sobre Fundaf custeando saúde de servidores da Receita, auxílio-moradia de militares do DF a pensionistas, gestão de cargos de engenheiro/arquiteto/economista/estatístico/geólogo, nível superior para técnico do Banco Central e enquadramento de ex-territórios",
+   "quem_pos": "Congresso Nacional, no PLV relatado por Eduardo Gomes",
+   "quem_pos_partido": "PL-TO",
+   "quando": "Tramitação do PLV em outubro/2026; aprovado no Senado em 28/10/2026",
+   "impacto": "Temas estranhos ao adicional de fronteira entraram sem votação própria; foram vetados, mas o veto ainda pode ser derrubado",
+   "fonte_radar_url": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18809",
+   "termos_busca_no_texto": [
+    "Fundaf",
+    "auxílio-saúde",
+    "ex-território",
+    "auxílio-moradia",
+    "Banco Central"
+   ],
+   "ocorrencias_no_texto_exibido": [
+    {
+     "termo": "Fundaf",
+     "trecho_literal_contexto": " tratam os arts. 52 a 54 da referida Lei; regulamenta o processo de enquadramento dos servidores dos ex-Territórios; amplia o escopo do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a exigência de nível superior para ingresso no cargo de Técnico do Banco Central do Brasil; e transforma cargos ef"
+    },
+    {
+     "termo": "ex-território",
+     "trecho_literal_contexto": "e maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os arts. 52 a 54 da referida Lei; regulamenta o processo de enquadramento dos servidores dos ex-Territórios; amplia o escopo do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a "
+    },
+    {
+     "termo": "auxílio-moradia",
+     "trecho_literal_contexto": ".......................................................................................... .......................................................................................................................... XIV – auxílio-moradia – direito pecuniário mensal devido ao militar, na ativa e na inatividade, e ao pensionista militar, para auxiliar nas despesas com habitação para si e seus dependentes, conforme a Tabela III do Anexo IV desta Lei, regul"
+    },
+    {
+     "termo": "Banco Central",
+     "trecho_literal_contexto": "çoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a exigência de nível superior para ingresso no cargo de Técnico do Banco Central do Brasil; e transforma cargos efetivos vagos.  O Congresso Nacional decreta:  CAPÍTULO I DA INDENIZAÇÃO DE QUE TRATA A LEI Nº 12.855, DE 2 DE SETEMBRO DE 2013  Art. 1º A Lei nº 12.855, de 2 de setembro de 2013, passa a"
+    }
+   ],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  },
+  {
+   "evento_id": "2026-10-27-camara-dos-deputados-mpv-1-375-2026-plv-12-2026-simbolico",
+   "data": "2026-10-27",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "suspeito",
+   "descricao_radar": "PLV incluiu temas estranhos ao adicional de fronteira, como uso do Fundaf para auxílio-saúde da Receita Federal, enquadramento de servidores dos ex-territórios, exigência de nível superior para técnico do Banco Central, auxílio-moradia de militares do DF a pensionistas e transformação de cargos para a CVM",
+   "quem_pos": "Eduardo Gomes",
+   "quem_pos_partido": "PL-TO",
+   "quando": "Parecer da Comissão Mista aprovado em 01/09/2026",
+   "impacto": "Temas de carreiras e fundos sem relação com fronteira andaram juntos e a maior parte foi vetada pelo presidente em dezembro",
+   "fonte_radar_url": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18809",
+   "termos_busca_no_texto": [
+    "Fundaf",
+    "auxílio-saúde",
+    "ex-território",
+    "auxílio-moradia",
+    "Banco Central"
+   ],
+   "ocorrencias_no_texto_exibido": [
+    {
+     "termo": "Fundaf",
+     "trecho_literal_contexto": " tratam os arts. 52 a 54 da referida Lei; regulamenta o processo de enquadramento dos servidores dos ex-Territórios; amplia o escopo do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a exigência de nível superior para ingresso no cargo de Técnico do Banco Central do Brasil; e transforma cargos ef"
+    },
+    {
+     "termo": "ex-território",
+     "trecho_literal_contexto": "e maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os arts. 52 a 54 da referida Lei; regulamenta o processo de enquadramento dos servidores dos ex-Territórios; amplia o escopo do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a "
+    },
+    {
+     "termo": "auxílio-moradia",
+     "trecho_literal_contexto": ".......................................................................................... .......................................................................................................................... XIV – auxílio-moradia – direito pecuniário mensal devido ao militar, na ativa e na inatividade, e ao pensionista militar, para auxiliar nas despesas com habitação para si e seus dependentes, conforme a Tabela III do Anexo IV desta Lei, regul"
+    },
+    {
+     "termo": "Banco Central",
+     "trecho_literal_contexto": "çoamento das Atividades de Fiscalização (Fundaf); disciplina a gestão dos cargos de engenheiro, arquiteto, economista, estatístico e geólogo; estabelece a exigência de nível superior para ingresso no cargo de Técnico do Banco Central do Brasil; e transforma cargos efetivos vagos.  O Congresso Nacional decreta:  CAPÍTULO I DA INDENIZAÇÃO DE QUE TRATA A LEI Nº 12.855, DE 2 DE SETEMBRO DE 2013  Art. 1º A Lei nº 12.855, de 2 de setembro de 2013, passa a"
+    }
+   ],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Amplia o rol de Carreiras e Planos Especiais\nde Cargos cujos ocupantes fazem jus à\nindenização de que trata a Lei nº 12.855, de\n2 de setembro de 2013; altera o\ndisciplinamento da vantagem; altera a Lei\nnº 15.367, de 30 de março de 2026, para\nadmitir que as pessoas de que tratam o\nart. 6º da Emenda Constitucional nº 79, de\n27 de maio de 2014, e o art. 6º da Emenda\nConstitucional nº 98, de 6 de dezembro de\n2017, exerçam o direito de opção de que\ntratam os arts. 52 a 54 da referida Lei;\nregulamenta o processo de enquadramento\ndos servidores dos ex-Territórios; amplia o\nescopo do Fundo Especial de\nDesenvolvimento e Aperfeiçoamento das\nAtividades de Fiscalização (Fundaf);\ndisciplina a gestão dos cargos de\nengenheiro, arquiteto, economista,\nestatístico e geólogo; estabelece a exigência\nde nível superior para ingresso no cargo de\nTécnico do Banco Central do Brasil; e\ntransforma cargos efetivos vagos.\n\nO Congresso Nacional decreta:\n\nCAPÍTULO I\nDA INDENIZAÇÃO DE QUE TRATA A LEI Nº 12.855,\nDE 2 DE SETEMBRO DE 2013\n\nArt. 1º A Lei nº 12.855, de 2 de setembro de 2013, passa a vigorar com as seguintes\nalterações:\n“Art. 1º É instituída indenização a ser concedida ao servidor público\nfederal regido pela Lei nº 8.112, de 11 de dezembro de 1990, e ao empregado\npúblico federal regido pela Consolidação das Leis do Trabalho, aprovada\npelo Decreto-Lei nº 5.452, de 1º de maio de 1943, em exercício nas unidades\ndos órgãos e entidades situados em localidades estratégicas vinculadas à\nprevenção, ao controle, à fiscalização e à repressão de delitos\ntransfronteiriços.\n§ 1º ..........................................................................................................\n\n..........................................................................................................................\nXIV – Plano de Carreiras e Cargos da Agência Brasileira de\nInteligência, de que trata a Lei nº 11.776, de 17 de setembro de 2008;\nXV – Carreira de Analista Técnico do Poder Executivo Federal, de que\ntrata a Lei nº 15.367, de 30 de março de 2026, em exercício na Polícia Federal\ne na Polícia Rodoviária Federal do Ministério da Justiça e Segurança Pública\ne na Secretaria Especial da Receita Federal do Brasil do Ministério da\nFazenda;\nXVI – Carreira de Auditoria Federal de Finanças e Controle, de que\ntrata o Decreto-Lei nº 2.346, de 23 de julho de 1987;\nXVII – Carreira de Fiscal Federal Agropecuário, de que trata a Lei\nnº 10.883, de 16 de junho de 2004;\nXVIII – Plano Geral de Cargos do Poder Executivo (PGPE),\nrelativamente aos ocupantes dos cargos de Agente de Atividades\nAgropecuárias, Agente de Inspeção Sanitária e Industrial de Produtos de\nOrigem Animal e Técnicos de Laboratório que exerçam atividades de\nfiscalização agropecuária;\nXIX – Plano de Carreiras e Cargos de Magistério Federal, regidos pela\nLei nº 12.772, de 28 de dezembro de 2012, e aos servidores dos cargos de\nTécnico-Administrativos em Educação, regidos pela Lei nº 11.091, de 12 de\njaneiro de 2005, em exercício nas Instituições Federais de Ensino vinculadas\nao Ministério da Educação;\nXX – Plano de Classificação de Cargos dos ex-Territórios Federais\n(PCC-Ext), de que trata a Lei nº 13.681, de 18 de junho de 2018, e aos\nempregados públicos alcançados pelas Emendas Constitucionais nºs 60, de\n11 de novembro de 2009, 79, de 27 de maio de 2014, e 98, de 6 de dezembro\nde 2017;\nXXI – Carreira Policial Civil dos extintos Territórios Federais do Acre,\nAmapá, Rondônia e Roraima, de que trata a Lei nº 11.358, de 19 de outubro\nde 2006;\nXXII – Carreira do Seguro Social, de que trata a Lei nº 10.855, de 1º de\nabril de 2004;\nXXIII – Carreiras e Plano Especial de Cargos das Agências\nReguladoras federais, compreendidas as carreiras das agências reguladoras\nfederais de que trata a Lei nº 10.871, de 20 de maio de 2004, abrangidas a\nAgência Nacional de Energia Elétrica (Aneel), a Agência Nacional do\nPetróleo, Gás Natural e Biocombustíveis (ANP), a Agência Nacional de\nTelecomunicações (Anatel), a Agência Nacional de Saúde Suplementar\n(ANS), a Agência Nacional de Transportes Terrestres (ANTT), a Agência\nNacional de Transportes Aquaviários (Antaq) e a Agência Nacional de\nAviação Civil (Anac), e a de que trata a Lei nº 10.768, de 19 de novembro de\n2003, as Carreiras e o Plano Especial de Cargos da Agência Nacional de\n\nMineração (ANM), de que trata a Lei nº 11.046, de 27 de dezembro de 2004,\ne as carreiras e os cargos das agências reguladoras federais alcançados pela\nLei nº 13.326, de 29 de julho de 2016, observado o disposto no art. 34 da Lei\nnº 10.871, de 20 de maio de 2004;\nXXIV – Plano Especial de Cargos da Superintendência da Zona Franca\nde Manaus (Suframa), de que trata a Lei nº 11.356, 19 de outubro de 2006;\nXXV – Plano Especial de Cargos da Fundação Nacional dos Povos\nIndígenas (Funai), de que trata a Lei nº 14.875, de 31 de maio de 2024.\n§ 2º As localidades estratégicas de que trata o caput deste artigo serão\ndefinidas por Município, em relação única, mediante ato do Ministério da\nGestão e da Inovação em Serviços Públicos, considerados os seguintes\ncritérios:\n..........................................................................................................................\nIII-A – Municípios localizados na Amazônia Legal; e\n..........................................................................................................................\n§ 3º A relação de Municípios de que trata o § 2º deste artigo será\ndivulgada em meio eletrônico de acesso público e poderá ser revista\nperiodicamente pelo Ministério da Gestão e da Inovação em Serviços\nPúblicos, observados os critérios previstos neste artigo.\n§ 4º Reconhecido o Município como localidade estratégica na forma do\n§ 2º, a indenização de que trata o caput será devida a todos os servidores\nocupantes de cargo efetivo das carreiras e dos planos especiais de cargos\nrelacionados no § 1º deste artigo que estejam em exercício em unidades\nsituadas no referido Município, vedado tratamento diferenciado entre órgãos\nou entidades quanto à mesma localidade.\n§ 5º Para fins de pagamento da indenização, os órgãos e entidades de\nexercício dos servidores identificarão e divulgarão as unidades situadas nos\nMunicípios relacionados na forma do § 2º deste artigo que atuem\nregularmente em atividades vinculadas à prevenção, ao controle, à\nfiscalização ou à repressão de delitos transfronteiriços.\n§ 6º Para os fins desta Lei, consideram-se de atuação estratégica\npermanente no enfrentamento do crime organizado, do tráfico ilícito de\ndrogas, da lavagem de dinheiro e dos crimes transnacionais as unidades\nintegrantes do Sistema Penitenciário Federal situadas em Municípios\nlocalizados na faixa de fronteira ou na Amazônia Legal, assegurada a\nindenização aos servidores abrangidos por esta Lei que nelas estejam em\nefetivo exercício.\n§ 7º A identificação das unidades de que trata o § 5º deste artigo não\npoderá exigir, para a concessão da indenização, demonstração individual de\ndesempenho direto, permanente ou ostensivo de atividade de campo,\nfiscalização externa ou repressão.” (NR)\n\n“Art. 2º A indenização de que trata o art. 1º desta Lei será devida por\ndia de efetivo trabalho nas unidades indicadas no referido artigo, situadas em\nlocalidades estratégicas, no valor de R$ 191,00 (cento e noventa e um reais).\n..........................................................................................................................\n§ 2º O pagamento da indenização de que trata o art. 1º desta Lei não\nserá devido nas hipóteses previstas nos incisos II, IV a VII, nas alíneas “c”,\n“e” e “f” do inciso VIII e nos incisos IX, X e XI do caput do art. 102 da Lei\nnº 8.112, de 11 de dezembro de 1990.\n..........................................................................................................................\n§ 5º O valor da indenização será corrigido periodicamente por ato do\nPoder Executivo.” (NR)\n“Art. 2º-A. A indenização de que trata o art. 1º desta Lei será devida ao\nservidor em exercício em unidade situada em localidade estratégica também\ndurante eventual deslocamento, por necessidade do serviço, para atuação em\noutra localidade, estratégica ou não, enquanto durar o deslocamento.\n§ 1º O servidor em exercício em unidade não situada em localidade\nestratégica poderá fazer jus à indenização nos dias de efetivo trabalho em\nlocalidade estratégica, quando participar de operação, missão, ação integrada\nou atividade temporária vinculada às finalidades previstas no art. 1º desta Lei,\nenquanto durar sua permanência.\n§ 2º O deslocamento de que trata o caput deste artigo não rompe, para\nfins de percepção da indenização, a vinculação funcional do servidor à\nunidade de exercício situada em localidade estratégica.\n§ 3º O disposto neste artigo não altera os critérios de definição de\nlocalidade estratégica, a identificação das unidades habilitadas ao pagamento\nda indenização ou os mecanismos de controle dos dias de efetivo trabalho\nprevistos em regulamento.\n§ 4º A participação em Programa de Gestão e Desempenho ou em\nregime de teletrabalho não afasta, por si só, o direito à indenização, desde\nque o servidor permaneça em exercício em unidade situada em localidade\nestratégica e mantenha residência na respectiva localidade ou em Município\nintegrante de sua área de deslocamento cotidiano, na forma de regulamento.\n§ 5º O requisito de residência previsto no § 4º deste artigo não se aplica\naos deslocamentos, às missões, às operações, às ações integradas ou às\natividades temporárias disciplinados neste artigo.\n§ 6º Para os participantes de Programa de Gestão e Desempenho, a\naferição dos dias de efetivo trabalho observará as entregas pactuadas e os\ndemais critérios estabelecidos em regulamento.\n§ 7º Respeitados os critérios de dificuldade de fixação de efetivo, não\nconstituem óbice ao pagamento da indenização de que trata o art. 1º desta Lei\no critério demográfico, o Índice de Desenvolvimento Humano (IDH), a\n\ncondição de capital de Estado ou a integração do Município em região\nmetropolitana estabelecida pelo poder público.”\n“Art. 3º A indenização de que trata o art. 1º desta Lei poderá ser paga\ncumulativamente com diárias.\nParágrafo único. O pagamento previsto no caput deste artigo não\npoderá ocorrer cumulativamente com outra parcela indenizatória de caráter\nassemelhado, assim entendida aquela cujo fato gerador seja o exercício, a\npermanência ou o trabalho do servidor na localidade.” (NR)\n\nCAPÍTULO II\nDOS SERVIDORES DOS EX-TERRITÓRIOS\n\nArt. 2º A Lei nº 13.681, de 18 de junho de 2018, passa a vigorar com as seguintes\nalterações:\n“Art. 2º ....................................................................................................\n..........................................................................................................................\nXIV – os técnicos em educação dos ex-Territórios Federais do Amapá,\nde Roraima e de Rondônia, que serão enquadrados na Lei nº 11.091, de 12\nde janeiro de 2005;\nXV – a pessoa que comprove ter mantido, em data anterior à\ntransformação dos ex-Territórios Federais do Amapá e de Roraima em\nEstados, na data da transformação ou entre a data da transformação e outubro\nde 1993, relação ou vínculo funcional, de caráter efetivo ou não, ou relação\nou vínculo empregatício, estatutário ou de trabalho com a administração\npública dos ex-Territórios Federais, dos Estados do Amapá e de Roraima ou\ndas prefeituras neles localizadas, ou relação ou vínculo funcional, de caráter\nefetivo ou não, ou relação ou vínculo empregatício, estatutário ou de trabalho,\ncom empresa pública ou sociedade de economia mista constituída pelos ex-\nTerritórios Federais do Amapá, de Roraima e de Rondônia, pela União ou\npelos Estados e Municípios para atuar em seus âmbitos, inclusive as extintas,\nobservado o disposto nos §§ 1º e 2º do art. 12 desta Lei e os demais requisitos\nestabelecidos nas Emendas Constitucionais nºs 60, de 11 de novembro de\n2009, 79, de 27 de maio de 2014, e 98, de 6 de dezembro de 2017.\n...............................................................................................................” (NR)\n“Art. 15-B. A vantagem pessoal denominada V.P. Parecer FC 03/89,\npercebida pelos servidores ativos, aposentados e pensionistas do quadro em\nextinção dos ex-Territórios Federais, não é objeto de incidência do disposto\nno art. 103 do Decreto-Lei nº 200, de 25 de fevereiro de 1967, e sujeita-se\naos mesmos percentuais de revisão ou antecipação dos vencimentos dos\nservidores públicos federais.\n§ 1º Ficam convalidados os reajustes concedidos à vantagem pessoal\ndenominada V.P. Parecer FC 03/89, percebida pelos servidores do quadro em\n\nextinção dos ex-Territórios Federais, inclusive os ainda não implementados,\nmantidos seus efeitos financeiros para todos os fins, vedado o desconto, a\nqualquer título, de valores referentes a períodos anteriores à publicação desta\nLei.\n§ 2º Os efeitos financeiros dos atos administrativos praticados com\nfundamento no disposto no caput deste artigo são preservados para todos os\nefeitos e são insuscetíveis de redução, compensação ou absorção.”\n“Art. 24-B. Os servidores oriundos do quadro em extinção dos ex-\nTerritórios do Amapá e de Roraima que aderiram ao programa instituído pela\nLei nº 9.468, de 10 de julho de 1997, e pela Medida Provisória nº 1.917-1, de\n27 de agosto de 1999, estão amparados pelo disposto na Emenda\nConstitucional nº 98, de 6 de dezembro de 2017, e poderão integrar o quadro\nem extinção da administração pública federal.”\nArt. 3º Os servidores ocupantes dos cargos de Fiscal e de Auxiliar de Fiscal do\nGrupo Tributação, Arrecadação e Fiscalização, de que tratam o inciso III do caput do art. 2º\ne o inciso III do caput do art. 3º da Lei nº 6.550, de 5 de julho de 1978, a que se referem o\nart. 7º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 5º da Emenda\nConstitucional nº 98, de 6 de dezembro de 2017, ficam enquadrados no cargo de Fiscal de\nTributos do quadro em extinção dos ex-Territórios Federais do Amapá e de Roraima,\nobservado o disposto no inciso V do caput do art. 3º da Lei nº 13.681, de 18 de junho de\n2018.\nParágrafo único. O disposto no caput deste artigo aplica-se aos servidores ativos,\naposentados e pensionistas, vedado o pagamento, a qualquer título, de valores referentes a\nperíodos anteriores à publicação desta Lei.\n\nCAPÍTULO III\nDA TRANSFORMAÇÃO DE CARGOS EFETIVOS VAGOS\n\nArt. 4º Ficam transformados, no âmbito do Poder Executivo federal, na forma do\nAnexo desta Lei, 254 (duzentos e cinquenta e quatro) cargos efetivos vagos em 50 (cinquenta)\ncargos efetivos vagos.\nParágrafo único. O provimento dos cargos efetivos transformados de que trata o\ncaput deste artigo será realizado nos termos do § 1º do art. 169 da Constituição Federal,\nconforme as necessidades do serviço.\nArt. 5º A transformação de cargos a que se refere o art. 4º desta Lei será realizada\nsem aumento de despesa, mediante compensação financeira entre os valores correspondentes\nà totalidade da remuneração dos cargos a serem criados e os valores correspondentes à\ntotalidade da remuneração dos cargos a serem transformados, vedada a produção de efeitos\nretroativos.\n\nCAPÍTULO IV\nDISPOSIÇÕES FINAIS\n\nArt. 6º O parágrafo único do art. 6º do Decreto-Lei nº 1.437, de 17 de dezembro\nde 1975, passa a vigorar acrescido da seguinte alínea “d”:\n“Art. 6º ....................................................................................................\nParágrafo único. ......................................................................................\n..........................................................................................................................\nd) a saúde dos servidores da Carreira Tributária e Aduaneira da Receita\nFederal do Brasil e demais servidores em exercício na Secretaria Especial da\nReceita Federal do Brasil, ativos e aposentados, pensionistas, bem como de\nseus dependentes, inclusive por meio de ressarcimento de gastos\ncomprovados, observada a disponibilidade orçamentária e financeira, nos\nlimites estabelecidos em ato do Secretário Especial da Receita Federal do\nBrasil.” (NR)\nArt. 7º O inciso XIV do caput do art. 3º da Lei nº 10.486, de 4 de julho de 2002,\npassa a vigorar com a seguinte redação:\n“Art. 3º ....................................................................................................\n..........................................................................................................................\nXIV – auxílio-moradia – direito pecuniário mensal devido ao militar,\nna ativa e na inatividade, e ao pensionista militar, para auxiliar nas despesas\ncom habitação para si e seus dependentes, conforme a Tabela III do Anexo\nIV desta Lei, regulamentado pelo governo do Distrito Federal;\n...............................................................................................................” (NR)\nArt. 8º A Lei nº 12.277, de 30 de junho de 2010, passa a vigorar com as seguintes\nalterações:\n“Art. 19-B. Os ocupantes dos cargos de provimento efetivo de nível\nsuperior de Engenheiro, Arquiteto, Economista, Estatístico e Geólogo,\nregidos pela Lei nº 8.112, de 11 de dezembro de 1990, integrantes dos Planos\nde Carreiras e de Cargos referidos no Anexo XII desta Lei terão lotação no\nMinistério da Gestão e da Inovação em Serviços Públicos, na qualidade de\nórgão supervisor, e exercício descentralizado em órgãos da administração\npública federal direta com competências relativas às políticas públicas\nconforme as atribuições de cada cargo.\n§ 1º Compete ao Ministério da Gestão e da Inovação em Serviços\nPúblicos definir o órgão de exercício descentralizado dos ocupantes dos\ncargos de que trata este artigo.\n§ 2º No interesse da administração, o órgão supervisor poderá definir o\nexercício descentralizado provisório dos servidores ocupantes dos cargos\nefetivos de que trata o caput deste artigo em autarquias e fundações.”\n“Art. 22. ..................................................................................................\n..........................................................................................................................\n§ 12. ........................................................................................................\n..........................................................................................................................\n\nII – (revogado);\nIII – quando cedidos para órgãos ou entidades do Poder Executivo\nfederal para o exercício de Cargo Comissionado Executivo (CCE) ou de\nFunção Comissionada Executiva (FCE) de nível mínimo 10 ou equivalente;\nIII-A – quando cedidos para órgãos ou entidades de outros Poderes da\nUnião para o exercício de CCE ou de FCE de nível mínimo 10 ou\nequivalente;\n..........................................................................................................................\nIV-A – quando cedidos para o exercício de cargos de Secretário de\nEstado ou do Distrito Federal, de cargos em comissão de nível equivalente\nou superior ao de CCE ou de FCE de nível 10 ou de dirigente máximo de\nentidade da administração pública no âmbito dos Estados, do Distrito\nFederal, de prefeitura de capital ou de Município com mais de 100.000 (cem\nmil) habitantes;\n...............................................................................................................” (NR)\nArt. 9º O exercício descentralizado dos servidores de que trata o art. 19-B da Lei\nnº 12.277, de 30 de junho de 2010, será mantido conforme a situação da lotação no início da\nvigência desta Lei.\nArt. 10. O § 1º do art. 6º da Lei nº 9.650, de 27 de maio de 1998, passa a vigorar\ncom a seguinte alteração:\n“Art. 6º ....................................................................................................\n§ 1º O concurso público a que se refere o caput deste artigo exigirá\ndiploma de nível superior para ingresso em todos os cargos e realizar-se-á:\n...............................................................................................................” (NR)\nArt. 11. Ficam convalidados os pagamentos da indenização de que trata a Lei\nnº 12.855, de 2 de setembro de 2013, efetuados aos servidores integrantes da Carreira de\nAnalista Técnico do Poder Executivo Federal, disciplinada pela Lei nº 15.367, de 30 de março\nde 2026, em exercício na Polícia Federal e na Polícia Rodoviária Federal do Ministério da\nJustiça e Segurança Pública e na Secretaria Especial da Receita Federal do Brasil do\nMinistério da Fazenda, no período de 31 de março de 2026 até a data de entrada em vigor\ndesta Lei.\nArt. 12. Até a edição da relação única de Municípios de que trata o § 2º do art. 1º\nda Lei nº 12.855, de 2 de setembro de 2013, permanecem aplicáveis, para fins de pagamento\nda indenização, os atos vigentes de definição de localidades estratégicas relativos às\nrespectivas carreiras e planos de cargos.\nParágrafo único. Durante o período de que trata o caput deste artigo, reconhecido\no Município como localidade estratégica em ato vigente relativo a qualquer das carreiras ou\nplanos especiais de cargos relacionados no § 1º do art. 1º da Lei nº 12.855, de 2 de setembro\nde 2013, a indenização é devida a todos os servidores dessas carreiras e planos em exercício\nem unidades situadas no referido Município, vedado tratamento diferenciado entre órgãos ou\nentidades quanto à mesma localidade.\n\nArt. 13. O valor da indenização previsto no caput do art. 2º da Lei nº 12.855, de\n2 de setembro de 2013, na redação dada por esta Lei, produzirá efeitos financeiros a partir de\n1º de janeiro de 2027.\nArt. 14. Ficam revogados:\nI – os seguintes dispositivos da Lei nº 15.367, de 30 de março de 2026:\na) a Tabela “a” do Anexo VIII; e\nb) a Tabela “a” do Anexo IX; e\nII – o inciso II do § 12 do art. 22 da Lei nº 12.277, de 30 de junho de 2010.\nArt. 15. Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nivb/plv26-012 (mpv nº 1375/2026)\n\nANEXO\nTRANSFORMAÇÃO DE CARGOS EFETIVOS VAGOS EM CARGOS EFETIVOS\n\na) Cargos efetivos vagos a serem transformados:\n\nCÓDIGO\nCÓDIGO DENOMINAÇÃO NOME DO\nDO NÍVEL QUANTIDADE\nDO ÓRGÃO DO GRUPO CARGO\nCARGO\n\nPLANO\nESPECIAL DE AGENTE\n17600 CARGOS DO 489202 ADMINISTRA NI 254\nMINISTÉRIO TIVO\nDA FAZENDA\n\nTOTAL 254\n\nb) Cargos criados mediante transformação:\n\nCÓDIGO\nCÓDIGO DENOMINAÇÃO NOME DO\nDO NÍVEL QUANTIDADE\nDO ÓRGÃO DO GRUPO CARGO\nCARGO\n\nCARREIRA DE\nINSPETOR\nFISCALIZAÇÃO\nFEDERAL DO\n45203 DA COMISSÃO 641001 NS 50\nMERCADO DE\nDE VALORES\nCAPITAIS\nMOBILIÁRIOS\n\nTOTAL 50",
+ "versao_selo": "Texto aprovado (versão votada)",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fe60a061-91f1-430d-ab25-7e009025cb76?ts=1796401813299&rendition_principal=S&disposition=inline",
+ "fonte_texto_rotulo": "Texto Aprovado (11/11/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 22481,
+ "sha256_texto": "ce4d3a0fe33f2e38cffb5c1c62b08bf139ba8e65cc074a8cbae8f6aebe29bd99"
+}

@@ -1,0 +1,854 @@
+{
+ "dispositivo": "MPV 1.393/2026",
+ "slug": "mpv-1393-2026",
+ "sigla": "MPV",
+ "numero": 1393,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-12-17-camara-dos-deputados-mpv-1-393-2026-plv-17-2026-retorno-do-senado-simbolico",
+  "2026-12-16-senado-federal-mpv-1-393-2026-desenrola-brasil-3-0-destaque-sobre-multas-por-preco-abusivo-de-combu",
+  "2026-12-15-camara-dos-deputados-mpv-1-393-2026-plv-17-2026-nominal",
+  "previa-2026-12-17-camara-mpv-1393-2026-retorno"
+ ],
+ "titulo_simples": "Desenrola 3.0 volta com multas de combustíveis restabelecidas",
+ "ementa_oficial": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175870",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Medida Provisória (25/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d8b27a9f-8d35-40cd-be64-d60c5730b945?ts=1797633809024&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo (25/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/de9cbeaa-75c1-472a-a3e1-2958fc878edb?ts=1797633809081&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de Emendas (14/10/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e920b56c-2786-4eb3-9568-e6df27f9ff84?ts=1797633807482&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer (15/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7b846bd4-cda3-4e41-86f1-61bb56ae72d7?ts=1797633809457&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo (15/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3119234a-2e5e-42b9-9201-cda2b5b1c147?ts=1797633808918&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (18/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/657bd2ed-007d-4aad-baf6-726c29c9719a?ts=1797633805656&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (17/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aece7b9e-4cd1-453c-9fc3-9d5beb4fc136?ts=1797633805437&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo (18/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/69735b66-aa07-4d76-b532-9296887fb41d?ts=1797633807595&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d8b27a9f-8d35-40cd-be64-d60c5730b945?ts=1797633809024&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2852ef5-fc13-41be-966a-6826edb09390?ts=1797633807174&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9283abe7-9f57-47ee-b674-94200b11837d?ts=1797633807876&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34c15698-8312-43a7-bb49-86a6dd8fdf4c?ts=1797633805256&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c0c8fdb7-a2e3-493b-91cd-9e0529c3b44f?ts=1797633810240&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aece7b9e-4cd1-453c-9fc3-9d5beb4fc136?ts=1797633805437&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/657bd2ed-007d-4aad-baf6-726c29c9719a?ts=1797633805656&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f72e96a8-9be9-4d28-92e5-30c85bc4775b?ts=1797633810714&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c4024f09-1e76-41ba-954a-b866512e48a0?ts=1797633808785&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d357f946-201a-4292-b6b3-132cc5a254a2?ts=1797633810295&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7b846bd4-cda3-4e41-86f1-61bb56ae72d7?ts=1797633809457&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/829eefdf-5fa7-40a4-b3f1-0158c6d843ed?ts=1797633808027&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c2d95d76-94e1-45e1-9e02-144bd4cc3509?ts=1797633805994&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b611da12-8c33-4bd2-9e54-80d6bb413271?ts=1797633807231&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c516149e-e9a2-432e-8cdd-5fb92e3b9d79?ts=1797633805730&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fd05c5d0-8c5a-44fa-a34d-aaf294c5bcb0?ts=1797633805791&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2c15772c-fdcb-4f5e-8215-029c6e09b7c1?ts=1797633808849&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/64c0b8b0-cdd7-46c6-82dd-dd42d31f7147?ts=1797633806491&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c69618cc-5bfb-4d0d-bafc-d2dccc7ff0b6?ts=1797633806546&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/25fc6213-cd6f-4ef8-a9d1-04e5c19b1c81?ts=1797633806599&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3f4ad411-a969-4b09-914b-1973891e3f47?ts=1797633806652&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a507ec0-dcd1-4797-a7ff-f263a3401adc?ts=1797633807536&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/306389ca-8088-478c-a8bf-3e4eefeb1e3c?ts=1797633809139&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7876212b-acc8-4440-8986-70df1a990fbc?ts=1797633805911&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8cbacce2-ee11-4923-922e-533fdb78ed60?ts=1797633811093&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/05c43ccf-e34c-4189-a443-2fff876bc8d3?ts=1797633811158&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/22461b48-2416-4b4a-8e8f-d3d62239ea33?ts=1797633809813&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/06697357-968c-4d9d-950d-bd7410c805c6?ts=1797633808345&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8326ec99-4413-4e93-836d-d6bef2928515?ts=1797633810901&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/058f162d-390a-4e35-86f7-8c3055f30182?ts=1797633810961&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ae76cfb0-c4c4-4ec3-a087-623700e08341?ts=1797633811030&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8b38902c-ee05-44ec-b628-e1433e21187e?ts=1797633806710&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0382b91d-f9ae-4467-be3c-7bb51e955d4e?ts=1797633809204&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/938eeb34-850d-41b5-b182-993fb4c50b28?ts=1797633808977&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/68d09514-a537-4efb-a3aa-ecc6fcc33a01?ts=1797633805845&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/98d8246f-0fe1-4c80-a34e-d2ebe78a3d91?ts=1797633810775&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/05b829f0-3193-4ab1-8ac5-7c8e38e5731a?ts=1797633808712&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7a8f2c03-8d1e-4886-87cf-aacc06c0ab4d?ts=1797633810577&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9a49108f-58a8-4d37-900c-d2964b450001?ts=1797633810653&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/66969666-02cd-4180-9e46-326b17f26ceb?ts=1797633806862&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/062ad8c6-2c2d-4c0a-93ba-bfe5330298d7?ts=1797633806931&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0a1af4c9-9711-498f-bad1-d5a9c7668315?ts=1797633808286&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/483322d5-5a24-408d-844e-af5df343b33f?ts=1797633807345&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5ec19f1e-f217-4df5-afe2-51dcfb2b02aa?ts=1797633807288&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7dd248b3-7bca-4037-a368-2aa9b28e13b5?ts=1797633808474&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0c770f00-1213-40f0-966c-dd8aa04c20c7?ts=1797633806997&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/58c05cd6-23af-476c-ad38-bd096bbbfb97?ts=1797633809516&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ba104da5-d0c4-4443-a5de-f7d1419cd588?ts=1797633808408&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4560287f-b7f6-4f54-aa3a-65f4639d5d6d?ts=1797633810428&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e920b56c-2786-4eb3-9568-e6df27f9ff84?ts=1797633807482&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f581f251-902d-4a55-a084-42737e28b0f5?ts=1797633806433&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d50a774d-d402-4608-a893-2d356f3b07a5?ts=1797633807665&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/632fe645-e328-4ff8-9277-d68ca1b6d84a?ts=1797633808567&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c99450d8-3360-41d7-ad0b-3c6c1ce9edf9?ts=1797633811245&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/48a43af0-f7d5-4592-8031-1d325e4c6053?ts=1797633806145&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0f5f381c-c0d9-445c-9603-6ddb03c71d58?ts=1797633806796&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/35a56eb6-dd57-47f7-b03f-c4e22a11a118?ts=1797633807102&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/87bd0b77-ef06-4d4d-be6d-459b0d83bbd1?ts=1797633810077&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/550901cc-fe15-4173-b5c9-2154fe2fd3e7?ts=1797633809602&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8e0d9d46-0cb8-4223-a211-b63c77f177e4?ts=1797633810170&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5470b87d-62c6-4cb3-83d4-c0be2784d780?ts=1797633810508&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/80a9cbf1-4e3d-40cf-a0fd-20c390323ebc?ts=1797633809678&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/82fa3e1a-4e14-473d-821b-746961322e27?ts=1797633809900&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9c7be8e-df5a-43c7-8424-9c6b6ebde49a?ts=1797633809984&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c9057bf0-777d-411c-ba6b-e7fe2889d82a?ts=1797633811334&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c3d25d95-6642-47e7-a7bc-64d6b5c0a168?ts=1797633807752&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/edcb25d8-f198-4e22-9552-27c1de641bb9?ts=1797633807969&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/de9cbeaa-75c1-472a-a3e1-2958fc878edb?ts=1797633809081&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/316b7ddf-9adb-4ea1-a6b6-eaa579186a61?ts=1797633809760&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9031e358-eb92-4d62-a7c2-91b79b488e72?ts=1797633808101&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f555dc50-d139-4365-bee5-a97eb9905a76?ts=1797633807411&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8bd9b2c8-1b78-4938-9037-2d8347c3686f?ts=1797633809330&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ad4714d7-7b8f-4839-aa7a-6a55c3e7a436?ts=1797633806270&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e919f8a0-4cfe-4949-ae14-54ac48dde0eb?ts=1797633806340&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c700c18d-481a-4484-b157-cfccdb4365df?ts=1797633808222&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d49488b7-207f-4ca7-86e7-486df09e9cb5?ts=1797633809392&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/33d35e63-f1bd-426e-bbb0-2b685c826cf3?ts=1797633808653&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/be8fa235-0de6-4e35-b300-57a754794fe9?ts=1797633810846&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3119234a-2e5e-42b9-9201-cda2b5b1c147?ts=1797633808918&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/349fb5c4-f232-4d50-955d-15d32aa107c9?ts=1797633807814&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2b1f20a5-653b-4baa-89d4-8f1703b8166e?ts=1797633809269&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/69735b66-aa07-4d76-b532-9296887fb41d?ts=1797633807595&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8fcd67d2-de40-4bb6-b59c-bf768c914351?ts=1797633810364&disposition=inline"
+  },
+  {
+   "rotulo": "EMENDA 1 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c2d95d76-94e1-45e1-9e02-144bd4cc3509?ts=1797633811381&disposition=inline&ts=1797633811381"
+  },
+  {
+   "rotulo": "EMENDA 2 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/829eefdf-5fa7-40a4-b3f1-0158c6d843ed?ts=1797633811467&disposition=inline&ts=1797633811467"
+  },
+  {
+   "rotulo": "EMENDA 3 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b611da12-8c33-4bd2-9e54-80d6bb413271?ts=1797633811553&disposition=inline&ts=1797633811553"
+  },
+  {
+   "rotulo": "EMENDA 4 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c516149e-e9a2-432e-8cdd-5fb92e3b9d79?ts=1797633811633&disposition=inline&ts=1797633811633"
+  },
+  {
+   "rotulo": "EMENDA 5 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fd05c5d0-8c5a-44fa-a34d-aaf294c5bcb0?ts=1797633811640&disposition=inline&ts=1797633811640"
+  },
+  {
+   "rotulo": "EMENDA 6 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/64c0b8b0-cdd7-46c6-82dd-dd42d31f7147?ts=1797633811648&disposition=inline&ts=1797633811648"
+  },
+  {
+   "rotulo": "EMENDA 7 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c69618cc-5bfb-4d0d-bafc-d2dccc7ff0b6?ts=1797633811655&disposition=inline&ts=1797633811655"
+  },
+  {
+   "rotulo": "EMENDA 8 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/25fc6213-cd6f-4ef8-a9d1-04e5c19b1c81?ts=1797633811661&disposition=inline&ts=1797633811661"
+  },
+  {
+   "rotulo": "EMENDA 9 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3f4ad411-a969-4b09-914b-1973891e3f47?ts=1797633811668&disposition=inline&ts=1797633811668"
+  },
+  {
+   "rotulo": "EMENDA 10 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2c15772c-fdcb-4f5e-8215-029c6e09b7c1?ts=1797633811388&disposition=inline&ts=1797633811388"
+  },
+  {
+   "rotulo": "EMENDA 11 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a507ec0-dcd1-4797-a7ff-f263a3401adc?ts=1797633811395&disposition=inline&ts=1797633811395"
+  },
+  {
+   "rotulo": "EMENDA 12 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/306389ca-8088-478c-a8bf-3e4eefeb1e3c?ts=1797633811402&disposition=inline&ts=1797633811402"
+  },
+  {
+   "rotulo": "EMENDA 13 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8cbacce2-ee11-4923-922e-533fdb78ed60?ts=1797633811409&disposition=inline&ts=1797633811409"
+  },
+  {
+   "rotulo": "EMENDA 14 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/05c43ccf-e34c-4189-a443-2fff876bc8d3?ts=1797633811416&disposition=inline&ts=1797633811416"
+  },
+  {
+   "rotulo": "EMENDA 15 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/22461b48-2416-4b4a-8e8f-d3d62239ea33?ts=1797633811422&disposition=inline&ts=1797633811422"
+  },
+  {
+   "rotulo": "EMENDA 16 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7876212b-acc8-4440-8986-70df1a990fbc?ts=1797633811439&disposition=inline&ts=1797633811439"
+  },
+  {
+   "rotulo": "EMENDA 17 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/06697357-968c-4d9d-950d-bd7410c805c6?ts=1797633811446&disposition=inline&ts=1797633811446"
+  },
+  {
+   "rotulo": "EMENDA 18 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8326ec99-4413-4e93-836d-d6bef2928515?ts=1797633811452&disposition=inline&ts=1797633811452"
+  },
+  {
+   "rotulo": "EMENDA 19 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/058f162d-390a-4e35-86f7-8c3055f30182?ts=1797633811460&disposition=inline&ts=1797633811460"
+  },
+  {
+   "rotulo": "EMENDA 20 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ae76cfb0-c4c4-4ec3-a087-623700e08341?ts=1797633811476&disposition=inline&ts=1797633811476"
+  },
+  {
+   "rotulo": "EMENDA 21 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0382b91d-f9ae-4467-be3c-7bb51e955d4e?ts=1797633811482&disposition=inline&ts=1797633811482"
+  },
+  {
+   "rotulo": "EMENDA 22 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/938eeb34-850d-41b5-b182-993fb4c50b28?ts=1797633811489&disposition=inline&ts=1797633811489"
+  },
+  {
+   "rotulo": "EMENDA 23 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8b38902c-ee05-44ec-b628-e1433e21187e?ts=1797633811495&disposition=inline&ts=1797633811495"
+  },
+  {
+   "rotulo": "EMENDA 24 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/68d09514-a537-4efb-a3aa-ecc6fcc33a01?ts=1797633811502&disposition=inline&ts=1797633811502"
+  },
+  {
+   "rotulo": "EMENDA 25 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/98d8246f-0fe1-4c80-a34e-d2ebe78a3d91?ts=1797633811511&disposition=inline&ts=1797633811511"
+  },
+  {
+   "rotulo": "EMENDA 26 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/05b829f0-3193-4ab1-8ac5-7c8e38e5731a?ts=1797633811518&disposition=inline&ts=1797633811518"
+  },
+  {
+   "rotulo": "EMENDA 27 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7a8f2c03-8d1e-4886-87cf-aacc06c0ab4d?ts=1797633811527&disposition=inline&ts=1797633811527"
+  },
+  {
+   "rotulo": "EMENDA 28 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9a49108f-58a8-4d37-900c-d2964b450001?ts=1797633811534&disposition=inline&ts=1797633811534"
+  },
+  {
+   "rotulo": "EMENDA 29 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0a1af4c9-9711-498f-bad1-d5a9c7668315?ts=1797633811541&disposition=inline&ts=1797633811541"
+  },
+  {
+   "rotulo": "EMENDA 30 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/66969666-02cd-4180-9e46-326b17f26ceb?ts=1797633811564&disposition=inline&ts=1797633811564"
+  },
+  {
+   "rotulo": "EMENDA 31 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/062ad8c6-2c2d-4c0a-93ba-bfe5330298d7?ts=1797633811574&disposition=inline&ts=1797633811574"
+  },
+  {
+   "rotulo": "EMENDA 32 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/483322d5-5a24-408d-844e-af5df343b33f?ts=1797633811581&disposition=inline&ts=1797633811581"
+  },
+  {
+   "rotulo": "EMENDA 33 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5ec19f1e-f217-4df5-afe2-51dcfb2b02aa?ts=1797633811587&disposition=inline&ts=1797633811587"
+  },
+  {
+   "rotulo": "EMENDA 34 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7dd248b3-7bca-4037-a368-2aa9b28e13b5?ts=1797633811595&disposition=inline&ts=1797633811595"
+  },
+  {
+   "rotulo": "EMENDA 35 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/58c05cd6-23af-476c-ad38-bd096bbbfb97?ts=1797633811604&disposition=inline&ts=1797633811604"
+  },
+  {
+   "rotulo": "EMENDA 36 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0c770f00-1213-40f0-966c-dd8aa04c20c7?ts=1797633811612&disposition=inline&ts=1797633811612"
+  },
+  {
+   "rotulo": "EMENDA 37 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ba104da5-d0c4-4443-a5de-f7d1419cd588?ts=1797633811619&disposition=inline&ts=1797633811619"
+  },
+  {
+   "rotulo": "EMENDA 38 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4560287f-b7f6-4f54-aa3a-65f4639d5d6d?ts=1797633811626&disposition=inline&ts=1797633811626"
+  },
+  {
+   "rotulo": "Autógrafo - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aece7b9e-4cd1-453c-9fc3-9d5beb4fc136?ts=1797633805437&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFSF 1914/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/349fb5c4-f232-4d50-955d-15d32aa107c9?ts=1797633807814&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "RQS 955/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/edcb25d8-f198-4e22-9552-27c1de641bb9?ts=1797633807969&disposition=inline"
+  },
+  {
+   "rotulo": "RQS 953/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c9057bf0-777d-411c-ba6b-e7fe2889d82a?ts=1797633811334&disposition=inline"
+  },
+  {
+   "rotulo": "RQS 954/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c3d25d95-6642-47e7-a7bc-64d6b5c0a168?ts=1797633807752&disposition=inline"
+  },
+  {
+   "rotulo": "RQS 929/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/82fa3e1a-4e14-473d-821b-746961322e27?ts=1797633809900&disposition=inline"
+  },
+  {
+   "rotulo": "RQS 928/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9c7be8e-df5a-43c7-8424-9c6b6ebde49a?ts=1797633809984&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de PLV",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c0c8fdb7-a2e3-493b-91cd-9e0529c3b44f?ts=1797633810240&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 348/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/33d35e63-f1bd-426e-bbb0-2b685c826cf3?ts=1797633808653&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3119234a-2e5e-42b9-9201-cda2b5b1c147?ts=1797633808918&disposition=inline"
+  },
+  {
+   "rotulo": "PLV 17/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9283abe7-9f57-47ee-b674-94200b11837d?ts=1797633807876&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Requerimento",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/80a9cbf1-4e3d-40cf-a0fd-20c390323ebc?ts=1797633809678&disposition=inline"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d49488b7-207f-4ca7-86e7-486df09e9cb5?ts=1797633809392&disposition=inline"
+  },
+  {
+   "rotulo": "Ata",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/be8fa235-0de6-4e35-b300-57a754794fe9?ts=1797633810846&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo - Complementação",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d357f946-201a-4292-b6b3-132cc5a254a2?ts=1797633810295&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 1/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7b846bd4-cda3-4e41-86f1-61bb56ae72d7?ts=1797633809457&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo - Complementação",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c4024f09-1e76-41ba-954a-b866512e48a0?ts=1797633808785&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 8/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8e0d9d46-0cb8-4223-a211-b63c77f177e4?ts=1797633810170&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 9/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5470b87d-62c6-4cb3-83d4-c0be2784d780?ts=1797633810508&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 7/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/87bd0b77-ef06-4d4d-be6d-459b0d83bbd1?ts=1797633810077&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 6/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/35a56eb6-dd57-47f7-b03f-c4e22a11a118?ts=1797633807102&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 1/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d50a774d-d402-4608-a893-2d356f3b07a5?ts=1797633807665&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 2/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/632fe645-e328-4ff8-9277-d68ca1b6d84a?ts=1797633808567&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 3/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c99450d8-3360-41d7-ad0b-3c6c1ce9edf9?ts=1797633811245&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 4/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/48a43af0-f7d5-4592-8031-1d325e4c6053?ts=1797633806145&disposition=inline"
+  },
+  {
+   "rotulo": "REQ 5/2026 - MPV 1393/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0f5f381c-c0d9-445c-9603-6ddb03c71d58?ts=1797633806796&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f72e96a8-9be9-4d28-92e5-30c85bc4775b?ts=1797633810714&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ad4714d7-7b8f-4839-aa7a-6a55c3e7a436?ts=1797633806270&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e919f8a0-4cfe-4949-ae14-54ac48dde0eb?ts=1797633806340&disposition=inline"
+  },
+  {
+   "rotulo": "Requerimento",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f581f251-902d-4a55-a084-42737e28b0f5?ts=1797633806433&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e920b56c-2786-4eb3-9568-e6df27f9ff84?ts=1797633807482&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9031e358-eb92-4d62-a7c2-91b79b488e72?ts=1797633808101&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/316b7ddf-9adb-4ea1-a6b6-eaa579186a61?ts=1797633809760&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2852ef5-fc13-41be-966a-6826edb09390?ts=1797633807174&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/de9cbeaa-75c1-472a-a3e1-2958fc878edb?ts=1797633809081&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-12-17-camara-dos-deputados-mpv-1-393-2026-plv-17-2026-retorno-do-senado-simbolico",
+   "data": "2026-12-17",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "confirmado",
+   "descricao_radar": "Multas por preço abusivo de combustíveis e incorporações de outros programas (Gás do Povo, Minha Casa Minha Vida/FGHab, FCVS, portabilidade INSS) no projeto de conversão do Desenrola",
+   "quem_pos": "Governo Federal (multas no texto original) e Cid Gomes (incorporações, a pedido do governo/Caixa)",
+   "quem_pos_partido": "PSB-CE",
+   "quando": "Multas desde a MP de 25/09/2026; incorporações no parecer de dezembro/2026; restabelecimento em 17/12/2026",
+   "impacto": "Mesmo achado confirmado nos eventos de 15/12 (Câmara nominal) e 16/12 (Senado) do escopo; fonte chama expressamente de jabuti do governo. Evento distinto, contado separadamente.",
+   "fonte_radar_url": "https://eixos.com.br/combustiveis-e-bioenergia/senado-desidrata-penas-por-preco-abusivo-de-combustiveis/",
+   "termos_busca_no_texto": [
+    "9.847",
+    "preço abusivo",
+    "combustível",
+    "Gás do Povo",
+    "FCVS",
+    "portabilidade"
+   ],
+   "ocorrencias_no_texto_exibido": [
+    {
+     "termo": "9.847",
+     "trecho_literal_contexto": "edores Individuais Inadimplentes – Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável;  II – altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor) e a Lei nº 9.847, de 26 de outubro de 1999, para  CÂMARA DOS DEPUTADOS  aumentar os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis, biocombustíveis e derivados de petróleo; "
+    },
+    {
+     "termo": "Gás do Povo",
+     "trecho_literal_contexto": "lia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).  O Congresso Nacional decreta:  Art. 1º Esta Lei:  I – altera a Lei nº"
+    },
+    {
+     "termo": "FCVS",
+     "trecho_literal_contexto": "áveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários "
+    },
+    {
+     "termo": "portabilidade",
+     "trecho_literal_contexto": "ção de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).  O Congresso Nacional decreta:  Art. 1º Esta Lei:  I – altera a Lei nº 14.690, de 3 de outubro "
+    }
+   ],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  },
+  {
+   "evento_id": "2026-12-16-senado-federal-mpv-1-393-2026-desenrola-brasil-3-0-destaque-sobre-multas-por-preco-abusivo-de-combu",
+   "data": "2026-12-16",
+   "casa": "Senado Federal",
+   "estado_radar": "confirmado",
+   "descricao_radar": "Multas por preço abusivo de combustíveis dentro da MP do Desenrola, mais incorporações de outros temas no projeto de conversão: prorrogação do Gás do Povo até 2031, regras do Minha Casa Minha Vida/FGHab com aporte de R$ 750 milhões, FCVS e exclusão de benefícios do INSS da portabilidade automática de salários",
+   "quem_pos": "Governo Federal (multas já no texto original da MP) e relator Cid Gomes, a pedido do governo e da Caixa (demais incorporações)",
+   "quem_pos_partido": "PSB-CE",
+   "quando": "Multas desde a edição da MP em 25/09/2026, incorporações no parecer do relator em dezembro de 2026 (comissão mista 02 e 15/12)",
+   "impacto": "Confirmado por fonte chamando de jabuti e por impugnação na comissão mista com base na LC 95/1998 (um objeto por lei). Senado retirou 3 agravantes em 16/12 por destaque do PL, mas a Câmara restabeleceu em 17/12 e o texto foi à sanção, logo não é retirado. Relator admitiu nas notas oficiais que o Executivo aproveitou o documento e incorporou outras MPs a pedido do governo. Impacto: Renegociação de dívidas serviu de veículo para punição no mercado de combustíveis e para outros programas sem votação própria das MPs deles, multas de R$ 20 mil a R$ 500 milhões na cadeia de combustíveis",
+   "fonte_radar_url": "https://www.sindiposto.com.br/ver-noticia/id/9851",
+   "termos_busca_no_texto": [
+    "9.847",
+    "preço abusivo",
+    "combustível",
+    "Gás do Povo",
+    "FCVS",
+    "portabilidade"
+   ],
+   "ocorrencias_no_texto_exibido": [
+    {
+     "termo": "9.847",
+     "trecho_literal_contexto": "edores Individuais Inadimplentes – Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável;  II – altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor) e a Lei nº 9.847, de 26 de outubro de 1999, para  CÂMARA DOS DEPUTADOS  aumentar os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis, biocombustíveis e derivados de petróleo; "
+    },
+    {
+     "termo": "Gás do Povo",
+     "trecho_literal_contexto": "lia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).  O Congresso Nacional decreta:  Art. 1º Esta Lei:  I – altera a Lei nº"
+    },
+    {
+     "termo": "FCVS",
+     "trecho_literal_contexto": "áveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários "
+    },
+    {
+     "termo": "portabilidade",
+     "trecho_literal_contexto": "ção de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).  O Congresso Nacional decreta:  Art. 1º Esta Lei:  I – altera a Lei nº 14.690, de 3 de outubro "
+    }
+   ],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  },
+  {
+   "evento_id": "2026-12-15-camara-dos-deputados-mpv-1-393-2026-plv-17-2026-nominal",
+   "data": "2026-12-15",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "confirmado",
+   "descricao_radar": "Multas por preço abusivo de combustíveis vieram do governo no texto original e o relator incorporou Gás do Povo, Minha Casa Minha Vida e FGHab, FCVS e portabilidade do INSS, com impugnação por pertinência temática e fonte setorial chamando de jabuti",
+   "quem_pos": "Cid Gomes",
+   "quem_pos_partido": "PSB-CE",
+   "quando": "Relatório do PLV 17/2026, votado na Câmara em 15/12/2026",
+   "impacto": "Programas sem relação direta com renegociação de dívidas aprovados em bloco, sem voto separado",
+   "fonte_radar_url": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm",
+   "termos_busca_no_texto": [
+    "9.847",
+    "preço abusivo",
+    "combustível",
+    "Gás do Povo",
+    "FCVS",
+    "portabilidade"
+   ],
+   "ocorrencias_no_texto_exibido": [
+    {
+     "termo": "9.847",
+     "trecho_literal_contexto": "edores Individuais Inadimplentes – Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável;  II – altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor) e a Lei nº 9.847, de 26 de outubro de 1999, para  CÂMARA DOS DEPUTADOS  aumentar os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis, biocombustíveis e derivados de petróleo; "
+    },
+    {
+     "termo": "Gás do Povo",
+     "trecho_literal_contexto": "lia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).  O Congresso Nacional decreta:  Art. 1º Esta Lei:  I – altera a Lei nº"
+    },
+    {
+     "termo": "FCVS",
+     "trecho_literal_contexto": "áveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários "
+    },
+    {
+     "termo": "portabilidade",
+     "trecho_literal_contexto": "ção de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).  O Congresso Nacional decreta:  Art. 1º Esta Lei:  I – altera a Lei nº 14.690, de 3 de outubro "
+    }
+   ],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  },
+  {
+   "evento_id": "previa-2026-12-17-camara-mpv-1393-2026-retorno",
+   "data": "2026-12-17",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "confirmado",
+   "descricao_radar": "Multas por preço abusivo de combustíveis e incorporações de outros programas (Gás do Povo, Minha Casa Minha Vida/FGHab, FCVS, portabilidade INSS) no projeto de conversão do Desenrola",
+   "quem_pos": "Governo Federal (multas no texto original) e Cid Gomes (incorporações, a pedido do governo/Caixa)",
+   "quem_pos_partido": "PSB-CE",
+   "quando": "Multas desde a MP de 25/09/2026; incorporações no parecer de dezembro/2026; restabelecimento em 17/12/2026",
+   "impacto": "Mesmo achado confirmado nos eventos de 15/12 (Câmara nominal) e 16/12 (Senado) do escopo; fonte chama expressamente de jabuti do governo. Evento distinto, contado separadamente.",
+   "fonte_radar_url": "https://eixos.com.br/combustiveis-e-bioenergia/senado-desidrata-penas-por-preco-abusivo-de-combustiveis/",
+   "termos_busca_no_texto": [
+    "9.847",
+    "preço abusivo",
+    "combustível",
+    "Gás do Povo",
+    "FCVS",
+    "portabilidade"
+   ],
+   "ocorrencias_no_texto_exibido": [
+    {
+     "termo": "9.847",
+     "trecho_literal_contexto": "edores Individuais Inadimplentes – Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável;  II – altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor) e a Lei nº 9.847, de 26 de outubro de 1999, para  CÂMARA DOS DEPUTADOS  aumentar os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis, biocombustíveis e derivados de petróleo; "
+    },
+    {
+     "termo": "Gás do Povo",
+     "trecho_literal_contexto": "lia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).  O Congresso Nacional decreta:  Art. 1º Esta Lei:  I – altera a Lei nº"
+    },
+    {
+     "termo": "FCVS",
+     "trecho_literal_contexto": "áveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários "
+    },
+    {
+     "termo": "portabilidade",
+     "trecho_literal_contexto": "ção de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).  O Congresso Nacional decreta:  Art. 1º Esta Lei:  I – altera a Lei nº 14.690, de 3 de outubro "
+    }
+   ],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "CÂMARA DOS DEPUTADOS\n\nInstitui a Modalidade Emergencial de Renegociação\nde Dívidas de Pessoas Físicas e\nMicroempreendedores Individuais Inadimplentes –\nDesenrola Brasil 3.0; prevê a adoção de medidas de\npromoção do crédito responsável; aumenta os valores\ndas multas aplicáveis em caso de elevação de preço\nsem justa causa na comercialização de combustíveis;\naprimora o Programa Minha Casa, Minha Vida;\namplia os prazos para novação de dívidas do Fundo\nde Compensação de Variações Salariais (FCVS);\ntrata da transação resolutiva de litígios referentes a\ndívidas do FCVS; prorroga por cinco anos o prazo de\nvigência do Auxílio Gás do Povo; exclui da\nportabilidade automática de salários os benefícios\nprevidenciários e assistenciais pagos pelo Instituto\nNacional do Seguro Social (INSS).\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei:\n\nI – altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a\nModalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e\nMicroempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0 e\nprever a adoção de medidas de promoção do crédito responsável;\n\nII – altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de\nDefesa do Consumidor) e a Lei nº 9.847, de 26 de outubro de 1999, para\n\nCÂMARA DOS DEPUTADOS\n\naumentar os valores das multas aplicáveis em caso de elevação de preço sem\njusta causa na comercialização de combustíveis, biocombustíveis e derivados\nde petróleo;\n\nIII – altera a Lei nº 11.977, de 7 de julho de 2009, e a Lei nº 14.620,\nde 13 de julho de 2023, para aprimorar o Programa Minha Casa, Minha Vida;\n\nIV – altera a Lei nº 10.150, de 21 de dezembro de 2000, para\nampliar os prazos para novação de dívidas do Fundo de Compensação de\nVariações Salariais (FCVS).\n\nV – altera a Lei nº 13.988, de 14 de abril de 2020, para tratar da\ntransação resolutiva de litígios referentes a dívidas do FCVS.\n\nVI – altera a Lei nº 14.237, de 19 de novembro de 2021, para\nprorrogar por cinco anos o prazo de vigência do Auxílio Gás do Povo; e\n\nVII – altera a Lei nº 15.252, de 4 de novembro de 2025, para\nexcluir da portabilidade automática de salários os benefícios previdenciários e\nassistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).\n\nArt. 2º A Lei nº 14.690, de 3 de outubro de 2023, passa a vigorar\ncom as seguintes alterações:\n\n“Art.1º...................................................................................\n§ 1º O Desenrola Brasil terá duração até 31 de dezembro de 2023,\nressalvado o disposto no § 2º.\n§ 2º O Desenrola Brasil 3.0, de que trata o Capítulo VIII-A, terá\nduração até 30 de junho de 2028.” (NR)\n\n“Art. 28-A. O Conselho Monetário Nacional adotará medidas, no\nâmbito de suas competências, com o objetivo de:\nI - promover a concessão responsável de crédito;\nII - ampliar a transparência dos produtos financeiros;\n\nCÂMARA DOS DEPUTADOS\n\nIII - fortalecer a capacidade de decisão informada dos\nconsumidores; e\nIV - reduzir fatores de risco associados à vulnerabilidade\nfinanceira.” (NR)\n\n“CAPÍTULO VIII-A DO DESENROLA BRASIL 3.0\n\nArt. 31-A. Fica instituída a Modalidade Emergencial de\nRenegociação de Dívidas de Pessoas Físicas e Microempreendedores\nIndividuais Inadimplentes – Desenrola Brasil 3.0, nos termos do\ndisposto neste Capítulo, com o objetivo de fomentar a regularização das\ndívidas.\nParágrafo único. O disposto neste Capítulo será operacionalizado\nmediante aquisição das carteiras a que se refere o art. 31-C pela União,\npor fundo privado, fundo de investimentos em direitos creditórios ou\noutros instrumentos financeiros.” (NR)\n\n“Art. 31-B. Fica a União autorizada a realizar a aquisição onerosa\ne a renegociação, total ou parcial, de dívidas, de carteiras de crédito ou\nde direitos creditórios referentes a dívidas inadimplidas de pessoas\nfísicas e microempreendedores individuais, inclusive decorrentes de\noperações financeiras, comerciais ou de prestação de serviços.\n§ 1º A aquisição prevista no caput abrange créditos detidos por:\nI - instituições financeiras e demais pessoas jurídicas credoras;\nII - fundos de investimento em direitos creditórios e outros\ncessionários de créditos.\n§ 2º Ato do Ministro de Estado da Fazenda poderá disciplinar os\ncritérios para participação dos credores de que trata o § 1º.\n§ 3º A aquisição, a transferência e a gestão das carteiras de\ncréditos de que trata o caput poderão ser realizadas por meio de fundo\nprivado, fundo de investimento em direitos creditórios ou outros\ninstrumentos financeiros destinados à operacionalização do Desenrola\nBrasil 3.0.\n§ 4º Na hipótese de que trata o § 3º, fica a União autorizada a se\ntornar cotista dos fundos previstos, observando a legislação de regência\nde fundos de investimentos em direitos creditórios ou outros\ninstrumentos financeiros, no caso de instrumentos regulados, ou o que\n\nCÂMARA DOS DEPUTADOS\n\ndispõe o art. 31-G, no caso de fundo privado específico para o\nPrograma.\n\n§ 5º A participação da União como cotista deverá observar o\nlimite global definido no art. 31-E e atender aos requisitos fixados em\nato do Ministério da Fazenda para operacionalização do Programa.”\n(NR)\n\n“Art. 31-C. Para fins do disposto no art. 31-B, ato do Ministério\nda Fazenda definirá as regras para a realização de procedimento\ncompetitivo destinado à aquisição pela União, mediante cessão onerosa,\nda carteira de créditos decorrente de dívidas inadimplidas por pessoa\nfísica ou microempreendedor individual, que poderá contemplar:\nI - dívidas relativas a operações de crédito contratadas com\ninstituições financeiras criadas por lei própria ou autorizadas a\nfuncionar pelo Banco Central do Brasil; e\nII - demais dívidas passíveis de inscrição em cadastro de\ninadimplentes, tais como dívidas com prestadores de serviços públicos\ne de utilidade pública, de comércio varejista e de prestadores de serviço\nem geral.\n§ 1º Deverão ser observados para os créditos elegíveis,\ncumulativamente, os seguintes critérios:\nI - dívidas inadimplidas há mais de setecentos e vinte e menos de\nmil seiscentos e quarenta e cinco dias, contados de 25 de setembro\nde 2026, ressalvado o disposto no § 3º;\nII - dívidas inadimplidas com valor original inferior a\nR$ 10.000,00 (dez mil reais), ressalvado o disposto no § 3º;\nIII - deságio mínimo de 90% (noventa por cento) sobre o valor de\nface de cada carteira ofertada;\nIV - classificação das propostas pelo critério do maior percentual\nde deságio ofertado, observado o limite das dotações orçamentárias e\nos limites financeiros disponíveis;\nV - obrigatoriedade de oferta da totalidade dos créditos\ninadimplidos elegíveis de titularidade do credor originário ou do\ncessionário perante cada devedor, vedada a seleção parcial de créditos\nna carteira ofertada; e\nVI- exclusão dos créditos decorrentes de operações que contam\nou tenham contado com cobertura, total ou parcial, de fundos\ngarantidores dos quais a União participe como cotista, inclusive o FGO,\n\nCÂMARA DOS DEPUTADOS\n\nde que trata a Lei nº 12.087, de 11 de novembro de 2009,\nindependentemente de a respectiva garantia ter sido honrada, parcial ou\nintegralmente.\n§ 2º Ato do Ministério da Fazenda poderá estabelecer critérios\nadicionais de elegibilidade e priorização dos créditos e dos devedores.\n§ 3º Ato do Ministério da Fazenda poderá prever:\nI - a possibilidade de o credor ofertante da carteira incluir dívidas\ninadimplidas com prazo inferior ao previsto no inciso I do § 1º, desde\nque aplicado o mesmo deságio ofertado para a carteira elegível ao\nchamamento;\nII - a possibilidade, a critério do credor, de inclusão e oferta na\ncarteira objeto do chamamento de dívidas acima do valor previsto no\ninciso II do § 1º, hipótese em que o valor considerado para fins de\npagamento será o valor individual limite para cada dívida que se\nenquadre no disposto no inciso II do § 1º multiplicado pelo deságio\nofertado na carteira; e\nIII - hipóteses e condições para a cessão, gratuita ou por valor\nsimbólico, como contrapartida obrigatória dos credores para venda das\ncarteiras objeto dos editais, de dívidas inadimplidas há mais de mil\nseiscentos e quarenta e cinco dias.\n§ 4º Os chamamentos públicos poderão ser realizados em etapas\ne segmentados por tipo ou natureza das dívidas, inclusive mediante a\nrealização de chamamentos específicos para dívidas bancárias ou não\nbancárias, de que tratam, respectivamente, os incisos I e II do caput,\nconforme critérios estabelecidos pelo Ministério da Fazenda.\n§ 5º Os créditos objetos de cada procedimento competitivo\npoderão ser agrupados em lotes segundo a natureza, a antiguidade e\noutras características relevantes, de modo a assegurar a\ncomparabilidade entre as propostas.\n§ 6º O procedimento competitivo terá como critério de\njulgamento, para fins da ordem de aquisição das carteiras, o maior\ndesconto, observado o deságio mínimo previsto no inciso III do § 1º.\n§ 7º Poderão participar do procedimento competitivo os credores\nque atendam aos requisitos definidos em ato do Ministério da Fazenda.\n§ 8º O Ministério da Fazenda poderá, dispensada a licitação,\ncontratar o Banco do Brasil S.A. ou a Caixa Econômica Federal para\norganizar e gerenciar a realização do procedimento competitivo e\nadministrar as carteiras de crédito de que trata este artigo, admitida a\nsubcontratação de suas subsidiárias, mantida a responsabilidade dos\n\nCÂMARA DOS DEPUTADOS\n\nagentes financeiros perante o Ministério da Fazenda pelo cumprimento\nintegral das obrigações previstas em contrato.” (NR)\n\n“Art. 31-D. As dívidas objeto das carteiras de crédito que vierem\na ser adquiridas na forma prevista no art. 31-B poderão ser objeto de\nreestruturação, mediante:\nI - a quitação à vista da dívida, pelo devedor, com deságio\nequivalente a até o mesmo deságio obtido na aquisição da carteira de\ncréditos inadimplidos das pessoas jurídicas credoras por meio do\nprocedimento competitivo previsto no art. 31-C; ou\nII - a concessão de parcelamento do saldo devedor ao mutuário\ninadimplente, com deságio equivalente a até o mesmo deságio obtido\npela União na aquisição da carteira de créditos inadimplidos das\npessoas jurídicas credoras, acrescidos de juros, observadas as condições\nprevistas neste artigo.\n§ 1º A concessão de parcelamento de que trata o inciso II do caput\nobservará os encargos financeiros, os prazos e as demais condições\nfinanceiras, inclusive de eventuais sinais, estabelecidas pelo Conselho\nMonetário Nacional.\n§ 2º Para fins de operacionalização dos parcelamentos de que trata\no inciso II do caput, o Ministério da Fazenda poderá contratar o Banco\ndo Brasil S.A. e a Caixa Econômica Federal como agentes financeiros,\nadmitida a subcontratação de instituições subsidiárias do grupo\neconômico, dispensada a licitação.\n§ 3º O Banco do Brasil S.A. e a Caixa Econômica Federal, na\ncondição de agentes financeiros, deverão prestar contas\nperiodicamente, conforme estabelecido em contrato, e apresentar,\nanualmente, ao Ministério da Fazenda, relatório circunstanciado sobre\ncréditos parcelados de que trata este artigo.\n§ 4º Na hipótese de inadimplemento do contratante das operações\nde parcelamento previstas no inciso II do caput, o Banco do Brasil S.A.\ne a Caixa Econômica Federal farão a cobrança da dívida em nome da\nUnião, em conformidade com as políticas de crédito das instituições, e\nrecolherão os valores recuperados.\n§ 5º O prazo para encerramento dos processos de negociação das\ndívidas adquiridas e o tratamento para os ativos residuais não\nrecuperados, inclusive na hipótese de eventual liquidação dos\ninstrumentos previstos no art. 31-B, § 3º, serão definidos no estatuto\ndos respectivos fundos, observado o disposto na legislação.\n\nCÂMARA DOS DEPUTADOS\n\n§ 6º Caso a operacionalização do Desenrola Brasil 3.0 seja\nrealizada por meio de fundo de investimentos em direitos creditórios,\nfundos privados ou outros instrumentos financeiros, a reestruturação\ndas dívidas e a concessão de parcelamento aos mutuários serão\nrealizadas na forma prevista nos regulamentos, estatutos ou\ninstrumentos constitutivos dos respectivos fundos ou instrumentos\nfinanceiros.” (NR)\n\n“Art. 31-E. As despesas decorrentes da aquisição, pela União, de\ncarteiras de créditos inadimplidos ou de eventual integralização de cotas\nem fundo correrão à conta de dotações orçamentárias consignadas ao\nMinistério da Fazenda, observado o limite máximo de\nR$ 15.000.000.000,00 (quinze bilhões de reais).\nParágrafo único. As despesas de que trata o caput têm natureza\ndiscricionária e observarão a disponibilidade orçamentária e\nfinanceira.” (NR)\n\n“Art. 31-F. O procedimento competitivo de que trata o art. 31-C\npoderá ser organizado e gerenciado por fundo privado, fundo de\ninvestimentos em direitos creditórios ou outros instrumentos\nfinanceiros destinados à operacionalização do Desenrola Brasil 3.0, dos\nquais a União seja cotista na forma do art. 31-B, § 4º.\n\nParágrafo único. Na hipótese de que trata o caput, a organização\ne o gerenciamento do processo competitivo, incluindo a contratação dos\nprestadores de serviços necessários à sua execução, deverão ser\ndisciplinados nos regulamentos, estatutos ou instrumentos constitutivos\ndos respectivos fundos ou instrumentos financeiros.” (NR)\n\n“Art. 31-G. Para fins do disposto neste Capítulo, fica a União\nautorizada a participar de fundo que, atendidos os requisitos e as normas\ncomplementares fixados neste artigo e em ato do Ministro de Estado da\nFazenda, tenha por finalidade viabilizar a aquisição, a transferência e a\ngestão das carteiras de créditos adquiridas.\n§ 1º O fundo de que trata o caput terá natureza privada e\npatrimônio próprio separado do patrimônio dos cotistas e da instituição\nadministradora e será sujeito a direitos e obrigações próprios.\n§ 2º O fundo de que trata o caput poderá ser criado, administrado,\ngerido e representado judicial e extrajudicialmente por instituição\nfinanceira oficial federal.\n\nCÂMARA DOS DEPUTADOS\n\n§ 3º Os bens e os direitos integrantes do patrimônio do fundo, os\nseus frutos e rendimentos não se comunicam com o patrimônio da\ninstituição administradora.\n§ 4º O fundo responderá por suas obrigações com os bens e os\ndireitos alocados para a finalidade de que trata o caput, e o cotista ou\nseus agentes públicos não responderão por qualquer obrigação ou\neventual prejuízo do fundo, exceto o cotista pela integralização das\ncotas que subscrever.\n§ 5º A integralização de cotas pela União será autorizada em ato\ndo Ministro de Estado da Fazenda, e poderá ser realizada por meio de\naporte da União, previsto nas leis orçamentárias anuais e em seus\ncréditos adicionais.\n§ 6º A representação da União na assembleia de cotistas ocorrerá\nnos termos do disposto no art. 10, caput, inciso V, do Decreto-Lei\nnº 147, de 3 de fevereiro de 1967.” (NR)\n\n“Art. 31-H. Ato do Ministro de Estado da Fazenda regulamentará\nas condições necessárias à implementação do Desenrola Brasil 3.0 e ao\ncumprimento do disposto neste Capítulo, e disporá inclusive sobre as\nregras do procedimento competitivo e os requisitos e condições a serem\nobservados pela proposta de cessão onerosa de carteira de crédito.\nParágrafo único. Para fins de execução do Desenrola Brasil 3.0,\nficam autorizados o tratamento e o compartilhamento, entre o\nMinistério da Fazenda, os credores, os agentes financeiros e os fundos\ne as demais entidades responsáveis pela operacionalização do\nPrograma, dos dados necessários à identificação dos devedores, à\nverificação da elegibilidade dos créditos, à prevenção de fraudes e à\nreestruturação e cobrança das dívidas, observado o disposto na Lei\nnº 13.709, de 14 de agosto de 2018, e nas normas relativas ao sigilo\naplicáveis.” (NR)\n\n“Art. 31-I. Fica instituído o Programa Pró-Cidadão de\nReconformação Cadastral e Inclusão Financeira, destinado ao\ncancelamento de protestos lavrados até 5 de outubro de 2024 relativos\na débitos de pessoas físicas ou jurídicas:\n\nI – de até R$ 200,00 (duzentos reais), decorrentes da prestação de\nserviço público essencial; e\n\nCÂMARA DOS DEPUTADOS\n\nII – de até um salário mínimo, de natureza tributária ou não\ntributária, junto às Fazendas Públicas, inscritos ou não em dívida ativa.\n\n§ 1º O limite previsto nos incisos do caput será aferido pelo valor\noriginário de cada obrigação, excluídos os encargos posteriores ao\nvencimento, vedado o fracionamento de débitos para obtenção do\nbenefício.\n\n.§ 2º Nas hipóteses do caput, o valor dos emolumentos exigível\ndo devedor pelo protesto e pelo respectivo cancelamento ficará limitado\na 30% (trinta por cento) do valor originário da dívida, ressalvadas as\ndespesas comprováveis previstas na Lei nº 9.492, de 10 de setembro de\n1997.\n\n§ 3º Nos protestos de débitos de valor originário de até R$ 200,00\n(duzentos reais), não incidirão sobre os emolumentos de que trata o §\n2º acréscimos a título de taxas, custas, contribuições ou fundos\ndestinados ao Estado ou ao Distrito Federal, inclusive ao respectivo\nTribunal de Justiça.\n\n§ 4º Para os fins deste artigo, consideram-se serviços públicos\nessenciais os serviços de abastecimento de água, esgotamento sanitário,\nfornecimento de energia elétrica e distribuição de gás canalizado.\n\n§ 5º A existência de mais de um protesto elegível em nome do\nmesmo devedor não impedirá sua participação no Programa.\n\n§ 6º O cancelamento de protestos de que trata este artigo integra\nas medidas de regularização cadastral dos devedores no âmbito do\nDesenrola Brasil 3.0, de que trata o Capítulo VIII-A, e poderá ser\nrealizado de forma coordenada com as renegociações de dívidas nele\nprevistas”. (NR)\n\n“Art. 31-J Os Estados e o Distrito Federal fixarão, no âmbito de\nsua competência, sem ônus para o poder público, a fonte de custeio para\no ressarcimento do valor integral dos emolumentos dispensados por esta\nLei e pelo protesto extrajudicial de créditos, tributários e não tributários,\n\nCÂMARA DOS DEPUTADOS\n\nda União, dos Estados, dos Municípios, suas respectivas autarquias e\nfundações”. (NR)\n\nArt. 3º A Lei nº 8.078, de 11 de setembro de 1990 – Código de\nDefesa do Consumidor, passa a vigorar com as seguintes alterações:\n\n“Art. 57. .......................................................................................\n§ 1º ...............................................................................................\n§ 2º Quando as condutas previstas no art. 39, caput, incisos II e\nX, forem praticadas por revendedores varejistas de combustíveis,\nbiocombustíveis ou derivados de petróleo, a multa será de R$ 5.000,00\n(cinco mil reais) a R$ 1.000.000,00 (um milhão de reais), hipótese em\nque não se aplica o limite previsto no § 1º.\n§ 3º A decisão que aplicar a multa prevista no § 2º será\nfundamentada em análise que considere, entre outros elementos, a\nevolução dos custos de aquisição e de reposição do produto, os tributos\nincidentes e os preços e margens de comercialização apurados pela\nAgência Nacional do Petróleo, Gás Natural e Biocombustíveis.\n§ 4º Ato conjunto da Secretaria Nacional do Consumidor e da\nAgência Nacional do Petróleo, Gás Natural e Biocombustíveis\nestabelecerá critérios objetivos para a caracterização da elevação de\npreços sem justa causa de que trata o § 2º.\n§ 5º As condutas previstas no art. 39, caput, incisos II e X, quando\npraticadas por importadores, produtores, distribuidoras ou\ntransportadores-revendedores-retalhistas de combustíveis,\nbiocombustíveis ou derivados de petróleo, sujeitam-se às sanções\nprevistas na Lei nº 9.847, de 26 de outubro de 1999, aplicadas pela\nAgência Nacional do Petróleo, Gás Natural e Biocombustíveis, e não se\nlhes aplica o disposto no § 2º.” (NR)\n\nArt. 4º A Lei nº 9.847, de 26 de outubro de 1999, passa a vigorar\ncom as seguintes alterações:\n\n“Art. 3º .........................................................................................\n.......................................................................................................\n\nCÂMARA DOS DEPUTADOS\n\nXXI – elevar sem justa causa, em qualquer etapa da cadeia de\ncomercialização, os preços de combustíveis, biocombustíveis ou\nderivados de petróleo:\nMulta – de R$ 20.000,00 (vinte mil reais) a R$ 500.000.000,00\n(quinhentos milhões de reais);\nXXII – recusar, de forma injustificada, o fornecimento de\ncombustíveis, biocombustíveis ou derivados de petróleo:\nMulta – de R$ 20.000,00 (vinte mil reais) a R$ 500.000.000,00\n(quinhentos milhões de reais).\" (NR)\n§ 1º As multas previstas nos incisos XXI e XXII serão agravadas\nproporcionalmente ao ganho econômico obtido com a infração e\nquando a conduta for praticada em situação de conflito geopolítico que\nafete o abastecimento ou de calamidade pública reconhecida pelo Poder\nPúblico.\n§ 2º Regulamento da ANP estabelecerá critérios objetivos para a\ncaracterização das condutas previstas nos incisos XXI e XXII,\nconsiderando, entre outros elementos, os custos de aquisição e de\nreposição, os tributos incidentes, as condições contratuais e logísticas\nde suprimento e as margens de comercialização.\n§ 3º Respondem solidariamente pela multa aplicada em razão das\ninfrações previstas nos incisos XXI e XXII os administradores e os\nsócios com poder de gestão que tenham concorrido para a prática da\ninfração.\n§ 4º Identificados indícios de infração à ordem econômica, a ANP\nencaminhará cópia do processo administrativo ao Conselho\nAdministrativo de Defesa Econômica, sem prejuízo do prosseguimento\ndo processo sancionador.” (NR)\n‘Art. 5º ..........................................................................................\n.......................................................................................................\nIII – interdição, total ou parcial, das instalações e equipamentos\nutilizados diretamente no exercício da atividade outorgada, nos casos\nprevistos no art. 3º, caput, incisos II, VI, VII, VIII, IX, XI, XIII, XXI e\nXXII;\n.............................................................................................” (NR)\n\nArt. 5º A Lei nº 11.977, de 7 de julho de 2009, passa a vigorar\ncom as seguintes alterações:\n\nCÂMARA DOS DEPUTADOS\n\n“Art. 8º-A. ..................................................................................\n§ 1º No caso de não atendimento à notificação a que se refere o\ncaput, caberá ao Ministério das Cidades a adoção dos procedimentos\nnecessários à inscrição das instituições ou dos agentes financeiros\ninadimplentes na Dívida Ativa da União.\n.......................................................................................................\n§ 3º Para cumprimento do disposto no § 2º, as instituições ou os\nagentes financeiros deverão declarar ao Ministério das Cidades as\nunidades habitacionais que tenham viabilidade de execução para\nconclusão e entrega.\n.......................................................................................................\n§ 7º O adimplemento do compromisso decorrente da\nmanifestação a que se refere o inciso II do § 2º pelas instituições ou\npelos agentes financeiros implica a extinção da obrigação.\n.............................................................................................” (NR)\n\n“Art. 20. Fica a União autorizada a participar, observada a\ndisponibilidade orçamentária e financeira, do Fundo Garantidor da\nHabitação Popular – FGHab, que terá por finalidade garantir, cobrir ou\nassumir riscos e obrigações em operações de crédito habitacional, na\nforma estabelecida em ato conjunto do Ministério da Fazenda e do\nMinistério das Cidades, no âmbito dos programas habitacionais do\nGoverno federal.\n.....................................................................................................\n§ 5º-A Excepcionalmente ao disposto no § 5º, fica autorizada a\nintegralização adicional de cotas no fundo de que trata este artigo, em\nmoeda corrente, no montante de R$ 750.000.000,00 (setecentos e\ncinquenta milhões de reais).\n..................................................................................................\n§ 7º Fica autorizada a constituição de patrimônio de afetação para\na cobertura de situações específicas, previstas no ato conjunto a que se\nrefere o caput, que não se comunicará com o restante do patrimônio do\nFGHab, ficando vinculado exclusivamente à garantia da respectiva\ncobertura, não podendo ser objeto de penhora, arresto, sequestro, busca\ne apreensão ou qualquer ato de constrição judicial decorrente de outras\nobrigações do Fundo.\n§ 8º A constituição do patrimônio de afetação será feita por\nregistro em cartório de registro de títulos e documentos.\n\nCÂMARA DOS DEPUTADOS\n\n§ 9º As condições e os limites das coberturas de que trata o caput\nserão estabelecidos em ato conjunto do Ministério da Fazenda e do\nMinistério das Cidades e detalhados no estatuto do FGHab.\n§ 10. As coberturas relativas à morte, à invalidez permanente e\naos danos físicos ao imóvel concedidas em operações contratadas até\n31 de maio de 2022 ficam mantidas, observado o regramento vigente à\népoca da contratação.” (NR)\n\n“Art. 24. .....................................................................................\n§ 2º A instituição financeira de que trata o caput, na forma\nestabelecida no estatuto do FGHab:\nI - deliberará sobre a gestão e a alienação dos bens e dos direitos\ndo FGHab, de modo a zelar pela manutenção de sua rentabilidade e\nliquidez, após autorização dos cotistas; e\nII - poderá receber comissão pecuniária, em cada operação, do\nagente financeiro concedente do crédito, que poderá exigi-la do\nmutuário, desde que o valor cobrado do mutuário, somado a outras\neventuais cobranças de caráter securitário, não ultrapasse 10% (dez por\ncento) da prestação mensal.\n.............................................................................................” (NR)\n\nArt. 6º A Lei nº 14.620, de 13 de julho de 2023, passa a vigorar\ncom as seguintes alterações:\n\n“Art. 9º .........................................................................................\n.......................................................................................................\nIII - tenha recebido benefícios similares oriundos de subvenções\neconômicas concedidas com recursos do Orçamento Geral da União, do\nFAR, do FDS ou provenientes de descontos habitacionais concedidos\ncom recursos do FGTS, excetuadas as subvenções, os financiamentos e\nos descontos destinados à execução de reforma, à execução de\nmelhorias habitacionais, à aquisição de material de construção e o\nCrédito Instalação, disponibilizados pelo Instituto Nacional de\nColonização e Reforma Agrária – INCRA, na forma prevista em\nregulamentação específica.\n.............................................................................................” (NR)\n\nCÂMARA DOS DEPUTADOS\n\nArt. 7º O prazo a que se refere o art. 8º-A, § 4º, da Lei nº 11.977,\nde 7 de julho de 2009, fica prorrogado por vinte e quatro meses, contado da\ndata de publicação desta Lei.\n\nArt. 8º A Lei nº 10.150, de 21 de dezembro de 2000, passa a\nvigorar com as seguintes alterações:\n\n“Art. 1º........................................................................................\n§ 2º...............................................................................................\nI - prazo máximo de trinta e dois anos, contados a partir de 1º de\njaneiro de 1997, com carência de oito anos para os juros e de doze anos\npara o principal;\n......................................................................................................\n§ 2º-D.O prazo para apresentação à Caixa Econômica Federal de\npedidos de habilitação de contratos no FCVS encerra-se em 30 de junho\nde 2027.\n§ 2º-E - O pedido de habilitação descrito no parágrafo 2º-D.\npoderá ser substituído pela mera comunicação descritiva dos contratos\nno FCVS em poder da instituição requerente, incluindo montante e\nvalor a ser ainda apurado.\n\n§ 2º-F. Nas novações formalizadas a partir de 1 de janeiro de\n2028, os títulos representativos da novação serão emitidos com os\nmesmos critérios de atualização monetária, as mesmas taxas de juros e\nas demais características financeiras aplicáveis às novações anteriores,\nexceto quanto ao vencimento final, que ocorrerá em 1º de janeiro do\nano subsequente ao da formalização da novação, ainda que posterior ao\ntermo do prazo previsto no inciso I do § 2º, mantida a periodicidade\nmensal de amortização do principal a partir de 1º de janeiro de 2009,\nobservado o tratamento aplicável às novações anteriores quanto às\nparcelas relativas a período anterior à emissão e facultada à Secretaria\ndo Tesouro Nacional a criação de séries específicas.\n\n...........................................................................................” (NR)\n\n“Art. 3º-A. Os créditos com valor já apurado e marcados como\nauditados nos sistemas e controles da CEF até 31 de dezembro de 2028\nintegrarão processos de novação, considerados a titularidade e o\nmontante constantes nesses registros.\n\nCÂMARA DOS DEPUTADOS\n\n...........................................................................................” (NR)\n\n“Art. 3º-B. Das decisões da CEF, na qualidade de Administradora\ndo FCVS, que apontarem inconsistências ou negarem, no todo ou em\nparte, cobertura, homologação ou marcação de crédito como auditado\ncaberá recurso do credor, no prazo de trinta dias, contado da data da\nciência da decisão, no qual deverão ser impugnadas e sanadas\nintegralmente as inconsistências apontadas, sob pena de preclusão\nquanto às não impugnadas.\n§ 1º O recurso será decidido no prazo de trinta dias, contado da\ndata de seu recebimento.\n§ 2º Aplica-se subsidiariamente ao recurso de que trata este artigo\no disposto na Lei nº 9.784, de 29 de janeiro de 1999.” (NR)\n\n“Art. 3º-C. Os contratos de que trata o art. 3º da Lei nº 8.100, de\n5 de dezembro de 1990, cujos credores, inclusive cessionários, aderirem\nao regime especial de que tratam este artigo e os arts. 3º-D e 3º-E serão\nsubmetidos à análise documental simplificada prevista no § 2º-C do art.\n1º desta Lei, ainda que tenham recebido negativa de cobertura, estejam\nmarcados em Relação de Contratos Não Validados – RNV ou tenham\npedido de reabertura de análise, recurso administrativo ou ação judicial\npendente.\n§ 1º A análise dos contratos de que trata o caput limita-se aos\nseguintes aspectos, vedada a exigência de outros aspectos, documentos\nou condições:\nI – situação do contrato no Cadastro Nacional de Mutuários –\nCadmut, observado o disposto no § 7º do art. 3º-E;\nII – existência do financiamento;\nIII – documentação comprobatória da origem dos recursos, se\nhouver, admitida a comprovação na forma do § 2º-B do art. 1º desta\nLei;\nIV – recolhimento de contribuição ao FCVS; e\nV – informação sobre os índices de reajuste das prestações.\n§ 2º Considera-se cumprido, dispensadas nova verificação e\nreapresentação de documentos, o aspecto que a CEF, na qualidade de\nAdministradora do FCVS, já tenha verificado e aceito em análise\nanterior do mesmo contrato, conforme conste de Ofício de Término de\n\nCÂMARA DOS DEPUTADOS\n\nAnálise, de relatório de término de análise ou de seus sistemas e\ncontroles.\n§ 3º A análise prosseguirá apenas quanto aos aspectos ainda não\nverificados, a partir do ponto em que tenha sido interrompida.\n§ 4º O aspecto considerado cumprido na forma do § 2º não será\nobjeto de nova verificação por iniciativa da CEF, de sua auditoria\ninterna ou da auditoria do FCVS, vedada a exigência de reapresentação\ndos originais da documentação correspondente, e o respectivo registro\nconstitui comprovação suficiente de sua regularidade, sem prejuízo das\ncompetências dos órgãos de controle interno e externo da União,\nobservado o disposto nos §§ 5º e 6º do art. 3º-D.\n§ 5º O valor do crédito será apurado pela CEF com base nos\nregistros de seus sistemas e controles e remunerado na forma do § 5º do\nart. 1º desta Lei, vedada a aplicação de critérios mais gravosos que os\nprevistos nas normas do Conselho Curador do FCVS vigentes na data\nda adesão.” (NR)\n\n“Art. 3º-D. A CEF concluirá a análise simplificada de que trata o\nart. 3º-C e dará ciência de seu resultado ao credor no prazo de noventa\ndias, contado da data de protocolo do pedido do credor, instruído com\nos documentos ainda não apresentados, observado que o protocolo\ndeverá ocorrer até o último dia do prazo previsto no caput do art. 3º-E.\n§ 1º Do resultado da análise caberá recurso na forma do art. 3º-B,\nobservado o prazo máximo de cento e cinquenta dias, contado da data\ndo protocolo de que trata o caput, para a conclusão do procedimento de\nanálise simplificada e de homologação do crédito, ficando suspensos os\nprazos previstos no caput e neste parágrafo enquanto pendente\nprovidência a cargo do credor, solicitada pela CEF em exigência única,\nformal e fundamentada.\n§ 2º Concluída a análise simplificada sem interposição de recurso\nno prazo previsto no art. 3º-B, ou decidido o recurso, o crédito será\nhomologado e marcado como auditado nos sistemas e controles da CEF\ne integrará processo de novação na forma do art. 3º-A, dispensadas,\ncomo condição prévia para a novação, novas auditorias, revisões ou\ncertificações pela CEF sobre os aspectos e os valores homologados.\n§ 3º Para fins do disposto no § 2º, a CEF encaminhará o processo\nde novação, devidamente instruído, diretamente à Secretaria do\nTesouro Nacional, que adotará os procedimentos necessários à\nformalização da novação e à emissão e entrega dos títulos\nrepresentativos da novação no prazo de trinta dias, contado da data da\n\nCÂMARA DOS DEPUTADOS\n\nhomologação, observado o limite orçamentário de que trata o § 3º do\nart. 3º-A, assegurada aos créditos homologados na forma deste artigo\nprioridade na ordem cronológica nele prevista.\n§ 4º A adesão ao regime especial e o documento de que trata o §\n3º do art. 3º-E substituem, para os créditos homologados na forma deste\nartigo, o requerimento de que tratam o inciso III do caput do art. 3º e o\n§ 3º do art. 3º-A.\n§ 5º Na hipótese de fiscalização ou auditoria pelos órgãos de\ncontrole competentes, posterior à novação, que identifique divergência\nentre o valor novado e o efetivamente devido, o credor ressarcirá a\nUnião somente pela parcela da diferença apurada que exceder o\nmontante do desconto aplicado na forma do § 2º do art. 3º-E,\nassegurados o contraditório e a ampla defesa e respeitada a coisa\njulgada.\n§ 6º O ressarcimento de que trata o § 5º:\nI – será efetuado na forma prevista nos incisos I a III do § 11 do\nart. 3º desta Lei;\nII – somente poderá ser exigido se a divergência for apurada no\nprazo de cinco anos, contado da data da novação; e\nIII – corresponderá à integralidade da diferença apurada, sem a\ndedução do desconto e sem a limitação temporal prevista no inciso II,\nna hipótese de dolo ou fraude do credor.\n§ 7º Os prazos previstos neste artigo e nos arts. 3º-B e 3º-E serão\ncontados na forma do art. 66 da Lei nº 9.784, de 1999, e o\ndescumprimento, pela CEF, dos prazos previstos neste artigo e no § 1º\ndo art. 3º-B não prejudica a remuneração do crédito na forma do § 5º\ndo art. 1º desta Lei e será justificado pela CEF ao Conselho Curador do\nFCVS.” (NR)\n\n“Art. 3º-E. A adesão ao regime especial de que tratam os arts. 3º-\nC e 3º-D é facultativa e será formalizada pelo credor perante a CEF no\nprazo de sessenta dias, contado da publicação desta da lei.\n§ 1º Para fins do disposto nos arts. 3º-C e 3º-D e neste artigo,\nconsidera-se credor a instituição financiadora titular do crédito perante\no FCVS ou o cessionário que o tenha adquirido, observado o disposto\nno § 4º do art. 1º desta Lei, e a adesão abrangerá os contratos indicados\npelo credor no respectivo termo.\n\nCÂMARA DOS DEPUTADOS\n\n§ 2º A adesão implica a aplicação de desconto de 11,1% (onze\ninteiros e um décimo por cento) sobre o montante líquido dos créditos\nabrangidos, após a compensação de que trata o inciso I do caput do art.\n3º desta Lei, apurado e atualizado até a data da efetiva emissão dos\ntítulos representativos da novação, vedada a aplicação de deságios\nadicionais.\n§ 3º O reconhecimento dos créditos analisados na forma dos arts.\n3º-C e 3º-D e as condições de sua novação serão formalizados no\ndocumento de manifestação formal de concordância do credor previsto\nno § 22 do art. 3º desta Lei.\n§ 4º Os pedidos de reabertura de análise e os recursos\nadministrativos pendentes relativos aos contratos abrangidos pela\nadesão serão processados na forma dos arts. 3º-C e 3º-D.\n§ 5º A formalização da novação dos créditos abrangidos pela\nadesão fica condicionada à desistência, pelo credor, das ações judiciais\npor ele propostas que tenham por objeto a cobertura, a habilitação, a\nhomologação ou a novação, pelo FCVS, dos créditos relativos aos\ncontratos abrangidos, inclusive as fundadas em indício de\nmultiplicidade de financiamentos no Cadmut, e à renúncia às alegações\nde direito sobre as quais se fundem, observado o seguinte:\nI – no prazo previsto no caput, o credor comprovará perante a\nCEF o protocolo de pedido de suspensão das ações judiciais quanto aos\ncontratos abrangidos, sob pena de ineficácia da adesão quanto aos\ncontratos correspondentes;\nII – o protocolo dos pedidos de desistência e de renúncia será\ncomprovado perante a CEF até a formalização da novação, como\ncondição para a entrega dos títulos representativos da novação;\nIII – a desistência e a renúncia serão parciais, restritas aos\ncontratos abrangidos, quando a ação abranger também contratos não\nincluídos na adesão; e\nIV – não formalizada a novação, a adesão não produzirá efeitos\nsobre as ações judiciais de que trata este parágrafo, que retomarão o seu\ncurso.\n§ 6º O Conselho Curador do FCVS adequará suas normas ao\ndisposto nos arts. 3º-C e 3º-D e neste artigo no prazo de trinta dias da\nsanção da lei, vedada a inclusão de aspectos, documentos ou condições\nadicionais aos neles previstos, e a ausência de adequação não impedirá\na aplicação imediata desses dispositivos.\n\nCÂMARA DOS DEPUTADOS\n\n§ 7º Para os contratos abrangidos pela adesão, em observância ao\nart. 3º da Lei nº 8.100, de 5 de dezembro de 1990, o indício de\nmultiplicidade de mutuários, financiamentos, contratos, operações ou\ncoberturas não constitui pendência para os fins legais, inclusive para\nfins do inciso I do § 1º do art. 3º-C, e não obsta o processamento e a\nhomologação de crédito relativo a contratos firmados até 5 de dezembro\nde 1990, independentemente da data de ocorrência do evento\ncaracterizador da obrigação do FCVS, ainda que os financiamentos\nsejam relativos a imóveis situados na mesma localidade e\nindependentemente da qualidade do credor, não se aplicando a esses\ncontratos o disposto no § 11 do art. 3º desta Lei nem o disposto no § 7º\ndo mesmo artigo quando fundado exclusivamente na existência de outro\nfinanciamento concedido ao mesmo mutuário.\n§ 8º O disposto nos arts. 3º-C e 3º-D e neste artigo aplica-se\nexclusivamente aos contratos abrangidos pela adesão e não prejudica os\ndireitos, as pretensões e as decisões judiciais relativos aos contratos não\nabrangidos, que permanecem regidos pela legislação aplicável, nem\npoderá ser interpretado em seu desfavor, inclusive quanto à cobertura,\npelo FCVS, de mais de um saldo devedor relativo a contratos firmados\naté 5 de dezembro de 1990.\n§ 9º A adesão não implica reconhecimento, pelo credor, da\nprocedência de negativas de cobertura ou de pendências anteriormente\napontadas pela CEF.” (NR)\n\nArt. 9º A Lei nº 13.988, de 14 de abril de 2020, passa a vigorar\ncom as seguintes alterações:\n\n“Art. 1o Esta Lei estabelece os requisitos e as condições para que\na União, as suas autarquias e fundações, e os devedores ou as partes\nadversas realizem transação resolutiva de litígio relativos:\n\nI - à cobrança de créditos da Fazenda Pública, de natureza\ntributária ou não tributária.\n\nII - a dívidas do Fundo de Compensação de Variações Salariais-\nFCVS.\n\n..........................................................................................” (NR)\n\n“CAPÍTULO III B\nDA TRANSAÇÃO PARA REGULARIZAÇÃO DE\nCONTRATOS DO FCVS DOS NÃO OPTANTES PELA\n\nCÂMARA DOS DEPUTADOS\n\nNOVAÇÃO PREVISTA PELA LEI 10.150, DE 21 DE\nDEZEMBRO DE 2000.\nArt. 22 F Os contratos no Fundo de Compensação de Variações\nSalariais- FCVS, oriundos de instituições credoras que não fizeram a\nopção pela novação nos termos do art. 1o, § 7o da Lei nº 10.150 de 21\nde dezembro de 2000, poderão ser objeto de transação resolutiva de\nlitígio, observado o seguinte:\nI - Serão apurados o montante e o respectivo valor, na data da\nedição da Lei nº 8.004, de 14 de março de 1990, atualizado pela\naplicação da taxa Selic, sem a incidência de qualquer outro acréscimo\nmoratório ou de qualquer outro índice de correção ou de juros\ndiferentes, mesmo que aplicado em decisões judiciais, que venham a\nfavorecer ao credor, a fim de manter a economicidade para a União,\nvisando a redução da sua dívida em potencial, a fim de justificar a\nrealização da transação.\nII - O valor da dívida em 14 de março de 1990 será obtido,\ndescontado o saldo atual dos contratos do SICVS, pelo índice de\natualização previsto nos artigos 5 e 11 da lei 8.004 de 14 de março de\n1.990. A partir de então, com a dívida caracterizada, o saldo passará a\nser atualizado pela aplicação da taxa Selic, até a sua efetiva liquidação.\nIII - A critério das partes, a transação poderá adotar a data de 1 de\njulho de 1994, data da entrada em vigor do Plano Real, para efeito dos\ncálculos descritos no inciso II.\nIV - Serão descontados do valor a ser pago, todos os débitos\nvinculados aos respectivos contratos ou às instituições detentoras dos\nrespectivos contratos, realizando-se a transação pelo valor líquido\napurado.\nV - No caso de a instituição pertencer a ente da federação que\ncontenha dívida com a União, mesmo que vincenda, superior ao\nmontante apurado a favor do ente, o saldo positivo entre o montante\napurado e a dívida vencida, servirá para abatimento do saldo devedor\ndo ente para com a União.\nVI - O montante apurado poderá ser utilizado para pagamento\nde parcelas ou da integralidade de transações tributárias e não\ntributárias, mesmo que de terceiros, desde que os débitos objetos da\ntransação, tenham sido constituídos até 31 de dezembro de 2026.\nVII - O montante apurado poderá ser também ser utilizado em\ntodas as modalidades previstas no § 11 do artigo 100 da Constituição\nFederal, na forma da Emenda Constitucional 113 de 2021.\n\nCÂMARA DOS DEPUTADOS\n\n§ 1o A transação resolutiva de litígio será conduzida pela\nProcuradoria Geral da União, mediante provocação da instituição\ndetentora dos contratos de FCVS, ou de instituição que tenha sido\nbeneficiária por cessão ou sucessão dos referidos contratos, mantendo\na vinculação de eventuais débitos existentes, mesmo os da instituição\noriginária dos contratos de FCVS.\n§ 2o Somente será permitida a transação resolutiva de litígios,\npara os créditos de contratos do FCVS, que tenham sido homologados\npela Caixa Econômica Federal, com valor e montante já apurados e\nmarcados como auditados no sistema.\n§ 3o Não será permitida a transação resolutiva de litígios para\nos créditos de contratos do FCVS que fizeram a sua opção pela novação,\nnos termos do art. 1o, § 7o da lei nº 10.150, de 21 de dezembro de 2000,\nque porventura não tenham a novação dos seus créditos nos termos e\nprazos da referida lei, mesmo que só tenham concluído a homologação\ndos seus créditos em prazo posterior à sua vigência.” (NR)\n\nArt. 10. A Lei nº 14.237, de 19 de novembro de 2021, passa a\nvigorar com as seguintes alterações:\n\n“Art. 8º Esta Lei entra em vigor na data de sua publicação e\nvigorará até 19 de novembro de 2031, produzindo efeitos desde a\nabertura dos créditos orçamentários necessários à sua execução.” (NR)\n\nArt. 11. A Lei nº 15.252, de 4 de novembro de 2025, passa a\nvigorar com as seguintes alterações:\n\n“Art. 4º-A. O disposto neste Capítulo não se aplica aos benefícios\nprevidenciários e assistenciais pagos pelo Instituto Nacional do Seguro\nSocial – INSS, cujo pagamento observará a legislação previdenciária e\nos contratos celebrados, mediante licitação, com as instituições\npagadoras.\nParágrafo único. É assegurado ao beneficiário o direito de\nescolher a instituição financeira em que deseja receber o benefício,\nentre aquelas contratadas pelo INSS, ficando vedada à instituição\nfinanceira a cobrança de tarifas, taxas ou quaisquer outros valores em\nrazão do exercício desse direito, na forma do regulamento.” (NR)\n\nArt. 12. Ficam revogados os incisos I a IV do caput e os §§ 1º e\n1º-A do art. 20 e os arts. 21, 27, 27-A, 28, 30 e 30-A da Lei nº 11.977, de 7 de\njulho de 2009.\n\nCÂMARA DOS DEPUTADOS\n\nArt. 13. Esta Lei entra em vigor na data de sua publicação.\n\nCÂMARA DOS DEPUTADOS, 16 de dezembro de 2026.\n\nHUGO MOTTA\nPresidente",
+ "versao_selo": "Texto aprovado (versão votada)",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/657bd2ed-007d-4aad-baf6-726c29c9719a?ts=1797633805656&disposition=inline",
+ "fonte_texto_rotulo": "Texto Aprovado (18/12/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 44269,
+ "sha256_texto": "0d8389fa3c78f9ff02f08d397ef7a8a09e5d2bdb25093d0deccbc11494b21036"
+}

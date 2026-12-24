@@ -1,0 +1,227 @@
+{
+ "dispositivo": "MPV 1.398/2026",
+ "slug": "mpv-1398-2026",
+ "sigla": "MPV",
+ "numero": 1398,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-12-08-senado-federal-mpv-1-398-2026-credito-extraordinario-de-r-300-milhoes-para-defesa-civil-simbolico",
+  "2026-11-17-camara-dos-deputados-mpv-1-398-2026-simbolico"
+ ],
+ "titulo_simples": "Mais R$ 300 milhões para socorro em desastres",
+ "ementa_oficial": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176006",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Nota Técnica",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento?dm=10336850&disposition=inline"
+  },
+  {
+   "rotulo": "Medida Provisória (21/10/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2c9576ed-917e-4792-a2d8-5b250281e75a?ts=1797458983030&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de Emendas (28/10/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/18e200c7-6197-48a3-a331-82dd1047525f?ts=1797458983834&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer (10/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d17d4aed-17fd-4844-a54b-55e275c5edec?ts=1797458982888&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (25/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/77b94212-8cc5-4c44-b63c-fa96ec79d995?ts=1797458982626&disposition=inline"
+  },
+  {
+   "rotulo": "Texto Aprovado (14/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0314a108-f88f-4d64-85a0-f3cec4679249?ts=1797458983505&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2c9576ed-917e-4792-a2d8-5b250281e75a?ts=1797458983030&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b2b65670-b3d3-48d8-b429-3475be607916?ts=1797458982788&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/77b94212-8cc5-4c44-b63c-fa96ec79d995?ts=1797458982626&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d817f190-2767-41d9-9ba9-c016e0f2ac93?ts=1797458982703&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0314a108-f88f-4d64-85a0-f3cec4679249?ts=1797458983505&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d17d4aed-17fd-4844-a54b-55e275c5edec?ts=1797458982888&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9c6e487e-e747-4194-b9dc-b114e019b33a?ts=1797458983173&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/18e200c7-6197-48a3-a331-82dd1047525f?ts=1797458983834&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5bc42f1d-b660-49e4-9b3a-eabac2b5238d?ts=1797458982355&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4e6f9f69-82c7-4aad-b34b-3067bcaa1dde?ts=1797458983109&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8d996ed7-d54c-452e-a3c6-47df568960b6?ts=1797458983901&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/052ce6fc-7d78-4f7a-bba5-0a2249ad68fe?ts=1797458984030&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eddee1b7-7b7e-4956-9554-380353919401?ts=1797458982528&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ecc19289-641b-47c2-9867-3f556e95d5a4?ts=1797458983247&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e3d145f1-d638-42d4-8bd9-2cd56bfba5ee?ts=1797458983760&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa6d1ad1-a7c6-46b7-85af-677deb7d72aa?ts=1797458984103&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/72c2fc47-6dd0-4bc7-b0b8-419e120032ad?ts=1797458982972&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9137a9e9-b08e-4dab-bb64-fecfbdfd652c?ts=1797458983569&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/845e6790-fcfc-441d-b929-fe5229d3b032?ts=1797458983319&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/034ed734-c254-4c55-8858-8582b7cd4859?ts=1797458983376&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2823f1c9-cf54-49da-9ab6-c59e4acd68eb?ts=1797458983442&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "EMENDA 1 - MPV 1398/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9c6e487e-e747-4194-b9dc-b114e019b33a?ts=1797458984145&disposition=inline&ts=1797458984145"
+  },
+  {
+   "rotulo": "OFCN 340/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2823f1c9-cf54-49da-9ab6-c59e4acd68eb?ts=1797458983442&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 115/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/845e6790-fcfc-441d-b929-fe5229d3b032?ts=1797458983319&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 339/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/034ed734-c254-4c55-8858-8582b7cd4859?ts=1797458983376&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - MPV 1398/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0314a108-f88f-4d64-85a0-f3cec4679249?ts=1797458983505&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9137a9e9-b08e-4dab-bb64-fecfbdfd652c?ts=1797458983569&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo aprovado na Câmara - Medida Provisória",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/77b94212-8cc5-4c44-b63c-fa96ec79d995?ts=1797458982626&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d817f190-2767-41d9-9ba9-c016e0f2ac93?ts=1797458982703&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 249/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/72c2fc47-6dd0-4bc7-b0b8-419e120032ad?ts=1797458982972&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Decisão de Comissão",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aa6d1ad1-a7c6-46b7-85af-677deb7d72aa?ts=1797458984103&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 24/2026 - Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d17d4aed-17fd-4844-a54b-55e275c5edec?ts=1797458982888&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e3d145f1-d638-42d4-8bd9-2cd56bfba5ee?ts=1797458983760&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ecc19289-641b-47c2-9867-3f556e95d5a4?ts=1797458983247&disposition=inline"
+  },
+  {
+   "rotulo": "Nota Técnica",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eddee1b7-7b7e-4956-9554-380353919401?ts=1797458982528&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8d996ed7-d54c-452e-a3c6-47df568960b6?ts=1797458983901&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/052ce6fc-7d78-4f7a-bba5-0a2249ad68fe?ts=1797458984030&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/18e200c7-6197-48a3-a331-82dd1047525f?ts=1797458983834&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4e6f9f69-82c7-4aad-b34b-3067bcaa1dde?ts=1797458983109&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5bc42f1d-b660-49e4-9b3a-eabac2b5238d?ts=1797458982355&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b2b65670-b3d3-48d8-b429-3475be607916?ts=1797458982788&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "CÂMARA DOS DEPUTADOS\nData do Documento: 25/11/2026\n\nAbre crédito extraordinário em favor\ndo Ministério da Integração e do\nDesenvolvimento Regional, no valor\nde R$ 300.000.000,00 (trezentos\nmilhões de reais), para o fim que\nespecifica.\n\nO CONGRESSO NACIONAL decreta:\n\nArt. 1º Fica aberto crédito extraordinário em favor\ndo Ministério da Integração e do Desenvolvimento Regional, no\nvalor de R$ 300.000.000,00 (trezentos milhões de reais), para\natender à programação constante do Anexo desta Lei.\nArt. 2º Esta Lei entra em vigor na data de sua\npublicação.\nCÂMARA DOS DEPUTADOS, 17 de novembro de 2026.\n\nHUGO MOTTA\nPresidente\n\nAssinado por chancela eletrônica do(a) Dep. Hugo Motta.\nhttps://infoleg-autenticidade-assinatura.camara.leg.br/3199013\nCÂMARA DOS DEPUTADOS\nData do Documento: 25/11/2026\n\nANEXO\n\nÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento Regional\nUNIDADE: 53101 - Ministério da Integração e do Desenvolvimento\nRegional - Administração Direta\nANEXO Crédito Extraordinário\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n2318 Gestão de Riscos e de Desastres 300.000.000\nATIVIDADES\n2318 22BO Ações de Proteção e Defesa Civil 06 182 300.000.000\n2318 22BO 6500 Ações de Proteção e Defesa Civil - 06 182 300.000.000\nNacional (Crédito Extraordinário)\nF 3- 2 90 0 100 300.000.000\nODC 0\nTOTAL - FISCAL 300.000.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 300.000.000\n\nAssinado por chancela eletrônica do(a) Dep. Hugo Motta.\nhttps://infoleg-autenticidade-assinatura.camara.leg.br/3199013\nCÂMARA DOS DEPUTADOS\nData do Documento: 25/11/2026\n\nOf. nº 267/2026/SGM-P\nBrasília, 17 de novembro de 2026.\n\nA Sua Excelência o Senhor\nSenador DAVI ALCOLUMBRE\nPresidente do Senado Federal\n\nAssunto: Envio de proposição para apreciação\n\nSenhor Presidente,\n\nEncaminho a Vossa Excelência, a fim de ser submetido à consideração do\nSenado Federal, conforme o disposto no art. 62 da Constituição Federal, a Medida\nProvisória nº 1.398, de 2026, do Poder Executivo, que “Abre crédito extraordinário em\nfavor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$\n300.000.000,00 (trezentos milhões de reais), para o fim que especifica”.\n\nAtenciosamente,\n\nHUGO MOTTA\nPresidente\n\nAssinado por chancela eletrônica do(a) Dep. Hugo Motta.\nhttps://infoleg-autenticidade-assinatura.camara.leg.br/3199014",
+ "versao_selo": "Texto aprovado (versão votada)",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/77b94212-8cc5-4c44-b63c-fa96ec79d995?ts=1797458982626&disposition=inline",
+ "fonte_texto_rotulo": "Texto Aprovado (25/11/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 2417,
+ "sha256_texto": "11a01473b48d78e2b8dec2d63595ee381e3fc440c34f2606f08f923bba0fabcc"
+}
