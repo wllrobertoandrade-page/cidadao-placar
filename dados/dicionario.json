@@ -1,0 +1,46 @@
+{
+ "site": "placar",
+ "schema": "1.0.0",
+ "itens_json": "alias do conjunto principal (parlamentares-sp)",
+ "extraido_em": "2026-12-24",
+ "licenca": "CC BY 4.0 (atribuição: família Cidadão — wllandrade.page). Os dados-fonte são de órgãos públicos; confira sempre a fonte oficial linkada em cada registro antes de republicar número.",
+ "conjuntos": [
+  {
+   "nome": "parlamentares-sp",
+   "descricao": "167 parlamentares de SP acompanhados (nome, casa, partido, fonte oficial). E-mail oficial fora, p/ não virar lista de spam.",
+   "registros": 167,
+   "campos": [
+    "nome",
+    "casa",
+    "partido",
+    "genero",
+    "uf",
+    "fonte_url",
+    "observacoes"
+   ]
+  },
+  {
+   "nome": "votacoes-e-jabutis",
+   "descricao": "Eventos de votação da legislatura com marcação de jabuti (suspeito/confirmado/sem jabuti aparente) e fonte. Textos integrais das proposições ficam fora — link oficial em cada registro.",
+   "registros": 918,
+   "campos": [
+    "id",
+    "tituloSimples",
+    "proposicao",
+    "data",
+    "casa",
+    "tipoRotulo",
+    "categorias",
+    "resultado",
+    "status",
+    "estado",
+    "rotulo",
+    "oQueMuda",
+    "impacto",
+    "fonteNome",
+    "fonteUrl"
+   ]
+  }
+ ],
+ "fora_do_escopo": "textos integrais do Placar, dados de inscritos e e-mails de parlamentares; e-mail funcional de participacao publicado no card fica (canal oficial do orgao)"
+}

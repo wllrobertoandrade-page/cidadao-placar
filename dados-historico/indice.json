@@ -1,0 +1,1204 @@
+{
+ "gerado_em": "2026-12-21T09:13:29-03:00",
+ "fontes": [
+  "ALESP: API oficial do portal (legis-api-portal-prd.al.sp.gov.br/votacao/{ano}) + PDF oficial de cada votação de painel",
+  "ESPELHO DECLARADO dos dados oficiais: dataset público Marco12collav/legis-votacoes (Hugging Face, CC BY 4.0, gerado em 08/12/2026), que republica os arquivos anuais oficiais da Câmara (lidos em 07/11 e 04/12/2026; votações até 03/12/2026) e os dados abertos do Senado (lidos em 19/11/2026; votações até 18/11/2026), com url_fonte oficial por votação e hashes SHA256 conferidos."
+ ],
+ "contagens_por_casa": {
+  "ALESP": {
+   "votacoes": 135,
+   "registros_voto_sp": 11879,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ]
+  },
+  "Câmara dos Deputados": {
+   "votacoes": 1145,
+   "registros_voto_sp": 56589,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ]
+  },
+  "Senado Federal": {
+   "votacoes": 198,
+   "registros_voto_sp": 594,
+   "periodo": [
+    "2023-03-28",
+    "2026-11-18"
+   ]
+  }
+ },
+ "parlamentares": [
+  {
+   "nome": "Adilson Barroso",
+   "slug": "adilson-barroso",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 967
+  },
+  {
+   "nome": "Adriana Ventura",
+   "slug": "adriana-ventura",
+   "casa": "Câmara dos Deputados",
+   "partido": "NOVO",
+   "total_votos": 1060
+  },
+  {
+   "nome": "Agente Federal Danilo Balas",
+   "slug": "agente-federal-danilo-balas",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Alencar Santana",
+   "slug": "alencar-santana",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 1006
+  },
+  {
+   "nome": "Alex Madureira",
+   "slug": "alex-madureira",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Alex Manente",
+   "slug": "alex-manente",
+   "casa": "Câmara dos Deputados",
+   "partido": "CIDADANIA",
+   "total_votos": 491
+  },
+  {
+   "nome": "Alexandre Leite",
+   "slug": "alexandre-leite",
+   "casa": "Câmara dos Deputados",
+   "partido": "UNIÃO",
+   "total_votos": 493
+  },
+  {
+   "nome": "Alfredinho",
+   "slug": "alfredinho",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 1092
+  },
+  {
+   "nome": "Altair Moraes",
+   "slug": "altair-moraes",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 133
+  },
+  {
+   "nome": "Ana Carolina Serra",
+   "slug": "ana-carolina-serra",
+   "casa": "ALESP",
+   "partido": "PSDB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Ana Perugini",
+   "slug": "ana-perugini",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Analice Fernandes",
+   "slug": "analice-fernandes",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "André Bueno",
+   "slug": "andre-bueno",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "total_votos": 99
+  },
+  {
+   "nome": "André do Prado",
+   "slug": "andre-do-prado",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Andréa Werner",
+   "slug": "andrea-werner",
+   "casa": "ALESP",
+   "partido": "PSB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Antonio Carlos Rodrigues",
+   "slug": "antonio-carlos-rodrigues",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 1068
+  },
+  {
+   "nome": "Arlindo Chinaglia",
+   "slug": "arlindo-chinaglia",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 1012
+  },
+  {
+   "nome": "Arnaldo Jardim",
+   "slug": "arnaldo-jardim",
+   "casa": "Câmara dos Deputados",
+   "partido": "CIDADANIA",
+   "total_votos": 783
+  },
+  {
+   "nome": "Astronauta Marcos Pontes",
+   "slug": "astronauta-marcos-pontes",
+   "casa": "Senado Federal",
+   "partido": "PL",
+   "total_votos": 198
+  },
+  {
+   "nome": "Atila Jacomussi",
+   "slug": "atila-jacomussi",
+   "casa": "ALESP",
+   "partido": "PRD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Baleia Rossi",
+   "slug": "baleia-rossi",
+   "casa": "Câmara dos Deputados",
+   "partido": "MDB",
+   "total_votos": 658
+  },
+  {
+   "nome": "Barros Munhoz",
+   "slug": "barros-munhoz",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Beth Sahão",
+   "slug": "beth-sahao",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Bruna Furlan",
+   "slug": "bruna-furlan",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 133
+  },
+  {
+   "nome": "Bruno Ganem",
+   "slug": "bruno-ganem",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 1057
+  },
+  {
+   "nome": "Bruno Zambelli",
+   "slug": "bruno-zambelli",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Caio França",
+   "slug": "caio-franca",
+   "casa": "ALESP",
+   "partido": "PSB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Capitão Augusto",
+   "slug": "capitao-augusto",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 1028
+  },
+  {
+   "nome": "Capitão Telhada",
+   "slug": "capitao-telhada",
+   "casa": "ALESP",
+   "partido": "PP",
+   "total_votos": 133
+  },
+  {
+   "nome": "Carla Morando",
+   "slug": "carla-morando",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Carlos Giannazi",
+   "slug": "carlos-giannazi",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Carlos Sampaio",
+   "slug": "carlos-sampaio",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "total_votos": 962
+  },
+  {
+   "nome": "Carlos Zarattini",
+   "slug": "carlos-zarattini",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 1002
+  },
+  {
+   "nome": "Carlão Pignatari",
+   "slug": "carlao-pignatari",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Celso Russomanno",
+   "slug": "celso-russomanno",
+   "casa": "Câmara dos Deputados",
+   "partido": "REPUBLICANOS",
+   "total_votos": 863
+  },
+  {
+   "nome": "Cezinha De Madureira",
+   "slug": "cezinha-de-madureira",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 939
+  },
+  {
+   "nome": "Clarice Ganem",
+   "slug": "clarice-ganem",
+   "casa": "ALESP",
+   "partido": "PODE",
+   "total_votos": 133
+  },
+  {
+   "nome": "Conte Lopes",
+   "slug": "conte-lopes",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Dani Alonso",
+   "slug": "dani-alonso",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Daniel Soares",
+   "slug": "daniel-soares",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 133
+  },
+  {
+   "nome": "David Soares",
+   "slug": "david-soares",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 645
+  },
+  {
+   "nome": "Delegada Graciela",
+   "slug": "delegada-graciela",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Delegado Bruno Lima",
+   "slug": "delegado-bruno-lima",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 661
+  },
+  {
+   "nome": "Delegado Da Cunha",
+   "slug": "delegado-da-cunha",
+   "casa": "Câmara dos Deputados",
+   "partido": "UNIÃO",
+   "total_votos": 797
+  },
+  {
+   "nome": "Delegado Olim",
+   "slug": "delegado-olim",
+   "casa": "ALESP",
+   "partido": "PP",
+   "total_votos": 133
+  },
+  {
+   "nome": "Delegado Palumbo",
+   "slug": "delegado-palumbo",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 1133
+  },
+  {
+   "nome": "Delegado Paulo Bilynskyj",
+   "slug": "delegado-paulo-bilynskyj",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 1115
+  },
+  {
+   "nome": "Dirceu Dalben",
+   "slug": "dirceu-dalben",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Donato",
+   "slug": "donato",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Dr. Eduardo Nóbrega",
+   "slug": "dr-eduardo-nobrega",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Dr. Elton",
+   "slug": "dr-elton",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 133
+  },
+  {
+   "nome": "Dr. Jorge do Carmo",
+   "slug": "dr-jorge-do-carmo",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Dra. Damaris Moura",
+   "slug": "dra-damaris-moura",
+   "casa": "ALESP",
+   "partido": "PSDB",
+   "total_votos": 23
+  },
+  {
+   "nome": "Ediane Maria",
+   "slug": "ediane-maria",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Edna Macedo",
+   "slug": "edna-macedo",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 133
+  },
+  {
+   "nome": "Edson Giriboni",
+   "slug": "edson-giriboni",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 57
+  },
+  {
+   "nome": "Eduardo Suplicy",
+   "slug": "eduardo-suplicy",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Emídio de Souza",
+   "slug": "emidio-de-souza",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Enio Tatto",
+   "slug": "enio-tatto",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Erika Hilton",
+   "slug": "erika-hilton",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "total_votos": 822
+  },
+  {
+   "nome": "Fabiana Bolsonaro",
+   "slug": "fabiana-bolsonaro",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 115
+  },
+  {
+   "nome": "Fausto Pinato",
+   "slug": "fausto-pinato",
+   "casa": "Câmara dos Deputados",
+   "partido": "UNIÃO",
+   "total_votos": 897
+  },
+  {
+   "nome": "Felipe Becari",
+   "slug": "felipe-becari",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 736
+  },
+  {
+   "nome": "Felipe Franco",
+   "slug": "felipe-franco",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 133
+  },
+  {
+   "nome": "Fábio Faria de Sá",
+   "slug": "fabio-faria-de-sa",
+   "casa": "ALESP",
+   "partido": "PODE",
+   "total_votos": 57
+  },
+  {
+   "nome": "Fábio Teruel",
+   "slug": "fabio-teruel",
+   "casa": "Câmara dos Deputados",
+   "partido": "MDB",
+   "total_votos": 1015
+  },
+  {
+   "nome": "Gil Diniz Bolsonaro",
+   "slug": "gil-diniz-bolsonaro",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Gilberto Nascimento",
+   "slug": "gilberto-nascimento",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 378
+  },
+  {
+   "nome": "Gilmaci Santos",
+   "slug": "gilmaci-santos",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 133
+  },
+  {
+   "nome": "Giordano",
+   "slug": "giordano",
+   "casa": "Senado Federal",
+   "partido": "PODE",
+   "total_votos": 198
+  },
+  {
+   "nome": "Guilherme Cortez",
+   "slug": "guilherme-cortez",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Guilherme Derrite",
+   "slug": "guilherme-derrite",
+   "casa": "Câmara dos Deputados",
+   "partido": "PP",
+   "total_votos": 137
+  },
+  {
+   "nome": "Guto Zacarias",
+   "slug": "guto-zacarias",
+   "casa": "ALESP",
+   "partido": "MISSÃO",
+   "total_votos": 133
+  },
+  {
+   "nome": "Itamar Borges",
+   "slug": "itamar-borges",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Jefferson Campos",
+   "slug": "jefferson-campos",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 1021
+  },
+  {
+   "nome": "Jilmar Tatto",
+   "slug": "jilmar-tatto",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 894
+  },
+  {
+   "nome": "Jonas Donizette",
+   "slug": "jonas-donizette",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSB",
+   "total_votos": 1039
+  },
+  {
+   "nome": "Jorge Caruso",
+   "slug": "jorge-caruso",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Jorge Wilson Xerife do Consumidor",
+   "slug": "jorge-wilson-xerife-do-consumidor",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 133
+  },
+  {
+   "nome": "João Cury",
+   "slug": "joao-cury",
+   "casa": "Câmara dos Deputados",
+   "partido": "MDB",
+   "total_votos": 395
+  },
+  {
+   "nome": "Juliana Cardoso",
+   "slug": "juliana-cardoso",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 929
+  },
+  {
+   "nome": "Kiko Celeguim",
+   "slug": "kiko-celeguim",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 938
+  },
+  {
+   "nome": "Kim Kataguiri",
+   "slug": "kim-kataguiri",
+   "casa": "Câmara dos Deputados",
+   "partido": "MISSÃO",
+   "total_votos": 912
+  },
+  {
+   "nome": "Leci Brandão",
+   "slug": "leci-brandao",
+   "casa": "ALESP",
+   "partido": "PCdoB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Leonardo Siqueira",
+   "slug": "leonardo-siqueira",
+   "casa": "ALESP",
+   "partido": "NOVO",
+   "total_votos": 133
+  },
+  {
+   "nome": "Letícia Aguiar",
+   "slug": "leticia-aguiar",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Lucas Bove",
+   "slug": "lucas-bove",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Luiz Carlos Motta",
+   "slug": "luiz-carlos-motta",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 949
+  },
+  {
+   "nome": "Luiz Claudio Marcolino",
+   "slug": "luiz-claudio-marcolino",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Luiz Fernando T. Ferreira",
+   "slug": "luiz-fernando-t-ferreira",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Luiz Philippe De Orleans E Bragança",
+   "slug": "luiz-philippe-de-orleans-e-braganca",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 933
+  },
+  {
+   "nome": "Luiza Erundina",
+   "slug": "luiza-erundina",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "total_votos": 913
+  },
+  {
+   "nome": "Léo Oliveira",
+   "slug": "leo-oliveira",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Major Mecca",
+   "slug": "major-mecca",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Mara Gabrilli",
+   "slug": "mara-gabrilli",
+   "casa": "Senado Federal",
+   "partido": "PSD",
+   "total_votos": 198
+  },
+  {
+   "nome": "Marangoni",
+   "slug": "marangoni",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 816
+  },
+  {
+   "nome": "Marcelo Aguiar",
+   "slug": "marcelo-aguiar",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 57
+  },
+  {
+   "nome": "Marcio Alvino",
+   "slug": "marcio-alvino",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 1021
+  },
+  {
+   "nome": "Marcio Nakashima",
+   "slug": "marcio-nakashima",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Marcos Damasio",
+   "slug": "marcos-damasio",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Marcos Pereira",
+   "slug": "marcos-pereira",
+   "casa": "Câmara dos Deputados",
+   "partido": "REPUBLICANOS",
+   "total_votos": 705
+  },
+  {
+   "nome": "Maria Lúcia Amary",
+   "slug": "maria-lucia-amary",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Maria Rosas",
+   "slug": "maria-rosas",
+   "casa": "Câmara dos Deputados",
+   "partido": "REPUBLICANOS",
+   "total_votos": 1011
+  },
+  {
+   "nome": "Marina Helou",
+   "slug": "marina-helou",
+   "casa": "ALESP",
+   "partido": "PSB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Marina Silva",
+   "slug": "marina-silva",
+   "casa": "Câmara dos Deputados",
+   "partido": "REDE",
+   "total_votos": 71
+  },
+  {
+   "nome": "Mario Frias",
+   "slug": "mario-frias",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 876
+  },
+  {
+   "nome": "Marta Costa",
+   "slug": "marta-costa",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Maurici",
+   "slug": "maurici",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Mauricio Neves",
+   "slug": "mauricio-neves",
+   "casa": "Câmara dos Deputados",
+   "partido": "PP",
+   "total_votos": 656
+  },
+  {
+   "nome": "Mauro Bragato",
+   "slug": "mauro-bragato",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Miguel Lombardi",
+   "slug": "miguel-lombardi",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 1019
+  },
+  {
+   "nome": "Milton Leite Filho",
+   "slug": "milton-leite-filho",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 133
+  },
+  {
+   "nome": "Milton Vieira",
+   "slug": "milton-vieira",
+   "casa": "Câmara dos Deputados",
+   "partido": "REPUBLICANOS",
+   "total_votos": 122
+  },
+  {
+   "nome": "Missionário José Olimpio",
+   "slug": "missionario-jose-olimpio",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 331
+  },
+  {
+   "nome": "Monica Seixas do Movimento Pretas",
+   "slug": "monica-seixas-do-movimento-pretas",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Márcia Lia",
+   "slug": "marcia-lia",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Nilto Tatto",
+   "slug": "nilto-tatto",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 1053
+  },
+  {
+   "nome": "Orlando Silva",
+   "slug": "orlando-silva",
+   "casa": "Câmara dos Deputados",
+   "partido": "PCdoB",
+   "total_votos": 884
+  },
+  {
+   "nome": "Oseias de Madureira",
+   "slug": "oseias-de-madureira",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Paula da Bancada Feminista",
+   "slug": "paula-da-bancada-feminista",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Paulinho Da Força",
+   "slug": "paulinho-da-forca",
+   "casa": "Câmara dos Deputados",
+   "partido": "SOLIDARIEDADE",
+   "total_votos": 416
+  },
+  {
+   "nome": "Paulo Alexandre Barbosa",
+   "slug": "paulo-alexandre-barbosa",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "total_votos": 994
+  },
+  {
+   "nome": "Paulo Correa Jr",
+   "slug": "paulo-correa-jr",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 133
+  },
+  {
+   "nome": "Paulo Fiorilo",
+   "slug": "paulo-fiorilo",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Paulo Freire Costa",
+   "slug": "paulo-freire-costa",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 1002
+  },
+  {
+   "nome": "Paulo Mansur",
+   "slug": "paulo-mansur",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Paulo Teixeira",
+   "slug": "paulo-teixeira",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 74
+  },
+  {
+   "nome": "Pr. Marco Feliciano",
+   "slug": "pr-marco-feliciano",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 891
+  },
+  {
+   "nome": "Professora Bebel",
+   "slug": "professora-bebel",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Professora Luciene Cavalcante",
+   "slug": "professora-luciene-cavalcante",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "total_votos": 1013
+  },
+  {
+   "nome": "Profª Camila Godoi",
+   "slug": "profa-camila-godoi",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 49
+  },
+  {
+   "nome": "Rafa Zimbaldi",
+   "slug": "rafa-zimbaldi",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 133
+  },
+  {
+   "nome": "Rafael Saraiva",
+   "slug": "rafael-saraiva",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 133
+  },
+  {
+   "nome": "Rafael Silva",
+   "slug": "rafael-silva",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Reis",
+   "slug": "reis",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Renata Abreu",
+   "slug": "renata-abreu",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 723
+  },
+  {
+   "nome": "Ribamar Silva",
+   "slug": "ribamar-silva",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 456
+  },
+  {
+   "nome": "Ricardo França",
+   "slug": "ricardo-franca",
+   "casa": "ALESP",
+   "partido": "PODE",
+   "total_votos": 133
+  },
+  {
+   "nome": "Ricardo Madalena",
+   "slug": "ricardo-madalena",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Ricardo Salles",
+   "slug": "ricardo-salles",
+   "casa": "Câmara dos Deputados",
+   "partido": "NOVO",
+   "total_votos": 748
+  },
+  {
+   "nome": "Rodrigo Gambale",
+   "slug": "rodrigo-gambale",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "total_votos": 1048
+  },
+  {
+   "nome": "Rodrigo Moraes",
+   "slug": "rodrigo-moraes",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Rogério Nogueira",
+   "slug": "rogerio-nogueira",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "total_votos": 133
+  },
+  {
+   "nome": "Rogério Santos",
+   "slug": "rogerio-santos",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Rosana Valle",
+   "slug": "rosana-valle",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 1009
+  },
+  {
+   "nome": "Rosangela Moro",
+   "slug": "rosangela-moro",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 952
+  },
+  {
+   "nome": "Rui Alves",
+   "slug": "rui-alves",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 62
+  },
+  {
+   "nome": "Rui Falcão",
+   "slug": "rui-falcao",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "total_votos": 961
+  },
+  {
+   "nome": "Rômulo Fernandes",
+   "slug": "romulo-fernandes",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Saulo Pedroso",
+   "slug": "saulo-pedroso",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "total_votos": 704
+  },
+  {
+   "nome": "Sebastião Santos",
+   "slug": "sebastiao-santos",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 133
+  },
+  {
+   "nome": "Simone Marquetto",
+   "slug": "simone-marquetto",
+   "casa": "Câmara dos Deputados",
+   "partido": "PP",
+   "total_votos": 762
+  },
+  {
+   "nome": "Solange Freitas",
+   "slug": "solange-freitas",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "total_votos": 133
+  },
+  {
+   "nome": "Sâmia Bomfim",
+   "slug": "samia-bomfim",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "total_votos": 895
+  },
+  {
+   "nome": "Sônia Guajajara",
+   "slug": "sonia-guajajara",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "total_votos": 78
+  },
+  {
+   "nome": "Tabata Amaral",
+   "slug": "tabata-amaral",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSB",
+   "total_votos": 975
+  },
+  {
+   "nome": "Tenente Coimbra",
+   "slug": "tenente-coimbra",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Teonilio Barba",
+   "slug": "teonilio-barba",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Thainara Faria",
+   "slug": "thainara-faria",
+   "casa": "ALESP",
+   "partido": "PT",
+   "total_votos": 133
+  },
+  {
+   "nome": "Thiago Auricchio",
+   "slug": "thiago-auricchio",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 133
+  },
+  {
+   "nome": "Tiririca",
+   "slug": "tiririca",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "total_votos": 913
+  },
+  {
+   "nome": "Tomé Abduch",
+   "slug": "tome-abduch",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "total_votos": 133
+  },
+  {
+   "nome": "Valdomiro Lopes",
+   "slug": "valdomiro-lopes",
+   "casa": "ALESP",
+   "partido": "PSB",
+   "total_votos": 133
+  },
+  {
+   "nome": "Valeria Bolsonaro",
+   "slug": "valeria-bolsonaro",
+   "casa": "ALESP",
+   "partido": "PL",
+   "total_votos": 55
+  },
+  {
+   "nome": "Vinicius Carvalho",
+   "slug": "vinicius-carvalho",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "total_votos": 747
+  },
+  {
+   "nome": "Vitor Lippi",
+   "slug": "vitor-lippi",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "total_votos": 923
+  },
+  {
+   "nome": "Vitão do Cachorrão",
+   "slug": "vitao-do-cachorrao",
+   "casa": "ALESP",
+   "partido": "PODE",
+   "total_votos": 133
+  }
+ ]
+}

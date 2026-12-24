@@ -1,0 +1,4635 @@
+{
+ "atualizadoEm": "2026-12-19",
+ "cobertura": "167/167 parlamentares (ALESP 94, Câmara 70, Senado 3). ALESP: fonte oficial direta até 19/12/2026. Câmara e Senado: espelho declarado de dados oficiais (qg-dados, atualizado em 17/12/2026), com corte em 14/12/2026 (Câmara) e 15/12/2026 (Senado), porque os domínios oficiais federais estavam inacessíveis nesta máquina; recoletar da fonte oficial quando acessível.",
+ "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+ "fontes": {
+  "ALESP": "oficial direta: legis-api-portal-prd.al.sp.gov.br/processo + deputados.xml (www3.al.sp.gov.br); zips proposituras/documento_autor em www.al.sp.gov.br retornaram 503 nesta máquina",
+  "Câmara/Senado": "ESPELHO DECLARADO de terceiros: nacionalsoberano89/qg-dados (Hugging Face, atualizado 2026-12-17), republica arquivos anuais/API da Câmara e autorias do Senado; domínios oficiais *.camara.leg.br/*.senado.leg.br bloqueados no proxy (CONNECT 403) e o espelho já usado no histórico (Marco12collav/legis-votacoes) não tem proposições/autoria",
+  "cortes_espelho": {
+   "alesp_casados": 94,
+   "camara": {
+    "proposicoes_no_espelho": 291261,
+    "vinculos_sp_contados": 6153,
+    "apresentada_max": "2026-12-14 22:51:09"
+   },
+   "senado": {
+    "autorias_no_espelho": 137545,
+    "data_max": "2026-12-15"
+   }
+  }
+ },
+ "resumoPorCasa": {
+  "ALESP": {
+   "parlamentares": 94,
+   "com_id_oficial": 94,
+   "soma_autor_principal": 5126,
+   "soma_coautor": 9139,
+   "sem_projeto_principal": 0,
+   "mediana_principal": 43,
+   "max_principal": 253
+  },
+  "Câmara dos Deputados": {
+   "parlamentares": 70,
+   "com_id_oficial": 70,
+   "soma_autor_principal": 3400,
+   "soma_coautor": 2753,
+   "sem_projeto_principal": 0,
+   "mediana_principal": 25,
+   "max_principal": 503
+  },
+  "Senado Federal": {
+   "parlamentares": 3,
+   "com_id_oficial": 3,
+   "soma_autor_principal": 136,
+   "soma_coautor": 152,
+   "sem_projeto_principal": 0,
+   "mediana_principal": 32,
+   "max_principal": 98
+  }
+ },
+ "parlamentares": {
+  "carlos-giannazi": {
+   "nome": "Carlos Giannazi",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "projetosCriados": 253,
+   "projetosCoautor": 97,
+   "projetosTotal": 350,
+   "porTipoPrincipal": {
+    "PDL": 55,
+    "PL": 147,
+    "PLC": 51
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 10,
+    "PL": 80,
+    "PLC": 1,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 148,
+    "2024": 44,
+    "2025": 45,
+    "2026": 16
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "mauro-bragato": {
+   "nome": "Mauro Bragato",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 196,
+   "projetosCoautor": 96,
+   "projetosTotal": 292,
+   "porTipoPrincipal": {
+    "PL": 193,
+    "PLC": 2,
+    "PR": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 12,
+    "PL": 82,
+    "PR": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 69,
+    "2024": 36,
+    "2025": 50,
+    "2026": 41
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "clarice-ganem": {
+   "nome": "Clarice Ganem",
+   "casa": "ALESP",
+   "partido": "PODE",
+   "projetosCriados": 151,
+   "projetosCoautor": 107,
+   "projetosTotal": 258,
+   "porTipoPrincipal": {
+    "PL": 143,
+    "PLC": 7,
+    "PR": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 97,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 98,
+    "2024": 14,
+    "2025": 13,
+    "2026": 26
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "professora-bebel": {
+   "nome": "Professora Bebel",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 142,
+   "projetosCoautor": 114,
+   "projetosTotal": 256,
+   "porTipoPrincipal": {
+    "PDL": 5,
+    "PEC": 1,
+    "PL": 112,
+    "PLC": 19,
+    "PR": 5
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 6,
+    "PL": 96,
+    "PLC": 2,
+    "PR": 8
+   },
+   "porAnoPrincipal": {
+    "2023": 87,
+    "2024": 18,
+    "2025": 22,
+    "2026": 15
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "ricardo-madalena": {
+   "nome": "Ricardo Madalena",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 134,
+   "projetosCoautor": 100,
+   "projetosTotal": 234,
+   "porTipoPrincipal": {
+    "PL": 131,
+    "PLC": 2,
+    "PR": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 13,
+    "PL": 84,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 43,
+    "2024": 41,
+    "2025": 31,
+    "2026": 19
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "rogerio-nogueira": {
+   "nome": "Rogério Nogueira",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 134,
+   "projetosCoautor": 93,
+   "projetosTotal": 227,
+   "porTipoPrincipal": {
+    "PL": 134
+   },
+   "porTipoCoautor": {
+    "PEC": 4,
+    "PL": 89
+   },
+   "porAnoPrincipal": {
+    "2023": 79,
+    "2024": 10,
+    "2025": 22,
+    "2026": 23
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "agente-federal-danilo-balas": {
+   "nome": "Agente Federal Danilo Balas",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 130,
+   "projetosCoautor": 18,
+   "projetosTotal": 148,
+   "porTipoPrincipal": {
+    "PL": 121,
+    "PLC": 7,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 9,
+    "PLC": 1,
+    "PR": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 22,
+    "2024": 6,
+    "2025": 78,
+    "2026": 24
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "paula-da-bancada-feminista": {
+   "nome": "Paula da Bancada Feminista",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "projetosCriados": 126,
+   "projetosCoautor": 110,
+   "projetosTotal": 236,
+   "porTipoPrincipal": {
+    "PDL": 8,
+    "PL": 111,
+    "PLC": 2,
+    "PR": 5
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 8,
+    "PL": 95,
+    "PR": 6
+   },
+   "porAnoPrincipal": {
+    "2023": 26,
+    "2024": 15,
+    "2025": 54,
+    "2026": 31
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "andrea-werner": {
+   "nome": "Andréa Werner",
+   "casa": "ALESP",
+   "partido": "PSB",
+   "projetosCriados": 125,
+   "projetosCoautor": 135,
+   "projetosTotal": 260,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PEC": 1,
+    "PL": 118,
+    "PLC": 2,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 12,
+    "PL": 117,
+    "PLC": 1,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 38,
+    "2024": 59,
+    "2025": 21,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "guto-zacarias": {
+   "nome": "Guto Zacarias",
+   "casa": "ALESP",
+   "partido": "MISSÃO",
+   "projetosCriados": 124,
+   "projetosCoautor": 99,
+   "projetosTotal": 223,
+   "porTipoPrincipal": {
+    "PDL": 3,
+    "PL": 112,
+    "PLC": 4,
+    "PR": 5
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 93,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 36,
+    "2024": 16,
+    "2025": 49,
+    "2026": 23
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "dani-alonso": {
+   "nome": "Dani Alonso",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 117,
+   "projetosCoautor": 91,
+   "projetosTotal": 208,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 109,
+    "PLC": 7
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 80,
+    "PLC": 1,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 51,
+    "2024": 29,
+    "2025": 20,
+    "2026": 17
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "caio-franca": {
+   "nome": "Caio França",
+   "casa": "ALESP",
+   "partido": "PSB",
+   "projetosCriados": 111,
+   "projetosCoautor": 99,
+   "projetosTotal": 210,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PEC": 1,
+    "PL": 106,
+    "PLC": 1,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 6,
+    "PL": 90,
+    "PLC": 1,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 44,
+    "2024": 12,
+    "2025": 38,
+    "2026": 17
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "monica-seixas-do-movimento-pretas": {
+   "nome": "Monica Seixas do Movimento Pretas",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "projetosCriados": 109,
+   "projetosCoautor": 110,
+   "projetosTotal": 219,
+   "porTipoPrincipal": {
+    "PDL": 4,
+    "PL": 97,
+    "PLC": 2,
+    "PR": 6
+   },
+   "porTipoCoautor": {
+    "PDL": 3,
+    "PEC": 7,
+    "PL": 97,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 35,
+    "2024": 15,
+    "2025": 31,
+    "2026": 28
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "itamar-borges": {
+   "nome": "Itamar Borges",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "projetosCriados": 104,
+   "projetosCoautor": 102,
+   "projetosTotal": 206,
+   "porTipoPrincipal": {
+    "PL": 102,
+    "PLC": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 8,
+    "PL": 93,
+    "PLC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 45,
+    "2024": 10,
+    "2025": 19,
+    "2026": 30
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "guilherme-cortez": {
+   "nome": "Guilherme Cortez",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "projetosCriados": 102,
+   "projetosCoautor": 124,
+   "projetosTotal": 226,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 99,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 9,
+    "PL": 107,
+    "PLC": 1,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 18,
+    "2024": 33,
+    "2025": 43,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "carla-morando": {
+   "nome": "Carla Morando",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 87,
+   "projetosCoautor": 120,
+   "projetosTotal": 207,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 86
+   },
+   "porTipoCoautor": {
+    "PEC": 3,
+    "PL": 112,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 19,
+    "2024": 24,
+    "2025": 21,
+    "2026": 23
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "gil-diniz-bolsonaro": {
+   "nome": "Gil Diniz Bolsonaro",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 85,
+   "projetosCoautor": 144,
+   "projetosTotal": 229,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 79,
+    "PLC": 1,
+    "PR": 4
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 6,
+    "PL": 131,
+    "PLC": 1,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 32,
+    "2025": 26,
+    "2026": 16
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "ediane-maria": {
+   "nome": "Ediane Maria",
+   "casa": "ALESP",
+   "partido": "PSOL",
+   "projetosCriados": 84,
+   "projetosCoautor": 111,
+   "projetosTotal": 195,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 76,
+    "PLC": 2,
+    "PR": 5
+   },
+   "porTipoCoautor": {
+    "PDL": 3,
+    "PEC": 7,
+    "PL": 94,
+    "PR": 7
+   },
+   "porAnoPrincipal": {
+    "2023": 9,
+    "2024": 19,
+    "2025": 36,
+    "2026": 20
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "ricardo-franca": {
+   "nome": "Ricardo França",
+   "casa": "ALESP",
+   "partido": "PODE",
+   "projetosCriados": 77,
+   "projetosCoautor": 155,
+   "projetosTotal": 232,
+   "porTipoPrincipal": {
+    "PL": 77
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 144,
+    "PLC": 2,
+    "PR": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 13,
+    "2024": 20,
+    "2025": 28,
+    "2026": 16
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "rafa-zimbaldi": {
+   "nome": "Rafa Zimbaldi",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 74,
+   "projetosCoautor": 122,
+   "projetosTotal": 196,
+   "porTipoPrincipal": {
+    "PL": 73,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 8,
+    "PL": 111,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 26,
+    "2024": 9,
+    "2025": 24,
+    "2026": 15
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "fabiana-bolsonaro": {
+   "nome": "Fabiana Bolsonaro",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 69,
+   "projetosCoautor": 88,
+   "projetosTotal": 157,
+   "porTipoPrincipal": {
+    "PEC": 2,
+    "PL": 63,
+    "PR": 4
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 80,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 10,
+    "2024": 3,
+    "2025": 16,
+    "2026": 40
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "leticia-aguiar": {
+   "nome": "Letícia Aguiar",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 69,
+   "projetosCoautor": 130,
+   "projetosTotal": 199,
+   "porTipoPrincipal": {
+    "PL": 69
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 116,
+    "PLC": 1,
+    "PR": 6
+   },
+   "porAnoPrincipal": {
+    "2023": 29,
+    "2024": 3,
+    "2025": 20,
+    "2026": 17
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "luiz-claudio-marcolino": {
+   "nome": "Luiz Claudio Marcolino",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 68,
+   "projetosCoautor": 115,
+   "projetosTotal": 183,
+   "porTipoPrincipal": {
+    "PL": 63,
+    "PLC": 3,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 7,
+    "PL": 97,
+    "PLC": 2,
+    "PR": 8
+   },
+   "porAnoPrincipal": {
+    "2023": 16,
+    "2024": 17,
+    "2025": 27,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "marina-helou": {
+   "nome": "Marina Helou",
+   "casa": "ALESP",
+   "partido": "PSB",
+   "projetosCriados": 68,
+   "projetosCoautor": 118,
+   "projetosTotal": 186,
+   "porTipoPrincipal": {
+    "PL": 66,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 5,
+    "PL": 107,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 16,
+    "2024": 14,
+    "2025": 27,
+    "2026": 11
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "lucas-bove": {
+   "nome": "Lucas Bove",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 66,
+   "projetosCoautor": 133,
+   "projetosTotal": 199,
+   "porTipoPrincipal": {
+    "PL": 66
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 121,
+    "PLC": 3,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 8,
+    "2024": 13,
+    "2025": 14,
+    "2026": 31
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "rafael-saraiva": {
+   "nome": "Rafael Saraiva",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 66,
+   "projetosCoautor": 123,
+   "projetosTotal": 189,
+   "porTipoPrincipal": {
+    "PL": 65,
+    "PR": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 7,
+    "PL": 110,
+    "PLC": 1,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 24,
+    "2024": 9,
+    "2025": 18,
+    "2026": 15
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "reis": {
+   "nome": "Reis",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 66,
+   "projetosCoautor": 117,
+   "projetosTotal": 183,
+   "porTipoPrincipal": {
+    "PDL": 3,
+    "PL": 35,
+    "PLC": 22,
+    "PR": 6
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 12,
+    "PL": 95,
+    "PLC": 2,
+    "PR": 7
+   },
+   "porAnoPrincipal": {
+    "2023": 38,
+    "2024": 12,
+    "2025": 11,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "leci-brandao": {
+   "nome": "Leci Brandão",
+   "casa": "ALESP",
+   "partido": "PCdoB",
+   "projetosCriados": 64,
+   "projetosCoautor": 129,
+   "projetosTotal": 193,
+   "porTipoPrincipal": {
+    "PL": 62,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 11,
+    "PL": 107,
+    "PLC": 1,
+    "PR": 8
+   },
+   "porAnoPrincipal": {
+    "2023": 26,
+    "2024": 28,
+    "2025": 3,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "paulo-correa-jr": {
+   "nome": "Paulo Correa Jr",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 64,
+   "projetosCoautor": 99,
+   "projetosTotal": 163,
+   "porTipoPrincipal": {
+    "PL": 64
+   },
+   "porTipoCoautor": {
+    "PEC": 10,
+    "PL": 85,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 19,
+    "2024": 8,
+    "2025": 25,
+    "2026": 12
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "paulo-fiorilo": {
+   "nome": "Paulo Fiorilo",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 62,
+   "projetosCoautor": 111,
+   "projetosTotal": 173,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 51,
+    "PLC": 3,
+    "PR": 7
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 8,
+    "PL": 94,
+    "PLC": 1,
+    "PR": 7
+   },
+   "porAnoPrincipal": {
+    "2023": 21,
+    "2024": 15,
+    "2025": 21,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "felipe-franco": {
+   "nome": "Felipe Franco",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 59,
+   "projetosCoautor": 92,
+   "projetosTotal": 151,
+   "porTipoPrincipal": {
+    "PL": 59
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 81,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 22,
+    "2024": 14,
+    "2025": 17,
+    "2026": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "enio-tatto": {
+   "nome": "Enio Tatto",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 57,
+   "projetosCoautor": 104,
+   "projetosTotal": 161,
+   "porTipoPrincipal": {
+    "PL": 54,
+    "PR": 3
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 7,
+    "PL": 89,
+    "PLC": 1,
+    "PR": 6
+   },
+   "porAnoPrincipal": {
+    "2023": 24,
+    "2024": 9,
+    "2025": 14,
+    "2026": 10
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "luiz-fernando-t-ferreira": {
+   "nome": "Luiz Fernando T. Ferreira",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 57,
+   "projetosCoautor": 128,
+   "projetosTotal": 185,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 51,
+    "PR": 5
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 9,
+    "PL": 107,
+    "PLC": 2,
+    "PR": 8
+   },
+   "porAnoPrincipal": {
+    "2023": 36,
+    "2024": 5,
+    "2025": 10,
+    "2026": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "teonilio-barba": {
+   "nome": "Teonilio Barba",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 53,
+   "projetosCoautor": 101,
+   "projetosTotal": 154,
+   "porTipoPrincipal": {
+    "PL": 51,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 6,
+    "PL": 89,
+    "PLC": 1,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 13,
+    "2024": 5,
+    "2025": 8,
+    "2026": 27
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "vitao-do-cachorrao": {
+   "nome": "Vitão do Cachorrão",
+   "casa": "ALESP",
+   "partido": "PODE",
+   "projetosCriados": 53,
+   "projetosCoautor": 99,
+   "projetosTotal": 152,
+   "porTipoPrincipal": {
+    "PL": 53
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 10,
+    "PL": 84,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 13,
+    "2024": 17,
+    "2025": 15,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "major-mecca": {
+   "nome": "Major Mecca",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 52,
+   "projetosCoautor": 102,
+   "projetosTotal": 154,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PEC": 1,
+    "PL": 23,
+    "PLC": 27
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 90,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 38,
+    "2024": 9,
+    "2025": 4,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "maurici": {
+   "nome": "Maurici",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 52,
+   "projetosCoautor": 104,
+   "projetosTotal": 156,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PL": 38,
+    "PR": 12
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 8,
+    "PL": 90,
+    "PLC": 1,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 15,
+    "2024": 3,
+    "2025": 20,
+    "2026": 14
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "alex-madureira": {
+   "nome": "Alex Madureira",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 51,
+   "projetosCoautor": 93,
+   "projetosTotal": 144,
+   "porTipoPrincipal": {
+    "PL": 50,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 4,
+    "PL": 85,
+    "PLC": 1,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 12,
+    "2024": 4,
+    "2025": 22,
+    "2026": 13
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "carlao-pignatari": {
+   "nome": "Carlão Pignatari",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 51,
+   "projetosCoautor": 100,
+   "projetosTotal": 151,
+   "porTipoPrincipal": {
+    "PL": 51
+   },
+   "porTipoCoautor": {
+    "PEC": 3,
+    "PL": 95,
+    "PLC": 1,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 14,
+    "2024": 17,
+    "2025": 12,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "marta-costa": {
+   "nome": "Marta Costa",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 51,
+   "projetosCoautor": 88,
+   "projetosTotal": 139,
+   "porTipoPrincipal": {
+    "PL": 51
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 82
+   },
+   "porAnoPrincipal": {
+    "2023": 6,
+    "2024": 8,
+    "2025": 26,
+    "2026": 11
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "marcio-nakashima": {
+   "nome": "Marcio Nakashima",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 49,
+   "projetosCoautor": 126,
+   "projetosTotal": 175,
+   "porTipoPrincipal": {
+    "PL": 48,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 14,
+    "PL": 104,
+    "PR": 7
+   },
+   "porAnoPrincipal": {
+    "2023": 22,
+    "2024": 6,
+    "2025": 12,
+    "2026": 9
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "dirceu-dalben": {
+   "nome": "Dirceu Dalben",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 48,
+   "projetosCoautor": 89,
+   "projetosTotal": 137,
+   "porTipoPrincipal": {
+    "PL": 48
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 81,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 26,
+    "2024": 3,
+    "2025": 6,
+    "2026": 13
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "sebastiao-santos": {
+   "nome": "Sebastião Santos",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 46,
+   "projetosCoautor": 93,
+   "projetosTotal": 139,
+   "porTipoPrincipal": {
+    "PL": 46
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 87
+   },
+   "porAnoPrincipal": {
+    "2023": 20,
+    "2024": 9,
+    "2025": 16,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "edson-giriboni": {
+   "nome": "Edson Giriboni",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 45,
+   "projetosCoautor": 85,
+   "projetosTotal": 130,
+   "porTipoPrincipal": {
+    "PL": 43,
+    "PLC": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 80
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2025": 19,
+    "2026": 25
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "maria-lucia-amary": {
+   "nome": "Maria Lúcia Amary",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 44,
+   "projetosCoautor": 98,
+   "projetosTotal": 142,
+   "porTipoPrincipal": {
+    "PL": 43,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 89,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 14,
+    "2024": 13,
+    "2025": 9,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "tome-abduch": {
+   "nome": "Tomé Abduch",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 44,
+   "projetosCoautor": 125,
+   "projetosTotal": 169,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PEC": 1,
+    "PL": 39,
+    "PLC": 3
+   },
+   "porTipoCoautor": {
+    "PEC": 8,
+    "PL": 112,
+    "PLC": 1,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 7,
+    "2024": 24,
+    "2025": 8,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "altair-moraes": {
+   "nome": "Altair Moraes",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 43,
+   "projetosCoautor": 93,
+   "projetosTotal": 136,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 40,
+    "PLC": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 3,
+    "PL": 85,
+    "PLC": 2,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 20,
+    "2024": 9,
+    "2025": 9,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "beth-sahao": {
+   "nome": "Beth Sahão",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 43,
+   "projetosCoautor": 120,
+   "projetosTotal": 163,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 36,
+    "PLC": 3,
+    "PR": 3
+   },
+   "porTipoCoautor": {
+    "PDL": 3,
+    "PEC": 5,
+    "PL": 102,
+    "PLC": 4,
+    "PR": 6
+   },
+   "porAnoPrincipal": {
+    "2023": 17,
+    "2024": 4,
+    "2025": 14,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "leo-oliveira": {
+   "nome": "Léo Oliveira",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "projetosCriados": 43,
+   "projetosCoautor": 87,
+   "projetosTotal": 130,
+   "porTipoPrincipal": {
+    "PL": 43
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 82
+   },
+   "porAnoPrincipal": {
+    "2023": 20,
+    "2024": 7,
+    "2025": 9,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "rodrigo-moraes": {
+   "nome": "Rodrigo Moraes",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 42,
+   "projetosCoautor": 94,
+   "projetosTotal": 136,
+   "porTipoPrincipal": {
+    "PL": 42
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 84,
+    "PLC": 1,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 21,
+    "2024": 2,
+    "2025": 10,
+    "2026": 9
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "paulo-mansur": {
+   "nome": "Paulo Mansur",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 41,
+   "projetosCoautor": 98,
+   "projetosTotal": 139,
+   "porTipoPrincipal": {
+    "PL": 40,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 86,
+    "PLC": 1,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 19,
+    "2025": 5,
+    "2026": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "solange-freitas": {
+   "nome": "Solange Freitas",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 41,
+   "projetosCoautor": 102,
+   "projetosTotal": 143,
+   "porTipoPrincipal": {
+    "PL": 40,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 10,
+    "PL": 87,
+    "PLC": 1,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 9,
+    "2024": 6,
+    "2025": 20,
+    "2026": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "dr-jorge-do-carmo": {
+   "nome": "Dr. Jorge do Carmo",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 40,
+   "projetosCoautor": 98,
+   "projetosTotal": 138,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PL": 34,
+    "PLC": 1,
+    "PR": 3
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 7,
+    "PL": 86,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 15,
+    "2024": 9,
+    "2025": 9,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "capitao-telhada": {
+   "nome": "Capitão Telhada",
+   "casa": "ALESP",
+   "partido": "PP",
+   "projetosCriados": 39,
+   "projetosCoautor": 100,
+   "projetosTotal": 139,
+   "porTipoPrincipal": {
+    "PL": 35,
+    "PLC": 4
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 85,
+    "PLC": 3,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 7,
+    "2025": 12,
+    "2026": 9
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "valdomiro-lopes": {
+   "nome": "Valdomiro Lopes",
+   "casa": "ALESP",
+   "partido": "PSB",
+   "projetosCriados": 39,
+   "projetosCoautor": 94,
+   "projetosTotal": 133,
+   "porTipoPrincipal": {
+    "PL": 38,
+    "PR": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 9,
+    "PL": 84,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 12,
+    "2024": 7,
+    "2025": 11,
+    "2026": 9
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "edna-macedo": {
+   "nome": "Edna Macedo",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 36,
+   "projetosCoautor": 94,
+   "projetosTotal": 130,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 34,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 9,
+    "PL": 81,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 6,
+    "2024": 2,
+    "2025": 15,
+    "2026": 13
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "thiago-auricchio": {
+   "nome": "Thiago Auricchio",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 36,
+   "projetosCoautor": 85,
+   "projetosTotal": 121,
+   "porTipoPrincipal": {
+    "PL": 35,
+    "PR": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 2,
+    "PL": 82,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 14,
+    "2024": 6,
+    "2025": 8,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "andre-bueno": {
+   "nome": "André Bueno",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "projetosCriados": 35,
+   "projetosCoautor": 89,
+   "projetosTotal": 124,
+   "porTipoPrincipal": {
+    "PL": 35
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 80,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2024": 11,
+    "2025": 12,
+    "2026": 12
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "fabio-faria-de-sa": {
+   "nome": "Fábio Faria de Sá",
+   "casa": "ALESP",
+   "partido": "PODE",
+   "projetosCriados": 35,
+   "projetosCoautor": 106,
+   "projetosTotal": 141,
+   "porTipoPrincipal": {
+    "PL": 35
+   },
+   "porTipoCoautor": {
+    "PEC": 3,
+    "PL": 101,
+    "PR": 2
+   },
+   "porAnoPrincipal": {
+    "2025": 16,
+    "2026": 19
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "marcia-lia": {
+   "nome": "Márcia Lia",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 35,
+   "projetosCoautor": 119,
+   "projetosTotal": 154,
+   "porTipoPrincipal": {
+    "PL": 35
+   },
+   "porTipoCoautor": {
+    "PDL": 3,
+    "PEC": 7,
+    "PL": 99,
+    "PLC": 2,
+    "PR": 8
+   },
+   "porAnoPrincipal": {
+    "2023": 19,
+    "2024": 6,
+    "2025": 6,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "ana-perugini": {
+   "nome": "Ana Perugini",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 33,
+   "projetosCoautor": 111,
+   "projetosTotal": 144,
+   "porTipoPrincipal": {
+    "PL": 26,
+    "PLC": 2,
+    "PR": 5
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 9,
+    "PL": 91,
+    "PLC": 2,
+    "PR": 7
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 12,
+    "2025": 7,
+    "2026": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "atila-jacomussi": {
+   "nome": "Atila Jacomussi",
+   "casa": "ALESP",
+   "partido": "PRD",
+   "projetosCriados": 33,
+   "projetosCoautor": 100,
+   "projetosTotal": 133,
+   "porTipoPrincipal": {
+    "PL": 33
+   },
+   "porTipoCoautor": {
+    "PEC": 14,
+    "PL": 81,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 9,
+    "2024": 2,
+    "2025": 21,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "marcos-damasio": {
+   "nome": "Marcos Damasio",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 33,
+   "projetosCoautor": 94,
+   "projetosTotal": 127,
+   "porTipoPrincipal": {
+    "PL": 31,
+    "PLC": 1,
+    "PR": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 84,
+    "PLC": 1,
+    "PR": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 14,
+    "2024": 7,
+    "2025": 7,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "donato": {
+   "nome": "Donato",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 32,
+   "projetosCoautor": 100,
+   "projetosTotal": 132,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 30,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 6,
+    "PL": 86,
+    "PLC": 2,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 6,
+    "2024": 6,
+    "2025": 17,
+    "2026": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "tenente-coimbra": {
+   "nome": "Tenente Coimbra",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 32,
+   "projetosCoautor": 97,
+   "projetosTotal": 129,
+   "porTipoPrincipal": {
+    "PL": 29,
+    "PLC": 3
+   },
+   "porTipoCoautor": {
+    "PEC": 8,
+    "PL": 85,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 17,
+    "2024": 4,
+    "2025": 7,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "eduardo-suplicy": {
+   "nome": "Eduardo Suplicy",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 30,
+   "projetosCoautor": 130,
+   "projetosTotal": 160,
+   "porTipoPrincipal": {
+    "PEC": 3,
+    "PL": 26,
+    "PR": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 3,
+    "PEC": 5,
+    "PL": 113,
+    "PLC": 3,
+    "PR": 6
+   },
+   "porAnoPrincipal": {
+    "2023": 8,
+    "2024": 3,
+    "2025": 15,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "barros-munhoz": {
+   "nome": "Barros Munhoz",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 27,
+   "projetosCoautor": 86,
+   "projetosTotal": 113,
+   "porTipoPrincipal": {
+    "PL": 26,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 4,
+    "PL": 81,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 4,
+    "2024": 10,
+    "2025": 6,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "jorge-caruso": {
+   "nome": "Jorge Caruso",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "projetosCriados": 27,
+   "projetosCoautor": 86,
+   "projetosTotal": 113,
+   "porTipoPrincipal": {
+    "PL": 27
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 78,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 3,
+    "2025": 1,
+    "2026": 12
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "delegado-olim": {
+   "nome": "Delegado Olim",
+   "casa": "ALESP",
+   "partido": "PP",
+   "projetosCriados": 26,
+   "projetosCoautor": 103,
+   "projetosTotal": 129,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 24,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 11,
+    "PL": 87,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 5,
+    "2025": 6,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "dr-elton": {
+   "nome": "Dr. Elton",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 25,
+   "projetosCoautor": 84,
+   "projetosTotal": 109,
+   "porTipoPrincipal": {
+    "PL": 25
+   },
+   "porTipoCoautor": {
+    "PEC": 4,
+    "PL": 79,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 7,
+    "2024": 5,
+    "2025": 12,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "emidio-de-souza": {
+   "nome": "Emídio de Souza",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 24,
+   "projetosCoautor": 107,
+   "projetosTotal": 131,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 19,
+    "PLC": 1,
+    "PR": 3
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 8,
+    "PL": 91,
+    "PLC": 2,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 8,
+    "2024": 2,
+    "2025": 12,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "oseias-de-madureira": {
+   "nome": "Oseias de Madureira",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 23,
+   "projetosCoautor": 101,
+   "projetosTotal": 124,
+   "porTipoPrincipal": {
+    "PL": 21,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 93,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 4,
+    "2024": 4,
+    "2025": 10,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "rogerio-santos": {
+   "nome": "Rogério Santos",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "projetosCriados": 22,
+   "projetosCoautor": 92,
+   "projetosTotal": 114,
+   "porTipoPrincipal": {
+    "PL": 22
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 86,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 2,
+    "2024": 6,
+    "2025": 12,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "romulo-fernandes": {
+   "nome": "Rômulo Fernandes",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 22,
+   "projetosCoautor": 103,
+   "projetosTotal": 125,
+   "porTipoPrincipal": {
+    "PL": 22
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 8,
+    "PL": 87,
+    "PLC": 2,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 4,
+    "2024": 5,
+    "2025": 8,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "valeria-bolsonaro": {
+   "nome": "Valeria Bolsonaro",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 22,
+   "projetosCoautor": 11,
+   "projetosTotal": 33,
+   "porTipoPrincipal": {
+    "PL": 22
+   },
+   "porTipoCoautor": {
+    "PEC": 3,
+    "PL": 7,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 15,
+    "2024": 3,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "rui-alves": {
+   "nome": "Rui Alves",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 20,
+   "projetosCoautor": 15,
+   "projetosTotal": 35,
+   "porTipoPrincipal": {
+    "PL": 20
+   },
+   "porTipoCoautor": {
+    "PL": 14,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 5,
+    "2024": 5,
+    "2026": 10
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "delegada-graciela": {
+   "nome": "Delegada Graciela",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 19,
+   "projetosCoautor": 89,
+   "projetosTotal": 108,
+   "porTipoPrincipal": {
+    "PL": 15,
+    "PLC": 2,
+    "PR": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 80,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 7,
+    "2024": 8,
+    "2025": 2,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "analice-fernandes": {
+   "nome": "Analice Fernandes",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 18,
+   "projetosCoautor": 96,
+   "projetosTotal": 114,
+   "porTipoPrincipal": {
+    "PL": 17,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 8,
+    "PL": 84,
+    "PLC": 1,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 1,
+    "2025": 3,
+    "2026": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "ana-carolina-serra": {
+   "nome": "Ana Carolina Serra",
+   "casa": "ALESP",
+   "partido": "PSDB",
+   "projetosCriados": 17,
+   "projetosCoautor": 113,
+   "projetosTotal": 130,
+   "porTipoPrincipal": {
+    "PL": 16,
+    "PLC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 8,
+    "PL": 100,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 5,
+    "2024": 8,
+    "2025": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "dr-eduardo-nobrega": {
+   "nome": "Dr. Eduardo Nóbrega",
+   "casa": "ALESP",
+   "partido": "MDB",
+   "projetosCriados": 17,
+   "projetosCoautor": 87,
+   "projetosTotal": 104,
+   "porTipoPrincipal": {
+    "PL": 17
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 80,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2024": 2,
+    "2025": 4,
+    "2026": 10
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "jorge-wilson-xerife-do-consumidor": {
+   "nome": "Jorge Wilson Xerife do Consumidor",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 17,
+   "projetosCoautor": 79,
+   "projetosTotal": 96,
+   "porTipoPrincipal": {
+    "PL": 17
+   },
+   "porTipoCoautor": {
+    "PL": 79
+   },
+   "porAnoPrincipal": {
+    "2023": 5,
+    "2024": 2,
+    "2025": 9,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "profa-camila-godoi": {
+   "nome": "Profª Camila Godoi",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 17,
+   "projetosCoautor": 89,
+   "projetosTotal": 106,
+   "porTipoPrincipal": {
+    "PL": 17
+   },
+   "porTipoCoautor": {
+    "PEC": 2,
+    "PL": 86,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2025": 9,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "bruno-zambelli": {
+   "nome": "Bruno Zambelli",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 14,
+   "projetosCoautor": 91,
+   "projetosTotal": 105,
+   "porTipoPrincipal": {
+    "PL": 14
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 79,
+    "PR": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 8,
+    "2024": 2,
+    "2025": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "gilmaci-santos": {
+   "nome": "Gilmaci Santos",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 14,
+   "projetosCoautor": 98,
+   "projetosTotal": 112,
+   "porTipoPrincipal": {
+    "PL": 14
+   },
+   "porTipoCoautor": {
+    "PEC": 9,
+    "PL": 85,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 3,
+    "2024": 1,
+    "2025": 7,
+    "2026": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "dra-damaris-moura": {
+   "nome": "Dra. Damaris Moura",
+   "casa": "ALESP",
+   "partido": "PSDB",
+   "projetosCriados": 13,
+   "projetosCoautor": 77,
+   "projetosTotal": 90,
+   "porTipoPrincipal": {
+    "PL": 13
+   },
+   "porTipoCoautor": {
+    "PL": 77
+   },
+   "porAnoPrincipal": {
+    "2023": 3,
+    "2025": 3,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "leonardo-siqueira": {
+   "nome": "Leonardo Siqueira",
+   "casa": "ALESP",
+   "partido": "NOVO",
+   "projetosCriados": 13,
+   "projetosCoautor": 14,
+   "projetosTotal": 27,
+   "porTipoPrincipal": {
+    "PL": 13
+   },
+   "porTipoCoautor": {
+    "PEC": 4,
+    "PL": 7,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 6,
+    "2024": 4,
+    "2025": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "milton-leite-filho": {
+   "nome": "Milton Leite Filho",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 10,
+   "projetosCoautor": 102,
+   "projetosTotal": 112,
+   "porTipoPrincipal": {
+    "PL": 10
+   },
+   "porTipoCoautor": {
+    "PEC": 1,
+    "PL": 99,
+    "PR": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 5,
+    "2024": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "thainara-faria": {
+   "nome": "Thainara Faria",
+   "casa": "ALESP",
+   "partido": "PT",
+   "projetosCriados": 10,
+   "projetosCoautor": 112,
+   "projetosTotal": 122,
+   "porTipoPrincipal": {
+    "PL": 10
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 7,
+    "PL": 99,
+    "PLC": 1,
+    "PR": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 2,
+    "2024": 1,
+    "2025": 5,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "rafael-silva": {
+   "nome": "Rafael Silva",
+   "casa": "ALESP",
+   "partido": "PSD",
+   "projetosCriados": 9,
+   "projetosCoautor": 87,
+   "projetosTotal": 96,
+   "porTipoPrincipal": {
+    "PL": 9
+   },
+   "porTipoCoautor": {
+    "PEC": 8,
+    "PL": 78,
+    "PR": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 5,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "marcelo-aguiar": {
+   "nome": "Marcelo Aguiar",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 8,
+   "projetosCoautor": 80,
+   "projetosTotal": 88,
+   "porTipoPrincipal": {
+    "PL": 8
+   },
+   "porTipoCoautor": {
+    "PEC": 2,
+    "PL": 78
+   },
+   "porAnoPrincipal": {
+    "2025": 6,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "conte-lopes": {
+   "nome": "Conte Lopes",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 7,
+   "projetosCoautor": 93,
+   "projetosTotal": 100,
+   "porTipoPrincipal": {
+    "PL": 7
+   },
+   "porTipoCoautor": {
+    "PEC": 9,
+    "PL": 80,
+    "PR": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 3,
+    "2024": 3,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "bruna-furlan": {
+   "nome": "Bruna Furlan",
+   "casa": "ALESP",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 2,
+   "projetosCoautor": 14,
+   "projetosTotal": 16,
+   "porTipoPrincipal": {
+    "PL": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 2,
+    "PL": 10,
+    "PR": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "daniel-soares": {
+   "nome": "Daniel Soares",
+   "casa": "ALESP",
+   "partido": "UNIÃO",
+   "projetosCriados": 2,
+   "projetosCoautor": 82,
+   "projetosTotal": 84,
+   "porTipoPrincipal": {
+    "PL": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 2,
+    "PL": 78,
+    "PR": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2024": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "andre-do-prado": {
+   "nome": "André do Prado",
+   "casa": "ALESP",
+   "partido": "PL",
+   "projetosCriados": 1,
+   "projetosCoautor": 0,
+   "projetosTotal": 1,
+   "porTipoPrincipal": {
+    "PL": 1
+   },
+   "porTipoCoautor": {},
+   "porAnoPrincipal": {
+    "2023": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "ALESP oficial (legis-api-portal-prd.al.sp.gov.br/processo)",
+   "observacao": null
+  },
+  "jonas-donizette": {
+   "nome": "Jonas Donizette",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSB",
+   "projetosCriados": 503,
+   "projetosCoautor": 26,
+   "projetosTotal": 529,
+   "porTipoPrincipal": {
+    "PL": 475,
+    "PLP": 27,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 14,
+    "PL": 9,
+    "PLP": 1,
+    "PRC": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 120,
+    "2024": 105,
+    "2025": 153,
+    "2026": 125
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "kim-kataguiri": {
+   "nome": "Kim Kataguiri",
+   "casa": "Câmara dos Deputados",
+   "partido": "MISSÃO",
+   "projetosCriados": 281,
+   "projetosCoautor": 78,
+   "projetosTotal": 359,
+   "porTipoPrincipal": {
+    "PDL": 15,
+    "PEC": 2,
+    "PL": 246,
+    "PLP": 15,
+    "PRC": 3
+   },
+   "porTipoCoautor": {
+    "PDL": 10,
+    "PEC": 32,
+    "PL": 28,
+    "PLP": 6,
+    "PRC": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 89,
+    "2024": 40,
+    "2025": 77,
+    "2026": 75
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "capitao-augusto": {
+   "nome": "Capitão Augusto",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 229,
+   "projetosCoautor": 30,
+   "projetosTotal": 259,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PL": 224,
+    "PLP": 3
+   },
+   "porTipoCoautor": {
+    "PDL": 6,
+    "PEC": 20,
+    "PL": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 75,
+    "2024": 23,
+    "2025": 42,
+    "2026": 89
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "renata-abreu": {
+   "nome": "Renata Abreu",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 206,
+   "projetosCoautor": 32,
+   "projetosTotal": 238,
+   "porTipoPrincipal": {
+    "PDL": 4,
+    "PL": 191,
+    "PLP": 9,
+    "PRC": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 24,
+    "PL": 8
+   },
+   "porAnoPrincipal": {
+    "2023": 59,
+    "2024": 21,
+    "2025": 48,
+    "2026": 78
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "marangoni": {
+   "nome": "Marangoni",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 123,
+   "projetosCoautor": 41,
+   "projetosTotal": 164,
+   "porTipoPrincipal": {
+    "PDL": 7,
+    "PL": 100,
+    "PLP": 9,
+    "PRC": 7
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 32,
+    "PL": 7,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 62,
+    "2024": 35,
+    "2025": 18,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "adriana-ventura": {
+   "nome": "Adriana Ventura",
+   "casa": "Câmara dos Deputados",
+   "partido": "NOVO",
+   "projetosCriados": 110,
+   "projetosCoautor": 128,
+   "projetosTotal": 238,
+   "porTipoPrincipal": {
+    "PDL": 16,
+    "PEC": 1,
+    "PL": 81,
+    "PLP": 9,
+    "PRC": 3
+   },
+   "porTipoCoautor": {
+    "PDL": 37,
+    "PEC": 17,
+    "PL": 59,
+    "PLP": 12,
+    "PRC": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 39,
+    "2024": 32,
+    "2025": 26,
+    "2026": 13
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "bruno-ganem": {
+   "nome": "Bruno Ganem",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 107,
+   "projetosCoautor": 34,
+   "projetosTotal": 141,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 103,
+    "PLP": 1,
+    "PRC": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 18,
+    "PL": 15,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 42,
+    "2024": 11,
+    "2025": 24,
+    "2026": 30
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "rosangela-moro": {
+   "nome": "Rosangela Moro",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 84,
+   "projetosCoautor": 68,
+   "projetosTotal": 152,
+   "porTipoPrincipal": {
+    "PDL": 12,
+    "PL": 67,
+    "PLP": 3,
+    "PRC": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 13,
+    "PEC": 26,
+    "PL": 22,
+    "PLP": 4,
+    "PRC": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 23,
+    "2024": 15,
+    "2025": 24,
+    "2026": 22
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "fabio-teruel": {
+   "nome": "Fábio Teruel",
+   "casa": "Câmara dos Deputados",
+   "partido": "MDB",
+   "projetosCriados": 83,
+   "projetosCoautor": 2,
+   "projetosTotal": 85,
+   "porTipoPrincipal": {
+    "PL": 80,
+    "PLP": 3
+   },
+   "porTipoCoautor": {
+    "PEC": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 24,
+    "2024": 20,
+    "2025": 21,
+    "2026": 18
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "erika-hilton": {
+   "nome": "Erika Hilton",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "projetosCriados": 80,
+   "projetosCoautor": 62,
+   "projetosTotal": 142,
+   "porTipoPrincipal": {
+    "PDL": 4,
+    "PEC": 1,
+    "PL": 73,
+    "PLP": 1,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 4,
+    "PEC": 12,
+    "PL": 36,
+    "PLP": 7,
+    "PRC": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 21,
+    "2024": 19,
+    "2025": 17,
+    "2026": 23
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "david-soares": {
+   "nome": "David Soares",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 79,
+   "projetosCoautor": 35,
+   "projetosTotal": 114,
+   "porTipoPrincipal": {
+    "PL": 68,
+    "PLP": 5,
+    "PRC": 6
+   },
+   "porTipoCoautor": {
+    "PDL": 5,
+    "PEC": 24,
+    "PL": 5,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 18,
+    "2024": 36,
+    "2025": 15,
+    "2026": 10
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "delegado-palumbo": {
+   "nome": "Delegado Palumbo",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 77,
+   "projetosCoautor": 56,
+   "projetosTotal": 133,
+   "porTipoPrincipal": {
+    "PDL": 10,
+    "PEC": 1,
+    "PL": 66
+   },
+   "porTipoCoautor": {
+    "PDL": 9,
+    "PEC": 21,
+    "PL": 23,
+    "PLP": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 33,
+    "2024": 16,
+    "2025": 10,
+    "2026": 18
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "samia-bomfim": {
+   "nome": "Sâmia Bomfim",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "projetosCriados": 65,
+   "projetosCoautor": 100,
+   "projetosTotal": 165,
+   "porTipoPrincipal": {
+    "PDL": 4,
+    "PL": 50,
+    "PLP": 7,
+    "PRC": 4
+   },
+   "porTipoCoautor": {
+    "PDL": 12,
+    "PEC": 14,
+    "PL": 60,
+    "PLP": 10,
+    "PRC": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 18,
+    "2024": 15,
+    "2025": 13,
+    "2026": 19
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "tabata-amaral": {
+   "nome": "Tabata Amaral",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSB",
+   "projetosCriados": 63,
+   "projetosCoautor": 71,
+   "projetosTotal": 134,
+   "porTipoPrincipal": {
+    "PL": 59,
+    "PLP": 3,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 10,
+    "PL": 52,
+    "PLP": 5,
+    "PRC": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 13,
+    "2024": 14,
+    "2025": 17,
+    "2026": 19
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "luiz-philippe-de-orleans-e-braganca": {
+   "nome": "Luiz Philippe De Orleans E Bragança",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 57,
+   "projetosCoautor": 113,
+   "projetosTotal": 170,
+   "porTipoPrincipal": {
+    "PDL": 7,
+    "PL": 39,
+    "PLP": 7,
+    "PRC": 4
+   },
+   "porTipoCoautor": {
+    "PDL": 31,
+    "PEC": 29,
+    "PL": 45,
+    "PLP": 6,
+    "PRC": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 16,
+    "2025": 13,
+    "2026": 17
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "delegado-paulo-bilynskyj": {
+   "nome": "Delegado Paulo Bilynskyj",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 54,
+   "projetosCoautor": 129,
+   "projetosTotal": 183,
+   "porTipoPrincipal": {
+    "PDL": 8,
+    "PL": 44,
+    "PLP": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 39,
+    "PEC": 37,
+    "PL": 49,
+    "PLP": 3,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 28,
+    "2024": 7,
+    "2025": 13,
+    "2026": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "professora-luciene-cavalcante": {
+   "nome": "Professora Luciene Cavalcante",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "projetosCriados": 54,
+   "projetosCoautor": 78,
+   "projetosTotal": 132,
+   "porTipoPrincipal": {
+    "PL": 45,
+    "PLP": 5,
+    "PRC": 4
+   },
+   "porTipoCoautor": {
+    "PDL": 5,
+    "PEC": 12,
+    "PL": 52,
+    "PLP": 5,
+    "PRC": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 24,
+    "2024": 12,
+    "2025": 14,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "mauricio-neves": {
+   "nome": "Mauricio Neves",
+   "casa": "Câmara dos Deputados",
+   "partido": "PP",
+   "projetosCriados": 53,
+   "projetosCoautor": 18,
+   "projetosTotal": 71,
+   "porTipoPrincipal": {
+    "PL": 45,
+    "PLP": 7,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 16,
+    "PL": 1,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 15,
+    "2024": 13,
+    "2025": 12,
+    "2026": 13
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "delegado-bruno-lima": {
+   "nome": "Delegado Bruno Lima",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 50,
+   "projetosCoautor": 99,
+   "projetosTotal": 149,
+   "porTipoPrincipal": {
+    "PL": 50
+   },
+   "porTipoCoautor": {
+    "PDL": 6,
+    "PEC": 19,
+    "PL": 74
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 10,
+    "2025": 21,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "cezinha-de-madureira": {
+   "nome": "Cezinha De Madureira",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 48,
+   "projetosCoautor": 20,
+   "projetosTotal": 68,
+   "porTipoPrincipal": {
+    "PDL": 6,
+    "PL": 40,
+    "PLP": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 16,
+    "PL": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 9,
+    "2024": 6,
+    "2025": 1,
+    "2026": 32
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "fausto-pinato": {
+   "nome": "Fausto Pinato",
+   "casa": "Câmara dos Deputados",
+   "partido": "UNIÃO",
+   "projetosCriados": 47,
+   "projetosCoautor": 28,
+   "projetosTotal": 75,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PL": 42,
+    "PLP": 2,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 23,
+    "PL": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 5,
+    "2024": 13,
+    "2025": 17,
+    "2026": 12
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "nilto-tatto": {
+   "nome": "Nilto Tatto",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 46,
+   "projetosCoautor": 61,
+   "projetosTotal": 107,
+   "porTipoPrincipal": {
+    "PL": 33,
+    "PLP": 13
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 12,
+    "PL": 41,
+    "PLP": 5,
+    "PRC": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 4,
+    "2024": 17,
+    "2025": 17,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "rodrigo-gambale": {
+   "nome": "Rodrigo Gambale",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 46,
+   "projetosCoautor": 30,
+   "projetosTotal": 76,
+   "porTipoPrincipal": {
+    "PL": 45,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 22,
+    "PL": 8
+   },
+   "porAnoPrincipal": {
+    "2023": 17,
+    "2024": 1,
+    "2025": 9,
+    "2026": 19
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "antonio-carlos-rodrigues": {
+   "nome": "Antonio Carlos Rodrigues",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 43,
+   "projetosCoautor": 19,
+   "projetosTotal": 62,
+   "porTipoPrincipal": {
+    "PL": 40,
+    "PLP": 2,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 19
+   },
+   "porAnoPrincipal": {
+    "2023": 9,
+    "2024": 10,
+    "2025": 15,
+    "2026": 9
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "maria-rosas": {
+   "nome": "Maria Rosas",
+   "casa": "Câmara dos Deputados",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 42,
+   "projetosCoautor": 16,
+   "projetosTotal": 58,
+   "porTipoPrincipal": {
+    "PDL": 3,
+    "PL": 37,
+    "PRC": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 3,
+    "PEC": 7,
+    "PL": 5,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 16,
+    "2024": 10,
+    "2025": 10,
+    "2026": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "rosana-valle": {
+   "nome": "Rosana Valle",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 40,
+   "projetosCoautor": 41,
+   "projetosTotal": 81,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PL": 38
+   },
+   "porTipoCoautor": {
+    "PDL": 4,
+    "PEC": 25,
+    "PL": 8,
+    "PLP": 3,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 17,
+    "2024": 7,
+    "2025": 12,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "alex-manente": {
+   "nome": "Alex Manente",
+   "casa": "Câmara dos Deputados",
+   "partido": "CIDADANIA",
+   "projetosCriados": 39,
+   "projetosCoautor": 20,
+   "projetosTotal": 59,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PL": 37
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 13,
+    "PL": 5,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 8,
+    "2025": 14,
+    "2026": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "juliana-cardoso": {
+   "nome": "Juliana Cardoso",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 38,
+   "projetosCoautor": 69,
+   "projetosTotal": 107,
+   "porTipoPrincipal": {
+    "PL": 35,
+    "PLP": 1,
+    "PRC": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 11,
+    "PL": 51,
+    "PLP": 7
+   },
+   "porAnoPrincipal": {
+    "2023": 17,
+    "2024": 6,
+    "2025": 8,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "adilson-barroso": {
+   "nome": "Adilson Barroso",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 35,
+   "projetosCoautor": 61,
+   "projetosTotal": 96,
+   "porTipoPrincipal": {
+    "PL": 35
+   },
+   "porTipoCoautor": {
+    "PDL": 8,
+    "PEC": 35,
+    "PL": 16,
+    "PLP": 1,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 12,
+    "2024": 7,
+    "2025": 15,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "felipe-becari": {
+   "nome": "Felipe Becari",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 35,
+   "projetosCoautor": 31,
+   "projetosTotal": 66,
+   "porTipoPrincipal": {
+    "PL": 35
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 11,
+    "PL": 18,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 17,
+    "2025": 10,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "vinicius-carvalho": {
+   "nome": "Vinicius Carvalho",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 33,
+   "projetosCoautor": 23,
+   "projetosTotal": 56,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 31,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 20,
+    "PL": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 8,
+    "2024": 8,
+    "2025": 8,
+    "2026": 9
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "simone-marquetto": {
+   "nome": "Simone Marquetto",
+   "casa": "Câmara dos Deputados",
+   "partido": "PP",
+   "projetosCriados": 28,
+   "projetosCoautor": 24,
+   "projetosTotal": 52,
+   "porTipoPrincipal": {
+    "PL": 28
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 19,
+    "PL": 2,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 10,
+    "2025": 5,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "celso-russomanno": {
+   "nome": "Celso Russomanno",
+   "casa": "Câmara dos Deputados",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 27,
+   "projetosCoautor": 33,
+   "projetosTotal": 60,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PL": 24,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 33
+   },
+   "porAnoPrincipal": {
+    "2023": 4,
+    "2024": 2,
+    "2025": 9,
+    "2026": 12
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "pr-marco-feliciano": {
+   "nome": "Pr. Marco Feliciano",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 26,
+   "projetosCoautor": 69,
+   "projetosTotal": 95,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 25
+   },
+   "porTipoCoautor": {
+    "PDL": 18,
+    "PEC": 32,
+    "PL": 15,
+    "PLP": 2,
+    "PRC": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 8,
+    "2024": 7,
+    "2025": 7,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "arlindo-chinaglia": {
+   "nome": "Arlindo Chinaglia",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 25,
+   "projetosCoautor": 28,
+   "projetosTotal": 53,
+   "porTipoPrincipal": {
+    "PL": 23,
+    "PLP": 1,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 6,
+    "PL": 18,
+    "PLP": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 4,
+    "2024": 2,
+    "2025": 1,
+    "2026": 18
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "luiz-carlos-motta": {
+   "nome": "Luiz Carlos Motta",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 25,
+   "projetosCoautor": 40,
+   "projetosTotal": 65,
+   "porTipoPrincipal": {
+    "PL": 24,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 36,
+    "PL": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 7,
+    "2024": 3,
+    "2025": 4,
+    "2026": 11
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "mario-frias": {
+   "nome": "Mario Frias",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 25,
+   "projetosCoautor": 106,
+   "projetosTotal": 131,
+   "porTipoPrincipal": {
+    "PDL": 5,
+    "PL": 20
+   },
+   "porTipoCoautor": {
+    "PDL": 24,
+    "PEC": 32,
+    "PL": 43,
+    "PLP": 4,
+    "PRC": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 11,
+    "2024": 5,
+    "2025": 5,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "saulo-pedroso": {
+   "nome": "Saulo Pedroso",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "projetosCriados": 25,
+   "projetosCoautor": 19,
+   "projetosTotal": 44,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PEC": 1,
+    "PL": 23
+   },
+   "porTipoCoautor": {
+    "PEC": 18,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 6,
+    "2024": 2,
+    "2025": 12,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "alfredinho": {
+   "nome": "Alfredinho",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 24,
+   "projetosCoautor": 47,
+   "projetosTotal": 71,
+   "porTipoPrincipal": {
+    "PL": 24
+   },
+   "porTipoCoautor": {
+    "PEC": 17,
+    "PL": 27,
+    "PLP": 2,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 6,
+    "2024": 3,
+    "2025": 9,
+    "2026": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "delegado-da-cunha": {
+   "nome": "Delegado Da Cunha",
+   "casa": "Câmara dos Deputados",
+   "partido": "UNIÃO",
+   "projetosCriados": 22,
+   "projetosCoautor": 28,
+   "projetosTotal": 50,
+   "porTipoPrincipal": {
+    "PL": 22
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 25,
+    "PL": 1,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 2,
+    "2024": 2,
+    "2025": 9,
+    "2026": 9
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "jilmar-tatto": {
+   "nome": "Jilmar Tatto",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 22,
+   "projetosCoautor": 38,
+   "projetosTotal": 60,
+   "porTipoPrincipal": {
+    "PL": 19,
+    "PLP": 2,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 13,
+    "PL": 23,
+    "PLP": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 5,
+    "2024": 5,
+    "2025": 7,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "paulo-alexandre-barbosa": {
+   "nome": "Paulo Alexandre Barbosa",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "projetosCriados": 21,
+   "projetosCoautor": 15,
+   "projetosTotal": 36,
+   "porTipoPrincipal": {
+    "PL": 21
+   },
+   "porTipoCoautor": {
+    "PEC": 10,
+    "PL": 4,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 10,
+    "2024": 7,
+    "2025": 3,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "carlos-sampaio": {
+   "nome": "Carlos Sampaio",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "projetosCriados": 20,
+   "projetosCoautor": 15,
+   "projetosTotal": 35,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PEC": 1,
+    "PL": 16,
+    "PLP": 2
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 13,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 8,
+    "2024": 4,
+    "2025": 4,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "baleia-rossi": {
+   "nome": "Baleia Rossi",
+   "casa": "Câmara dos Deputados",
+   "partido": "MDB",
+   "projetosCriados": 18,
+   "projetosCoautor": 11,
+   "projetosTotal": 29,
+   "porTipoPrincipal": {
+    "PL": 17,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 9,
+    "PL": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 3,
+    "2024": 1,
+    "2025": 6,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "orlando-silva": {
+   "nome": "Orlando Silva",
+   "casa": "Câmara dos Deputados",
+   "partido": "PCdoB",
+   "projetosCriados": 17,
+   "projetosCoautor": 33,
+   "projetosTotal": 50,
+   "porTipoPrincipal": {
+    "PL": 16,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 17,
+    "PL": 14,
+    "PLP": 1,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 3,
+    "2024": 2,
+    "2025": 5,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "alencar-santana": {
+   "nome": "Alencar Santana",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 16,
+   "projetosCoautor": 60,
+   "projetosTotal": 76,
+   "porTipoPrincipal": {
+    "PL": 14,
+    "PLP": 1,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 20,
+    "PL": 35,
+    "PLP": 4,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2025": 5,
+    "2026": 11
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "paulo-teixeira": {
+   "nome": "Paulo Teixeira",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 16,
+   "projetosCoautor": 18,
+   "projetosTotal": 34,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 13,
+    "PLP": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 1,
+    "PL": 14,
+    "PLP": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2026": 15
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "ribamar-silva": {
+   "nome": "Ribamar Silva",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 15,
+   "projetosCoautor": 9,
+   "projetosTotal": 24,
+   "porTipoPrincipal": {
+    "PL": 15
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 6,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2025": 12,
+    "2026": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "vitor-lippi": {
+   "nome": "Vitor Lippi",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "projetosCriados": 15,
+   "projetosCoautor": 24,
+   "projetosTotal": 39,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 13,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 18,
+    "PL": 5
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2024": 3,
+    "2025": 9,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "arnaldo-jardim": {
+   "nome": "Arnaldo Jardim",
+   "casa": "Câmara dos Deputados",
+   "partido": "CIDADANIA",
+   "projetosCriados": 14,
+   "projetosCoautor": 20,
+   "projetosTotal": 34,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 10,
+    "PLP": 3
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 11,
+    "PL": 6,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 3,
+    "2024": 1,
+    "2025": 2,
+    "2026": 8
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "kiko-celeguim": {
+   "nome": "Kiko Celeguim",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 14,
+   "projetosCoautor": 40,
+   "projetosTotal": 54,
+   "porTipoPrincipal": {
+    "PL": 13,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 13,
+    "PL": 25,
+    "PLP": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2024": 3,
+    "2025": 5,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "milton-vieira": {
+   "nome": "Milton Vieira",
+   "casa": "Câmara dos Deputados",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 14,
+   "projetosCoautor": 3,
+   "projetosTotal": 17,
+   "porTipoPrincipal": {
+    "PDL": 3,
+    "PL": 11
+   },
+   "porTipoCoautor": {
+    "PEC": 2,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 7,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "gilberto-nascimento": {
+   "nome": "Gilberto Nascimento",
+   "casa": "Câmara dos Deputados",
+   "partido": "PODE",
+   "projetosCriados": 13,
+   "projetosCoautor": 25,
+   "projetosTotal": 38,
+   "porTipoPrincipal": {
+    "PL": 10,
+    "PLP": 2,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 21,
+    "PL": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 4,
+    "2024": 3,
+    "2025": 3,
+    "2026": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "paulinho-da-forca": {
+   "nome": "Paulinho Da Força",
+   "casa": "Câmara dos Deputados",
+   "partido": "SOLIDARIEDADE",
+   "projetosCriados": 13,
+   "projetosCoautor": 8,
+   "projetosTotal": 21,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 12
+   },
+   "porTipoCoautor": {
+    "PEC": 7,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2025": 9,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "jefferson-campos": {
+   "nome": "Jefferson Campos",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 11,
+   "projetosCoautor": 54,
+   "projetosTotal": 65,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 10
+   },
+   "porTipoCoautor": {
+    "PDL": 8,
+    "PEC": 33,
+    "PL": 10,
+    "PLP": 2,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 5,
+    "2024": 6
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "carlos-zarattini": {
+   "nome": "Carlos Zarattini",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 10,
+   "projetosCoautor": 44,
+   "projetosTotal": 54,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 8,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 14,
+    "PL": 26,
+    "PLP": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 2,
+    "2024": 2,
+    "2025": 2,
+    "2026": 4
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "marcos-pereira": {
+   "nome": "Marcos Pereira",
+   "casa": "Câmara dos Deputados",
+   "partido": "REPUBLICANOS",
+   "projetosCriados": 10,
+   "projetosCoautor": 6,
+   "projetosTotal": 16,
+   "porTipoPrincipal": {
+    "PL": 9,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 5,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 2,
+    "2025": 1,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "miguel-lombardi": {
+   "nome": "Miguel Lombardi",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 10,
+   "projetosCoautor": 27,
+   "projetosTotal": 37,
+   "porTipoPrincipal": {
+    "PL": 10
+   },
+   "porTipoCoautor": {
+    "PEC": 25,
+    "PL": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 6,
+    "2025": 2,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "ricardo-salles": {
+   "nome": "Ricardo Salles",
+   "casa": "Câmara dos Deputados",
+   "partido": "NOVO",
+   "projetosCriados": 10,
+   "projetosCoautor": 90,
+   "projetosTotal": 100,
+   "porTipoPrincipal": {
+    "PDL": 7,
+    "PL": 2,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 17,
+    "PEC": 28,
+    "PL": 32,
+    "PLP": 10,
+    "PRC": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 3,
+    "2024": 1,
+    "2025": 4,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "missionario-jose-olimpio": {
+   "nome": "Missionário José Olimpio",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 7,
+   "projetosCoautor": 9,
+   "projetosTotal": 16,
+   "porTipoPrincipal": {
+    "PL": 7
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 6,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2025": 2,
+    "2026": 5
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "alexandre-leite": {
+   "nome": "Alexandre Leite",
+   "casa": "Câmara dos Deputados",
+   "partido": "UNIÃO",
+   "projetosCriados": 5,
+   "projetosCoautor": 11,
+   "projetosTotal": 16,
+   "porTipoPrincipal": {
+    "PL": 4,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 10,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 3,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "guilherme-derrite": {
+   "nome": "Guilherme Derrite",
+   "casa": "Câmara dos Deputados",
+   "partido": "PP",
+   "projetosCriados": 5,
+   "projetosCoautor": 4,
+   "projetosTotal": 9,
+   "porTipoPrincipal": {
+    "PL": 4,
+    "PLP": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 4
+   },
+   "porAnoPrincipal": {
+    "2024": 3,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "joao-cury": {
+   "nome": "João Cury",
+   "casa": "Câmara dos Deputados",
+   "partido": "MDB",
+   "projetosCriados": 5,
+   "projetosCoautor": 4,
+   "projetosTotal": 9,
+   "porTipoPrincipal": {
+    "PL": 5
+   },
+   "porTipoCoautor": {
+    "PEC": 4
+   },
+   "porAnoPrincipal": {
+    "2025": 4,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "luiza-erundina": {
+   "nome": "Luiza Erundina",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "projetosCriados": 5,
+   "projetosCoautor": 79,
+   "projetosTotal": 84,
+   "porTipoPrincipal": {
+    "PEC": 1,
+    "PL": 3,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 6,
+    "PEC": 10,
+    "PL": 51,
+    "PLP": 9,
+    "PRC": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "marcio-alvino": {
+   "nome": "Marcio Alvino",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 5,
+   "projetosCoautor": 17,
+   "projetosTotal": 22,
+   "porTipoPrincipal": {
+    "PDL": 1,
+    "PL": 2,
+    "PLP": 1,
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 2,
+    "PEC": 13,
+    "PL": 1,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2024": 1,
+    "2025": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "paulo-freire-costa": {
+   "nome": "Paulo Freire Costa",
+   "casa": "Câmara dos Deputados",
+   "partido": "PL",
+   "projetosCriados": 4,
+   "projetosCoautor": 18,
+   "projetosTotal": 22,
+   "porTipoPrincipal": {
+    "PL": 4
+   },
+   "porTipoCoautor": {
+    "PEC": 16,
+    "PL": 1,
+    "PLP": 1
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2025": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "tiririca": {
+   "nome": "Tiririca",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSD",
+   "projetosCriados": 4,
+   "projetosCoautor": 12,
+   "projetosTotal": 16,
+   "porTipoPrincipal": {
+    "PL": 4
+   },
+   "porTipoCoautor": {
+    "PEC": 12
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2024": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "rui-falcao": {
+   "nome": "Rui Falcão",
+   "casa": "Câmara dos Deputados",
+   "partido": "PT",
+   "projetosCriados": 2,
+   "projetosCoautor": 32,
+   "projetosTotal": 34,
+   "porTipoPrincipal": {
+    "PL": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 9,
+    "PL": 21,
+    "PLP": 2
+   },
+   "porAnoPrincipal": {
+    "2023": 1,
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "marina-silva": {
+   "nome": "Marina Silva",
+   "casa": "Câmara dos Deputados",
+   "partido": "REDE",
+   "projetosCriados": 1,
+   "projetosCoautor": 2,
+   "projetosTotal": 3,
+   "porTipoPrincipal": {
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 1,
+    "PL": 1
+   },
+   "porAnoPrincipal": {
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "sonia-guajajara": {
+   "nome": "Sônia Guajajara",
+   "casa": "Câmara dos Deputados",
+   "partido": "PSOL",
+   "projetosCriados": 1,
+   "projetosCoautor": 12,
+   "projetosTotal": 13,
+   "porTipoPrincipal": {
+    "PRC": 1
+   },
+   "porTipoCoautor": {
+    "PEC": 1,
+    "PL": 8,
+    "PLP": 2,
+    "PRC": 1
+   },
+   "porAnoPrincipal": {
+    "2026": 1
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (arquivos anuais Câmara)",
+   "observacao": null
+  },
+  "astronauta-marcos-pontes": {
+   "nome": "Astronauta Marcos Pontes",
+   "casa": "Senado Federal",
+   "partido": "PL",
+   "projetosCriados": 98,
+   "projetosCoautor": 89,
+   "projetosTotal": 187,
+   "porTipoPrincipal": {
+    "PDL": 2,
+    "PEC": 3,
+    "PL": 75,
+    "PLP": 5,
+    "PRS": 13
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 79,
+    "PL": 5,
+    "PLP": 1,
+    "PRS": 3
+   },
+   "porAnoPrincipal": {
+    "2023": 42,
+    "2024": 13,
+    "2025": 27,
+    "2026": 16
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (autorias Senado)",
+   "observacao": null
+  },
+  "mara-gabrilli": {
+   "nome": "Mara Gabrilli",
+   "casa": "Senado Federal",
+   "partido": "PSD",
+   "projetosCriados": 32,
+   "projetosCoautor": 50,
+   "projetosTotal": 82,
+   "porTipoPrincipal": {
+    "PL": 28,
+    "PLP": 2,
+    "PRS": 2
+   },
+   "porTipoCoautor": {
+    "PEC": 44,
+    "PL": 2,
+    "PRS": 4
+   },
+   "porAnoPrincipal": {
+    "2023": 9,
+    "2024": 6,
+    "2025": 10,
+    "2026": 7
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (autorias Senado)",
+   "observacao": null
+  },
+  "giordano": {
+   "nome": "Giordano",
+   "casa": "Senado Federal",
+   "partido": "PODE",
+   "projetosCriados": 6,
+   "projetosCoautor": 13,
+   "projetosTotal": 19,
+   "porTipoPrincipal": {
+    "PL": 5,
+    "PRS": 1
+   },
+   "porTipoCoautor": {
+    "PDL": 1,
+    "PEC": 12
+   },
+   "porAnoPrincipal": {
+    "2023": 2,
+    "2024": 1,
+    "2025": 3
+   },
+   "periodo": "01/02/2023 a 19/12/2026",
+   "criterio": "Projetos apresentados de 01/02/2023 a 19/12/2026 (legislatura atual), por tipo: Câmara PL/PLP/PEC/PDL/PRC; Senado PL/PLP/PEC/PDL/PRS; ALESP PL/PLC/PEC/PDL/PR. Autor principal e coautoria contados separadamente. Quantidade não mede qualidade nem impacto.",
+   "fonte": "espelho declarado qg-dados (autorias Senado)",
+   "observacao": null
+  }
+ }
+}

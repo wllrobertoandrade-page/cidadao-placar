@@ -1,0 +1,1672 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--COMUM:head:inicio v1.15.1-->
+<!-- Trecho comum: head/SEO. Placar da Cobrança — Cobre o voto depois Placar da Cobrança Cobrança a parlamentares de SP antes da votação e confronto com o voto real, com jabutis da legislatura inteira e fonte oficial. https://placar.wllandrade.page (url sem barra; canonical/OG com barra final) -->
+<title>Dados abertos — Placar da Cobrança</title>
+<meta name="description" id="meta-desc" content="Cobrança a parlamentares de SP antes da votação e confronto com o voto real, com jabutis da legislatura inteira e fonte oficial.">
+<link rel="canonical" href="https://placar.wllandrade.page/dados/">
+<link rel="icon" type="image/svg+xml" href="../logo.svg">
+<link rel="icon" type="image/x-icon" href="../favicon.ico" sizes="32x32">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f7f5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1715">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Placar da Cobrança">
+<meta property="og:title" id="og-title" content="Dados abertos — Placar da Cobrança">
+<meta property="og:description" id="og-desc" content="Cobrança a parlamentares de SP antes da votação e confronto com o voto real, com jabutis da legislatura inteira e fonte oficial.">
+<meta property="og:url" id="og-url" content="https://placar.wllandrade.page/dados/">
+<meta property="og:image" content="https://placar.wllandrade.page/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://placar.wllandrade.page/og.png">
+<style data-comum="tokens">
+:root{
+ --bg:#f4f7f5; --card:#ffffff; --texto:#14201d; --muted:#51645e;
+ --linha:#d7e3de; --acento:#166534; --acento2:#104925;
+ --acento-texto:#166534; --on-accent:#ffffff;
+ --ok:#15803d; --alerta:#b45309; --erro:#b91c1c; --foco:#b45309;
+ --borda-controle:#5f7269;
+ --raio:14px; --sombra:0 4px 14px rgba(0,0,0,.14);
+ --container:1100px; --familia:#14532d;
+ color-scheme:light;
+}
+:root[data-tema="escuro"]{
+ --bg:#0d1715; --card:#16231f; --texto:#e8f2ee; --muted:#a7beb5;
+ --linha:#2a3d37; --acento-texto:#5e9573;
+ --on-accent:#071e10; --foco:#fbbf24; --borda-controle:#7d968b;
+ --ok:#4ade80; --alerta:#fbbf24; --erro:#f87171;
+ --sombra:0 4px 14px rgba(0,0,0,.45);
+ color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+ :root:not([data-tema]){ 
+  --bg:#0d1715; --card:#16231f; --texto:#e8f2ee; --muted:#a7beb5;
+  --linha:#2a3d37; --acento-texto:#5e9573;
+ --on-accent:#071e10; --foco:#fbbf24; --borda-controle:#7d968b;
+ --ok:#4ade80; --alerta:#fbbf24; --erro:#f87171;
+  --sombra:0 4px 14px rgba(0,0,0,.45); color-scheme:dark; }
+}
+.comum-faixa{background:var(--familia);color:#fff;font-family:system-ui,sans-serif}
+.comum-faixa a{color:#fff;display:inline-flex;align-items:center;min-height:44px;
+ padding:0 1rem;font-weight:700;text-decoration:none;max-width:var(--container);margin:auto}
+.comum-header{max-width:var(--container);margin:auto;padding:1rem;display:flex;
+ gap:1rem;align-items:center;font-family:system-ui,sans-serif;color:var(--texto)}
+.comum-header img{width:56px;height:56px;border-radius:20%}
+.comum-header .logo-claro{display:none}
+:root[data-tema="escuro"] .comum-header .logo-escuro{display:none}
+:root[data-tema="escuro"] .comum-header .logo-claro{display:block}
+.comum-header h1{font-size:2rem;font-weight:800;letter-spacing:-.02em;margin:0;line-height:1.12}
+.comum-header .chamada{margin:.2rem 0 0;color:var(--muted)}
+.comum-header .conferido{margin:.2rem 0 0;color:var(--muted);font-size:.85rem}
+.comum-tema{margin-left:auto;min-height:44px;min-width:44px;padding:.6rem 1rem;
+ border:1px solid var(--linha);border-radius:999px;background:var(--card);
+ color:var(--texto);font:inherit;cursor:pointer}
+.comum-tema:focus-visible,.comum-faixa a:focus-visible,.rede-card:focus-visible,
+.comum-form button:focus-visible,.comum-form input:focus-visible,
+.comum-form select:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.rede-irmaos{max-width:var(--container);margin:2rem auto;padding:1rem;
+ font-family:system-ui,sans-serif;color:var(--texto)}
+.rede-irmaos h2{font-size:1.35rem;margin:0 0 .3rem}
+.rede-irmaos p{color:var(--muted);margin:0 0 1rem}
+.rede-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:14px}
+.rede-card{display:flex;flex-direction:column;gap:.35rem;padding:1rem;min-height:44px;
+ border-radius:var(--raio);text-decoration:none;color:#fff;
+ background:linear-gradient(135deg,var(--rede-cor),#111827);box-shadow:var(--sombra)}
+.rede-nome{font-weight:800;font-size:1.05rem;letter-spacing:-.01em}.rede-chamada{font-size:.92rem}
+.rede-contador{font-weight:800;font-size:1.12rem;font-variant-numeric:tabular-nums}
+.rede-ir{font-weight:700;margin-top:auto}
+.rede-aqui{align-self:flex-start;background:#fff;color:#111827;border-radius:999px;
+ padding:.15rem .6rem;font-size:.8rem;font-weight:800}
+.comum-form{max-width:var(--container);margin:2rem auto;padding:1rem;
+ font-family:system-ui,sans-serif;color:var(--texto)}
+.comum-form label{display:block;margin:.6rem 0 .2rem;font-weight:700}
+.comum-form input,.comum-form select{width:100%;min-height:44px;padding:.6rem;
+ border:1px solid var(--linha);border-radius:var(--raio);
+ background:var(--card);color:var(--texto);font:inherit;box-sizing:border-box}
+.comum-form button{min-height:44px;margin-top:1rem;padding:.7rem 1.4rem;border:0;
+ border-radius:999px;background:var(--acento-texto);color:var(--on-accent);font:inherit;font-weight:800;cursor:pointer}
+.comum-rodape{max-width:var(--container);margin:2rem auto;padding:1rem;
+ font-family:system-ui,sans-serif;color:var(--muted);font-size:.85rem;
+ border-top:1px solid var(--linha)}
+.comum-rodape a{color:var(--acento-texto);display:inline-flex;align-items:center;min-height:44px;padding:0 .3rem}
+a{color:var(--acento-texto)}
+.comum-faixa a,.rede-card{color:#fff}
+a:hover,button:hover{filter:brightness(1.08)}
+a:active,button:active{filter:brightness(.94)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,
+textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.rede-irmaos,.comum-form,.comum-tema{display:none}}
+
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--card);color:var(--texto);
+ padding:.8rem 1rem;z-index:99;border-radius:0 0 var(--raio) 0;font-family:system-ui,sans-serif}
+.skip-link:focus{left:0;outline:3px solid var(--foco);outline-offset:2px}
+
+@media(max-width:640px){
+ .comum-faixa a{min-height:44px;padding:0 .75rem;font-size:.85rem}
+ .comum-header{flex-wrap:nowrap;padding:.5rem .75rem;gap:.6rem}
+ .comum-header img{width:40px;height:40px}
+ .comum-header>div{flex:1;min-width:0}
+ .comum-header h1{font-size:1.05rem;line-height:1.15}
+ .comum-header .chamada{display:none}
+ .comum-header .conferido{font-size:.75rem;margin:.1rem 0 0;white-space:nowrap}
+ .comum-tema{margin-left:0;padding:.45rem .6rem;font-size:.78rem;white-space:nowrap}
+}
+
+:root{--selo-bg:color-mix(in srgb,var(--acento-texto) 5%,var(--card));
+ --selo-linha:color-mix(in srgb,var(--acento-texto) 45%,var(--card));
+ --sombra-hover:0 10px 24px rgba(0,0,0,.18)}
+
+:root[data-tema="escuro"]{--selo-bg:var(--card);
+ --sombra-hover:0 10px 24px rgba(0,0,0,.55)}
+@media (prefers-color-scheme:dark){
+ :root:not([data-tema]){--selo-bg:var(--card);--sombra-hover:0 10px 24px rgba(0,0,0,.55)}}
+.comum-logo{position:relative;flex:0 0 auto;line-height:0}
+.comum-icone{position:absolute;right:-5px;bottom:-5px;width:24px;height:24px;
+ display:flex;align-items:center;justify-content:center;border-radius:999px;
+ background:var(--acento);color:#fff;border:2px solid var(--bg)}
+.comum-icone svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.comum-faixa{--padrao-cor:rgba(255,255,255,.06)}
+.comum-header{--padrao-cor:color-mix(in srgb,var(--acento) 9%,transparent);
+ box-shadow:inset 0 -3px 0 var(--acento-texto)}
+[data-padrao="pontos"]{background-image:radial-gradient(circle,var(--padrao-cor) 1.3px,transparent 1.4px);
+ background-size:14px 14px}
+[data-padrao="diagonal"]{background-image:repeating-linear-gradient(45deg,var(--padrao-cor) 0 2px,transparent 2px 14px)}
+[data-padrao="grade"]{background-image:linear-gradient(var(--padrao-cor) 1px,transparent 1px),
+ linear-gradient(90deg,var(--padrao-cor) 1px,transparent 1px);background-size:18px 18px}
+[data-padrao="ondas"]{background-image:repeating-radial-gradient(circle at 0 50%,transparent 0 10px,var(--padrao-cor) 10px 11px,transparent 11px 22px);
+ background-size:22px 22px}
+.comum-header .chamada{font-size:1.02rem}
+.comum-header .conferido{font-variant-numeric:tabular-nums}
+.comum-header[data-site="diario"] h1{font-family:Georgia,'Times New Roman',serif;letter-spacing:0}
+.rede-irmaos h2{font-weight:800;letter-spacing:-.01em}
+.rede-topo{display:flex;align-items:center;gap:.55rem}
+.rede-icone{display:inline-flex;align-items:center;justify-content:center;
+ width:34px;height:34px;flex:0 0 auto;border-radius:10px;
+ background:rgba(255,255,255,.16);color:#fff}
+.rede-icone svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rede-card,.comum-tema,.comum-form button{transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+@media(hover:hover){
+ .rede-card:hover{transform:translateY(-2px);box-shadow:var(--sombra-hover)}
+}
+@media(max-width:640px){
+ .comum-icone{width:19px;height:19px;right:-4px;bottom:-4px}
+ .comum-icone svg{width:12px;height:12px}
+}
+
+.fase4-esqueleto{grid-column:1/-1}
+.fase4-esqueleto .fase4-status{margin:0 0 10px;color:var(--muted);font-weight:700}
+.fase4-progresso{height:8px;border-radius:999px;background:var(--linha);
+ overflow:hidden;margin:0 0 12px}
+.fase4-progresso i{display:block;height:100%;width:0;border-radius:999px;
+ background:var(--acento-texto,var(--acento));transition:width .2s ease}
+.fase4-progresso.indeterminado i{width:40%;animation:fase4-vai 1.1s ease-in-out infinite alternate}
+@keyframes fase4-vai{from{margin-left:0}to{margin-left:60%}}
+.fase4-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:12px}
+.fase4-card{background:var(--card);border:1px solid var(--linha);
+ border-radius:var(--raio);box-shadow:var(--sombra);padding:14px;min-height:132px}
+.fase4-linha{height:14px;border-radius:7px;margin:0 0 10px;
+ background:linear-gradient(90deg,var(--linha) 25%,var(--bg) 50%,var(--linha) 75%);
+ background-size:200% 100%;animation:fase4-brilho 1.2s linear infinite}
+.fase4-linha.curta{width:45%}.fase4-linha.media{width:72%}
+@keyframes fase4-brilho{from{background-position:200% 0}to{background-position:-200% 0}}
+.fase4-erro{grid-column:1/-1;border:1px dashed var(--erro,#b91c1c);
+ border-radius:var(--raio);padding:1rem;color:var(--texto);background:var(--card)}
+.fase4-erro p{margin:0 0 .8rem}
+.fase4-tentar{min-height:44px;border:0;border-radius:999px;
+ background:var(--acento-texto,var(--acento));color:var(--on-accent,#fff);
+ padding:.5rem 1.1rem;cursor:pointer;font:inherit;font-weight:700}
+.fase4-tentar:hover{filter:brightness(1.08)}
+.fase4-tentar:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+@media(max-width:640px){.fase4-grade{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+ .fase4-linha,.fase4-progresso.indeterminado i{animation:none!important}
+ .fase4-progresso i{transition:none!important}}
+
+.comum-faixa a:focus-visible{outline:3px solid #fbbf24;outline-offset:-3px}
+::placeholder{color:var(--muted);opacity:1}
+.comum-form input,.comum-form select,.comum-tema{border-color:var(--borda-controle)}
+.skip-link{display:inline-flex;align-items:center;min-height:44px}
+.fase5-sr{position:absolute!important;width:1px;height:1px;margin:-1px;
+ padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+summary:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+@media(max-width:640px){[id]{scroll-margin-top:72px}}
+@media print{.skip-link{display:none}}
+
+.comum-faixa{display:flex;align-items:center;max-width:none}
+.comum-faixa a{padding:0 .7rem}
+.comum-faixa a:first-child{margin-right:auto;padding-left:1rem}
+.comum-faixa .faixa-canal{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.comum-faixa .faixa-longo{display:none}
+ .comum-faixa a{padding:0 .55rem;font-size:.85rem}}
+.comum-cidade{max-width:var(--container);margin:.4rem auto;padding:.45rem 1rem;
+ display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;
+ font-family:system-ui,sans-serif;color:var(--texto)}
+.comum-cidade label{font-weight:800}
+.comum-cidade select{min-height:44px;flex:1 1 180px;max-width:340px;padding:.55rem;
+ border:1px solid var(--borda-controle);border-radius:var(--raio);
+ background:var(--card);color:var(--texto);font:inherit;box-sizing:border-box}
+.comum-cidade-nota{color:var(--muted);font-size:.85rem;flex:1 1 220px}
+.comum-cidade-selo{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;
+ border:1px solid var(--borda-controle);border-radius:999px;background:var(--card);
+ color:var(--texto);padding:.35rem .5rem .35rem .9rem;font-weight:700}
+.comum-cidade-selo[hidden]{display:none}
+.comum-cidade-selo button{min-height:44px;min-width:44px;border:0;border-radius:999px;
+ background:var(--acento-texto);color:var(--on-accent);font:inherit;font-weight:800;cursor:pointer}
+.comum-canais{max-width:var(--container);margin:2rem auto;padding:1rem;
+ font-family:system-ui,sans-serif;color:var(--texto)}
+.comum-canais p{color:var(--muted)}
+.canais-botoes{display:flex;flex-wrap:wrap;gap:.6rem}
+.canal-botao{display:inline-flex;align-items:center;min-height:44px;padding:.65rem 1.1rem;
+ border-radius:999px;font-weight:800;text-decoration:none}
+.canal-whats{background:#25d366;color:#06351a}
+.canal-telegram{background:#0b6fa4;color:#ffffff}
+.comum-form fieldset{border:1px solid var(--linha);border-radius:var(--raio);
+ margin:.9rem 0;padding:.6rem .8rem}
+.comum-form legend{font-weight:800;padding:0 .3rem}
+.ass-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:.2rem .8rem}
+.comum-form .ass-checks label{display:inline-flex;align-items:center;gap:.5rem;
+ min-height:44px;margin:0;font-weight:400;cursor:pointer}
+.ass-lgpd{display:flex;gap:.5rem;align-items:flex-start;min-height:44px;margin:.8rem 0}
+.ass-privacidade{color:var(--muted);font-size:.9rem}
+@media print{.comum-cidade,.comum-canais{display:none}}
+</style>
+<script data-comum="tema">
+/* Mecanismo único de tema da família — comum v1.0.0.
+   data-tema=claro|escuro; padrão = sistema; persistência na chave única
+   "cidadao-tema" (cookie em .wllandrade.page atravessa os subdomínios;
+   localStorage espelha com o mesmo nome/valor). */
+(function(){
+ var CHAVE="cidadao-tema";
+ function ler(){
+  var m=document.cookie.match(/(?:^|; )cidadao-tema=(claro|escuro)/);
+  if(m)return m[1];
+  try{var v=localStorage.getItem(CHAVE);if(v==="claro"||v==="escuro")return v;
+   var a=localStorage.getItem("placar-tema");if(a==="claro"||a==="escuro")return a;
+   var c=localStorage.getItem("consultas-tema");
+   if(c==="dark")return "escuro";if(c==="light")return "claro";}catch(e){}
+  return null;
+ }
+ function aplicar(t){document.documentElement.setAttribute("data-tema",t);}
+ var salvo=ler();
+ aplicar(salvo||(matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro"));
+ document.addEventListener("DOMContentLoaded",function(){
+  var b=document.querySelector(".comum-tema"); if(!b)return;
+  b.setAttribute("aria-pressed",document.documentElement.getAttribute("data-tema")==="escuro");
+  b.addEventListener("click",function(){
+   var novo=document.documentElement.getAttribute("data-tema")==="escuro"?"claro":"escuro";
+   aplicar(novo); b.setAttribute("aria-pressed",novo==="escuro");
+   if(/(^|\.)wllandrade\.page$/.test(location.hostname))document.cookie=CHAVE+"="+novo+"; domain=.wllandrade.page; path=/; max-age=31536000; SameSite=Lax";
+   try{localStorage.setItem(CHAVE,novo);}catch(e){}
+  });
+ });
+})();
+</script>
+<!--COMUM:head:fim-->
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--texto)}
+.wrap{max-width:820px;margin:auto;padding:1rem;line-height:1.55}
+.wrap h2{font-size:1.7rem;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:.6rem 0}
+.wrap li{margin:.8rem 0;overflow-wrap:anywhere}
+.muted{color:var(--muted)}
+.wrap a{display:inline-block;padding:.35rem 0}
+:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+</style></head><body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<!--COMUM:header:inicio v1.15.1-->
+<!-- Trecho comum: faixa da família + canais únicos + cabeçalho + Minha cidade.
+     v1.9.0 Fase 1: WhatsApp/Telegram únicos na faixa (visíveis nos 11,
+     zero altura extra); seletor Minha cidade (cookie .wllandrade.page,
+     gestos aplica/declara e move p/ a barra de filtros onde houver). -->
+<nav class="comum-faixa" data-padrao="diagonal" aria-label="Família Cidadão e canais únicos"><a href="https://cidadao.wllandrade.page">Cidadão<span class="faixa-longo"> — todos os portais</span></a><a class="faixa-canal" href="https://whatsapp.com/channel/0029VbEV5CUHAdNdAoKOf82u" target="_blank" rel="noopener">WhatsApp</a><a class="faixa-canal" href="https://t.me/consultasdocidadao" target="_blank" rel="noopener">Telegram</a></nav>
+<header class="comum-header" data-site="placar" data-padrao="diagonal">
+ <span class="comum-logo"><img class="logo-escuro" src="../logo.svg" alt="" aria-hidden="true" width="56" height="56">
+ <img class="logo-claro" src="../logo-claro.svg" alt="" aria-hidden="true" width="56" height="56">
+ <span class="comum-icone" aria-hidden="true"><svg class="comum-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l9 5V5L7 10H4z"/><path d="M18.5 9a4.5 4.5 0 0 1 0 6"/></svg></span></span>
+ <div><h1>Placar da Cobrança</h1><p class="chamada">Cobre o voto depois</p>
+ <p class="conferido">Conferido em 24/12/2026</p></div>
+ <button type="button" class="comum-tema" aria-pressed="false">Tema claro/escuro</button>
+</header>
+<div class="comum-cidade" data-cidade-slug="placar">
+ <label for="minha-cidade">Minha cidade</label>
+ <select id="minha-cidade" aria-label="Minha cidade"><option value="">Todas / não escolher</option><option>Arujá</option><option>Barueri</option><option>Biritiba-Mirim</option><option>Caieiras</option><option>Cajamar</option><option>Carapicuíba</option><option>Cotia</option><option>Diadema</option><option>Embu das Artes</option><option>Embu-Guaçu</option><option>Ferraz de Vasconcelos</option><option>Francisco Morato</option><option>Franco da Rocha</option><option>Guararema</option><option>Guarulhos</option><option>Itapecerica da Serra</option><option>Itapevi</option><option>Itaquaquecetuba</option><option>Jandira</option><option>Juquitiba</option><option>Mairiporã</option><option>Mauá</option><option>Mogi das Cruzes</option><option>Osasco</option><option>Pirapora do Bom Jesus</option><option>Poá</option><option>Ribeirão Pires</option><option>Rio Grande da Serra</option><option>Salesópolis</option><option>Santa Isabel</option><option>Santana de Parnaíba</option><option>Santo André</option><option>Suzano</option><option>São Bernardo do Campo</option><option>São Caetano do Sul</option><option>São Lourenço da Serra</option><option>São Paulo</option><option>Taboão da Serra</option><option>Vargem Grande Paulista</option></select>
+ <span class="comum-cidade-selo" role="status" hidden></span>
+ <span class="comum-cidade-nota">sem filtro por cidade (parlamentares de SP); a escolha vale nos outros sites</span>
+</div>
+<!--COMUM:header:fim-->
+<main class="wrap" id="conteudo" tabindex="-1">
+<h2>Dados abertos — Placar da Cobrança</h2>
+<p>As bases públicas deste portal em CSV e JSON, para imprensa, professores, pesquisadores e quem quiser conferir ou reutilizar. Extraído em <strong>24/12/2026</strong> · versão de schema <strong>1.0.0</strong>.</p>
+<p><strong>Licença:</strong> CC BY 4.0 (atribuição: família Cidadão — wllandrade.page). Os dados-fonte são de órgãos públicos; confira sempre a fonte oficial linkada em cada registro antes de republicar número.</p>
+<p class="muted">Fora daqui, sempre: textos integrais de proposições, dados de inscritos da Central de alertas e e-mails de parlamentares (para não virar lista de spam; e-mail funcional de participação publicado no card fica, é o canal oficial do órgão). A fonte oficial de cada registro segue linkada nele.</p>
+<ul><li><strong>itens</strong> — mesmo conteúdo do conjunto principal (parlamentares-sp), no nome único da família.<br><a href="itens.csv" download>Baixar CSV</a> · <a href="itens.json" download>Baixar JSON</a></li><li><strong>parlamentares-sp</strong> — 167 registros. 167 parlamentares de SP acompanhados (nome, casa, partido, fonte oficial). E-mail oficial fora, p/ não virar lista de spam.<br><a href="parlamentares-sp.csv" download>Baixar CSV</a> · <a href="parlamentares-sp.json" download>Baixar JSON</a><br><span class="muted">Campos: nome, casa, partido, genero, uf, fonte_url, observacoes</span></li><li><strong>votacoes-e-jabutis</strong> — 918 registros. Eventos de votação da legislatura com marcação de jabuti (suspeito/confirmado/sem jabuti aparente) e fonte. Textos integrais das proposições ficam fora — link oficial em cada registro.<br><a href="votacoes-e-jabutis.csv" download>Baixar CSV</a> · <a href="votacoes-e-jabutis.json" download>Baixar JSON</a><br><span class="muted">Campos: id, tituloSimples, proposicao, data, casa, tipoRotulo, categorias, resultado, status, estado, rotulo, oQueMuda, impacto, fonteNome, fonteUrl</span></li></ul>
+<p><a href="dicionario.json" download>Dicionário de campos (JSON)</a> — conjuntos, campos, licença, data de extração e versão de schema.</p>
+<p class="muted">CSV com separador ponto e vírgula, UTF-8; campo com lista/objeto vai como JSON dentro da célula. Schema muda de versão quando campo entra, sai ou muda de sentido.</p>
+</main>
+<!--COMUM:canais:inicio v1.15.1-->
+<!-- Trecho comum: canais únicos da família (v1.9.0 Fase 1). -->
+<section class="comum-canais" aria-label="Canais únicos da família Cidadão">
+ <h2>Canais únicos — todos os sites</h2>
+ <p>Um resumo por dia, só com fato novo, cada item identificado pelo site no início. Os mesmos canais valem para todos os portais.</p>
+ <p class="canais-botoes"><a class="canal-botao canal-whats" href="https://whatsapp.com/channel/0029VbEV5CUHAdNdAoKOf82u" target="_blank" rel="noopener">Canal único no WhatsApp</a>
+ <a class="canal-botao canal-telegram" href="https://t.me/consultasdocidadao" target="_blank" rel="noopener">Canal único no Telegram</a></p>
+</section>
+<!--COMUM:canais:fim-->
+<!--COMUM:formulario:inicio v1.15.1-->
+<!-- Trecho comum: Central de alertas única. Mesmo alias FormSubmit;
+     com JS envia via ajax, sem JS o action POST envia direto (o e-mail
+     nunca vai na URL). Escolha sites/cidade/temas/esfera/tipos. -->
+<section class="comum-form" id="assinatura" aria-label="Central de alertas">
+ <span id="alertas"></span>
+ <h2>Central de alertas — um cadastro para todos os sites</h2>
+ <p>Escolha os sites, a sua cidade e os temas. Só quando houver fato novo; sem spam e com descadastro em todo e-mail.</p>
+ <p>Prefere canal? <a href="https://whatsapp.com/channel/0029VbEV5CUHAdNdAoKOf82u" target="_blank" rel="noopener">Canal único no WhatsApp</a> · <a href="https://t.me/consultasdocidadao" target="_blank" rel="noopener">Canal único no Telegram</a> — um resumo por dia para todos os portais.</p>
+ <form data-comum-assinatura action="https://formsubmit.co/ce5bf6fef4adaf7ff34c81d80304dee6" method="POST">
+  <input type="hidden" name="_subject" value="Nova assinatura — Placar da Cobrança">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="origem" value="central-alertas">
+  <input type="hidden" name="portal" value="Placar da Cobrança">
+  <label for="ass-email">Seu e-mail</label>
+  <input id="ass-email" name="email" type="email" required autocomplete="email" placeholder="voce@exemplo.com">
+  <fieldset><legend>Sites que você quer acompanhar</legend><div class="ass-checks"><label><input type="checkbox" name="sites" value="Cidadão"> Cidadão</label><label><input type="checkbox" name="sites" value="Consultas do Cidadão"> Consultas</label><label><input type="checkbox" name="sites" value="Placar da Cobrança" checked> Placar</label><label><input type="checkbox" name="sites" value="Quanto custa o político"> Custo</label><label><input type="checkbox" name="sites" value="Tarifas e reajustes"> Tarifas</label><label><input type="checkbox" name="sites" value="Para onde foi meu dinheiro"> Dinheiro</label><label><input type="checkbox" name="sites" value="Audiências e sessões"> Audiências</label><label><input type="checkbox" name="sites" value="Obras paradas"> Obras</label><label><input type="checkbox" name="sites" value="Benefícios e direitos"> Benefícios</label><label><input type="checkbox" name="sites" value="Promessas × Entregas"> Promessas</label><label><input type="checkbox" name="sites" value="Diário Oficial traduzido"> Diário</label><label><input type="checkbox" name="sites" value="Emendas parlamentares"> Emendas</label><label><input type="checkbox" name="sites" value="Segurança em números"> Segurança</label><label><input type="checkbox" name="sites" value="Quanto custa a Justiça"> Justiça</label><label><input type="checkbox" name="sites" value="Saúde — fila e espera"> Saúde</label><label><input type="checkbox" name="sites" value="Contratos e licitações"> Contratos</label></div></fieldset>
+  <label for="ass-cidade">Cidade</label>
+  <select id="ass-cidade" name="cidade"><option value="todas">Todas as cidades</option><option>Arujá</option><option>Barueri</option><option>Biritiba-Mirim</option><option>Caieiras</option><option>Cajamar</option><option>Carapicuíba</option><option>Cotia</option><option>Diadema</option><option>Embu das Artes</option><option>Embu-Guaçu</option><option>Ferraz de Vasconcelos</option><option>Francisco Morato</option><option>Franco da Rocha</option><option>Guararema</option><option>Guarulhos</option><option>Itapecerica da Serra</option><option>Itapevi</option><option>Itaquaquecetuba</option><option>Jandira</option><option>Juquitiba</option><option>Mairiporã</option><option>Mauá</option><option>Mogi das Cruzes</option><option>Osasco</option><option>Pirapora do Bom Jesus</option><option>Poá</option><option>Ribeirão Pires</option><option>Rio Grande da Serra</option><option>Salesópolis</option><option>Santa Isabel</option><option>Santana de Parnaíba</option><option>Santo André</option><option>Suzano</option><option>São Bernardo do Campo</option><option>São Caetano do Sul</option><option>São Lourenço da Serra</option><option>São Paulo</option><option>Taboão da Serra</option><option>Vargem Grande Paulista</option></select>
+  <fieldset><legend>Temas (nenhum marcado = todos)</legend><div class="ass-checks"><label><input type="checkbox" name="temas" value="orçamento e finanças públicas"> Orçamento e finanças públicas</label><label><input type="checkbox" name="temas" value="impostos e tributos"> Impostos e tributos</label><label><input type="checkbox" name="temas" value="saúde"> Saúde</label><label><input type="checkbox" name="temas" value="educação"> Educação</label><label><input type="checkbox" name="temas" value="transporte e mobilidade"> Transporte e mobilidade</label><label><input type="checkbox" name="temas" value="moradia e cidade"> Moradia e cidade</label><label><input type="checkbox" name="temas" value="meio ambiente"> Meio ambiente</label><label><input type="checkbox" name="temas" value="energia e combustíveis"> Energia e combustíveis</label><label><input type="checkbox" name="temas" value="saneamento e água"> Saneamento e água</label><label><input type="checkbox" name="temas" value="assistência social e renda"> Assistência social e renda</label><label><input type="checkbox" name="temas" value="trabalho e direitos"> Trabalho e direitos</label><label><input type="checkbox" name="temas" value="consumidor e serviços"> Consumidor e serviços</label><label><input type="checkbox" name="temas" value="segurança pública"> Segurança pública</label><label><input type="checkbox" name="temas" value="cultura, esporte e turismo"> Cultura, esporte e turismo</label><label><input type="checkbox" name="temas" value="outros"> Outros</label></div></fieldset>
+  <label for="ass-esfera">Esfera</label>
+  <select id="ass-esfera" name="esfera"><option value="todas">Todas</option><option value="federal">Federal</option><option value="estadual">Estadual</option><option value="municipal">Municipal</option><option value="consorcio">Consórcio</option></select>
+  <fieldset><legend>Tipos de aviso</legend><div class="ass-checks">
+   <label><input type="checkbox" name="tipos" value="fato novo" checked> Fato novo</label>
+   <label><input type="checkbox" name="tipos" value="prazo vencendo" checked> Prazo vencendo</label>
+   <label><input type="checkbox" name="tipos" value="encerramento e devolutiva" checked> Encerramento/devolutiva</label>
+   <label><input type="checkbox" name="tipos" value="votação e cobrança" checked> Votação/cobrança</label>
+  </div></fieldset>
+  <label class="ass-lgpd"><input type="checkbox" name="consentimento" value="sim" required> Autorizo usar meu e-mail e estas preferências <strong>só</strong> para enviar os alertas que escolhi (e o resumo semanal, quando existir).</label>
+  <p class="ass-privacidade"><strong>Finalidade (LGPD):</strong> seu e-mail e suas escolhas são usados apenas para enviar os alertas pedidos e registrar o descadastro. Não são vendidos nem compartilhados para marketing. O envio do formulário é processado pelo FormSubmit e chega à caixa do projeto; você pode pedir remoção ou descadastro a qualquer momento respondendo a um aviso. Quem já assina um site não é migrado automaticamente para esta central sem confirmação — o cadastro antigo continua valendo até você se recadastrar ou pedir a troca.</p>
+  <button type="submit">Assinar na central de alertas</button>
+  <p data-comum-feedback role="status" aria-live="polite"></p>
+ </form>
+</section>
+<script>
+document.querySelector("[data-comum-assinatura]").addEventListener("submit",function(ev){
+ ev.preventDefault();
+ var f=ev.target,fb=f.querySelector("[data-comum-feedback]");
+ var marcados=function(n){return [...f.querySelectorAll('input[name="'+n+'"]:checked')].map(function(i){return i.value}).join(", ")};
+ var dados={email:f.email.value,sites:marcados("sites")||"Placar da Cobrança",cidade:f.cidade.value,
+  temas:marcados("temas")||"todos",esfera:f.esfera.value,tipos:marcados("tipos"),
+  consentimento:"sim",origem:"central-alertas",portal:"Placar da Cobrança",
+  _subject:"Nova assinatura — Placar da Cobrança"};
+ fetch("https://formsubmit.co/ajax/ce5bf6fef4adaf7ff34c81d80304dee6",
+  {method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+   body:JSON.stringify(dados)})
+ .then(function(r){if(!r.ok)throw 0;
+  fb.textContent="Inscrição enviada ✓ Confira seu e-mail para confirmar.";f.reset();})
+ .catch(function(){fb.textContent="Não foi possível enviar agora. Tente de novo em instantes.";});
+});
+</script>
+<!--COMUM:formulario:fim-->
+<!--COMUM:rede:inicio v1.15.1-->
+<section class="rede-irmaos" aria-label="Sites irmãos do ecossistema cidadão"><h2>Sites irmãos</h2><p>Opine antes, cobre depois e confira o dinheiro público — portais ligados, fonte oficial em cada item.</p><div class="rede-grade"><a class="rede-card" href="https://cidadao.wllandrade.page" data-nec="começar" data-busca="cidadão todos os portais do dinheiro público num só lugar começar comecar inicio todos os portais dinheiro publico 15 portais ligados" style="--rede-cor:#14532d"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><circle cx="16.5" cy="16.5" r="3.5"/></svg></span><span class="rede-nome">Cidadão</span></span><span class="rede-chamada">Todos os portais do dinheiro público num só lugar</span><span class="rede-contador">15 portais ligados</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://consultas.wllandrade.page" data-nec="opinar" data-busca="consultas do cidadão opine antes da decisão opinar opinar participar consulta prazo dar opiniao antes da decisao 28 abertas · 746 encerradas" style="--rede-cor:#0f766e"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8.5v3"/><path d="M12 14.5h.01"/></svg></span><span class="rede-nome">Consultas do Cidadão</span></span><span class="rede-chamada">Opine antes da decisão</span><span class="rede-contador">28 abertas · 746 encerradas</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://placar.wllandrade.page" aria-current="page" data-nec="cobrar" data-busca="placar da cobrança cobre o voto depois cobrar cobrar voto parlamentar deputado senador cobrar depois 167 parlamentares acompanhados" style="--rede-cor:#166534"><span class="rede-aqui">você está aqui</span><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l9 5V5L7 10H4z"/><path d="M18.5 9a4.5 4.5 0 0 1 0 6"/></svg></span><span class="rede-nome">Placar da Cobrança</span></span><span class="rede-chamada">Cobre o voto depois</span><span class="rede-contador">167 parlamentares acompanhados</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://custo.wllandrade.page" data-nec="conferir o bolso" data-busca="quanto custa o político salário, cota e gabinete, por tipo de gasto conferir o bolso salario do politico cota gabinete quanto ganha custo 167 parlamentares" style="--rede-cor:#b45309"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z"/><path d="M9 8h6M9 12h6"/></svg></span><span class="rede-nome">Quanto custa o político</span></span><span class="rede-chamada">Salário, cota e gabinete, por tipo de gasto</span><span class="rede-contador">167 parlamentares</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://tarifas.wllandrade.page" data-nec="conferir o bolso" data-busca="tarifas e reajustes quanto sobe água, luz, transporte e pedágio conferir o bolso tarifa subiu conta de luz agua pedagio onibus metro reajuste preco subiu 236 eventos de reajuste" style="--rede-cor:#0369a1"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.6"/></svg></span><span class="rede-nome">Tarifas e reajustes</span></span><span class="rede-chamada">Quanto sobe água, luz, transporte e pedágio</span><span class="rede-contador">236 eventos de reajuste</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://dinheiro.wllandrade.page" data-nec="conferir o bolso" data-busca="para onde foi meu dinheiro orçamento da cidade, do estado e da união conferir o bolso orcamento imposto para onde foi meu dinheiro arrecadacao prefeitura 41 entes" style="--rede-cor:#15803d"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7V5.5A1.5 1.5 0 0 1 5.5 4H18"/><rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="16.5" cy="13" r="1.4"/></svg></span><span class="rede-nome">Para onde foi meu dinheiro</span></span><span class="rede-chamada">Orçamento da cidade, do estado e da União</span><span class="rede-contador">41 entes</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://audiencias.wllandrade.page" data-nec="opinar" data-busca="audiências e sessões assista e fale ao vivo opinar assistir ao vivo sessao audiencia falar ao vivo 85 audiências e sessões" style="--rede-cor:#7c3aed"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span><span class="rede-nome">Audiências e sessões</span></span><span class="rede-chamada">Assista e fale ao vivo</span><span class="rede-contador">85 audiências e sessões</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://obras.wllandrade.page" data-nec="cobrar" data-busca="obras paradas valor, prazo e responsável cobrar obra parada atrasada construcao parada 292 obras" style="--rede-cor:#c2410c"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4h4l3 13H7z"/><path d="M8.6 12h6.8"/><path d="M5 21h14"/></svg></span><span class="rede-nome">Obras paradas</span></span><span class="rede-chamada">Valor, prazo e responsável</span><span class="rede-contador">292 obras</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://beneficios.wllandrade.page" data-nec="direitos" data-busca="benefícios e direitos quem pode, prazo e onde pedir direitos beneficio direito auxilio bolsa desconto idoso quem pode 52 benefícios" style="--rede-cor:#be185d"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.3-9-8.8A5 5 0 0 1 12 7a5 5 0 0 1 9 4.2C19 15.7 12 20 12 20z"/><path d="m9.3 12 2 2 3.6-3.8"/></svg></span><span class="rede-nome">Benefícios e direitos</span></span><span class="rede-chamada">Quem pode, prazo e onde pedir</span><span class="rede-contador">52 benefícios</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://promessas.wllandrade.page" data-nec="cobrar" data-busca="promessas × entregas o que prometeram e o que entregaram cobrar promessa entregou cumpriu promessas e entregas 473 verificáveis de 553 promessas" style="--rede-cor:#1d4ed8"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v13M8 20h8M12 6H5m7 0h7"/><path d="M2.5 12h5L5 6zM16.5 12h5L19 6z"/></svg></span><span class="rede-nome">Promessas × Entregas</span></span><span class="rede-chamada">O que prometeram e o que entregaram</span><span class="rede-contador">473 verificáveis de 553 promessas</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://diario.wllandrade.page" data-nec="acompanhar" data-busca="diário oficial traduzido nomeações, contratos e licitações em linguagem simples acompanhar diario oficial nomeacao contrato licitacao ato oficial 102 atos traduzidos" style="--rede-cor:#334155"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="13" height="15" rx="1"/><path d="M17 9h2.5v9A2 2 0 0 1 17.5 20"/><path d="M7 9h7M7 13h7M7 17h4"/></svg></span><span class="rede-nome">Diário Oficial traduzido</span></span><span class="rede-chamada">Nomeações, contratos e licitações em linguagem simples</span><span class="rede-contador">102 atos traduzidos</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://emendas.wllandrade.page" data-nec="cobrar" data-busca="emendas parlamentares quem indicou, para onde foi e quanto já foi pago cobrar emenda parlamentar emendas quem indicou verba deputado senador orcamento impositivo transferencia especial 206 cards de parlamentar e município" style="--rede-cor:#854d0e"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="7" r="3.2"/><path d="M9.5 9.5 20 20"/><path d="M20 13v7h-7"/><path d="M5.8 7h2.4M7 5.8v2.4"/></svg></span><span class="rede-nome">Emendas parlamentares</span></span><span class="rede-chamada">Quem indicou, para onde foi e quanto já foi pago</span><span class="rede-contador">206 cards de parlamentar e município</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://seguranca.wllandrade.page" data-nec="acompanhar" data-busca="segurança em números ocorrências registradas na grande sp, com taxa e contexto acompanhar seguranca crime ocorrencia homicidio roubo furto estupro violencia policia ssp taxa 39 municípios da grande sp" style="--rede-cor:#991b1b"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.5V11c0 4.8-3 8.2-7 10-4-1.8-7-5.2-7-10V5.5z"/><path d="M8.5 11.5h7M12 8v7"/></svg></span><span class="rede-nome">Segurança em números</span></span><span class="rede-chamada">Ocorrências registradas na Grande SP, com taxa e contexto</span><span class="rede-contador">39 municípios da Grande SP</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://justica.wllandrade.page" data-nec="conferir o bolso" data-busca="quanto custa a justiça tjsp, trf3 (sp/ms) e o judiciário inteiro, com os totais conferir o bolso justica juiz desembargador salario magistrados tjsp trf3 tribunal custo judiciario penduricalho teto 27 cards de custo da justiça" style="--rede-cor:#3730a3"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-6 9 6z"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 21h18"/></svg></span><span class="rede-nome">Quanto custa a Justiça</span></span><span class="rede-chamada">TJSP, TRF3 (SP/MS) e o Judiciário inteiro, com os totais</span><span class="rede-contador">27 cards de custo da Justiça</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://saude.wllandrade.page" data-nec="direitos" data-busca="saúde — fila e espera o que se sabe e o que não se sabe da fila do sus em sp direitos saude sus fila espera cirurgia exame consulta hospital tce ses 72 registros de fonte e mapa" style="--rede-cor:#0b6e4f"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></span><span class="rede-nome">Saúde — fila e espera</span></span><span class="rede-chamada">O que se sabe e o que não se sabe da fila do SUS em SP</span><span class="rede-contador">72 registros de fonte e mapa</span><span class="rede-ir">Abrir →</span></a><a class="rede-card" href="https://contratos.wllandrade.page" data-nec="cobrar" data-busca="contratos e licitações quem contratou, com quem e por quanto — estado e grande sp cobrar contrato licitacao dispensa fornecedor pncp compra prefeitura governo contratacao 440 cards de ente, contrato e dispensa" style="--rede-cor:#365314"><span class="rede-topo"><span class="rede-icone" aria-hidden="true"><svg class="rede-icone-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/><circle cx="16.5" cy="16.5" r="3.2"/><path d="m15.2 16.5 1 1 1.8-2"/></svg></span><span class="rede-nome">Contratos e licitações</span></span><span class="rede-chamada">Quem contratou, com quem e por quanto — estado e Grande SP</span><span class="rede-contador">440 cards de ente, contrato e dispensa</span><span class="rede-ir">Abrir →</span></a></div></section>
+<!--COMUM:rede:fim-->
+<!--COMUM:rodape:inicio v1.15.1-->
+<!-- Trecho comum: rodapé.     -->
+<footer class="comum-rodape">
+ <p><strong>Placar da Cobrança</strong> · placar.wllandrade.page · Conferido em 24/12/2026 ·
+ Fonte oficial em cada item.</p>
+ <p><a href="https://cidadao.wllandrade.page/#alertas">Central de alertas</a> ·
+ <a href="#assinatura">Assinar avisos</a> ·
+ <a href="https://cidadao.wllandrade.page/metodo.html">Método e correções</a> ·
+ <a href="https://placar.wllandrade.page/dados/">Dados abertos</a> ·
+ <a href="https://cidadao.wllandrade.page/resumo.html">Resumo semanal</a> ·
+ <a href="https://whatsapp.com/channel/0029VbEV5CUHAdNdAoKOf82u" target="_blank" rel="noopener">WhatsApp</a> ·
+ <a href="https://t.me/consultasdocidadao" target="_blank" rel="noopener">Telegram</a> ·
+ <a href="https://cidadao.wllandrade.page">Pedir correção / todos os portais</a></p>
+ <nav aria-label="Rede resumida"><a href="https://cidadao.wllandrade.page">Cidadão</a> · <a href="https://consultas.wllandrade.page">Consultas do Cidadão</a> · <a href="https://placar.wllandrade.page">Placar da Cobrança</a> · <a href="https://custo.wllandrade.page">Quanto custa o político</a> · <a href="https://tarifas.wllandrade.page">Tarifas e reajustes</a> · <a href="https://dinheiro.wllandrade.page">Para onde foi meu dinheiro</a> · <a href="https://audiencias.wllandrade.page">Audiências e sessões</a> · <a href="https://obras.wllandrade.page">Obras paradas</a> · <a href="https://beneficios.wllandrade.page">Benefícios e direitos</a> · <a href="https://promessas.wllandrade.page">Promessas × Entregas</a> · <a href="https://diario.wllandrade.page">Diário Oficial traduzido</a> · <a href="https://emendas.wllandrade.page">Emendas parlamentares</a> · <a href="https://seguranca.wllandrade.page">Segurança em números</a> · <a href="https://justica.wllandrade.page">Quanto custa a Justiça</a> · <a href="https://saude.wllandrade.page">Saúde — fila e espera</a> · <a href="https://contratos.wllandrade.page">Contratos e licitações</a></nav>
+</footer>
+<!--COMUM:rodape:fim-->
+<!--COMUM:gestos:inicio v1.15.1-->
+<!-- Trecho comum: gestos da familia (v1.9.0 Fase 1 incrementos:
+     canais unicos na faixa/header, Minha cidade cookie+selo+filtro,
+     central de alertas no formulario comum). Regras que nao voltam:
+     painel de filtros nunca fecha no clique/selecao (v1.8.1, modelo
+     Consultas); chips+Limpar visiveis recolhido (v1.8.2); mestre sem
+     filtro/busca e rede 2 colunas (v1.8.3). Fases 0-5 UI: README.
+     Uso: data-filtro="<param>" data-rotulo data-padrao; data-num.
+     Gerador embute este arquivo inteiro (fonte unica) no fim do body. -->
+<style data-comum="gestos">
+.pular{position:absolute;left:-9999px;top:0;background:var(--card);color:var(--texto);
+ padding:.7rem 1rem;z-index:50;border-radius:0 0 var(--raio) 0}
+.pular:focus{left:0;outline:3px solid var(--foco)}
+button,select,input,textarea{min-height:44px}
+.filtros-ativos{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.filtros-ativos .chip{min-height:44px;border:1px solid var(--linha);border-radius:999px;
+ background:var(--card);color:var(--texto);padding:.5rem .9rem;cursor:pointer;font:inherit}
+.filtros-ativos .limpar,.vazio-limpar{min-height:44px;border:0;border-radius:999px;
+ background:var(--acento-texto,var(--acento));color:var(--on-accent,#fff);
+ padding:.5rem 1.1rem;cursor:pointer;font:inherit;font-weight:700}
+.filtros-ativos .chip:hover,.filtros-ativos .limpar:hover,.vazio-limpar:hover{filter:brightness(1.08)}
+.filtros-ativos .chip:active,.filtros-ativos .limpar:active,.vazio-limpar:active{filter:brightness(.94)}
+.filtros-ativos .chip:focus-visible,.filtros-ativos .limpar:focus-visible,
+.vazio-limpar:focus-visible{
+ outline:3px solid var(--foco);outline-offset:2px}
+.vazio-padrao{border:1px dashed var(--linha);border-radius:var(--raio);padding:1rem;color:var(--muted)}
+.vazio-padrao p{margin:0 0 .8rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.fase1-hero{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;
+ border:1px solid var(--linha);border-left:6px solid var(--acento-texto,var(--acento));
+ border-radius:var(--raio);background:var(--card);color:var(--texto);
+ padding:.6rem .9rem;margin:.6rem 0}
+.fase1-hero .fase1-kicker{flex-basis:100%;margin:0;color:var(--muted);
+ font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.fase1-hero .fase1-numero{margin:0;font-size:1.25rem;font-weight:800;
+ font-variant-numeric:tabular-nums}
+.fase1-hero .fase1-prova{display:inline-flex;align-items:center;min-height:44px;
+ font-weight:700}
+.fase1-filtros>summary{min-height:44px;display:flex;align-items:center;
+ cursor:pointer;font-weight:700;padding:0 .4rem;list-style:none}
+.fase1-filtros>summary::-webkit-details-marker{display:none}
+.fase1-filtros>summary::after{content:"▾";margin-left:.35rem;
+ transition:transform .15s}
+.fase1-filtros[open]>summary::after{transform:rotate(180deg)}
+.fase1-filtros>summary:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.fase1-filtros-corpo{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fase1-intro>summary{min-height:44px;display:flex;align-items:center;
+ cursor:pointer;font-weight:700;color:var(--acento-texto,var(--acento))}
+@media(min-width:641px){.fase1-filtros>summary{display:none}}
+@media(max-width:640px){
+ 
+ .nums,.numeros,.stats,.hstats{display:flex!important;flex-wrap:nowrap!important;
+  overflow-x:auto;gap:8px;padding-bottom:6px;scroll-snap-type:x proximity;
+  -webkit-overflow-scrolling:touch}
+ .nums>*,.numeros>*,.stats>*,.hstats>*{flex:0 0 auto;max-width:64vw;
+  scroll-snap-align:start}
+ 
+ .fase1-barra{position:sticky;top:0;z-index:35;background:var(--bg);
+  display:flex;flex-wrap:nowrap;gap:8px;align-items:center;padding:.5rem 0}
+ .fase1-barra>input[type="search"],.fase1-barra>input[type="text"]{
+  flex:1;min-width:0}
+ 
+ .fase1-barra>input[type="search"],.fase1-barra>input[type="text"]{
+  min-width:0!important}
+ .fase1-barra .fase1-filtros{max-width:55vw}
+ .fase1-barra .fase1-filtros>summary{white-space:nowrap;overflow:hidden}
+ .fase1-barra .fase1-filtros{position:relative;flex:0 0 auto}
+ .fase1-barra .fase1-filtros-corpo{position:absolute;right:0;
+  top:calc(100% + 6px);z-index:40;width:min(88vw,340px);
+  max-width:calc(100vw - 16px);max-height:70dvh;
+  overflow:auto;flex-direction:column;align-items:stretch;
+  background:var(--card);border:1px solid var(--linha);
+  border-radius:var(--raio);box-shadow:var(--sombra);padding:.8rem}
+ .fase1-filtros-corpo select,.fase1-filtros-corpo input,
+ .fase1-filtros-corpo button{width:100%}
+ .fase1-busca-sticky{position:sticky;top:0;z-index:35;background:var(--bg);
+  padding:.5rem 0}
+ 
+ .filtros-ativos:not(:has(.chip)){display:none}
+ 
+ nav.topo,nav.bar,.bar:has(>a.chip){display:flex;flex-wrap:nowrap;
+  overflow-x:auto;gap:8px;padding-bottom:6px}
+ nav.topo>a,nav.bar>a,.bar>a.chip{flex:0 0 auto;display:inline-flex;
+  align-items:center;min-height:44px}
+ 
+ .banner-placar,.banner-consultas{padding:10px 12px!important;margin:8px 0!important}
+ .banner-placar img,.banner-consultas img{width:48px!important;height:48px!important}
+ .banner-placar .bp-sub,.banner-consultas .bp-sub{display:none}
+ 
+ .aviso,.antigolpe,.recesso{padding:.6rem .8rem!important;font-size:.9rem}
+ .edicao-titulo{font-size:1.3rem;margin:.5rem 0 .2rem}
+ .meta{margin:.3rem 0}
+ details.filters>summary{min-height:44px;display:flex;align-items:center;
+  cursor:pointer;font-weight:700}
+}
+@media(max-width:640px){
+ .fase1-hero{padding:.5rem .8rem;margin:.5rem 0;gap:.2rem .8rem}
+ .fase1-hero .fase1-kicker{display:none}
+ .fase1-hero .fase1-numero{font-size:1.12rem}
+ .fase1-hero .fase1-prova{font-size:.95rem}
+ .nums>*,.numeros>*,.stats>*,.hstats>*{max-width:48vw;padding:.55rem .7rem!important;
+  font-size:.85rem;line-height:1.25}
+ .acoes,.recorte-bar,.clear-row{display:flex;flex-wrap:nowrap;overflow-x:auto;
+  gap:8px;align-items:center;padding-bottom:4px}
+ .acoes>*,.recorte-bar>*,.clear-row>*{flex:0 0 auto}
+ main h2,.wrap h2{margin:.6rem 0 .3rem}
+ #periodo,#somas,#resumo-contadores,#resumo-lista,.contagem{font-size:.85rem;margin:.2rem 0}
+ .wrap>.sub{display:none}
+ .recesso{font-size:.88rem}
+}
+@media(max-width:640px){
+ .banner-placar .bp-btn,.banner-consultas .bp-btn{display:none}
+ .banner-placar b,.banner-consultas b{font-size:1rem!important}
+ .fase1-wrap-banner{display:flex;flex-direction:column}
+ .fase1-wrap-banner>.fase1-hero{order:-2}
+ .fase1-wrap-banner>.banner-placar,.fase1-wrap-banner>.banner-consultas{order:10}
+ .fase1-wrap-banner>#historico,.fase1-wrap-banner>#ranking,
+ .fase1-wrap-banner>#assinatura,.fase1-wrap-banner>#cobertura,
+ .fase1-wrap-banner>.rede-irmaos,.fase1-wrap-banner>.proj,
+ .fase1-wrap-banner>.foot,.fase1-wrap-banner>.comum-form,
+ .fase1-wrap-banner>.comum-rodape{order:20}
+ .search{display:flex;gap:8px;align-items:center}
+ .search input{flex:1;min-width:0}
+ .recorte-bar .meta{flex:1;min-width:110px;font-size:.85rem}
+ .recorte-bar button{padding:.5rem .7rem;font-size:.88rem}
+ .nums>*,.numeros>*,.stats>*,.hstats>*{min-width:0!important}
+ #lista-titulo{display:none}
+ .edicao-sub{font-size:.9rem;margin:.1rem 0}
+ .fase1-barra>div:first-child{flex:1;min-width:0}
+ .fase1-barra>div:first-child input{width:100%;box-sizing:border-box}
+ details.filters{padding:.2rem .6rem!important}
+}
+@media(max-width:640px){
+ .nums>*,.numeros>*,.stats>*,.hstats>*{max-width:40vw;font-size:.78rem;line-height:1.2}
+ .fase1-hero .fase1-prova{font-size:.92rem}
+ .bar:has(>a.chip),nav.bar{display:none}
+ .recorte-bar .meta{display:none}
+ nav.topo{margin:.3rem 0;padding-bottom:2px;flex-wrap:wrap;overflow-x:visible}
+ nav.topo>a{padding:.4rem .6rem;font-size:.9rem}
+ .fase1-barra label{display:none}
+ #resultado:empty{display:none}
+ .rede-irmaos>p{display:none}
+ .rede-irmaos{margin:1rem auto;padding:.6rem 1rem}
+ .banner-placar .bp-sub,.banner-consultas .bp-sub,
+ .banner-placar .sub,.banner-consultas .sub,.bc-sub,.bc-btn{display:none}
+ main>label[for="busca"]{display:none}
+}
+@media(max-width:640px){
+ .nums,.numeros,.stats,.hstats{width:100%;max-width:100%;box-sizing:border-box}
+ .fase1-wrap-banner>.fase1-intro{order:5}
+ .stats>*,.hstats>*{max-width:56vw}
+ .fase1-wrap-banner>nav.topo{order:-1}
+ #rotulo-casas{display:none}
+ #casas-topo{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-bottom:4px}
+ #casas-topo>button{flex:0 0 auto;min-height:44px}
+ .barra-menus button{font-size:.85rem;padding:.4rem .5rem;min-height:44px}
+ #sec-inicio h2{margin:.5rem 0 .3rem}
+ .fase1-hero{padding:.45rem .8rem}
+}
+@media(max-width:640px){
+ .grid,.grade{grid-template-columns:1fr!important}
+ .grid>*,.grade>*{min-width:0}
+ .card{overflow-wrap:anywhere}
+ .card{box-sizing:border-box;max-width:100%;min-width:0!important}
+ table{display:block;overflow-x:auto;max-width:100%}
+}
+
+.fase2-share{min-height:44px;min-width:44px;display:inline-flex;align-items:center;
+ gap:.35rem;border:1px solid var(--linha);border-radius:999px;background:var(--card);
+ color:var(--texto);padding:.5rem .95rem;cursor:pointer;font:inherit;font-weight:700}
+.fase2-share:hover{filter:brightness(1.06)}
+.fase2-share:active{filter:brightness(.94)}
+.fase2-share:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.fase2-card-wrap{position:relative;display:flex;flex-direction:column}
+.fase2-card-wrap>a.card,.fase2-card-wrap>a.rede-card{flex:1}
+.fase2-card-wrap>.fase2-share{align-self:flex-end;margin:.4rem 0 0}
+.fase2-pagina{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:.6rem 0}
+
+.fase1-hero{position:relative;overflow:hidden}
+.fase1-hero .fase1-numero{display:flex;align-items:center;gap:.5rem}
+.fase3-hero-icone{display:inline-flex;color:var(--acento-texto,var(--acento));flex:0 0 auto}
+.fase3-hero-icone svg{width:24px;height:24px;fill:none;stroke:currentColor;
+ stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:641px){
+ .fase1-hero .fase1-numero{font-size:1.55rem;letter-spacing:-.02em}
+ .nums .num b,.numeros .num b,.stats .stat b,.hstats .stat b,
+ .nums>*>b:first-child,.numeros>*>b:first-child{font-size:1.65rem;letter-spacing:-.02em}
+}
+.nums>*,.numeros>*,.stats>*,.hstats>*{position:relative;overflow:hidden;
+ font-variant-numeric:tabular-nums}
+.fase3-barra{position:absolute;left:0;bottom:0;height:4px;max-width:100%;
+ background:var(--acento-texto,var(--acento));border-radius:0 4px 4px 0;
+ pointer-events:none}
+.card{border-radius:var(--raio);box-shadow:inset 0 3px 0 var(--acento-texto,var(--acento)),var(--sombra);
+ transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+@media(hover:hover){
+ .card:hover{transform:translateY(-2px);
+  box-shadow:inset 0 3px 0 var(--acento-texto,var(--acento)),var(--sombra-hover,0 10px 24px rgba(0,0,0,.18))}
+}
+.card h2,.card h3,.fase3-fato{font-weight:800;letter-spacing:-.01em;line-height:1.25}
+.fase3-veredito{display:inline-flex;align-items:center;gap:.35rem;
+ border-radius:999px;padding:.22rem .7rem;font-weight:800;font-size:.8rem;
+ letter-spacing:.02em;line-height:1.3;vertical-align:middle}
+.fase3-selo-familia{background:var(--selo-bg,var(--card));
+ color:var(--acento-texto,var(--acento));
+ border:1px solid var(--selo-linha,var(--linha))}
+.fase3-fonte{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;
+ border:1px solid var(--selo-linha,var(--linha));border-radius:999px;
+ background:var(--selo-bg,var(--card));color:var(--acento-texto,var(--acento));
+ padding:.45rem .9rem;font-weight:700;text-decoration:none}
+.fase3-fonte svg{width:16px;height:16px;flex:0 0 auto}
+.fase3-icone{display:inline-flex;vertical-align:-3px;margin-right:.35rem}
+.fase3-icone svg{width:16px;height:16px}
+.fase2-share .fase3-icone{margin-right:0}
+body[data-site="diario"] .card{border-top:4px double var(--acento-texto,var(--acento));box-shadow:var(--sombra)}
+body[data-site="diario"] .card h2,body[data-site="diario"] .card h3{
+ font-family:Georgia,'Times New Roman',serif;letter-spacing:0}
+@media(max-width:640px){
+ .fase3-hero-icone{display:none}}
+@media (prefers-reduced-motion:reduce){.card,.rede-card{transition:none!important}
+ .card:hover,.rede-card:hover{transform:none}}
+
+a,button,summary,label{touch-action:manipulation}
+summary{min-height:44px}
+.card a,article.card a,.proj a,#lista a,#grid a,#grade a,#hgrid a{
+ min-height:44px;overflow-wrap:anywhere}
+.card a,article.card a,.proj a,#lista a,#grid a,#grade a,#hgrid a{
+ display:inline-flex;align-items:center}
+p a{padding-top:.45rem;padding-bottom:.45rem}
+.num-link{min-width:44px;min-height:44px;display:inline-flex;
+ align-items:center;justify-content:center;padding:0 .45rem}
+input[type="checkbox"],input[type="radio"]{width:24px;height:24px;
+ min-height:24px;flex:0 0 auto;accent-color:var(--acento-texto,var(--acento))}
+label:has(>input[type="checkbox"]),label:has(>input[type="radio"]){
+ min-height:44px;display:inline-flex;align-items:center;gap:.5rem;cursor:pointer}
+input,select,textarea{border-color:var(--borda-controle,var(--linha))}
+.filtros-ativos .chip,.fase2-share{border-color:var(--borda-controle,var(--linha))}
+article.card,.card{cursor:default}
+a.card,.card a,.card button,button.num,.num[data-num],a.num{cursor:pointer}
+.tag,.badge,.pill,.selo,.voto{font-size:.78rem}
+dialog{max-width:min(92vw,760px);max-height:90dvh;overflow:auto}
+img,svg,canvas,video,table,pre{max-width:100%}
+canvas{height:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+.comum-cidade-selo.solto{margin:.4rem 1rem}
+.fase1-filtros-corpo .comum-cidade{margin:0;padding:.3rem 0;max-width:none}
+details.filters .comum-cidade{margin:0;padding:.3rem 0}
+
+/* Correcao 24/12/2026 (print Saude): cards-heroi/numeros no celular
+   empilham 2 por linha; nunca coluna estreita com quebra letra a
+   letra nem Compartilhar espremido. Vale p/ parede/nums/stats. */
+@media(max-width:640px){
+ .parede,.nums,.numeros,.stats,.hstats{display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  overflow-x:visible!important;gap:10px;scroll-snap-type:none}
+ .parede>*,.nums>*,.numeros>*,.stats>*,.hstats>*{flex:none!important;
+  max-width:none!important;min-width:0!important;width:auto;
+  overflow-wrap:break-word;word-break:normal}
+ .card,.visual-card{overflow-wrap:break-word;word-break:normal}
+ .fase2-share,.visual-acoes button{white-space:nowrap;flex:0 0 auto}
+ .fase2-card-wrap>.fase2-share{align-self:flex-start}
+}
+</style>
+<script data-comum="gestos">
+window.Padrao=(function(){
+"use strict";
+function semAcento(s){return String(s==null?"":s).normalize("NFD")
+ .replace(/[\u0300-\u036f]/g,"").toLowerCase().trim()}
+function contem(texto,termo){const q=semAcento(termo);if(!q)return true;
+ const t=semAcento(texto);if(t.includes(q))return true;
+ return q.split(/\s+/).filter(w=>w.length>2).every(w=>t.includes(w))}
+function params(){return new URLSearchParams(location.search)}
+function gravar(p){const q=p.toString();
+ history.replaceState(null,"",location.pathname+(q?"?"+q:""))}
+function comItem(id){const p=params();p.set("item",id);
+ return location.pathname+"?"+p.toString()}
+function semItem(){const p=params();p.delete("item");const q=p.toString();
+ return location.pathname+(q?"?"+q:"")}
+let fase5Live=null;
+function anunciar(msg){
+ if(!fase5Live){fase5Live=document.createElement("p");
+  fase5Live.className="fase5-sr";fase5Live.setAttribute("role","status");
+  fase5Live.setAttribute("aria-live","polite");document.body.appendChild(fase5Live);}
+ fase5Live.textContent="";setTimeout(()=>{fase5Live.textContent=msg},60);}
+async function copiarLink(botao){
+ const url=location.href;
+ try{await navigator.clipboard.writeText(url);
+  if(botao)botao.textContent="Link copiado ✓";anunciar("Link copiado.");}
+ catch(e){if(botao)botao.textContent="Copie o link: "+url;
+  anunciar("Não consegui copiar. O link está no botão.");}
+ return url;}
+const QR_M=[null,
+ {total:26,ec:10,blocos:[1,0],align:[],resto:0},
+ {total:44,ec:16,blocos:[1,0],align:[6,18],resto:7},
+ {total:70,ec:26,blocos:[1,0],align:[6,22],resto:7},
+ {total:100,ec:18,blocos:[2,0],align:[6,26],resto:7},
+ {total:134,ec:24,blocos:[2,0],align:[6,30],resto:7},
+ {total:172,ec:16,blocos:[4,0],align:[6,34],resto:7},
+ {total:196,ec:18,blocos:[4,0],align:[6,22,38],resto:0},
+ {total:242,ec:22,blocos:[2,2],align:[6,24,42],resto:0},
+ {total:292,ec:22,blocos:[3,2],align:[6,26,46],resto:0},
+ {total:346,ec:26,blocos:[4,1],align:[6,28,50],resto:0}];
+const QR_EXP=new Array(512),QR_LOG=new Array(256);
+(function(){let x=1;for(let i=0;i<255;i++){QR_EXP[i]=x;QR_LOG[x]=i;x<<=1;if(x&0x100)x^=0x11d}
+ for(let i=255;i<512;i++)QR_EXP[i]=QR_EXP[i-255]})();
+function qrMul(a,b){return (a&&b)?QR_EXP[QR_LOG[a]+QR_LOG[b]]:0}
+function qrGerador(n){let g=[1];for(let i=0;i<n;i++){const ng=new Array(g.length+1).fill(0);
+ for(let j=0;j<g.length;j++){ng[j]^=g[j];ng[j+1]^=qrMul(g[j],QR_EXP[i])}g=ng}return g}
+function qrEC(dadosBloco,nEc){const g=qrGerador(nEc),res=new Array(nEc).fill(0);
+ for(const b of dadosBloco){const f=b^res.shift();res.push(0);
+  for(let i=0;i<nEc;i++)res[i]^=qrMul(g[i+1],f)}return res}
+function qrMatriz(texto){
+ const bytes=[...new TextEncoder().encode(texto)];
+ let versao=0,dadosCW=0;
+ for(let v=1;v<=10;v++){const t=QR_M[v],nb=t.blocos[0]+t.blocos[1];
+  const dc=t.total-t.ec*nb, cab=v<=9?2:3;
+  if(bytes.length<=dc-cab){versao=v;dadosCW=dc;break}}
+ if(!versao)throw new Error('Texto longo demais para o QR embutido');
+ const bits=[];const push=(val,n)=>{for(let i=n-1;i>=0;i--)bits.push((val>>i)&1)};
+ push(0b0100,4);push(bytes.length,versao<=9?8:16);
+ bytes.forEach(b=>push(b,8));
+ const cap=dadosCW*8;
+ for(let i=0;i<4&&bits.length<cap;i++)bits.push(0);
+ while(bits.length%8)bits.push(0);
+ const cw=[];for(let i=0;i<bits.length;i+=8){let b=0;for(let j=0;j<8;j++)b=(b<<1)|bits[i+j];cw.push(b)}
+ for(let i=0;cw.length<dadosCW;i++)cw.push(i%2?0x11:0xec);
+ const t=QR_M[versao],nb=t.blocos[0]+t.blocos[1];
+ const curto=Math.floor(dadosCW/nb),nLongo=dadosCW-curto*nb,nCurto=nb-nLongo;
+ const blocosDados=[],blocosEC=[];let pos=0;
+ for(let i=0;i<nb;i++){const tam=curto+(i>=nCurto?1:0);
+  const bloco=cw.slice(pos,pos+tam);pos+=tam;
+  blocosDados.push(bloco);blocosEC.push(qrEC(bloco,t.ec))}
+ const finais=[];
+ for(let i=0;i<curto+1;i++)for(const b of blocosDados)if(i<b.length)finais.push(b[i]);
+ for(let i=0;i<t.ec;i++)for(const b of blocosEC)finais.push(b[i]);
+ const tam=versao*4+17;
+ const m=Array.from({length:tam},()=>new Array(tam).fill(null));
+ const reservar=(x,y)=>{if(x>=0&&x<tam&&y>=0&&y<tam&&m[y][x]===null)m[y][x]=0};
+ const finder=(x0,y0)=>{for(let dy=-1;dy<=7;dy++)for(let dx=-1;dx<=7;dx++){
+   const x=x0+dx,y=y0+dy;if(x<0||x>=tam||y<0||y>=tam)continue;
+   const dentro=dx>=0&&dx<=6&&dy>=0&&dy<=6;
+   m[y][x]=(dentro&&(dx===0||dx===6||dy===0||dy===6||(dx>=2&&dx<=4&&dy>=2&&dy<=4)))?1:0}};
+ finder(0,0);finder(tam-7,0);finder(0,tam-7);
+ for(let i=8;i<tam-8;i++){const v=i%2===0?1:0;m[6][i]=v;m[i][6]=v}
+ for(const cy of t.align)for(const cx of t.align){
+  if((cx<=8&&cy<=8)||(cx>=tam-9&&cy<=8)||(cx<=8&&cy>=tam-9))continue;
+  for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)
+   m[cy+dy][cx+dx]=(Math.max(Math.abs(dx),Math.abs(dy))!==1)?1:0}
+ m[tam-8][8]=1; 
+ for(let i=0;i<9;i++){reservar(i,8);reservar(8,i)}
+ for(let i=0;i<8;i++){reservar(tam-1-i,8);reservar(8,tam-1-i)}
+ if(versao>=7){for(let i=0;i<6;i++)for(let j=0;j<3;j++){
+   reservar(tam-11+j,i);reservar(i,tam-11+j)}}
+ const fluxo=[];finais.forEach(b=>{for(let i=7;i>=0;i--)fluxo.push((b>>i)&1)});
+ for(let i=0;i<t.resto;i++)fluxo.push(0);
+ let fi=0,subindo=true;
+ for(let col=tam-1;col>0;col-=2){
+  if(col===6)col=5;
+  for(let k=0;k<tam;k++){
+   const y=subindo?tam-1-k:k;
+   for(const x of [col,col-1]){
+    if(m[y][x]===null){
+     let bit=fi<fluxo.length?fluxo[fi++]:0;
+     if((x+y)%2===0)bit^=1; 
+     m[y][x]=bit;
+    }}}
+  subindo=!subindo;
+ }
+ 
+ const qrBCH=(valor,gen,total,dadosBits)=>{let d=valor<<(total-dadosBits);
+  for(let i=total-1;i>=total-dadosBits;i--)if((d>>i)&1)d^=gen<<(i-(total-dadosBits));
+  return (valor<<(total-dadosBits))|(d&((1<<(total-dadosBits))-1))};
+ const fmt=qrBCH(0,0x537,15,5)^0x5412;
+ const fmtBit=i=>(fmt>>i)&1;
+ const posFmt1=[[0,8],[1,8],[2,8],[3,8],[4,8],[5,8],[7,8],[8,8],[8,7],[8,5],[8,4],[8,3],[8,2],[8,1],[8,0]];
+ posFmt1.forEach(([x,y],i)=>{m[y][x]=fmtBit(14-i)});
+ for(let i=0;i<8;i++)m[8][tam-8+i]=fmtBit(7-i);
+ for(let i=0;i<7;i++)m[tam-7+i][8]=fmtBit(8+i);
+ m[tam-8][8]=1;
+ if(versao>=7){const vinfo=qrBCH(versao,0x1f25,18,6);
+  for(let i=0;i<18;i++){const bit=(vinfo>>i)&1;
+   m[Math.floor(i/3)][tam-11+(i%3)]=bit;m[tam-11+(i%3)][Math.floor(i/3)]=bit}}
+ return m;
+}
+function desenharQR(ctx,texto,x,y,tamanho){
+ const m=qrMatriz(texto),n=m.length,quiet=4,mod=tamanho/(n+quiet*2);
+ ctx.fillStyle='#ffffff';ctx.fillRect(x,y,tamanho,tamanho);
+ ctx.fillStyle='#000000';
+ for(let j=0;j<n;j++)for(let i=0;i<n;i++)if(m[j][i])
+  ctx.fillRect(x+(i+quiet)*mod,y+(j+quiet)*mod,Math.ceil(mod),Math.ceil(mod));
+}
+function configurarFiltros(){
+ const controles=[...document.querySelectorAll("input[data-filtro],select[data-filtro],textarea[data-filtro]")];
+ 
+ const botoes=[...document.querySelectorAll("button[data-filtro]")];
+ const grupos=[];
+ botoes.forEach(b=>{let g=grupos.find(x=>x.param===b.dataset.filtro);
+  if(!g){g={param:b.dataset.filtro,botoes:[]};grupos.push(g)}g.botoes.push(b)});
+ const valorBotao=b=>b.dataset.valor||b.dataset.f||"";
+ const grupoPadrao=g=>{const b=g.botoes.find(x=>x.dataset.padrao!==undefined);
+  return b?b.dataset.padrao:""};
+ const grupoAtual=g=>g.botoes.find(b=>b.getAttribute("aria-pressed")==="true")||null;
+ const grupoValor=g=>{const b=grupoAtual(g);return b?valorBotao(b):""};
+ const grupoRotulo=g=>{const b=g.botoes.find(x=>x.dataset.rotulo);
+  return b?b.dataset.rotulo:g.param};
+ if(!controles.length&&!grupos.length)return;
+ const primeiro=controles[0]||botoes[0];
+ const barra=primeiro.closest(".bar,.filtros,form,div")||primeiro.parentElement;
+ const caixa=document.createElement("div");
+ caixa.className="filtros-ativos";caixa.setAttribute("aria-label","Filtros ativos");
+ barra.insertAdjacentElement("afterend",caixa);
+ const padraoDe=c=>c.dataset.padrao||"";
+ const rotuloDe=c=>c.dataset.rotulo||c.getAttribute("aria-label")||c.dataset.filtro;
+ const textoDe=c=>c.tagName==="SELECT"
+   ?(c.options[c.selectedIndex]?c.options[c.selectedIndex].textContent:c.value)
+   :c.value;
+ function sincronizarUrl(){
+  const p=params();
+  controles.forEach(c=>{const v=c.value;
+   if(v&&v!==padraoDe(c))p.set(c.dataset.filtro,v);else p.delete(c.dataset.filtro);});
+  grupos.forEach(g=>{const v=grupoValor(g);
+   if(v&&v!==grupoPadrao(g))p.set(g.param,v);else p.delete(g.param);});
+  gravar(p);desenharChips();}
+ function desenharChips(){
+  
+  const focoNaCaixa=caixa.contains(document.activeElement);
+  caixa.innerHTML="";
+  const ativos=controles.filter(c=>c.value&&c.value!==padraoDe(c));
+  grupos.forEach(g=>{const atual=grupoAtual(g);
+   if(!atual||grupoValor(g)===grupoPadrao(g))return;
+   const texto=atual.textContent.trim();
+   const b=document.createElement("button");b.type="button";b.className="chip";
+   b.textContent=grupoRotulo(g)+": "+texto+" ×";
+   b.setAttribute("aria-label","Remover filtro "+grupoRotulo(g)+": "+texto);
+   b.onclick=()=>{const pad=g.botoes.find(x=>valorBotao(x)===grupoPadrao(g));
+    if(pad)pad.click();sincronizarUrl();
+    const prox=caixa.querySelector(".chip,.limpar");if(prox)prox.focus();
+    anunciar("Filtro "+grupoRotulo(g)+" removido.");};
+   caixa.appendChild(b);});
+  const num=params().get("num");
+  ativos.forEach(c=>{
+   const b=document.createElement("button");b.type="button";b.className="chip";
+   b.textContent=rotuloDe(c)+": "+textoDe(c)+" ×";
+   b.setAttribute("aria-label","Remover filtro "+rotuloDe(c)+": "+textoDe(c));
+   b.onclick=()=>{c.value=padraoDe(c);
+    c.dispatchEvent(new Event("input",{bubbles:true}));
+    c.dispatchEvent(new Event("change",{bubbles:true}));sincronizarUrl();
+    const prox=caixa.querySelector(".chip,.limpar");if(prox)prox.focus();
+    anunciar("Filtro "+rotuloDe(c)+" removido.");};
+   caixa.appendChild(b);});
+  if(num){const alvo=document.querySelector('.num[data-num="'+CSS.escape(num)+'"]');
+   const b=document.createElement("button");b.type="button";b.className="chip";
+   b.textContent="Número: "+(alvo?alvo.textContent.trim().replace(/\s+/g," "):num)+" ×";
+   b.setAttribute("aria-label","Remover filtro do card de número");
+   b.onclick=()=>{if(alvo)alvo.click();else{const p=params();p.delete("num");gravar(p);desenharChips();}};
+   caixa.appendChild(b);}
+  const limpar=document.createElement("button");limpar.type="button";
+  limpar.className="limpar";limpar.textContent="Limpar filtros";
+  
+  limpar.onclick=()=>{
+   const p=params();
+   if(p.get("num")){const alvo=document.querySelector(
+     '.num[data-num="'+CSS.escape(p.get("num"))+'"]');if(alvo)alvo.click();}
+   controles.forEach(c=>{if(c.value!==padraoDe(c)){c.value=padraoDe(c);
+    c.dispatchEvent(new Event("input",{bubbles:true}));
+    c.dispatchEvent(new Event("change",{bubbles:true}));}});
+   grupos.forEach(g=>{if(grupoValor(g)!==grupoPadrao(g)){
+    const pad=g.botoes.find(x=>valorBotao(x)===grupoPadrao(g));
+    if(pad)pad.click();}});
+   const p2=params();controles.forEach(c=>p2.delete(c.dataset.filtro));
+   grupos.forEach(g=>p2.delete(g.param));
+   p2.delete("num");p2.delete("item");gravar(p2);desenharChips();
+   anunciar("Filtros limpos. Mostrando tudo.");
+   const novo=caixa.querySelector(".limpar");if(novo)novo.focus();};
+  caixa.appendChild(limpar);
+  if(focoNaCaixa){const prox=caixa.querySelector(".chip,.limpar");
+   if(prox)prox.focus();}}
+ 
+ const p0=params();let restaurou=false;
+ controles.forEach(c=>{const v=p0.get(c.dataset.filtro);
+  if(v!==null&&v!==c.value){c.value=v;restaurou=true;}});
+ if(restaurou)controles.forEach(c=>{
+  c.dispatchEvent(new Event("input",{bubbles:true}));
+  c.dispatchEvent(new Event("change",{bubbles:true}));});
+ grupos.forEach(g=>{const v=p0.get(g.param);
+  if(v!==null&&v!==grupoValor(g)){
+   const alvo=g.botoes.find(x=>valorBotao(x)===v);
+   if(alvo)alvo.click();}});
+ const num0=p0.get("num");
+ if(num0){const alvo=document.querySelector('.num[data-num="'+CSS.escape(num0)+'"]');
+  if(alvo&&alvo.getAttribute("aria-pressed")!=="true")alvo.click();}
+ controles.forEach(c=>{
+  c.addEventListener("input",sincronizarUrl);
+  c.addEventListener("change",sincronizarUrl);});
+ botoes.forEach(b=>b.addEventListener("click",()=>setTimeout(sincronizarUrl,0)));
+ document.addEventListener("click",ev=>{
+  const b=ev.target.closest(".num[data-num]");if(!b)return;
+  setTimeout(()=>{const p=params();
+   const ativo=b.getAttribute("aria-pressed")==="true"||b.classList.contains("on")
+     ||b.classList.contains("ativo");
+   if(ativo&&b.dataset.num)p.set("num",b.dataset.num);else p.delete("num");
+   p.delete("item");gravar(p);desenharChips();},0);});
+ desenharChips();}
+document.addEventListener("DOMContentLoaded",configurarFiltros);
+document.addEventListener("click",ev=>{
+ const b=ev.target.closest(".vazio-limpar");if(!b)return;
+ const limpar=document.querySelector(".filtros-ativos .limpar");
+ if(limpar){limpar.click();
+  const busca=document.querySelector('input[type="search"]');
+  if(busca)busca.focus();return}
+ document.querySelectorAll("[data-filtro]").forEach(c=>{
+  c.value=c.dataset.padrao||"";
+  c.dispatchEvent(new Event("input",{bubbles:true}));
+  c.dispatchEvent(new Event("change",{bubbles:true}));});});
+
+function hostDoSite(){
+ const canon=document.querySelector('link[rel="canonical"]');
+ try{if(canon)return new URL(canon.href).hostname.split(".")[0]}catch(e){}
+ return location.hostname.split(".")[0];}
+function fase1(){
+ const movel=window.matchMedia("(max-width:640px)");
+ const host=hostDoSite();
+ 
+ if(host!=="cidadao"&&!document.querySelector(".fase1-hero")){
+  const contador=document.querySelector(
+   '.rede-card[aria-current="page"] .rede-contador');
+  const chamada=document.querySelector(".comum-header .chamada");
+  if(contador){
+   const hero=document.createElement("section");
+   hero.className="fase1-hero";hero.dataset.fase1="hero";
+   hero.setAttribute("aria-label","Resumo e primeiro item");
+   const k=document.createElement("p");k.className="fase1-kicker";
+   k.textContent=chamada?chamada.textContent.trim():"";
+   const n=document.createElement("p");n.className="fase1-numero";
+   n.textContent=contador.textContent.trim();
+   hero.append(k,n);
+   const seletores=["#grid .card","#lista .card","#grade .card",
+    ".grid .card","#abertas .card","#novas-geral .card","article.card"];
+   let card=null;
+   for(const s of seletores){card=document.querySelector(s);if(card)break}
+   const urgente=document.querySelector(
+    "#grid .card .faixa-amanha,#lista .card .faixa-amanha");
+   if(urgente&&/ENCERRA (HOJE|AMANHÃ)/.test(urgente.textContent))
+    card=urgente.closest(".card");
+   if(card&&host!=="cidadao"){
+    if(!card.id)card.id="fase1-primeiro-card";
+    const tit=card.querySelector("h2,h3,.titulo,.nome,b");
+    const titulo=(tit?tit.textContent:card.textContent)
+     .replace(/\s+/g," ").trim().slice(0,42);
+    const rotulos={consultas:"Encerra primeiro",
+     obras:"Primeira da lista (paralisadas primeiro)",
+     tarifas:"Vigente ou próximo",placar:"Cobrança mais nova"};
+    const a=document.createElement("a");a.className="fase1-prova";
+    a.href='#'+card.id;
+    a.textContent=(urgente&&card.contains(urgente)
+      ?urgente.textContent.replace(/⚠\s*/,"").trim()
+      :(rotulos[host]||"Primeiro da lista"))+": "+titulo+" →";
+    hero.appendChild(a);
+   }
+   const banner=document.querySelector(".banner-placar,.banner-consultas");
+   const main=document.querySelector("#conteudo")||document.querySelector("main")||document.querySelector(".wrap");
+   if(banner){banner.parentElement.classList.add("fase1-wrap-banner");banner.insertAdjacentElement("beforebegin",hero)}
+   else if(main)main.insertAdjacentElement("afterbegin",hero);
+  }
+ }
+ document.querySelectorAll("label[for]").forEach(l=>{
+  const c=document.getElementById(l.htmlFor);
+  if(c&&!c.getAttribute("aria-label"))
+   c.setAttribute("aria-label",l.textContent.trim());});
+ 
+ document.querySelectorAll(".bar,.filtros").forEach(barra=>{
+  if(barra.closest("form,dialog,nav")||barra.querySelector(".fase1-filtros"))
+   return;
+  const controles=barra.querySelectorAll("input,select,button");
+  if(controles.length<2)return;
+  const busca=barra.querySelector('input[type="search"]');
+  const filhos=[...barra.children].filter(el=>!(busca&&el.contains(busca)));
+  if(!filhos.length)return;
+  const det=document.createElement("details");
+  det.className="fase1-filtros";
+  const sum=document.createElement("summary");sum.textContent="Filtros";
+  const corpo=document.createElement("div");
+  corpo.className="fase1-filtros-corpo";
+  filhos.forEach(el=>corpo.appendChild(el));
+  det.append(sum,corpo);barra.appendChild(det);
+  barra.classList.add("fase1-barra");
+  
+  const rotulo=()=>{
+   let ativos=0;
+   corpo.querySelectorAll("select,input").forEach(c=>{
+    if(c.value&&c.value!==(c.dataset.padrao||""))ativos++});
+   corpo.querySelectorAll('button[aria-pressed="true"]').forEach(b=>{
+    if(b.dataset.f&&b.dataset.f!=="todas")ativos++});
+   sum.textContent="Filtros"+(ativos?" · "+ativos+" ativo(s)":"");
+   sum.setAttribute("aria-expanded",det.open?"true":"false");
+  };
+  det.open=!movel.matches;rotulo();
+  det.addEventListener("toggle",rotulo);
+  det.addEventListener("change",rotulo);
+  det.addEventListener("click",()=>setTimeout(rotulo,0));
+  
+  document.addEventListener("change",()=>setTimeout(rotulo,0));
+  document.addEventListener("click",()=>setTimeout(rotulo,0));
+  det.addEventListener("keydown",e=>{
+   if(e.key==="Escape"&&det.open&&movel.matches){
+    det.open=false;sum.focus();}});
+  movel.addEventListener("change",()=>{det.open=!movel.matches;rotulo();});
+ });
+ 
+ document.querySelectorAll("details.filters").forEach(det=>{
+  const sync=()=>{det.open=!movel.matches};
+  sync();movel.addEventListener("change",sync);});
+ document.querySelectorAll(".search,.busca-linha").forEach(el=>{
+  if(el.querySelector('input[type="search"]'))
+   el.classList.add("fase1-busca-sticky");});
+ 
+ if(movel.matches){
+  document.querySelectorAll("main>p,main>.hero,.wrap>p.meta,.recorte-bar+p.meta,#resumo-contadores,.aviso,.recesso,.antigolpe")
+   .forEach(el=>{
+    if(el.textContent.trim().length<(el.id?60:120)||el.closest(".fase1-intro"))return;
+    const det=document.createElement("details");
+    det.className="fase1-intro";
+    const sum=document.createElement("summary");
+    const h=el.querySelector("h2");
+    const texto=el.textContent.replace(/\s+/g," ").trim();
+    sum.textContent=h?h.textContent.trim()
+     :el.id==="resumo-contadores"?"Os números"
+     :el.id==="periodo"?"Período e cobertura"
+     :(el.classList.contains("aviso")||el.classList.contains("recesso")
+       ||el.classList.contains("antigolpe"))
+      ?texto.slice(0,40)+"…"
+      :"Sobre esta página";
+    el.insertAdjacentElement("beforebegin",det);
+    det.append(sum,el);
+    const sync=()=>{det.open=!movel.matches};
+    movel.addEventListener("change",sync);});
+ }
+}
+document.addEventListener("DOMContentLoaded",fase1);
+
+async function compartilhar(dados,botao){
+ const url=dados.url||location.href;
+ const titulo=dados.title||document.title;
+ const texto=dados.text||titulo;
+ const rotulo=botao?botao.textContent:"";
+ const avisa=msg=>{anunciar(msg);if(botao){botao.textContent=msg;
+  setTimeout(()=>{botao.textContent=rotulo},3000)}};
+ if(navigator.share){
+  try{await navigator.share({title:titulo,text:texto,url});avisa("Compartilhado ✓");return "share"}
+  catch(e){if(e&&e.name==="AbortError")return "cancelado"}}
+ try{await navigator.clipboard.writeText(url);avisa("Link copiado ✓");return "copiado"}
+ catch(e){avisa("Copie o link: "+url);return "manual"}}
+function fase2UrlCard(card){
+ const host=hostDoSite();
+ if(card.classList.contains("rede-card"))return card.href;
+ const link=card.matches("a[href]")?card:card.querySelector('a[href*="?item="],a[href^="#/parlamentar/"],a[href^="#/lista"]');
+ if(link){
+  const href=link.getAttribute("href")||"";
+  if(href.startsWith("#/"))return location.origin+location.pathname+href;
+  if(href.includes("?item="))return new URL(href,location.href).href;}
+ const fonte=card.querySelector("[data-id],[data-item],[data-copiar],[data-abrir],[data-share-aberta],[data-share-hist]")||card;
+ const id=fonte.dataset&&(fonte.dataset.id||fonte.dataset.item||fonte.dataset.copiar||
+  fonte.dataset.abrir||fonte.dataset.shareAberta||fonte.dataset.shareHist);
+ if(id)return location.origin+location.pathname+"?item="+encodeURIComponent(id);
+ const m=(card.innerHTML||"").match(/(?:abrir|detalhe|cartao|compartilhar|abrirParlamentar)\('([^']+)'\)/);
+ if(m)return location.origin+location.pathname+"?item="+encodeURIComponent(m[1]);
+ return location.origin+location.pathname;}
+function fase2TituloCard(card){
+ const el=card.querySelector("h2,h3,.titulo,.nome,.rede-nome,b");
+ const titulo=el?el.textContent.replace(/\s+/g," ").trim():"";
+ return titulo||document.title;}
+
+/* Compartilhar card COMO IMAGEM (v1.12.0; v1.15.0 apelo visual):
+   nunca so link. Topo logo/simbolo+nome+chamada, meio o card como
+   exibido (chip, titulo, frase, heroi/grafico de data-share-*),
+   baixo fonte/data + faixa com o endereco. Legenda com link
+   clicavel acompanha (Web Share com arquivo ou download+copiar). */
+function shareLimpar(t){return String(t||"").replace(/\s+/g," ").trim()}
+function dadosCardImagem(card){
+ const d=(card&&card.dataset)||{};
+ const txt=sel=>{const el=card&&card.querySelector(sel);
+  return el?shareLimpar(el.textContent):""};
+ const titulo=shareLimpar(d.shareTitulo)||fase2TituloCard(card);
+ let numero=shareLimpar(d.shareNumero)||txt(".visual-heroi-numero,.numero,.num-valor,.valor,.destaque-numero,[data-numero]");
+ if(!numero&&card){const m=shareLimpar(card.textContent)
+  .match(/R\$\s?[\d.]+(?:,\d+)?\s?(?:bi|mi|mil)?|\d+(?:,\d+)?\s?%|\d[\d.]*\s?(?:de\s+\d[\d.]*)/i);
+  numero=m?m[0]:""}
+ const contexto=shareLimpar(d.shareContexto)||txt(".visual-frase,.contexto,.resumo,.desc,p");
+ let fonte=shareLimpar(d.shareFonte)||txt(".visual-fonte,.fonte,.meta-fonte,[data-fonte]");
+ if(!fonte&&card){const els=[...card.querySelectorAll("small,.meta,.selo,a")];
+  const f=els.find(e=>/fonte|conferid|oficial/i.test(e.textContent));
+  fonte=f?shareLimpar(f.textContent):""}
+ const url=shareLimpar(d.shareUrl)||(card?fase2UrlCard(card):location.href);
+ const formato=(d.shareFormato||"retrato").toLowerCase();
+ const nomeSite=shareLimpar(d.shareNomeSite)||shareLimpar(document.title.split(/[—|·-]/)[0])
+  ||location.hostname;
+ const marca=shareLimpar(d.shareMarca)||nomeSite;
+ const chipEl=card&&card.querySelector(".visual-chip,[data-chip]");
+ const chip=shareLimpar(d.shareChip)||(chipEl?shareLimpar(chipEl.textContent):"");
+ const chipTom=shareLimpar(d.shareChipTom)||(chipEl
+  ?((chipEl.className.match(/tom-(erro|alerta|ok|acento|neutro)/)||[])[1]||""):"");
+ let grafico=null;
+ const grafBruto=d.shareGrafico
+  ||(card&&card.querySelector("[data-grafico]")||{}).dataset?.grafico;
+ if(grafBruto){try{grafico=JSON.parse(grafBruto)}catch(e){grafico=null}}
+ const escuro=document.documentElement.dataset.tema==="escuro"
+  ||(!document.documentElement.dataset.tema
+   &&matchMedia("(prefers-color-scheme: dark)").matches);
+ const logoEl=document.querySelector(escuro?".logo-claro":".logo-escuro")
+  ||document.querySelector(".comum-header img");
+ return{titulo,numero,contexto:contexto===titulo?"":contexto,fonte,url,
+  formato,marca,nomeSite,host:location.hostname,chip,chipTom,grafico,
+  legenda:shareLimpar(d.shareLegenda),periodo:shareLimpar(d.sharePeriodo),
+  denominador:shareLimpar(d.shareDenominador),
+  chamada:shareLimpar(d.shareChamada)||txt(".comum-header .chamada")
+   ||shareLimpar((document.querySelector(".comum-header .chamada")||{}).textContent),
+  logo:shareLimpar(d.shareLogo)||(logoEl?logoEl.src:""),
+  simbolo:shareLimpar(d.shareSimbolo),
+  endereco:shareLimpar(d.shareEndereco)||location.hostname};}
+function legendaCard(dados){
+ const linhas=[];
+ if(dados.chip)linhas.push(dados.chip);
+ linhas.push(dados.titulo);
+ if(dados.numero)linhas.push(dados.numero+(dados.contexto?" — "+dados.contexto:""));
+ else if(dados.contexto)linhas.push(dados.contexto);
+ if(dados.legenda)linhas.push(dados.legenda);
+ if(dados.fonte)linhas.push(dados.fonte);
+ linhas.push("Veja e confira: "+dados.url);
+ return linhas.join("\n");}
+function shareQuebrar(ctx,texto,largura,maxLinhas){
+ const palavras=shareLimpar(texto).split(" ").filter(Boolean);
+ const linhas=[];let atual="";
+ for(const palavra of palavras){
+  const teste=atual?atual+" "+palavra:palavra;
+  if(ctx.measureText(teste).width<=largura||!atual)atual=teste;
+  else{linhas.push(atual);atual=palavra;
+   if(linhas.length===maxLinhas)break}}
+ if(atual&&linhas.length<maxLinhas)linhas.push(atual);
+ if(linhas.length===maxLinhas&&palavras.join(" ").length>linhas.join(" ").length)
+  linhas[maxLinhas-1]=linhas[maxLinhas-1].replace(/\s*\S*$/,"")+"…";
+ return linhas;}
+function shareCarregarLogo(src){
+ return new Promise(res=>{if(!src)return res(null);
+  const img=new Image();let feito=false;
+  const fim=v=>{if(!feito){feito=true;res(v)}};
+  img.onload=()=>fim(img.naturalWidth?img:null);
+  img.onerror=()=>fim(null);
+  setTimeout(()=>fim(null),2500);
+  img.src=src;});}
+function shareGraficoSimples(ctx,graf,x,y,larg,alt,cores){
+ /* sem a parte graficos: barras horizontais rotulo+valor (nunca inventa) */
+ if(!graf||!graf.series||!graf.series.length)return null;
+ const den=graf.denominador||graf.series.reduce((a,s)=>a+(s.valor||0),0)||1;
+ const passo=alt/graf.series.length;
+ graf.series.forEach((s,i)=>{const yy=y+i*passo;
+  ctx.fillStyle=cores.texto;ctx.font="700 30px system-ui,sans-serif";
+  ctx.fillText(String(s.rotulo).slice(0,26),x,yy+32);
+  ctx.textAlign="right";ctx.font="800 30px system-ui,sans-serif";
+  ctx.fillText(s.valor==null?"sem dado":s.valor+" · "
+   +(s.valor/den*100).toFixed(1).replace(".",",")+"%",x+larg,yy+32);
+  ctx.textAlign="left";ctx.fillStyle=cores.linha;ctx.beginPath();
+  ctx.roundRect(x,yy+42,larg,26,13);ctx.fill();
+  if(s.valor!=null){ctx.fillStyle=cores.paleta[i%6];ctx.beginPath();
+   ctx.roundRect(x,yy+42,Math.max(8,larg*Math.min(1,s.valor/den)),26,13);
+   ctx.fill();}});
+ return graf.tipo||"barra";}
+async function gerarImagemCard(cardOuDados){
+ const dados=cardOuDados&&cardOuDados.titulo?cardOuDados:dadosCardImagem(cardOuDados);
+ const status=dados.formato==="status";
+ const W=1080,H=status?1920:1350;
+ const cv=document.createElement("canvas");cv.width=W;cv.height=H;
+ const ctx=cv.getContext("2d");
+ const cs=getComputedStyle(document.documentElement);
+ const cor=(nome,padrao)=>shareLimpar(cs.getPropertyValue(nome))||padrao;
+ const cores={bg:cor("--bg","#0f172a"),card:cor("--card","#ffffff"),
+  texto:cor("--texto","#111827"),muted:cor("--muted","#475569"),
+  linha:cor("--linha","#d7e3de"),acento:cor("--acento-texto",cor("--acento","#166534")),
+  erro:cor("--erro","#b91c1c"),alerta:cor("--alerta","#b45309"),
+  ok:cor("--ok","#15803d"),neutro:cor("--muted","#475569"),
+  resto:cor("--graf-resto","#94a3b8"),
+  paleta:[1,2,3,4,5,6].map(i=>cor("--graf-"+i,
+   ["#0f766e","#b45309","#1d4ed8","#be185d","#4d7c0f","#6d28d9"][i-1]))};
+ const desenho={logo:null,grafico:null,endereco:dados.endereco,
+  chip:dados.chip||null};
+ ctx.fillStyle=cores.bg;ctx.fillRect(0,0,W,H);
+ ctx.fillStyle=cores.card;ctx.beginPath();ctx.roundRect(48,48,W-96,H-96,40);ctx.fill();
+ ctx.save();ctx.beginPath();ctx.roundRect(48,48,W-96,H-96,40);ctx.clip();
+ const X=104,L=W-208;
+ /* topo: logo/simbolo + nome + chamada na cor do site */
+ ctx.fillStyle=cores.acento;ctx.fillRect(48,48,W-96,196);
+ const logo=await shareCarregarLogo(dados.logo);
+ if(logo){ctx.save();ctx.beginPath();ctx.roundRect(X,84,124,124,28);ctx.clip();
+  ctx.fillStyle="#ffffff";ctx.fillRect(X,84,124,124);
+  ctx.drawImage(logo,X,84,124,124);ctx.restore();desenho.logo="imagem";}
+ else{ctx.fillStyle="#ffffff";ctx.beginPath();
+  ctx.roundRect(X,84,124,124,28);ctx.fill();
+  ctx.fillStyle=cores.acento;ctx.font="800 64px system-ui,sans-serif";
+  ctx.textAlign="center";
+  ctx.fillText((dados.simbolo||dados.nomeSite||"?").slice(0,2).toUpperCase(),
+   X+62,166);ctx.textAlign="left";desenho.logo="simbolo";}
+ ctx.fillStyle="#ffffff";ctx.font="800 52px system-ui,sans-serif";
+ ctx.fillText(dados.nomeSite.slice(0,34),X+152,140);
+ if(dados.chamada){ctx.font="400 36px system-ui,sans-serif";
+  ctx.fillText(dados.chamada.slice(0,44),X+152,192);}
+ /* meio: o card como exibido */
+ let y=status?360:330;
+ if(dados.chip){const tom=cores[dados.chipTom]||cores.acento;
+  ctx.font="800 34px system-ui,sans-serif";
+  const largChip=Math.min(L,ctx.measureText(dados.chip).width+64);
+  ctx.strokeStyle=tom;ctx.lineWidth=4;ctx.beginPath();
+  ctx.roundRect(X,y-44,largChip,62,31);ctx.stroke();
+  ctx.fillStyle=tom;ctx.beginPath();ctx.arc(X+34,y-13,11,0,7);ctx.fill();
+  ctx.fillText(dados.chip.slice(0,44),X+58,y);y+=status?104:92;}
+ ctx.fillStyle=cores.texto;ctx.font="800 64px system-ui,sans-serif";
+ for(const linha of shareQuebrar(ctx,dados.titulo,L,4)){
+  ctx.fillText(linha,X,y);y+=76}
+ if(dados.contexto){y+=6;ctx.font="400 42px system-ui,sans-serif";
+  for(const linha of shareQuebrar(ctx,dados.contexto,L,3)){
+   ctx.fillText(linha,X,y);y+=54}}
+ /* reserva do bloco inferior: legenda (2 linhas) + fonte (2) + faixa */
+ const limiteGrafico=H-(status?480:440);
+ if(dados.numero){y+=status?104:88;
+  ctx.fillStyle=cores[dados.chipTom]||cores.acento;
+  let tam=132;ctx.font="800 "+tam+"px system-ui,sans-serif";
+  while(ctx.measureText(dados.numero).width>L&&tam>54){tam-=8;
+   ctx.font="800 "+tam+"px system-ui,sans-serif"}
+  ctx.fillText(dados.numero,X,y);y+=status?88:72}
+ if(dados.grafico&&y<limiteGrafico-80){
+  const altGraf=Math.min(status?520:360,limiteGrafico-y);
+  desenho.grafico=(window.PadraoVisual
+   &&PadraoVisual.desenharGraficoCanvas(ctx,dados.grafico,X,y,L,altGraf,cores))
+   ||shareGraficoSimples(ctx,dados.grafico,X,y,L,altGraf,cores);
+  y+=altGraf+24;}
+ const legenda=[dados.legenda,dados.periodo,dados.denominador]
+  .filter(Boolean).join(" · ");
+ if(legenda&&y<limiteGrafico+40){ctx.fillStyle=cores.muted;
+  ctx.font="400 34px system-ui,sans-serif";
+  for(const linha of shareQuebrar(ctx,legenda,L,2)){
+   ctx.fillText(linha,X,y);y+=44}}
+ /* baixo: fonte/data + faixa com o endereco */
+ ctx.fillStyle=cores.muted;ctx.font="400 34px system-ui,sans-serif";
+ let rodape=H-228;
+ if(dados.fonte)for(const linha of shareQuebrar(ctx,dados.fonte,L,2)){
+  ctx.fillText(linha,X,rodape);rodape+=44}
+ ctx.fillStyle=cores.acento;ctx.fillRect(48,H-140,W-96,92);
+ ctx.fillStyle="#ffffff";
+ let tamEnd=42;ctx.font="800 "+tamEnd+"px system-ui,sans-serif";
+ const veja="Veja e confira na fonte";
+ ctx.font="400 30px system-ui,sans-serif";
+ const largVeja=ctx.measureText(veja).width;
+ while(tamEnd>26){ctx.font="800 "+tamEnd+"px system-ui,sans-serif";
+  if(ctx.measureText(dados.endereco).width+largVeja+36<=L)break;tamEnd-=2;}
+ ctx.fillText(dados.endereco,X,H-80);
+ ctx.font="400 30px system-ui,sans-serif";ctx.textAlign="right";
+ ctx.fillText(veja,W-X,H-80);ctx.textAlign="left";
+ ctx.restore();
+ const blob=await new Promise(res=>cv.toBlob(res,"image/png"));
+ if(!blob)throw new Error("canvas sem PNG");
+ const nome="card-"+dados.host.split(".")[0]+"-"+
+  semAcento(dados.titulo).replace(/[^a-z0-9]+/g,"-").slice(0,48)+".png";
+ return{blob,arquivo:new File([blob],nome,{type:"image/png"}),
+  dados,legenda:legendaCard(dados),largura:W,altura:H,desenho};}
+
+async function compartilharCardImagem(card,botao){
+ const rotulo=botao?botao.textContent:"";
+ const avisa=msg=>{anunciar(msg);if(botao){botao.textContent=msg;
+  setTimeout(()=>{botao.textContent=rotulo},3500)}};
+ try{
+  const{arquivo,legenda,dados}=await gerarImagemCard(card);
+  if(navigator.share&&navigator.canShare&&navigator.canShare({files:[arquivo]})){
+   try{await navigator.share({files:[arquivo],title:dados.titulo,text:legenda});
+    avisa("Imagem compartilhada ✓");return "share-imagem"}
+   catch(e){if(e&&e.name==="AbortError")return "cancelado"}}
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(arquivo);a.download=arquivo.name;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+  try{await navigator.clipboard.writeText(legenda);
+   avisa("Imagem baixada + legenda copiada ✓")}
+  catch(e){avisa("Imagem baixada. Legenda: "+legenda)}
+  return "download+legenda";
+ }catch(e){avisa("Não consegui gerar a imagem do card.");return "erro"}}
+
+function fase2Botao(card){
+ const b=document.createElement("button");
+ b.type="button";b.className="fase2-share";b.textContent="Compartilhar";
+ const titulo=fase2TituloCard(card);
+ b.setAttribute("aria-label","Compartilhar: "+titulo);
+ b.addEventListener("click",ev=>{
+  ev.preventDefault();ev.stopPropagation();
+  compartilharCardImagem(card,b);});
+ return b;}
+function fase2Escanear(raiz){
+ const host=hostDoSite();
+ const seletor=".card,article.card,.proj"+(host==="cidadao"?",.rede-card":"");
+ (raiz||document).querySelectorAll(seletor).forEach(card=>{
+  if(card.dataset.fase2Share||card.closest("dialog,.rede-irmaos")&&host!=="cidadao"
+     ||card.classList.contains("num")||card.classList.contains("stat"))return;
+  if(card.closest("dialog"))return;
+  card.dataset.fase2Share="1";
+  const b=fase2Botao(card);
+  if(card.tagName==="A"){
+   const wrap=document.createElement("div");wrap.className="fase2-card-wrap";
+   card.parentNode.insertBefore(wrap,card);wrap.append(card,b);}
+  else{
+   const acoes=card.querySelector(".acoes,.acts,.row,.rodape");
+   (acoes||card).appendChild(b);}});}
+function fase2(){
+ const nav=document.querySelector("nav.topo");
+ const hero=document.querySelector(".fase1-hero");
+ const main=document.querySelector("#conteudo")||document.querySelector("main")||document.querySelector(".wrap");
+ if(!document.querySelector(".fase2-pagina")&&(hero||main)){
+  const caixa=document.createElement("div");caixa.className="fase2-pagina";
+  const b=document.createElement("button");b.type="button";b.className="fase2-share";
+  b.textContent="Compartilhar esta página";
+  b.setAttribute("aria-label","Compartilhar esta página");
+  b.addEventListener("click",()=>compartilhar(
+   {title:document.title,text:document.title,url:location.href},b));
+  caixa.appendChild(b);
+  if(nav)nav.after(caixa);else if(hero)hero.appendChild(caixa);
+  else main.insertAdjacentElement("afterbegin",caixa);}
+ fase2Escanear(document);
+ let agendado=false;
+ const obs=new MutationObserver(()=>{
+  if(agendado)return;agendado=true;
+  requestAnimationFrame(()=>{agendado=false;fase2Escanear(document)});});
+ obs.observe(document.body,{childList:true,subtree:true});}
+document.addEventListener("DOMContentLoaded",fase2);
+
+const FASE3_ICONES={
+ "🔗":'<path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
+ "⬇":'<path d="M12 4v11m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19h16"/>',
+ "📤":'<path d="M12 15V4m0 0L8 8m4-4 4 4"/><path d="M5 13v6a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-6"/>',
+ "🔍":'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/>'};
+const FASE3_CHECK='<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2.2 2.2L15.5 10"/>';
+function fase3Svg(paths){
+ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+  +'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" '
+  +'aria-hidden="true" focusable="false">'+paths+'</svg>';}
+function fase3Numero(txt){
+ const m=String(txt).replace(/\./g,"").match(/\d+(?:,\d+)?/);
+ return m?parseFloat(m[0].replace(",",".")):null;}
+function fase3Barra(el,parte,total,rotulo){
+ if(!el||el.querySelector(":scope > .fase3-barra"))return;
+ if(!(total>0)||parte==null||parte<0||parte>total)return;
+ const pct=Math.round(parte/total*1000)/10;
+ const b=document.createElement("span");
+ b.className="fase3-barra";b.style.width=pct+"%";
+ b.setAttribute("role","img");
+ b.setAttribute("aria-label",rotulo+": "+pct.toString().replace(".",",")+"%");
+ b.title=b.getAttribute("aria-label");
+ el.appendChild(b);}
+function fase3BarrasNumeros(raiz){
+ (raiz||document).querySelectorAll(
+  ".nums>*,.numeros>*,.stats>*,.hstats>*").forEach(el=>{
+  if(el.querySelector(":scope > .fase3-barra"))return;
+  const txt=el.textContent.replace(/\s+/g," ").trim();
+  
+  const m=txt.match(/^([\d.]+)([^\d%]{0,40}?)\(?de\s+([\d.]+)\)?/i);
+  if(!m)return;
+  fase3Barra(el,fase3Numero(m[1]),fase3Numero(m[3]),
+   "Parte do total");});}
+function fase3Hero(){
+ const hero=document.querySelector(".fase1-hero");
+ if(!hero||hero.dataset.fase3)return;hero.dataset.fase3="1";
+ const selo=document.querySelector(".comum-icone svg");
+ const numero=hero.querySelector(".fase1-numero");
+ if(selo&&numero){
+  const ic=document.createElement("span");
+  ic.className="fase3-hero-icone";ic.setAttribute("aria-hidden","true");
+  ic.appendChild(selo.cloneNode(true));numero.prepend(ic);}
+ const txt=numero?numero.textContent:"";
+ let m=txt.match(/([\d.]+)\s+abertas\s*·\s*([\d.]+)\s+encerradas/i);
+ if(m){const a=fase3Numero(m[1]),e=fase3Numero(m[2]);
+  fase3Barra(hero,a,a+e,"Abertas sobre o total acompanhado");return;}
+ m=txt.match(/([\d.]+)\s+verific[aá]veis\s+de\s+([\d.]+)/i);
+ if(m)fase3Barra(hero,fase3Numero(m[1]),fase3Numero(m[2]),
+  "Verificáveis sobre o total");}
+function fase3Cards(raiz){
+ (raiz||document).querySelectorAll(".card,article.card,.proj").forEach(card=>{
+  if(card.dataset.fase3Card||card.closest("dialog"))return;
+  card.dataset.fase3Card="1";
+  card.querySelectorAll(".selo,.badge,.status,.veredito,.pill,.tag")
+   .forEach(s=>{
+    if(s.closest(".card")!==card)return;
+    s.classList.add("fase3-veredito");
+    const bg=getComputedStyle(s).backgroundColor;
+    if(bg==="transparent"||bg==="rgba(0, 0, 0, 0)")
+     s.classList.add("fase3-selo-familia");});
+  const tit=card.querySelector("h2,h3,.titulo,.nome");
+  if(tit)tit.classList.add("fase3-fato");
+  card.querySelectorAll("a[href]").forEach(a=>{
+   if(a.dataset.fase3Fonte)return;
+   const t=a.textContent.replace(/\s+/g," ").trim();
+   if((t.length<=60&&/(fonte|oficial)/i.test(t))||a.classList.contains("fonte")){
+    a.dataset.fase3Fonte="1";a.classList.add("fase3-fonte");
+    const ic=document.createElement("span");
+    ic.className="fase3-icone";ic.setAttribute("aria-hidden","true");
+    ic.innerHTML=fase3Svg(FASE3_CHECK);a.prepend(ic);}});});}
+function fase3EmojiUI(raiz){
+ (raiz||document).querySelectorAll(
+  "button,a,h1,h2,h3,summary").forEach(el=>{
+  [...el.childNodes].forEach(no=>{
+   if(no.nodeType!==3)return;
+   for(const [emoji,paths] of Object.entries(FASE3_ICONES)){
+    if(!no.textContent.includes(emoji))continue;
+    const frag=document.createDocumentFragment();
+    no.textContent.split(emoji).forEach((parte,i,arr)=>{
+     if(parte)frag.appendChild(document.createTextNode(parte));
+     if(i<arr.length-1){
+      const ic=document.createElement("span");
+      ic.className="fase3-icone";ic.setAttribute("aria-hidden","true");
+      ic.innerHTML=fase3Svg(paths);frag.appendChild(ic);}});
+    no.replaceWith(frag);break;}});});
+ document.querySelectorAll(".fase2-share:not([data-fase3-icone])")
+  .forEach(b=>{
+   b.dataset.fase3Icone="1";
+   const ic=document.createElement("span");
+   ic.className="fase3-icone";ic.setAttribute("aria-hidden","true");
+   ic.innerHTML=fase3Svg(FASE3_ICONES["📤"]);b.prepend(ic);});}
+function fase3Escanear(){
+ fase3Hero();fase3BarrasNumeros(document);
+ fase3Cards(document);fase3EmojiUI(document);}
+function fase3(){
+ document.body.dataset.site=hostDoSite();
+ fase3Escanear();
+ let agendado=false;
+ const obs=new MutationObserver(()=>{
+  if(agendado)return;agendado=true;
+  requestAnimationFrame(()=>{agendado=false;fase3Escanear()});});
+ obs.observe(document.body,{childList:true,subtree:true});}
+document.addEventListener("DOMContentLoaded",fase3);
+
+function esqueletoHTML(rotulo,n){
+ const card='<div class="fase4-card" aria-hidden="true">'
+  +'<div class="fase4-linha curta"></div><div class="fase4-linha"></div>'
+  +'<div class="fase4-linha media"></div></div>';
+ return '<div class="fase4-esqueleto">'
+  +'<p class="fase5-sr" role="status" aria-live="polite">'+rotulo+'</p>'
+  +'<p class="fase4-status" aria-hidden="true">'+rotulo+'</p>'
+  +'<div class="fase4-progresso indeterminado" aria-hidden="true"><i></i></div>'
+  +'<div class="fase4-grade">'+card.repeat(n||6)+'</div></div>';}
+function erroDadosHTML(rotulo){
+ return '<div class="fase4-erro" role="alert"><p><strong>Não consegui '
+  +'carregar '+rotulo+' agora.</strong> Confira sua conexão e tente de '
+  +'novo — nada foi perdido, os filtros continuam como você deixou.</p>'
+  +'<button type="button" class="fase4-tentar">Tentar de novo</button></div>';}
+async function carregarJSON(url,opts){
+ opts=opts||{};
+ const alvo=typeof opts.alvo==="string"
+  ?document.querySelector(opts.alvo):opts.alvo;
+ const rotulo=opts.rotulo||"os dados desta lista";
+ if(alvo)alvo.innerHTML=esqueletoHTML(
+  opts.status||("Carregando "+rotulo+"…"),opts.cards);
+ try{
+  const r=await fetch(url,{headers:{Accept:"application/json"}});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  const total=+r.headers.get("content-length")||0;
+  if(!r.body||!r.body.getReader)return await r.json();
+  const leitor=r.body.getReader(),partes=[];let lidos=0;
+  for(;;){
+   const {done,value}=await leitor.read();
+   if(done)break;
+   partes.push(value);lidos+=value.length;
+   if(alvo&&total>0){
+    const barra=alvo.querySelector(".fase4-progresso");
+    const st=alvo.querySelector(".fase4-status");
+    
+    const pct=Math.min(99,Math.round(lidos/total*100));
+    if(barra){barra.classList.remove("indeterminado");
+     barra.querySelector("i").style.width=pct+"%";}
+    if(st)st.textContent=(opts.status||("Carregando "+rotulo+"…"))
+     +" "+pct+"%";}}
+  const buf=new Uint8Array(lidos);let pos=0;
+  partes.forEach(parte=>{buf.set(parte,pos);pos+=parte.length});
+  return JSON.parse(new TextDecoder("utf-8").decode(buf));
+ }catch(e){
+  if(alvo){
+   alvo.innerHTML=erroDadosHTML(rotulo);
+   const b=alvo.querySelector(".fase4-tentar");
+   if(b)b.addEventListener("click",()=>{
+    if(opts.aoTentar)opts.aoTentar();
+    else location.reload();});}
+  throw e;}}
+
+function fase4Prova(){
+ const hero=document.querySelector(".fase1-hero");
+ if(!hero||hero.querySelector(".fase1-prova"))return;
+ const host=hostDoSite();if(host==="cidadao")return;
+ const seletores=["#grid .card","#lista .card","#grade .card",
+  ".grid .card","#abertas .card","#novas-geral .card","article.card"];
+ let card=null;
+ for(const s of seletores){card=document.querySelector(s);if(card)break}
+ const urgente=document.querySelector(
+  "#grid .card .faixa-amanha,#lista .card .faixa-amanha");
+ if(urgente&&/ENCERRA (HOJE|AMANHÃ)/.test(urgente.textContent))
+  card=urgente.closest(".card");
+ if(!card)return;
+ if(!card.id)card.id="fase1-primeiro-card";
+ const tit=card.querySelector("h2,h3,.titulo,.nome,b");
+ const titulo=(tit?tit.textContent:card.textContent)
+  .replace(/\s+/g," ").trim().slice(0,42);
+ const rotulos={consultas:"Encerra primeiro",
+  obras:"Primeira da lista (paralisadas primeiro)",
+  tarifas:"Vigente ou próximo",placar:"Cobrança mais nova"};
+ const a=document.createElement("a");a.className="fase1-prova";
+ a.setAttribute("href","#"+card.id);
+ a.textContent=(urgente&&card.contains(urgente)
+   ?urgente.textContent.replace(/⚠\s*/,"").trim()
+   :(rotulos[host]||"Primeiro da lista"))+": "+titulo+" →";
+ hero.appendChild(a);}
+function fase4Intro(){
+ if(!window.matchMedia("(max-width:640px)").matches)return;
+ document.querySelectorAll("#resumo-contadores,#periodo").forEach(el=>{
+  if(el.closest(".fase1-intro")||el.textContent.trim().length<60)return;
+  const det=document.createElement("details");
+  det.className="fase1-intro";
+  const sum=document.createElement("summary");
+  sum.textContent=el.id==="resumo-contadores"
+   ?"Os números":"Período e cobertura";
+  el.insertAdjacentElement("beforebegin",det);
+  det.append(sum,el);det.open=false;});}
+function fase4(){
+ fase4Prova();fase4Intro();
+ let agendado=false;
+ const obs=new MutationObserver(()=>{
+  if(agendado)return;agendado=true;
+  requestAnimationFrame(()=>{agendado=false;fase4Prova();fase4Intro()});});
+ obs.observe(document.body,{childList:true,subtree:true,
+  characterData:true});}
+document.addEventListener("DOMContentLoaded",fase4);
+
+function fase5Dialogo(d){
+ if(!d.open)return;
+ const tit=d.querySelector("h2,h3");
+ if(tit&&!d.getAttribute("aria-labelledby")&&!d.getAttribute("aria-label")){
+  if(!tit.id)tit.id="fase5-titulo-"+(d.id||"detalhe");
+  d.setAttribute("aria-labelledby",tit.id);}
+ if(!tit&&!d.getAttribute("aria-label")&&!d.getAttribute("aria-labelledby"))
+  d.setAttribute("aria-label","Detalhe do item");
+ d.querySelectorAll("button").forEach(b=>{
+  const txt=b.textContent.trim();
+  if((txt==="×"||txt==="✕"||txt==="X")&&!b.getAttribute("aria-label"))
+   b.setAttribute("aria-label","Fechar");});
+ const ativo=document.activeElement;
+ if(!d.contains(ativo)||(ativo&&ativo.tagName==="A")){
+  const fechar=[...d.querySelectorAll("button")].find(b=>
+   /fechar/i.test(b.textContent)||/fechar/i.test(b.getAttribute("aria-label")||""));
+  if(fechar)fechar.focus();
+  else if(tit){tit.setAttribute("tabindex","-1");tit.focus();}}}
+function fase5Heading(){
+ const hs=[...document.querySelectorAll("h1,h2,h3")];
+ const primeiroH3=hs.find(h=>h.tagName==="H3");
+ const temH2Antes=primeiroH3&&hs.slice(0,hs.indexOf(primeiroH3))
+  .some(h=>h.tagName==="H2");
+ if(primeiroH3&&!temH2Antes){
+  const caixa=primeiroH3.closest("#lista,#grid,#grade,.grid,.grade,section")
+   ||primeiroH3.parentElement;
+  if(caixa&&!caixa.querySelector(":scope > .fase5-h2")){
+   const h2=document.createElement("h2");
+   h2.className="fase5-sr fase5-h2";h2.textContent="Itens da lista";
+   caixa.insertBefore(h2,caixa.firstChild);}}}
+function fase5(){
+ document.querySelectorAll(".skip-link,.pular").forEach(a=>{
+  const id=(a.getAttribute("href")||"").slice(1);
+  const alvo=id&&document.getElementById(id);
+  if(!alvo)return;
+  if(!alvo.hasAttribute("tabindex"))alvo.setAttribute("tabindex","-1");
+  a.addEventListener("click",ev=>{ev.preventDefault();
+   alvo.focus({preventScroll:true});
+   alvo.scrollIntoView({block:"start"});});});
+ document.querySelectorAll(".faixa-amanha[role]").forEach(el=>
+  el.removeAttribute("role"));
+ fase5Heading();
+ document.querySelectorAll(".num[data-num]").forEach(el=>{
+  if(el.tagName==="BUTTON"||el.tagName==="A")return;
+  el.setAttribute("tabindex","0");el.setAttribute("role","button");
+  el.setAttribute("aria-pressed",
+   el.classList.contains("on")||el.classList.contains("ativo")?"true":"false");
+  el.addEventListener("keydown",ev=>{
+   if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();el.click();}});});
+ document.addEventListener("toggle",ev=>{
+  if(ev.target&&ev.target.tagName==="DIALOG")fase5Dialogo(ev.target);},true);
+ let agendado=false;
+ const obs=new MutationObserver(muts=>{
+  if(!agendado){agendado=true;requestAnimationFrame(()=>{
+   agendado=false;fase5Heading();});}
+  muts.forEach(m=>{if(m.target.tagName==="DIALOG")fase5Dialogo(m.target);
+   m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;
+    if(n.classList&&n.classList.contains("faixa-amanha"))n.removeAttribute("role");
+    n.querySelectorAll&&n.querySelectorAll(".faixa-amanha[role]")
+     .forEach(el=>el.removeAttribute("role"));});});});
+ obs.observe(document.body,{childList:true,subtree:true,
+  attributes:true,attributeFilter:["open"]});}
+document.addEventListener("DOMContentLoaded",fase5);
+
+function minhaCidade(){
+ const barra=document.querySelector(".comum-cidade");
+ const sel=document.querySelector("#minha-cidade");
+ if(!barra||!sel)return;
+ const host=hostDoSite();
+ const selo=barra.querySelector(".comum-cidade-selo");
+ const corpo=document.querySelector(".fase1-filtros-corpo");
+ const det=document.querySelector("details.filters");
+ if(corpo)corpo.appendChild(barra);
+ else if(det)det.appendChild(barra);
+ const ancora=document.querySelector(".fase1-barra")||det;
+ if(ancora&&selo){selo.classList.add("solto");ancora.insertAdjacentElement("afterend",selo);}
+ const ler=()=>{const m=document.cookie.match(/(?:^|; )cidadao-cidade=([^;]*)/);
+  return m?decodeURIComponent(m[1]):""};
+ const gravar=v=>{const dom=/(^|\.)wllandrade\.page$/.test(location.hostname)
+   ?"; domain=.wllandrade.page":"";
+  document.cookie="cidadao-cidade="+(v?encodeURIComponent(v):"")+dom+
+   "; path=/; max-age="+(v?31536000:0)+"; SameSite=Lax";};
+ let aplicado=null;
+ function disparar(el){el.dispatchEvent(new Event("input",{bubbles:true}));
+  el.dispatchEvent(new Event("change",{bubbles:true}));}
+ function aplicar(cidade){
+  if(!cidade){if(aplicado){const el=document.querySelector(aplicado);
+    if(el&&el.tagName==="SELECT"){el.value="";disparar(el);}
+    else if(el){el.value="";disparar(el);}
+    document.querySelectorAll('button[data-g="cidade"][aria-pressed="true"]')
+     .forEach(b=>b.click());aplicado=null;}return "limpo";}
+  if(["cidadao","placar","custo","tarifas"].includes(host))return "sem";
+  if(host==="consultas"){
+   const chip=[...document.querySelectorAll('button[data-g="cidade"]')]
+    .find(b=>b.dataset.v===cidade);
+   if(!chip)return "sem-item";
+   if(chip.getAttribute("aria-pressed")!=="true")chip.click();
+   aplicado="chip";return "ok";}
+  if(host==="promessas"){
+   if(cidade!=="São Paulo")return "sem-item";
+   const ente=document.querySelector("#f-ente");
+   if(!ente||ente.options.length<=1)return "aguardar";
+   const op=[...ente.options].find(o=>o.value.includes("São Paulo")||o.textContent.includes("São Paulo"));
+   if(!op)return "sem-item";ente.value=op.value;disparar(ente);
+   aplicado="#f-ente";return "ok";}
+  if(["obras","beneficios","diario","emendas","seguranca","saude","contratos"].includes(host)){
+   const alvo=document.querySelector("#f-cidade,#fCidade");
+   if(!alvo||alvo.options.length<=1)return "aguardar";
+   const op=[...alvo.options].find(o=>o.value===cidade);
+   if(!op)return "sem-item";
+   if(alvo.value!==cidade){alvo.value=cidade;disparar(alvo);}
+   aplicado="#"+alvo.id;return "ok";}
+  if(["dinheiro","audiencias"].includes(host)){
+   const busca=document.querySelector('#busca,input[data-filtro="q"]');
+   if(!busca)return "sem";
+   if(busca.value&&busca.value!==cidade&&!aplicado)return "busca";
+   busca.value=cidade;disparar(busca);aplicado="#"+(busca.id||"busca");return "ok";}
+  return "sem";}
+ function mostrar(cidade,status){
+  if(!selo)return;
+  if(!cidade){selo.hidden=true;selo.innerHTML="";return;}
+  const txt=status==="ok"?`mostrando: ${cidade} `
+   :status==="sem"?`Minha cidade: ${cidade} — este site não filtra por cidade `
+   :status==="busca"?`Minha cidade: ${cidade} — busca atual mantida `
+   :`Minha cidade: ${cidade} — sem item desta cidade aqui; lista sem esse filtro `;
+  selo.hidden=false;selo.innerHTML="";
+  selo.append(document.createTextNode(txt));
+  const b=document.createElement("button");b.type="button";b.textContent="× limpar";
+  b.setAttribute("aria-label","Limpar minha cidade ("+cidade+")");
+  b.onclick=()=>{gravar("");sel.value="";aplicar("");mostrar("","limpo");
+   anunciar("Minha cidade limpa. Mostrando tudo.");sel.focus();};
+  selo.appendChild(b);}
+ function aplicarComRetry(cidade,tent){
+  const st=aplicar(cidade);
+  if(st==="aguardar"&&tent<12){setTimeout(()=>aplicarComRetry(cidade,tent+1),500);return;}
+  mostrar(cidade,st==="aguardar"?"sem-item":st);}
+ sel.addEventListener("change",()=>{
+  gravar(sel.value);
+  if(sel.value){aplicarComRetry(sel.value,0);
+   anunciar("Minha cidade: "+sel.value+".");}
+  else{aplicar("");mostrar("","limpo");}});
+ const salva=ler();
+ if(salva){sel.value=salva;aplicarComRetry(salva,0);}}
+document.addEventListener("DOMContentLoaded",minhaCidade);
+
+return{comItem,semItem,copiarLink,compartilhar,compartilharCardImagem,gerarImagemCard,dadosCardImagem,legendaCard,desenharQR,configurarFiltros,semAcento,contem,fase1,fase2,fase3,fase4,fase5,minhaCidade,anunciar,carregarJSON,esqueletoHTML,erroDadosHTML,
+ vazio:"<div class=\"vazio-padrao\"><p>Nenhum item com esses filtros. Limpe os filtros para ver tudo ou tente outro termo.</p><button type=\"button\" class=\"vazio-limpar\">Limpar filtros</button></div>"};
+})();
+</script>
+<!--COMUM:gestos:fim-->
+</body></html>
