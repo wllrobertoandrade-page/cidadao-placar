@@ -1,0 +1,104 @@
+{
+ "dispositivo": "PLP 74/2026",
+ "slug": "plp-74-2026",
+ "sigla": "PLP",
+ "numero": 74,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-09-03-senado-plp-74-2026-7105",
+  "2026-09-03-camara-plp-74-2026-2611313-31"
+ ],
+ "titulo_simples": "Altera a Lei Complementar nº 229, de 30 de março de 2026, para incluir o regime especial de tributação para serviços de datacenter, o programa federal de financiamento de ações de",
+ "ementa_oficial": "Altera a Lei Complementar nº 229, de 30 de março de 2026, para incluir o regime especial de tributação para serviços de datacenter, o programa federal de financiamento de ações de apoio às pessoas com câncer e às pessoas com deficiência, bem como a desoneração do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) das sociedades resseguradoras locais entre as exceções às regras aplicáveis à concessão de benefícios tributários e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-74-2026",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLP 74/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/beab207c-f6a4-45db-ab96-6405d3b5537a"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF267679343513 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/be058ecf-c2e0-4976-87a4-337325509f79"
+  },
+  {
+   "rotulo": "PLP 74/2026 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/baba307a-6527-4950-8ac4-09eb5ee9a8e2"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF260713285339 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/adcde708-f5ff-467b-b2d1-76e7ed0127d2"
+  },
+  {
+   "rotulo": "P.S 202/2026 - PLEN (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/474314d5-b01f-4960-8ed8-3bc7fd5483eb"
+  },
+  {
+   "rotulo": "P.S 203/2026 - PLEN (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9e048f57-c8eb-4bdc-aec2-83f74680537c"
+  },
+  {
+   "rotulo": "RQS 671/2026 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ecb7dc03-8c4f-42cd-938a-3d166ce7552a"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF269977428660 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ec7f9e03-e780-4962-b836-bacec493a2ed"
+  },
+  {
+   "rotulo": "OFSF 1304/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6f7a5f2e-77a0-4632-9ae4-71efedd44efa"
+  },
+  {
+   "rotulo": "OFSF 1305/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/939e7c17-be3e-4a19-acf4-7abec74a5773"
+  },
+  {
+   "rotulo": "MPSF 232/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ee28696c-4f38-4463-ad01-8e5c804551ec"
+  },
+  {
+   "rotulo": "Minuta - SF269201808007 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1e9602d6-c54d-4e52-b0b8-31c0a785a504"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei Complementar nº 237 de 15/09/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp237.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-09-03-camara-plp-74-2026-2611313-31",
+   "data": "2026-09-03",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611313",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Altera a Lei Complementar nº 229, de 30 de\nmarço de 2026, para incluir o regime\nespecial de tributação para serviços de\ndatacenter, os programas federais de\nfinanciamento de ações de apoio às pessoas\ncom câncer e às pessoas com deficiência,\nbem como a desoneração do Imposto sobre\na Renda das Pessoas Jurídicas (IRPJ) e da\nContribuição Social sobre o Lucro Líquido\n(CSLL) das sociedades resseguradoras\nlocais, entre as exceções às regras aplicáveis\nà concessão de benefícios tributários; e\naltera a Lei Complementar nº 101, de 4 de\nmaio de 2000 (Lei de Responsabilidade\nFiscal), para desobrigar os Municípios com\naté 65.000 (sessenta e cinco mil) habitantes\nde comprovar, para fins de realização de\ntransferências voluntárias, o pagamento de\ntributos, empréstimos e financiamentos\ndevidos ao ente transferidor e a prestação de\ncontas de recursos anteriormente dele\nrecebidos.\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei Complementar altera a Lei Complementar nº 229, de 30 de março\nde 2026, para enquadrar nas exceções nela previstas o regime especial de tributação para\nserviços de datacenter, os programas federais de financiamento de ações de apoio às pessoas\ncom câncer e às pessoas com deficiência de que trata a Lei nº 12.715, de 17 de setembro de\n2012, bem como a desoneração do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da\nContribuição Social sobre o Lucro Líquido (CSLL) devidos pelas sociedades resseguradoras\nlocais de que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15 de janeiro\nde 2007, além de alterar a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal).\nArt. 2º O art. 1º da Lei Complementar nº 229, de 30 de março de 2026, passa a\nvigorar com a seguinte redação:\n“Art. 1º As proposições legislativas que concedam benefício tributário\nno exercício de 2026 e se enquadrem no regime tributário para áreas de livre\ncomércio de que trata a Lei Complementar nº 214, de 16 de janeiro de 2025,\nno regime especial de tributação para serviços de datacenter, nos programas\nfederais para financiamento de ações de apoio às pessoas com câncer e às\npessoas com deficiência de que trata a Lei nº 12.715, de 17 de setembro de\n\n2012, bem como as que disponham sobre a desoneração do Imposto sobre a\nRenda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro\nLíquido (CSLL) devidos pelas sociedades resseguradoras locais de que trata\no inciso I do caput do art. 4º da Lei Complementar nº 126, de 15 de janeiro\nde 2007, inclusive quanto à compensação de prejuízos fiscais e de bases de\ncálculo negativas de CSLL por elas apurados, desde que compatíveis com a\nmeta de resultado primário do respectivo exercício e previstos na lei\norçamentária anual, ficam ressalvadas da aplicação do disposto nos arts. 14\ne 14-A da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal), no art. 5º da Lei Complementar nº 224, de 26 de\ndezembro de 2025, no inciso I do art. 29 e nos arts. 140 a 149 da Lei\nnº 15.321, de 31 de dezembro de 2025.” (NR)\nArt. 3º O art. 25 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal), passa a vigorar acrescido do seguinte § 4º:\n“Art. 25. ..................................................................................................\n..........................................................................................................................\n§ 4º As exigências previstas na alínea “a” do inciso IV do § 1º deste\nartigo ficam dispensadas para os Municípios com até 65.000 (sessenta e cinco\nmil) habitantes.” (NR)\nArt. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nHTL/pl26-074",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/beab207c-f6a4-45db-ab96-6405d3b5537a",
+ "fonte_texto_rotulo": "Autógrafo - PLP 74/2026 (04/09/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 3759,
+ "sha256_texto": "9c158296eea58c4b3b278c4e7fdec664aeb4e49705ef860558f6c876d646012e"
+}

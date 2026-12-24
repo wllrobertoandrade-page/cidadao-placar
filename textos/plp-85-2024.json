@@ -1,0 +1,160 @@
+{
+ "dispositivo": "PLP 85/2024",
+ "slug": "plp-85-2024",
+ "sigla": "PLP",
+ "numero": 85,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2024-05-15-senado-plp-85-2024-6831",
+  "2024-05-14-camara-plp-85-2024-2433327-49"
+ ],
+ "titulo_simples": "Autoriza a União a postergar o pagamento da dívida de entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do Poder Executivo fe",
+ "ementa_oficial": "Autoriza a União a postergar o pagamento da dívida de entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do Poder Executivo federal, e a reduzir a taxa de juros dos contratos de dívida dos referidos entes com a União; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e a Lei Complementar nº 159, de 19 de maio de 2017.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-85-2024",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLP 85/2024 (17/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/576dbe83-cfd0-411f-9384-050f0810e721"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF249141044003 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d85f5437-879b-463d-b4ad-62cde0a64bb9"
+  },
+  {
+   "rotulo": "MPSF 48/2024 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/484836f1-ee47-4cc2-a4fc-17e802df1203"
+  },
+  {
+   "rotulo": "OFSF 403/2024 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/36a2842d-b515-44ec-8bb0-642013dd6dac"
+  },
+  {
+   "rotulo": "P.S 55/2024 - PLEN (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1616b9dc-5d7d-49e7-9a1e-cae562f23a74"
+  },
+  {
+   "rotulo": "RQS 338/2024 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9277cbfb-6881-426f-99f3-7f9dc0d5118f"
+  },
+  {
+   "rotulo": "OFSF 402/2024 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ebc9a1e6-9165-4a0e-ac97-023e08470f45"
+  },
+  {
+   "rotulo": "PLP 85/2024 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/35425bc8-a5af-489f-984c-944053fb5c4b"
+  },
+  {
+   "rotulo": "OFC 70/2024 - Câmara dos Deputados (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/afbbe996-27a5-4f10-ba58-913ccfbb7105"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF244200953234 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bb1780b0-ca20-484c-8e26-53e9e7e3df12"
+  },
+  {
+   "rotulo": "RQS 347/2024 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c6836334-8a16-45ca-b5d4-63758e2e9252"
+  },
+  {
+   "rotulo": "RQS 348/2024 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/43ec3668-1ed0-41e0-b187-7b16f2eb5231"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF245033455155 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fdbac70e-b528-42a4-a3a7-2c2c4ededb93"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF247195293122 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/80c145da-350a-4c02-a2bf-46493e6ec8db"
+  },
+  {
+   "rotulo": "Ofício - SF242761906743 (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e348a36b-4d40-496c-89ec-39619ce36a52"
+  },
+  {
+   "rotulo": "P.S 54/2024 - PLEN (15/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e0814b82-06f8-45ba-aa75-0b8882f46917"
+  },
+  {
+   "rotulo": "MSG 194/2024 - Presidência da República (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3203e295-fd98-4558-a3d2-6c3a2577b389"
+  },
+  {
+   "rotulo": "MSG 194/2024 - Presidência da República (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3afb774d-0db1-4a0f-9ee1-c2741eca41ed"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF243637918913 (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/72935eed-f96a-4eca-81f7-e590290d7f8e"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF241131586837 (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/521b61ab-ed2c-4f49-b796-1a8fa752091d"
+  },
+  {
+   "rotulo": "Minuta - SF248597108813 (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f1424084-55f6-420c-bdbd-321eaa3f14f3"
+  },
+  {
+   "rotulo": "OF. 229/2024 - Casa Civil (17/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/838d5545-7a32-428b-8c2b-eff9abb08fd2"
+  },
+  {
+   "rotulo": "OF. 229/2024 - Casa Civil (17/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/556cc1b7-30c7-49e7-9d89-880ad2d3ec7e"
+  },
+  {
+   "rotulo": "OFSF 412/2024 (21/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6fef9d99-8d7b-402f-8c2c-3b3f54e160cd"
+  },
+  {
+   "rotulo": "OFSF 451/2024 (27/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/48dc838d-4c95-4c4d-99c3-6f257ebc82f1"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF266538938961 (12/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9c4a745b-fc42-4e74-a4be-2d2d400b10ec"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei Complementar nº 206 de 16/05/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp206.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2024-05-14-camara-plp-85-2024-2433327-49",
+   "data": "2024-05-14",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433327",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Lcp 206\n\nPresidência\nda República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI COMPLEMENTAR Nº 206, DE 16 DE MAIO DE\n\nRegulamento\n\nAutoriza a União a postergar o pagamento da dívida de entes federativos afetados\npor calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do\nPoder Executivo federal, e a reduzir a taxa de juros dos contratos de dívida dos\nreferidos entes com a União; e altera a Lei Complementar nº 101, de 4 de maio de\n2000 (Lei de Responsabilidade Fiscal), e a Lei Complementar nº 159, de 19 de\nmaio de 2017.\n\nO PRESIDENTE DA REPÚBLICA\nFaço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei\nComplementar:\n\nArt. 1º. Esta Lei Complementar autoriza a União a\npostergar o pagamento da dívida de entes federativos afetados por estado de\ncalamidade pública decorrente de eventos climáticos extremos reconhecido\npelo Congresso Nacional, mediante proposta do Poder Executivo federal, e a\nreduzir a taxa de juros dos contratos de dívida dos referidos entes com a\nUnião, bem como altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei\nde Responsabilidade Fiscal), e a Lei Complementar nº 159, de 19 de maio de\n2017 .\n\nArt. 2º Na ocorrência de eventos climáticos extremos dos\nquais decorra estado de calamidade pública reconhecido pelo Congresso\nNacional, mediante proposta do Poder Executivo federal, nos termos do\ndisposto no art. 65 da Lei Complementar nº 101, de 2000 (Lei de\nResponsabilidade Fiscal), em parte ou na integralidade do território\nnacional, é a União autorizada a postergar, parcial ou integralmente, os\npagamentos devidos, incluídos o principal e o serviço da dívida, das\nparcelas vincendas com a União dos entes federativos afetados pela\ncalamidade pública, e a reduzir a 0% (zero por cento), nos contratos de\ndívida dos referidos entes com a União a que se refere o § 1º, a taxa de\njuros de que trata o inciso I do caput do art. 2º da Lei Complementar\nnº 148, de 25 de novembro de 2014 , pelo período de até 36 (trinta e seis)\nmeses, nos termos estabelecidos em ato do Poder Executivo federal.\n\n§ 1º O\ndisposto no caput deste artigo aplicar-se-á aos contratos de dívidas\ndos Estados e dos Municípios com a União celebrados com fundamento na\nLei nº\n9.496, de 11 de setembro de 1997 , no art. 23 da Lei Complementar nº 178, de\n13 de janeiro de 2021 , na Lei Complementar nº 159, de 19 de maio de 2017 , e\nna Medida Provisória nº 2.185-35, de 24 de agosto de 2001 , e ficará\ncondicionado à celebração de termo aditivo aos referidos contratos no prazo\nde até 180 (cento e oitenta) dias, contado da data de encerramento da\nvigência do estado de calamidade pública.\n\n§ 2º\nOs valores equivalentes aos montantes postergados em decorrência do disposto\nno caput deste artigo, calculados com base nas taxas de juros\noriginais dos contratos ou nas condições financeiras aplicadas em função de\nregime de recuperação fiscal, deverão ser direcionados integralmente a plano\nde investimentos em ações de enfrentamento e mitigação dos danos decorrentes\nda calamidade pública e de suas consequências sociais e econômicas, por meio\nde fundo público específico a ser criado no âmbito do ente federativo.\n\n§ 3º\nCaberá ao ente federativo beneficiado, no prazo de até 60 (sessenta) dias,\ncontado da data do reconhecimento do estado de calamidade pública de que\ntrata o caput , encaminhar o plano de investimentos ao Ministério da\nFazenda com os projetos e as ações a serem executados com os recursos de que\ntrata o § 2º deste artigo, incluídas as operações de crédito, com os\nrespectivos valores, que o ente pretende contratar para o enfrentamento dos\nefeitos da calamidade pública.\n\n§ 4º O\nente federativo beneficiado deverá demonstrar e dar publicidade à aplicação\ndos recursos de que trata o § 2º deste artigo, de modo a evidenciar a\ncorrelação entre as ações desenvolvidas e os recursos não pagos à União, sem\nprejuízo da supervisão dos órgãos de controle competentes.\n\n§ 5º O\nente federativo afetado, enquanto perdurar a calamidade pública, não poderá\ncriar ou majorar despesas correntes ou instituir ou ampliar renúncias de\nreceitas que não estejam relacionadas ao enfrentamento da calamidade\npública, exceto no caso de motivação e justificação expressas em relatório\nespecífico do chefe do Poder Executivo do ente federativo encaminhado ao\nMinistério da Fazenda, que decidirá a respeito no prazo de até 30 (trinta)\ndias.\n\n§ 6º\nNo prazo de até 90 (noventa) dias, contado da data de encerramento de cada\nexercício, o ente federativo afetado deverá enviar relatório de comprovação\nde aplicação dos recursos nos termos deste artigo.\n\n§ 7º\nCaso o ente federativo não aplique os recursos de que trata o § 2º deste\nartigo, deverá aplicar o valor equivalente à diferença entre o montante que\ndeveria ser aplicado e o efetivamente aplicado em ações a serem definidas em\nato do Poder Executivo federal.\n\n§ 8º A\ncelebração do termo aditivo a que se refere o § 1º ficará condicionada à não\nproposição e à suspensão prévia de eventuais ações judiciais que tenham por\nobjeto as dívidas ou os contratos referidos neste artigo ou a execução de\ngarantias ou contragarantias pela União em relação ao respectivo ente\nfederativo, no período em que perdurar a postergação de que trata o caput\ndeste artigo e no que for relacionado a decreto legislativo de\nreconhecimento de calamidade pública, nos termos do\nart. 65 da Lei\nComplementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal),\ne serão causa de rescisão dos termos aditivos a manutenção do litígio ou o\najuizamento de novas ações.\n\n§ 9º A\nsuspensão a que se refere o § 8º deste artigo será comprovada por meio da\napresentação pelo ente federativo, no prazo de até 60 (sessenta) dias,\ncontado da data da assinatura, do protocolo do pedido de suspensão perante\nos juízos das respectivas ações judiciais.\n\n§ 10.\nOs valores cujos pagamentos tenham sido suspensos em decorrência da\naplicação do disposto neste artigo serão apartados e posteriormente\nincorporados ao saldo devedor ao final do período a que se refere o caput ,\ndevidamente atualizados pelos encargos financeiros contratuais de\nadimplência, com substituição das taxas de juros originais por aquela\nprevista no caput , pelo período a que se refere o caput deste\nartigo, para pagamento pelo prazo remanescente de amortização dos contratos.\n\n§ 11.\nCaso o termo aditivo não seja celebrado no prazo estabelecido no § 1º deste\nartigo, as dívidas cujos pagamentos tenham sido suspensos serão\nreprocessadas com os encargos contratuais de adimplência, de modo a\nconsiderar as taxas de juros originais dos contratos ou as condições\nfinanceiras aplicadas em função de regime de recuperação fiscal.\n\n§ 12.\nAlém das condições estabelecidas neste artigo, o termo aditivo a que se\nrefere o § 1º deverá prever que a atualização monetária será calculada com\nbase na variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA),\napurado pela Fundação Instituto Brasileiro de Geografia e Estatística\n(IBGE), ou outro índice que venha a substituí-lo, sem limitação dos\nrespectivos encargos à taxa referencial do Sistema Especial de Liquidação e\nde Custódia (Selic) para os títulos federais, durante o período a que se\nrefere o caput deste artigo.\n\n§ 13.\nA incorporação a que se refere o § 10 deste artigo, relativamente aos\ncontratos celebrados com fundamento no\nart. 49 do Decreto nº 10.681, de 20\nde abril de 2021 , será efetivada no saldo devedor do contrato de\nrefinanciamento de que trata o art. 9º-A da Lei Complementar nº 159, de 19\nde maio de 2017 .\n\nArt. 3º São afastadas as vedações e dispensados os\nrequisitos legais exigidos para a contratação com a União e a verificação\ndos requisitos exigidos, inclusive os previstos na Lei Complementar nº 101,\nde 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para a realização de\noperações de crédito e equiparadas e para a assinatura de termos aditivos\naos contratos de refinanciamento de que trata esta Lei Complementar.\n\nParágrafo único. As operações previstas nesta Lei Complementar não estarão\nsujeitas ao disposto no art. 35 da Lei Complementar nº 101, de 4 de maio de\n2000 (Lei de Responsabilidade Fiscal).\n\nArt. 4º O art. 35 da Lei Complementar nº 101, de 4 de\nmaio de 2000 (Lei de Responsabilidade Fiscal), passa a vigorar com a\nseguinte redação:\n\n“Art. 35.\n........................................................................................................................\n\n§ 1º\n...............................................................................................................................\n\nI - financiar, direta ou indiretamente, despesas\ncorrentes, ressalvadas as operações destinadas a financiar a\nestruturação de projetos ou a garantir contraprestações em contratos\nde parceria público-privada ou de concessão para o ente da Federação\nafetado pelo estado de calamidade pública reconhecido pelo Congresso\nNacional de que trata o art. 65;\n\n.........................................................................................................................................”\n(NR)\n\nArt. 5º A Lei Complementar nº 159, de 19 de maio de 2017 ,\npassa a vigorar com as seguintes alterações:\n\n“Art. 2º\n..........................................................................................................................\n\n..................................................................................................................................................\n\n§ 4º\n...............................................................................................................................\n\n..................................................................................................................................................\n\nVI - as despesas decorrentes da aplicação de valores\nequivalentes aos montantes postergados, com base em lei\ncomplementar, dos pagamentos devidos, incluídos o principal e o\nserviço da dívida, das parcelas vincendas com a União dos entes\nfederativos afetados por calamidade pública reconhecida pelo\nCongresso Nacional, mediante proposta do Poder Executivo federal, em\nações de enfrentamento e mitigação dos danos decorrentes da\ncalamidade pública e de suas consequências sociais e econômicas;\n\nVII - as despesas com recursos de operações de\ncrédito autorizadas nos termos do inciso VIII do caput do\nart. 11 desta Lei Complementar.\n\n.........................................................................................................................................”\n(NR)\n\n“Art. 8º\n..........................................................................................................................\n\n..................................................................................................................................................\n\n§ 8º Ressalvam-se do disposto neste artigo e não\nserão computadas nas metas e nos compromissos fiscais estipulados no\nPlano em vigor as despesas decorrentes da aplicação de valores\nequivalentes aos montantes postergados, com base em lei\ncomplementar, dos pagamentos devidos, incluídos o principal e o\nserviço da dívida, das parcelas vincendas com a União dos entes\nfederativos afetados por calamidade pública reconhecida pelo\nCongresso Nacional, mediante proposta do Poder Executivo federal, em\nações de enfrentamento e mitigação dos danos decorrentes da\ncalamidade pública e de suas consequências sociais e econômicas.” (NR)\n\n“Art. 11.\n........................................................................................................................\n\n..................................................................................................................................................\n\nVIII - financiamento de ações de enfrentamento e\nmitigação dos danos decorrentes de calamidade pública reconhecida\npelo Congresso Nacional, mediante proposta do Poder Executivo\nfederal, em parte ou na integralidade do território nacional, e de\nsuas consequências sociais e econômicas, enquanto perdurar a\ncalamidade pública.\n\n.................................................................................................................................”\n(NR)\n\nArt. 6º O Poder Executivo federal regulamentará o\ndisposto nesta Lei Complementar.\n\nArt.\n7º Esta Lei Complementar entra em vigor na data de sua publicação.\n\nBrasília, 16 de maio de 2024; 203 o da Independência e 136 o\nda República.\n\nLUIZ\nINÁCIO LULA DA SILVA\n\nFernando Haddad\n\nEste texto não substitui o\npublicado no DOU de 17.5.2024\n\n*",
+ "versao_selo": "Lei Complementar nº 206 de 16/05/2024 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp206.htm",
+ "fonte_texto_rotulo": "Lei Complementar nº 206 de 16/05/2024",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 12469,
+ "sha256_texto": "8ffd7b58f3b522ec47793bff19b8bc6e8a7ecc5644fc7a740a91fe7b7875098e"
+}

@@ -1,0 +1,218 @@
+{
+ "dispositivo": "PLP 93/2023",
+ "slug": "plp-93-2023",
+ "sigla": "PLP",
+ "numero": 93,
+ "ano": 2023,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2023-08-22-camara-plp-93-2023-2357053-108",
+  "2023-08-22-camara-plp-93-2023-2357053-110",
+  "2023-06-21-senado-plp-93-2023-6714",
+  "2023-05-23-camara-plp-93-2023-2357053-47"
+ ],
+ "titulo_simples": "Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico, nos termos do disposto no art.",
+ "ementa_oficial": "Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico, com fundamento no art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, e no inciso VIII do caput e no parágrafo único do art. 163 da Constituição Federal; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e a Lei nº 10.633, de 27 de dezembro de 2002.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-93-2023",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLP 93/2023 (22/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fd59ff85-bac1-49d2-bdd9-81cd219b65d6"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF232551596710 (31/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/efe76f18-30fc-4c4a-8cc1-28c04f35cec5"
+  },
+  {
+   "rotulo": "PLP 93/2023 (31/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6e18e715-76ec-48e1-9fe0-690611e52716"
+  },
+  {
+   "rotulo": "REQ 43/2023 - CAE (02/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d6f7f0cf-cbea-48c0-8573-1adaa252b704"
+  },
+  {
+   "rotulo": "REQ 44/2023 - CAE (02/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/34bfe3c7-39ff-4c5d-a9b9-61ec868ca5c9"
+  },
+  {
+   "rotulo": "REQ 48/2023 - CAE (07/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d50b4574-4abb-4f66-a0c6-c789ada72e83"
+  },
+  {
+   "rotulo": "REQ 54/2023 - CAE (16/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7c3f7a66-4e9f-4121-b4b1-6e5b6036695c"
+  },
+  {
+   "rotulo": "REQ 53/2023 - CAE (16/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/adcf6880-d60c-4a04-92bd-61bdaf7ae410"
+  },
+  {
+   "rotulo": "REQ 55/2023 - CAE (16/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/089e7ad9-22e4-4a52-b998-152a575c0df2"
+  },
+  {
+   "rotulo": "REQ 58/2023 - CAE (20/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/24b49b3a-952c-4d2f-9887-4e58f7bcbe49"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF231036153272 (20/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/efc0a00a-69b6-46bb-b35c-114437decab5"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF236426305506 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f1271037-ab6b-4adc-bb6e-241f5fbdf656"
+  },
+  {
+   "rotulo": "P.S 38/2023 - CAE (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e60074f0-dccc-4b27-85b2-0935c97da4ea"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF236057137120 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c9e7fff6-11d2-4991-af32-45ecce1dd2b4"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF230858067807 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/37bb6320-34b4-420b-90e4-b88e9bd80c1d"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF234379949279 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b6cb6ce4-1874-4a6e-b2ef-ce4f531bfb7c"
+  },
+  {
+   "rotulo": "P.S 87/2023 - PLEN (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f2c0aa55-bfd7-4c04-b18d-982b78d29666"
+  },
+  {
+   "rotulo": "P.S 88/2023 - PLEN (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4c16ac0d-848e-4ee9-806b-885c2226ce84"
+  },
+  {
+   "rotulo": "REQ 59/2023 - CAE (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6f64bbab-82d4-4325-bb8c-3cb99ceb5191"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF235469139133 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e52410f0-2d7c-4a86-8a73-e89379ba85ac"
+  },
+  {
+   "rotulo": "REQ 60/2023 - CAE (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b4d81b81-f8f5-451e-90c2-dab6140c1068"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF239392954140 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/60dd965e-b4c2-4515-b103-5fb35cccff20"
+  },
+  {
+   "rotulo": "RQS 606/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/40b6feae-f25a-4fe4-87ae-b783fe125ee2"
+  },
+  {
+   "rotulo": "RQS 607/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/87d8df30-a1f8-47b0-b4f8-568a5494eed9"
+  },
+  {
+   "rotulo": "RQS 608/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/61203d82-d261-4a57-9080-df87615abbfd"
+  },
+  {
+   "rotulo": "RQS 609/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/69fe4d00-fd26-4c58-9358-5d599946d37e"
+  },
+  {
+   "rotulo": "RQS 611/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4746d129-bd6a-4147-a3e3-232522711dbd"
+  },
+  {
+   "rotulo": "RQS 612/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f477ea8c-b2b6-4310-8f10-abcb4ae09555"
+  },
+  {
+   "rotulo": "RQS 613/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0b5e0276-eee3-4337-ab7a-95e0974f62e8"
+  },
+  {
+   "rotulo": "RQS 615/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c3874f8d-fad5-4359-b71c-c6837edcc1b3"
+  },
+  {
+   "rotulo": "RQS 616/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2f2f0497-feb2-4318-b35e-b89877e100f4"
+  },
+  {
+   "rotulo": "RQS 617/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d207d3dc-13a7-4317-80f2-3dcab4a0ecda"
+  },
+  {
+   "rotulo": "RQS 619/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d74c47e6-51c6-45cf-8219-71cec9c319ec"
+  },
+  {
+   "rotulo": "RQS 620/2023 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f2e43f99-d61e-44ef-a04c-1f888910b13a"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF239570065512 (21/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b745d4f0-f0f7-4b45-99f0-ee94b6251bb3"
+  },
+  {
+   "rotulo": "OFSF 495/2023 (22/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d363a633-11b6-4060-a6e3-c627e43b6928"
+  },
+  {
+   "rotulo": "Minuta - SF233511909263 (22/06/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f5e44a85-659c-4d66-9b3c-a7db11da954a"
+  },
+  {
+   "rotulo": "Requerimento - CD230503313000 (04/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/259d0e24-86c3-4ad0-97df-430124eb4cc4"
+  },
+  {
+   "rotulo": "MSG 710/2023 - Presidência da República (28/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/923d5a8d-557e-4f51-a88e-55002733a719"
+  },
+  {
+   "rotulo": "OF. 997/2023 - Casa Civil (28/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4e03c762-70a4-4262-b17a-1dc61142e28d"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei Complementar nº 200 de 30/08/2023",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2023-05-23-camara-plp-93-2023-2357053-47",
+   "data": "2023-05-23",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357053",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "SENADO FEDERAL\nPROJETO DE LEI COMPLEMENTAR\nN° 93, DE 2023\nInstitui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e\ncriar as condições adequadas ao crescimento socioeconômico, com fundamento no art.\n6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022, e no inciso VIII do\ncaput e no parágrafo único do art. 163 da Constituição Federal; e altera a Lei\nComplementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e a Lei nº\n10.633, de 27 de dezembro de 2002.\n\nAUTORIA: Câmara dos Deputados\n\nDOCUMENTOS:\n- Texto do projeto de lei da Câmara\n- Legislação citada\n- Projeto original\nhttp://www.camara.gov.br/proposicoesWeb/prop_mostrarintegra?codteor=2260147&filename=PLP-93-2023\n\nPágina da matéria\n\nAvulso do PLP 93/2023 [1 de 23]\nCÂMARA DOS DEPUTADOS\n\nInstitui regime fiscal sustentável\npara garantir a estabilidade\nmacroeconômica do País e criar as\ncondições adequadas ao crescimento\nsocioeconômico, com fundamento no\nart. 6º da Emenda Constitucional nº\n126, de 21 de dezembro de 2022, e no\ninciso VIII do caput e no parágrafo\núnico do art. 163 da Constituição\nFederal; e altera a Lei Complementar\nnº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal), e a Lei nº\n10.633, de 27 de dezembro de 2002.\n\nO CONGRESSO NACIONAL decreta:\n\nCAPÍTULO I\nDISPOSIÇÕES PRELIMINARES\n\nArt. 1º Fica instituído regime fiscal sustentável\npara garantir a estabilidade macroeconômica do País e criar as\ncondições adequadas ao crescimento socioeconômico, com\nfundamento no art. 6º da Emenda Constitucional nº 126, de 21\nde dezembro de 2022, e no inciso VIII do caput e no parágrafo\núnico do art. 163 da Constituição Federal.\n§ 1º O disposto nesta Lei Complementar:\nI - aplica-se às receitas primárias e às despesas\nprimárias dos orçamentos fiscal e da seguridade social da\nUnião;\nII - não afasta as limitações e as condicionantes\npara geração de despesa e de renúncia de receita estabelecidas\nna Lei Complementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal), observadas as disposições da lei de\ndiretrizes orçamentárias, inclusive em relação aos efeitos das\nrenúncias de receita sobre a sustentabilidade do regime fiscal\ninstituído nesta Lei Complementar.\n\nAvulso do PLP 93/2023 [2 de 23]\n\nCÂMARA DOS DEPUTADOS\n\n§ 2º A política fiscal da União deve ser conduzida\nde modo a manter a dívida pública em níveis sustentáveis,\nprevenindo riscos e promovendo medidas de ajuste fiscal em\ncaso de desvios, garantindo a solvência e a sustentabilidade\nintertemporal das contas públicas.\n§ 3º Integram o conjunto de medidas de ajuste fiscal\na obtenção de resultados fiscais compatíveis com a\nsustentabilidade da dívida, a adoção de limites ao crescimento\nda despesa, a aplicação das vedações previstas nos incisos I\na X do caput do art. 167-A da Constituição Federal, bem como\na recuperação e a gestão de receitas públicas.\n\nCAPÍTULO II\nDAS METAS FISCAIS COMPATÍVEIS COM A SUSTENTABILIDADE DA\nDÍVIDA\n\nArt. 2º A lei de diretrizes orçamentárias, nos termos\ndo § 2º do art. 165 da Constituição Federal e do art. 4º da\nLei Complementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal), estabelecerá as diretrizes de\npolítica fiscal e as respectivas metas anuais de resultado\nprimário do Governo Central, para o exercício a que se referir\ne para os 3 (três) seguintes, compatíveis com a trajetória\nsustentável da dívida pública.\n§ 1º Considera-se compatível com a sustentabilidade\nda dívida pública o estabelecimento de metas de resultados\nprimários, nos termos das leis de diretrizes orçamentárias,\naté a estabilização da relação entre a Dívida Bruta do Governo\nGeral (DBGG) e o Produto Interno Bruto (PIB), conforme o Anexo\nde Metas Fiscais de que trata o § 5º do art. 4º da Lei\n\nAvulso do PLP 93/2023 [3 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nComplementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal).\n§ 2º A trajetória de convergência do montante da\ndívida, os indicadores de sua apuração e os níveis de\ncompatibilidade dos resultados fiscais com a sustentabilidade\nda dívida constarão do Anexo de Metas Fiscais da lei de\ndiretrizes orçamentárias.\n§ 3º A elaboração e a aprovação do projeto de lei\norçamentária anual, bem como a execução da respectiva lei,\ndeverão ser compatíveis com a obtenção da meta de resultado\nprimário estabelecida na lei de diretrizes orçamentárias,\nobservados, na execução, os intervalos de tolerância de que\ntrata o inciso IV do § 5º do art. 4º da Lei Complementar nº\n101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).\n§ 4º A apuração do resultado primário e da relação\nentre a DBGG e o PIB será realizada pelo Banco Central do\nBrasil.\n\nCAPÍTULO III\nDAS DESPESAS SUJEITAS A LIMITES POR PODER E ÓRGÃO\n\nArt. 3º Com fundamento no inciso VIII do caput do\nart. 163, no art. 164-A e nos §§ 2º e 12 do art. 165 da\nConstituição Federal, ficam estabelecidos, para cada exercício\na partir de 2024, observado o disposto nos arts. 4º, 5º e 9º\ndesta Lei Complementar, limites individualizados para o\nmontante global das dotações orçamentárias relativas a\ndespesas primárias:\nI - do Poder Executivo federal;\n\nAvulso do PLP 93/2023 [4 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nII - do Supremo Tribunal Federal, do Superior\nTribunal de Justiça, do Conselho Nacional de Justiça, da\nJustiça do Trabalho, da Justiça Federal, da Justiça Militar da\nUnião, da Justiça Eleitoral e da Justiça do Distrito Federal\ne dos Territórios, no âmbito do Poder Judiciário;\nIII - do Senado Federal, da Câmara dos Deputados e\ndo Tribunal de Contas da União, no âmbito do Poder Legislativo;\nIV - do Ministério Público da União e do Conselho\nNacional do Ministério Público; e\nV - da Defensoria Pública da União.\n§ 1º Cada um dos limites a que se refere o caput\ndeste artigo equivalerá:\nI - para o exercício de 2024, às dotações\norçamentárias primárias constantes da Lei nº 14.535, de 17 de\njaneiro de 2023, considerados os créditos suplementares e\nespeciais vigentes na data de promulgação desta Lei\nComplementar, relativas ao respectivo Poder ou órgão referido\nno caput deste artigo, corrigidas nos termos do art. 4º e pelo\ncrescimento real da despesa primária calculado nos termos do\nart. 5º desta Lei Complementar, excluídas as dotações\ncorrespondentes às despesas de que trata o § 2º deste artigo;\ne\nII - para os exercícios posteriores a 2024, ao valor\ndo limite referente ao exercício imediatamente anterior,\ncorrigido nos termos dos arts. 4º e 5º desta Lei Complementar,\nobservado que as alterações nas dotações orçamentárias\nrealizadas para atender à situação prevista no caput do art.\n9º desta Lei Complementar não deverão ser incluídas para a\ndefinição do limite do exercício subsequente.\n\nAvulso do PLP 93/2023 [5 de 23]\n\nCÂMARA DOS DEPUTADOS\n\n§ 2º Não se incluem na base de cálculo e nos limites\nestabelecidos neste artigo:\nI - as transferências estabelecidas no § 1º do art.\n20, no inciso III do parágrafo único do art. 146, no § 5º do\nart. 153, no art. 157, nos incisos I e II do caput do art.\n158, no art. 159 e no § 6º do art. 212 da Constituição Federal;\nII - os créditos extraordinários a que se refere o\n§ 3º do art. 167 da Constituição Federal;\nIII - as despesas nos valores custeados com recursos\nde doações ou com recursos decorrentes de acordos judiciais ou\nextrajudiciais firmados para reparação de danos em decorrência\nde desastre;\nIV - as despesas das universidades públicas\nfederais, das empresas públicas da União prestadoras de\nserviços para hospitais universitários federais, das\ninstituições federais de educação, ciência e tecnologia\nvinculadas ao Ministério da Educação, dos estabelecimentos de\nensino militares federais e das demais instituições\ncientíficas, tecnológicas e de inovação, nos valores custeados\ncom receitas próprias, ou de convênios, contratos ou\ninstrumentos congêneres, celebrados com os demais entes\nfederativos ou entidades privadas;\nV - as despesas nos valores custeados com recursos\noriundos de transferências dos demais entes federativos para\na União destinados à execução direta de obras e serviços de\nengenharia;\nVI - as despesas para cumprimento do disposto no §\n20 do art. 100 da Constituição Federal e no § 3º do art. 107-\nA do Ato das Disposições Constitucionais Transitórias;\n\nAvulso do PLP 93/2023 [6 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nVII - as despesas para cumprimento do disposto nos\n§§ 11 e 21 do art. 100 da Constituição Federal;\nVIII - as despesas não recorrentes da Justiça\nEleitoral com a realização de eleições;\nIX - as transferências legais estabelecidas nas\nalíneas a e b do inciso II do caput do art. 39 da Lei nº\n11.284, de 2 de março de 2006, e no art. 17 da Lei nº 13.240,\nde 30 de dezembro de 2015.\n§ 3º Os limites estabelecidos no inciso IV do caput\ndo art. 51, no inciso XIII do caput do art. 52, no § 1º do\nart. 99, no § 3º do art. 127 e no § 3º do art. 134 da\nConstituição Federal não poderão ser superiores aos\nestabelecidos neste artigo.\n§ 4º A mensagem que encaminhar o projeto de lei\norçamentária anual demonstrará os valores máximos de\nprogramação compatíveis com os limites individualizados\ncalculados na forma prevista no § 1º deste artigo.\n§ 5º As despesas primárias autorizadas na lei\norçamentária anual e os respectivos créditos suplementares e\nespeciais, inclusive reabertos, sujeitos aos limites de que\ntrata este artigo não poderão exceder aos valores máximos\ndemonstrados nos termos do § 4º deste artigo.\n§ 6º O cálculo do limite do Poder Executivo federal\nde que trata o inciso I do § 1º deste artigo deverá considerar\na despesa anualizada das transferências aos fundos de saúde\ndos Estados, do Distrito Federal e dos Municípios, na forma de\nassistência financeira complementar para cumprimento dos pisos\nnacionais salariais para o enfermeiro, o técnico de enfermagem,\no auxiliar de enfermagem e a parteira, de acordo com o disposto\n\nAvulso do PLP 93/2023 [7 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nnos §§ 12, 13, 14 e 15 do art. 198 da Constituição Federal,\nvedada a dupla contabilização dos mesmos valores.\n§ 7º Os limites de pagamento e de movimentação\nfinanceira não poderão ultrapassar os limites orçamentários de\nque trata o caput deste artigo, exceto quando as estimativas\nde receitas e despesas durante o exercício indicarem que não\nhaverá comprometimento na obtenção da meta de resultado\nprimário da União, observados os intervalos de tolerância de\nque trata o inciso IV do § 5º do art. 4º da Lei Complementar\nnº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).\n§ 8º Será acrescido cumulativamente ao limite de que\ntrata o inciso I do caput, observada a correção de que trata\no inciso II do § 1º do caput deste artigo, o crescimento das\ncomplementações da União ao Fundo de Manutenção e\nDesenvolvimento da Educação Básica e de Valorização dos\nProfissionais da Educação (Fundeb) de que tratam os incisos IV\ne V do caput do art. 212-A da Constituição Federal, decorrente\nda aplicação dos incisos IV, V e VI do caput do art. 60 do Ato\ndas Disposições Constitucionais Transitórias.\n§ 9º Respeitado o somatório em cada um dos incisos\nde II a IV do caput deste artigo, a lei de diretrizes\norçamentárias poderá dispor sobre a compensação entre os\nlimites individualizados dos órgãos referidos em cada inciso.\n\nCAPÍTULO IV\nDA CORREÇÃO DO LIMITE DE CRESCIMENTO DA DESPESA\n\nArt. 4º Os limites individualizados a que se refere\no art. 3º desta Lei Complementar serão corrigidos a cada\nexercício pela variação acumulada do Índice Nacional de Preços\n\nAvulso do PLP 93/2023 [8 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nao Consumidor Amplo (IPCA), publicado pela Fundação Instituto\nBrasileiro de Geografia e Estatística (IBGE), ou de outro\níndice que vier a substituí-lo, considerados os valores\napurados no período de 12 (doze) meses encerrado em junho do\nexercício anterior ao que se refere a lei orçamentária anual,\nacrescidos da variação real da despesa, calculada nos termos\ndo art. 5º desta Lei Complementar.\n§ 1º O resultado da diferença entre a correção\ncalculada com base na variação acumulada do IPCA, ou do índice\nque vier a substituí-lo, nos termos do caput deste artigo, e\no valor apurado em 12 (doze) meses ao final do exercício poderá\nser utilizado para ampliar o limite autorizado para o Poder\nExecutivo na lei orçamentária anual, por meio de crédito,\nquando necessário à suplementação de despesas, nos termos da\nlei de diretrizes orçamentárias e das leis orçamentárias\nanuais, observado que a ampliação não se incorporará à base de\ncálculo dos exercícios seguintes.\n§ 2º A proibição de se incorporar a ampliação à base\nde cálculo de que trata o § 1º deste artigo não se aplica aos\ncréditos abertos em 2024.\nArt. 5º A variação real dos limites de despesa\nprimária de que trata o art. 3º desta Lei Complementar será\ncumulativa e ficará limitada, em relação à variação real da\nreceita primária, apurada na forma do § 2º deste artigo, às\nseguintes proporções:\nI - 70% (setenta por cento), caso a meta de resultado\nprimário apurada no exercício anterior ao da elaboração da lei\norçamentária anual tenha sido cumprida, observados os\nintervalos de tolerância de que trata o inciso IV do § 5º do\n\nAvulso do PLP 93/2023 [9 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nart. 4º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei\nde Responsabilidade Fiscal); ou\nII - 50% (cinquenta por cento), caso a meta de\nresultado primário apurada no exercício anterior ao da\nelaboração da lei orçamentária anual não tenha sido cumprida,\nobservados os intervalos de tolerância de que trata o inciso\nIV do § 5º do art. 4º da Lei Complementar nº 101, de 4 de maio\nde 2000 (Lei de Responsabilidade Fiscal).\n§ 1º O crescimento real dos limites da despesa\nprimária, nos casos previstos nos incisos I e II do caput deste\nartigo, não será inferior a 0,6% a.a. (seis décimos por cento\nao ano) nem superior a 2,5% a.a. (dois inteiros e cinco décimos\npor cento ao ano).\n§ 2º Para os fins do disposto neste artigo, será\nconsiderada a receita, na forma a ser regulamentada em ato do\nMinistro de Estado da Fazenda, resultante da receita primária\ntotal do Governo Central, deduzidos os seguintes itens:\nI - receitas primárias de concessões e permissões;\nII - receitas primárias de dividendos e\nparticipações;\nIII - receitas primárias de exploração de recursos\nnaturais;\nIV - receitas primárias de que trata o parágrafo\núnico do art. 121 do Ato das Disposições Constitucionais\nTransitórias;\nV - receitas de programas especiais de recuperação\nfiscal, destinados a promover a regularização de créditos\nperante a União, criados a partir da publicação desta Lei\nComplementar; e\n\nAvulso do PLP 93/2023 [10 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nVI - transferências legais e constitucionais por\nrepartição de receitas primárias, descontadas as decorrentes\ndas receitas de que tratam os incisos I a V deste parágrafo.\n§ 3º Será considerada cumprida a meta se o resultado\nprimário do Governo Central apurado pelo Banco Central do\nBrasil for superior ao limite inferior do intervalo de\ntolerância de que trata o inciso IV do § 5º do art. 4º da Lei\nComplementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal), da meta estabelecida para o\nrespectivo exercício, em valores nominais.\n§ 4º A variação real da receita a que se refere o §\n2º deste artigo considerará os valores acumulados no período\nde 12 (doze) meses encerrado em junho do exercício anterior ao\nque se refere a lei orçamentária anual, descontados da variação\nacumulada do IPCA, publicado pelo IBGE, ou de outro índice que\nvier a substituí-lo, apurada no mesmo período.\n\nCAPÍTULO V\nDAS MEDIDAS DE AJUSTE FISCAL\n\nArt. 6º Caso o resultado primário do Governo Central\napurado, relativo ao exercício anterior, seja menor que o\nlimite inferior do intervalo de tolerância da meta, de que\ntrata o inciso IV do § 5º do art. 4º da Lei Complementar nº\n101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal),\nsem prejuízo da aplicação da redução do limite nos termos do\ninciso II do caput do art. 5º desta Lei Complementar e de\noutras medidas, aplicam-se imediatamente, até a próxima\napuração anual, com fundamento no parágrafo único do art. 163\n\nAvulso do PLP 93/2023 [11 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nda Constituição Federal, as vedações previstas nos incisos II,\nIII e VI a X do art. 167-A da Constituição Federal.\n§ 1º Caso o resultado de que trata o caput deste\nartigo seja, pelo segundo ano consecutivo, menor que o limite\ninferior do intervalo de tolerância da meta, aplicam-se,\nimediatamente, enquanto perdurar o descumprimento, as vedações\nprevistas nos incisos I a X do art. 167-A da Constituição\nFederal.\n§ 2º Nas hipóteses deste artigo, o Presidente da\nRepública poderá enviar mensagem ao Congresso Nacional\nacompanhada de projeto de lei complementar que proponha a\nsuspensão parcial ou a gradação das vedações previstas neste\nartigo, demonstrando que o impacto e a duração das medidas\nadotadas serão suficientes para compensar a diferença havida\nentre o resultado primário apurado de que trata o caput deste\nartigo e o limite inferior do intervalo de tolerância.\n§ 3º Na aplicação das medidas de ajuste fiscal de\nque trata este artigo, a vedação prevista no inciso VIII do\ncaput do art. 167-A da Constituição Federal não se aplica aos\nreajustes do salário mínimo decorrentes das diretrizes\ninstituídas em lei de valorização do salário mínimo.\nArt. 7º Não configura infração à Lei Complementar nº\n101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), o\ndescumprimento do limite inferior da meta de resultado\nprimário, relativamente ao agente responsável, desde que:\nI - tenha adotado, no âmbito de sua competência, as\nmedidas de limitação de empenho e pagamento, preservado o nível\nmínimo de despesas discricionárias necessárias ao\nfuncionamento regular da administração pública; e\n\nAvulso do PLP 93/2023 [12 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nII - não tenha ordenado ou autorizado medida em\ndesacordo com as vedações previstas nos arts. 5º e 6º desta\nLei Complementar.\n§ 1º Na hipótese de estado de calamidade pública de\nâmbito nacional, aplica-se o disposto no art. 167-B da\nConstituição Federal e no art. 65 da Lei Complementar nº 101,\nde 4 de maio de 2000 (Lei de Responsabilidade Fiscal).\n§ 2º O nível mínimo de despesas discricionárias\nnecessárias ao funcionamento regular da administração pública\né de 75% (setenta e cinco por cento) do valor autorizado na\nrespectiva lei orçamentária anual.\n§ 3º Na hipótese de limitação de empenho e pagamento\nde que trata o art. 9º da Lei Complementar nº 101, de 4 de\nmaio de 2000 (Lei de Responsabilidade Fiscal), as despesas de\ninvestimentos, no âmbito do Poder Executivo federal, poderão\nser reduzidas em até a mesma proporção da limitação incidente\nsobre o conjunto das demais despesas discricionárias.\nArt. 8º Quando verificado, relativamente ao\nexercício financeiro anterior, que, no âmbito das despesas\nsujeitas aos limites de que trata o art. 3º desta Lei\nComplementar, a proporção da despesa primária obrigatória em\nrelação à despesa primária total foi superior a 95% (noventa\ne cinco por cento), aplicar-se-ão imediatamente as vedações\nprevistas nos incisos I a IX do caput do art. 167-A da\nConstituição Federal.\n§ 1º O Presidente da República poderá enviar mensagem\nao Congresso Nacional acompanhada de projeto de lei\ncomplementar que proponha a suspensão parcial ou a gradação\ndas vedações previstas neste artigo, demonstrando que o impacto\n\nAvulso do PLP 93/2023 [13 de 23]\n\nCÂMARA DOS DEPUTADOS\n\ne a duração das medidas adotadas serão suficientes para a\ncorreção do desvio apurado.\n§ 2º Na aplicação das medidas de ajuste de que trata\neste artigo, a vedação prevista no inciso VIII do caput do\nart. 167-A da Constituição Federal não se aplica aos reajustes\ndo salário mínimo decorrentes das diretrizes instituídas em\nlei de valorização do salário mínimo.\n\nCAPÍTULO VI\nDO EXCEDENTE DE RESULTADO PRIMÁRIO E DOS INVESTIMENTOS\n\nArt. 9º Caso o resultado primário do Governo Central\napurado exceda ao limite superior do intervalo de tolerância\nde que trata o inciso IV do § 5º do art. 4º da Lei Complementar\nnº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal),\no Poder Executivo federal poderá ampliar as dotações\norçamentárias, em valor equivalente a até 70% (setenta por\ncento) do montante excedente, por meio de crédito adicional:\nI - para investimentos, prioritariamente para obras\ninacabadas ou em andamento, nos termos do § 12 do art. 165 da\nConstituição Federal e do art. 45 da Lei Complementar nº 101,\nde 4 de maio de 2000 (Lei de Responsabilidade Fiscal);\nII - para inversões financeiras previstas no inciso\nII do § 1º do art. 10 desta Lei Complementar.\n§ 1º O disposto no caput deste artigo não se aplica\nquando for apurado déficit no resultado primário.\n§ 2º A ampliação das dotações orçamentárias de que\ntrata o caput deste artigo não será contabilizada no valor\nmínimo de que trata o art. 10 desta Lei Complementar.\n\nAvulso do PLP 93/2023 [14 de 23]\n\nCÂMARA DOS DEPUTADOS\n\n§ 3º A ampliação das dotações orçamentárias de que\ntrata o caput deste artigo não poderá ultrapassar, em qualquer\nhipótese, o montante de até 0,25 p.p. (vinte e cinco centésimos\nponto percentual) do PIB do exercício anterior.\nArt. 10. A programação destinada a investimentos\nconstante do projeto e da lei orçamentária anual não será\ninferior ao montante equivalente a 0,6% (seis décimos por\ncento) do PIB estimado no respectivo projeto.\n§ 1º Os investimentos a que se refere o caput deste\nartigo correspondem àqueles classificados no Grupo de Natureza\nde Despesa (GND):\nI - nº 4 – investimentos, ou a classificação que\nvier a substituí-lo; ou\nII - nº 5 – inversões financeiras, ou a classificação\nque vier a substituí-lo, quando a despesa se destinar a\nprogramas habitacionais que incluam em seus objetivos a\nprovisão subsidiada ou financiada de unidades habitacionais\nnovas ou usadas em áreas urbanas ou rurais.\n§ 2º Nos exercícios subsequentes, para a apuração do\nmontante estabelecido no caput serão utilizadas as mesmas\nclassificações indicadas no § 1º deste artigo ou outras que\nvenham a substituí-las.\n\nCAPÍTULO VII\nDISPOSIÇÕES FINAIS E TRANSITÓRIAS\n\nArt. 11. A Lei Complementar nº 101, de 4 de maio de\n2000 (Lei de Responsabilidade Fiscal), passa a vigorar com as\nseguintes alterações:\n\nAvulso do PLP 93/2023 [15 de 23]\n\nCÂMARA DOS DEPUTADOS\n\n“Art. 4º ................................\n...................................................\n§ 2º ....................................\n...................................................\nVI – quadro demonstrativo do cálculo da\nmeta do resultado primário de que trata o § 1º deste\nartigo, que evidencie os principais agregados de\nreceitas e despesas, os resultados, comparando-os\ncom os valores programados para o exercício em curso\ne os realizados nos 2 (dois) exercícios anteriores,\ne as estimativas para o exercício a que se refere a\nlei de diretrizes orçamentárias e para os\nsubsequentes.\n...................................................\n§ 5º No caso da União, o Anexo de Metas\nFiscais do projeto de lei de diretrizes\norçamentárias conterá também:\nI - as metas anuais para o exercício a que\nse referir e para os 3 (três) seguintes, com o\nobjetivo de garantir sustentabilidade à trajetória\nda dívida pública;\nII – o marco fiscal de médio prazo, com\nprojeções para os principais agregados fiscais que\ncompõem os cenários de referência, distinguindo-se\nas despesas primárias das financeiras e as\nobrigatórias daquelas discricionárias;\nIII - o efeito esperado e a\ncompatibilidade, no período de 10 (dez) anos, do\ncumprimento das metas de resultado primário sobre a\n\nAvulso do PLP 93/2023 [16 de 23]\n\nCÂMARA DOS DEPUTADOS\n\ntrajetória de convergência da dívida pública,\nevidenciando o nível de resultados fiscais\nconsistentes com a estabilização da Dívida Bruta do\nGoverno Geral (DBGG) em relação ao Produto Interno\nBruto (PIB);\nIV - os intervalos de tolerância para\nverificação do cumprimento das metas anuais de\nresultado primário, convertido em valores correntes,\nde menos 0,25 p.p. (vinte e cinco centésimos ponto\npercentual) e de mais 0,25 p.p. (vinte e cinco\ncentésimos ponto percentual) do PIB previsto no\nrespectivo projeto de lei de diretrizes\norçamentárias;\nV - os limites e os parâmetros\norçamentários dos Poderes e órgãos autônomos\ncompatíveis com as disposições estabelecidas na lei\ncomplementar prevista no inciso VIII do caput do\nart. 163 da Constituição Federal e no art. 6º da\nEmenda Constitucional nº 126, de 21 de dezembro de\n2022;\nVI – a estimativa do impacto fiscal, quando\ncouber, das recomendações resultantes da avaliação\ndas políticas públicas previstas no § 16 do art. 37\nda Constituição Federal.\n§ 6º Os Estados, o Distrito Federal e os\nMunicípios poderão adotar, total ou parcialmente, no\nque couber, o disposto no § 5º deste artigo.\n\nAvulso do PLP 93/2023 [17 de 23]\n\nCÂMARA DOS DEPUTADOS\n\n§ 7º A lei de diretrizes orçamentárias não\npoderá dispor sobre a exclusão de quaisquer despesas\nprimárias da apuração da meta de resultado primário\ndos orçamentos fiscal e da seguridade social.”(NR)\n“Art. 9º ................................\n..................................................\n§ 4º Até o final dos meses de maio,\nsetembro e fevereiro, o Ministro ou Secretário de\nEstado da Fazenda demonstrará e avaliará o\ncumprimento das metas fiscais de cada quadrimestre\ne a trajetória da dívida, em audiência pública na\ncomissão referida no § 1º do art. 166 da Constituição\nFederal ou conjunta com as comissões temáticas do\nCongresso Nacional ou equivalente nas Casas\nLegislativas estaduais e municipais.\n..............................................”(NR)\nArt. 12. Para o exercício financeiro de 2023, os\nlimites individualizados para as despesas primárias e demais\noperações que afetam o resultado primário, bem como suas\nrespectivas exceções, corresponderão àqueles vigentes no\nmomento da publicação da Lei nº 14.535, de 17 de janeiro de\n2023, relativas ao respectivo Poder ou órgão.\n§ 1º É vedada a abertura de crédito suplementar ou\nespecial que exceda ao limite total autorizado de despesa\nprimária sujeita aos limites de que trata este artigo.\n§ 2º Para fins de verificação do cumprimento dos\nlimites de que trata este artigo, serão consideradas as\ndespesas primárias pagas, incluídos os restos a pagar pagos e\n\nAvulso do PLP 93/2023 [18 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nas demais operações que afetem o resultado primário no\nexercício.\nArt. 13. Os precatórios decorrentes de demandas\nrelativas à complementação da União aos Estados e aos\nMunicípios por conta do Fundo de Manutenção e Desenvolvimento\ndo Ensino Fundamental e de Valorização do Magistério (Fundef),\nnos termos do art. 4º da Emenda Constitucional nº 114, de 16\nde dezembro de 2021, não serão incluídos na base de cálculo e\nno limite do Poder Executivo federal estabelecido no art. 3º\ndesta Lei Complementar.\nArt. 14. A Lei nº 10.633, de 27 de dezembro de 2002,\npassa a vigorar com as seguintes alterações:\n“Art. 2º Entre 2003 e 2024, inclusive, o\naporte anual de recursos orçamentários destinados ao\nFCDF será de R$ 2.900.000.000,00 (dois bilhões e\nnovecentos milhões de reais), corrigido anualmente\npela variação da receita corrente líquida (RCL) da\nUnião.\n..............................................”(NR)\n“Art. 2º-A A partir de 2025, inclusive, o\naporte anual de recursos orçamentários destinados ao\nFCDF equivalerá às dotações constantes da lei\norçamentária anual para o exercício financeiro de\n2024, corrigidas anualmente pela variação do limite\nda despesa primária do Poder Executivo federal\nestabelecido na lei complementar de que trata o art.\n6º da Emenda Constitucional nº 126, de 21 de dezembro\nde 2022, ou em outra lei complementar que vier a\nsubstituí-lo.”\n\nAvulso do PLP 93/2023 [19 de 23]\n\nCÂMARA DOS DEPUTADOS\n\nArt. 15. No exercício financeiro de 2024, o limite\ndo Poder Executivo poderá ser ampliado por crédito suplementar,\napós a segunda avaliação bimestral de receitas e despesas\nprimárias, em montante decorrente da aplicação de índice\nequivalente à diferença entre 70% (setenta por cento) do\ncrescimento real da receita para 2024 estimado nessa avaliação\nem comparação com a receita arrecadada em 2023 e o índice\ncalculado para fins do crescimento real do limite da despesa\nprimária do Poder Executivo estabelecido na lei orçamentária\nanual para 2024, calculados nos termos do inciso I do § 1º do\nart. 3º, respeitado o limite superior de que trata o § 1º do\nart. 5º desta Lei Complementar, observado que, ao final do\nexercício financeiro de 2024, se o montante ampliado da despesa\nprimária for superior ao calculado com base em 70% (setenta\npor cento) do crescimento real de receita primária efetivamente\nrealizada, a diferença será reduzida da base de cálculo e\nsubtraída do limite do exercício financeiro de 2025.\nArt. 16. Esta Lei Complementar entra em vigor:\nI - em 1º de janeiro de 2024, quanto ao art. 11; e\nII - na data de sua publicação, quanto aos demais\ndispositivos.\nCÂMARA DOS DEPUTADOS, 30 de maio de 2023.\n\nAvulso do PLP 93/2023 [20 de 23]\nCÂMARA DOS DEPUTADOS\n\nOf. nº 125/2023/SGM-P\n\nBrasília, 30 de maio de 2023.\n\nA Sua Excelência o Senhor\nSenador RODRIGO PACHECO\nPresidente do Senado Federal\n\nAssunto: Envio de proposição para apreciação\n\nSenhor Presidente,\n\nEncaminho a Vossa Excelência, a fim de ser submetido à apreciação do\nSenado Federal, nos termos do caput do art. 65 da Constituição Federal combinado\ncom o art. 134 do Regimento Comum, o Projeto de Lei Complementar nº 93, de\n2023, do Poder Executivo, que “Institui regime fiscal sustentável para garantir a\nestabilidade macroeconômica do País e criar as condições adequadas ao\ncrescimento socioeconômico, com fundamento no art. 6º da Emenda Constitucional\nnº 126, de 21 de dezembro de 2022, e no inciso VIII do caput e no parágrafo único\ndo art. 163 da Constituição Federal; e altera a Lei Complementar nº 101, de 4 de\nmaio de 2000 (Lei de Responsabilidade Fiscal), e a Lei nº 10.633, de 27 de\ndezembro de 2002”.\n\nAtenciosamente,\n\nChancela eletrônica conforme\nAto do Presidente de 2/2/2023.\nEm 30 de maio de 2023.\n\nDocumento atestado por: Natália Morato Camargos\nSelo digital de segurança: 2023-ORBM-RTPR-FNSK-IXNG Avulso do PLP 93/2023 [21 de 23]\nLEGISLAÇÃO CITADA\n- Ato das Disposições Constitucionais Transitórias - ADCT-1988-10-05 , Disposições\nTransitórias da Constituição Federal - 1988/88\nhttps://normas.leg.br/?urn=urn:lex:br:federal:ato.disposicoes.constitucionais.transitorias:1988;1988\n\n- art60_cpt_inc4\n- art60_cpt_inc5\n- art60_cpt_inc6\n- art107-1_par3\n- art121_par1u\n- Constituição de 1988 - CON-1988-10-05 - 1988/88\nhttps://normas.leg.br/?urn=urn:lex:br:federal:constituicao:1988;1988\n\n- art20_par1\n- art37_par16\n- art51_cpt_inc4\n- art52_cpt_inc13\n- art99_par1\n- art100_par11\n- art100_par20\n- art100_par21\n- art127_par3\n- art134_par3\n- art146_par1u_inc3\n- art153_par5\n- art157\n- art158_cpt_inc1\n- art158_cpt_inc2\n- art159\n- art163_cpt_inc8\n- art163_par1u\n- art164-1\n- art165_par2\n- art165_par12\n- art166_par1\n- art167_par3\n- art167-1_cpt_inc1\n- art167-1_cpt_inc2\n- art167-1_cpt_inc3\n- art167-1_cpt_inc6\n- art167-1_cpt_inc8\n- art167-1_cpt_inc9\n- art167-1_cpt_inc10\n\nAvulso do PLP 93/2023 [22 de 23]\n- art167-2\n- art198_par12\n- art198_par13\n- art198_par14\n- art198_par15\n- art212_par6\n- art212-1_cpt_inc4\n- art212-1_cpt_inc5\n- Emenda Constitucional nº 114, de 2021 - EMC-114-2021-12-16 - 114/21\nhttps://normas.leg.br/?urn=urn:lex:br:federal:emenda.constitucional:2021;114\n\n- art4\n- Emenda Constitucional nº 126, de 2022 - EMC-126-2022-12-21 , PEC da Transição -\n126/22\nhttps://normas.leg.br/?urn=urn:lex:br:federal:emenda.constitucional:2022;126\n\n- art6\n- Lei Complementar nº 101, de 4 de Maio de 2000 - Lei de Responsabilidade Fiscal -\n101/00\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:2000;101\n\n- art4\n- art4_par5\n- art4_par5_inc4\n- art9\n- art45\n- art65\n- Lei nº 10.633, de 27 de Dezembro de 2002 - LEI-10633-2002-12-27 - 10633/02\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:2002;10633\n\n- Lei nº 11.284, de 2 de Março de 2006 - Lei de Gestão de Florestas Públicas - 11284/06\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:2006;11284\n\n- art39_cpt_inc2_ali1\n- art39_cpt_inc2_ali2\n- Lei nº 13.240, de 30 de Dezembro de 2015 - LEI-13240-2015-12-30 - 13240/15\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:2015;13240\n\n- art17\n- Lei nº 14.535, de 17 de Janeiro de 2023 - LEI-14535-2023-01-17 , Lei Orçamentária\nAnual - LOA - 14535/23\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:2023;14535\n\nAvulso do PLP 93/2023 [23 de 23]",
+ "versao_selo": "Texto original/inicial da proposição — autógrafo/texto aprovado não localizado na fonte oficial acessível; não é necessariamente a versão votada",
+ "versao_classe": "original",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/efe76f18-30fc-4c4a-8cc1-28c04f35cec5",
+ "fonte_texto_rotulo": "Avulso inicial da matéria - SF232551596710 (31/05/2023)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 32308,
+ "sha256_texto": "dada772d52ef19163186827d3610f5a900d6f88a6861da0a6ed3f74969b7a75c"
+}

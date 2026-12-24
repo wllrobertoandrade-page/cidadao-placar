@@ -1,0 +1,108 @@
+{
+ "dispositivo": "PLP 72/2024",
+ "slug": "plp-72-2024",
+ "sigla": "PLP",
+ "numero": 72,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2024-09-10-camara-plp-72-2024-2447191-41",
+  "2024-07-02-senado-plp-72-2024-6848"
+ ],
+ "titulo_simples": "Altera a Lei Complementar nº 141, de 13 de janeiro de 2012, que regulamenta o § 3º do art. 198 da Constituição Federal, para dispor sobre as despesas de custeio e de investimento c",
+ "ementa_oficial": "Altera a Lei Complementar nº 141, de 13 de janeiro de 2012, que regulamenta o § 3º do art. 198 da Constituição Federal, para dispor sobre as despesas de custeio e de investimento com os hospitais universitários federais, para fins de apuração do gasto mínimo constitucional em saúde.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-72-2024",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLP 72/2024 (08/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/88350421-dd71-4630-a6eb-68109e0d9e1a"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF249798424522 (30/04/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5e03d725-d11d-487e-9a76-2af16fcc6036"
+  },
+  {
+   "rotulo": "PLP 72/2024 (30/04/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/33320ff3-3862-4eeb-960a-a9d5365c5688"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF242752469651 (17/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b6c6072e-e048-4927-af3e-d6b8cfb2c65a"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF246380594519 (18/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1c88e3be-5077-4ce0-a760-8e439227de55"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF245304348406 (25/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/520aced1-2428-4ddd-aa96-c908f147d30e"
+  },
+  {
+   "rotulo": "P.S 57/2024 - CAE (25/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/76967b87-bf83-4813-b0bd-c141d6e6b7ed"
+  },
+  {
+   "rotulo": "REQ 79/2024 - CAE (25/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6483e3b1-3a48-4fe6-a56d-3cb659decc8d"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF248491955007 (02/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1ebdffca-3b15-4b87-b30c-677e8c25d20b"
+  },
+  {
+   "rotulo": "P.S 97/2024 - PLEN (02/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0d750fdd-2f67-4951-a914-92eb5646b8a5"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF244362640969 (02/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c7020ee1-9066-4b17-a68f-ec6557f76c42"
+  },
+  {
+   "rotulo": "P.S 96/2024 - PLEN (02/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/63bf5edf-3825-4cdc-a992-b2d54c8a0dfc"
+  },
+  {
+   "rotulo": "Minuta - SF242503231736 (05/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/512e3882-73d1-44d1-9e4c-b3326ffa1a48"
+  },
+  {
+   "rotulo": "OFSF 642/2024 (08/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5dc730dd-99c9-4c18-8bcf-d0177db1a6b2"
+  },
+  {
+   "rotulo": "OFC 498/2024 - Câmara dos Deputados (18/09/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bcd21084-1cbb-42d2-8004-de903f9f5773"
+  },
+  {
+   "rotulo": "OFC 582/2024 - Primeira Secretaria (29/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/69c73929-cfd2-4215-b527-9450cdc2483d"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF240007817400 (30/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0f9d9226-d47f-4e60-b09b-48170fc443d4"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei Complementar nº 209 de 03/10/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp209.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Lcp 209\n\nPresidência\nda República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI COMPLEMENTAR Nº 209, DE 3 DE OUTUBRO DE\n\nAltera a Lei\nComplementar nº 141, de 13 de janeiro de 2012, que regulamenta o § 3º do\nart. 198 da Constituição Federal, para dispor sobre as despesas de custeio e\nde investimento com os hospitais universitários federais, para fins de\napuração do gasto mínimo constitucional em saúde.\n\nO PRESIDENTE DA REPÚBLICA\n\nFaço saber que o\nCongresso Nacional decreta e eu sanciono a seguinte Lei Complementar:\n\nArt. 1º A Lei Complementar nº 141, de 13 de janeiro de 2012 , passa a vigorar\ncom as seguintes alterações:\n\n“Art. 3º\n.............................................................................................................\n\n..........................................................................................................................\n\nXIII – custeio e investimento em hospitais universitários federais,\ninclusive por meio de entidade pública responsável por sua administração,\ndesde que as despesas sejam aprovadas pelo Ministério da Saúde e estejam de\nacordo com as diretrizes das demais determinações previstas nesta Lei\nComplementar.” (NR)\n\n“Art. 4º\n.............................................................................................................\n\n..........................................................................................................................\n\nXI – remuneração de pessoal ativo e inativo dos hospitais universitários\nfederais ou de entidade pública responsável por sua administração.” (NR)\n\n“Art. 12.\n............................................................................................................\n\nParágrafo único. O repasse dos recursos para custeio e investimento em\nhospitais universitários federais, inclusive os oriundos de emendas\nparlamentares, poderá ser realizado por meio de descentralização de créditos\norçamentários do Fundo Nacional de Saúde para essas instituições ou para\nentidade pública responsável por sua administração.” (NR)\n\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\n\nBrasília, 3 de\noutubro de 2024; 203º da Independência e 136º da República.\n\nLUIZ INÁCIO LULA DA\nSILVA\n\nLeonardo Osvaldo\nBarchini Rosa\n\nNísia Verônica\nTrindade Lima\n\nEste texto não substitui o\npublicado no DOU de 4.10.2024\n\n*",
+ "versao_selo": "Lei Complementar nº 209 de 03/10/2024 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp209.htm",
+ "fonte_texto_rotulo": "Lei Complementar nº 209 de 03/10/2024",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 2354,
+ "sha256_texto": "e0ea0d8ca81ec4c2a5515535b0daaeb36f6974055ba71d0746d4962928a84474"
+}
