@@ -1,0 +1,110 @@
+{
+ "dispositivo": "PL 3.006/2022",
+ "slug": "pl-3006-2022",
+ "sigla": "PL",
+ "numero": 3006,
+ "ano": 2022,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2023-03-15-camara-pl-3006-2022-2343079-47"
+ ],
+ "titulo_simples": "Dispõe sobre a transformação de cargos de Analista e de Técnico do Ministério Público da União em cargos de Subprocurador-Geral do Trabalho, Procurador Regional do Trabalho e em ca",
+ "ementa_oficial": "Dispõe sobre a transformação de cargos vagos de Analista e de Técnico do Ministério Público da União em cargos de Subprocurador-Geral do Trabalho, Procurador Regional do Trabalho e em cargos em comissão, código CC-4, no âmbito do Ministério Público do Trabalho.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-3006-2022",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 3006/2022 (04/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a9fc492f-eb86-4460-8a75-6c090cbad350"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF233260833860 (17/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fc929e7e-5a6b-41a7-80b6-226759034ebb"
+  },
+  {
+   "rotulo": "PL 3006/2022 (16/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6b6afd28-aa4e-4e87-97fa-177753c5d49c"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF237146360044 (24/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2dcacba7-dfe2-4552-b0a8-b82444c5bf55"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF237505302930 (29/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9b6515ed-e148-4b83-a6bc-b61f1cfa2332"
+  },
+  {
+   "rotulo": "P.S 3/2023 - CCJ (29/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d241d844-edbd-4047-b4a8-87b2b8b5b7f5"
+  },
+  {
+   "rotulo": "REQ 1/2023 - CCJ (29/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1dc208cd-6cd7-4be7-8b32-35dc14eec3d8"
+  },
+  {
+   "rotulo": "Minuta - SF239219809781 (30/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9108af51-d638-4048-aa4e-c19a7061c2f4"
+  },
+  {
+   "rotulo": "MPSF 25/2023 (04/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/835fa3ac-9636-43b1-81c6-1a26c4044c34"
+  },
+  {
+   "rotulo": "OFSF 161/2023 (04/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5137761c-7b5e-4bad-ab77-0cf0ae88c43f"
+  },
+  {
+   "rotulo": "OFSF 159/2023 (04/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4b04a178-0ffe-4bc6-abbd-a618ba2dc003"
+  },
+  {
+   "rotulo": "Mensagem - SF231516216005 (02/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/297befb4-61fa-4450-87e2-8fcb7619d40d"
+  },
+  {
+   "rotulo": "Documento Não categorizado - SF230865450340 (02/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6ef56f1f-6376-4e42-89b5-80be9fa2f696"
+  },
+  {
+   "rotulo": "OFSF 279/2023 (03/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ce38a42d-5f8d-4033-ae5b-ea2aaa9aabed"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 14.561 de 26/04/2023",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14561.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2023-03-15-camara-pl-3006-2022-2343079-47",
+   "data": "2023-03-15",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2343079",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "L14561\n\nPresidência\nda República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n14.561, DE 26 DE ABRIL DE 2023\n\nDispõe sobre a transformação de cargos vagos de\nAnalista e de Técnico do Ministério Público da União em cargos de\nSubprocurador-Geral do Trabalho e Procurador Regional do Trabalho e em\ncargos em comissão, código CC-4, no âmbito do Ministério Público do\nTrabalho .\n\nO VICE–PRESIDENTE\nDA REPÚBLICA,\nno exercício do cargo\nde PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional\ndecreta e eu sanciono a seguinte Lei:\n\nArt. 1º  Ficam transformados 173 (cento e setenta e três)\ncargos vagos de Analista e 173 (cento e setenta e três) de Técnico do\nMinistério Público da União em 12 (doze) cargos de Subprocurador-Geral do\nTrabalho, 65 (sessenta e cinco) de Procurador Regional do Trabalho e 77\n(setenta e sete) cargos em comissão, código CC-4, nos termos do Anexo desta\nLei, no âmbito do Ministério Público do Trabalho.\n\nParágrafo único. Os cargos em comissão de que trata o caput deste\nartigo serão preenchidos apenas por servidores efetivos.\n\nArt. 2º  O Ministério Público da União elaborará\nplanejamento anual para a execução progressiva desta Lei, inclusive quanto à\ndistribuição e ao estabelecimento de cronograma anual de preenchimento dos\ncargos, observadas a disponibilidade orçamentária e a\nLei Complementar nº 101, de 4 de maio\nde 2000 .\n\nArt. 3º  Os cargos criados por esta Lei serão alocados em\nofícios de lotação comum ou especial do Ministério Público do Trabalho,\nvedada sua alocação em ofícios de administração.\n\nParágrafo único. A vedação prevista no caput deste artigo extingue-se\nem 5 (cinco) anos após o primeiro provimento do cargo.\n\nArt. 4º  As despesas resultantes da execução desta Lei\ncorrerão à conta das dotações consignadas ao Ministério Público da União no\norçamento geral da União, vedada a produção de efeitos retroativos.\n\nParágrafo único. O provimento dos cargos criados por esta Lei observará o\ndisposto no § 1º\ndo art. 169 da Constituição Federal .\n\nArt. 5º  Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, 26 de abril\nde 2023; 202º da Independência e 135º da República.\n\nGERALDO JOSÉ\nRODRIGUES ALCKMIN FILHO\n\nFlávio Dino de Castro e Costa\n\nEste texto não substitui o\npublicado no DOU de 27.4.2023.\n\nANEXO\n\nMINISTÉRIO PÚBLICO DO TRABALHO\n\nCARGO\n\nQUANTIDADE\n\nCUSTO UNITÁRIO ANUAL (remuneração + 13º salário + férias + Funpresp\n+ PSSS)\n\nCUSTO ANUAL TOTAL\n\nCRIAÇÃO\n\nSubprocurador-Geral do Trabalho\n\nR$ 598.464,00\n\nR$ 7.181.568,00\n\nProcurador Regional do Trabalho\n\nR$ 569.218,00\n\nR$ 36.999.170,00\n\nCC-4 (integral)\n\nR$ 148.052,00\n\nR$ 9.623.380,00\n\nCC-4 (opção)\n\nR$ 79.878,00\n\nR$ 958.536,00\n\nTotal criado\n\nR$ 54.762.654,00\n\nEXTINÇÃO\n\nAnalista/MPU\n\nR$ 193.540,00\n\nR$ 33.482.420,00\n\nTécnico/MPU\n\nR$ 123.313,00\n\nR$ 21.333.149,00\n\nTotal extinto\n\nR$ 54.815.569,00\n\n*",
+ "versao_selo": "Lei nº 14.561 de 26/04/2023 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14561.htm",
+ "fonte_texto_rotulo": "Lei nº 14.561 de 26/04/2023",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 2835,
+ "sha256_texto": "0fd7a7f38e62c36ebe56dfaf581d815bd4873a166ac9685801c98bb6533f659f"
+}

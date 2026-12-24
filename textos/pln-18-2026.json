@@ -1,0 +1,217 @@
+{
+ "dispositivo": "PLN 18/2026",
+ "slug": "pln-18-2026",
+ "sigla": "PLN",
+ "numero": 18,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2026-11-12-congresso-nacional-pln-18-2026-metodo-nao-confirmado"
+ ],
+ "titulo_simples": "Governo ganha mais liberdade para remanejar o Orçamento sem voltar ao Congresso",
+ "ementa_oficial": "Altera o art. 4º da Lei nº 15.346, de 14 de janeiro de 2026, que estima a receita e fixa a despesa da União para o exercício financeiro de 2026.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/174743",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Texto inicial",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a66402d5-04f5-4914-b630-215fedface30?ts=1796651206324&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/31ccb680-7e84-4a32-ac05-87a33707947b?ts=1796651206164&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Projeto de lei (17/06/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9b67a33b-950a-4f7d-8c66-69abc25c8c06?ts=1796651206766&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro comparativo (18/06/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1420e6ae-d66a-4eaa-ae46-a2b4ae3282f2?ts=1796651206840&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial (17/06/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a66402d5-04f5-4914-b630-215fedface30?ts=1796651206324&disposition=inline"
+  },
+  {
+   "rotulo": "Nota informativa (20/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d3af22b2-e941-4d42-bb4f-8477d4330510?ts=1796651206250&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer (11/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/68b89b2c-9aba-4794-8437-badba3e47e32?ts=1796651205953&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de emendas (06/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9f2623a0-2f2d-4e36-8577-8c8dedb617d5?ts=1796651207083&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo (12/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/31ccb680-7e84-4a32-ac05-87a33707947b?ts=1796651206164&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9b67a33b-950a-4f7d-8c66-69abc25c8c06?ts=1796651206766&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a66402d5-04f5-4914-b630-215fedface30?ts=1796651206324&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/31ccb680-7e84-4a32-ac05-87a33707947b?ts=1796651206164&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/68b89b2c-9aba-4794-8437-badba3e47e32?ts=1796651205953&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c555e2ca-5b28-49c7-9dde-9dce05e206c9?ts=1796651207003&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9f2623a0-2f2d-4e36-8577-8c8dedb617d5?ts=1796651207083&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1420e6ae-d66a-4eaa-ae46-a2b4ae3282f2?ts=1796651206840&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1b6ee4ed-84eb-4a43-ab56-33b321624bd4?ts=1796651206937&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d3af22b2-e941-4d42-bb4f-8477d4330510?ts=1796651206250&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/093350d0-5a72-440c-a8e0-a9ea6f78f37c?ts=1796651206570&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3d71b8db-f157-487f-a5e7-8af333b16268?ts=1796651205657&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a7933027-0b46-4d37-a0ec-f8fd82aebcf8?ts=1796651206456&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b3b0c182-2a64-42b6-ba7e-14ee617717cb?ts=1796651205808&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/948cfb19-b930-4e64-8bb1-a4e57edb1a37?ts=1796651206033&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c65ffc30-a0fb-4b3b-9dc8-68248b64f38f?ts=1796651206388&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c32060b8-e8d5-42ba-8e31-c97ddc2e3c45?ts=1796651206646&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/07572edf-7e38-4f7f-abe9-b2d0a1363dae?ts=1796651206099&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a1179383-de95-478d-9362-43e9cad94e85?ts=1796651205724&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d772f206-0f89-45da-a631-217405b70b38?ts=1796651205881&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/05aadb5b-c5dc-40c6-b072-5255fe60a7b9?ts=1796651206712&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "EMENDA 1 - PLN 18/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c555e2ca-5b28-49c7-9dde-9dce05e206c9?ts=1796651207125&disposition=inline&ts=1796651207125"
+  },
+  {
+   "rotulo": "OFCN 324/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/05aadb5b-c5dc-40c6-b072-5255fe60a7b9?ts=1796651206712&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 82/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/948cfb19-b930-4e64-8bb1-a4e57edb1a37?ts=1796651206033&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 258/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c65ffc30-a0fb-4b3b-9dc8-68248b64f38f?ts=1796651206388&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - PLN 18/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/31ccb680-7e84-4a32-ac05-87a33707947b?ts=1796651206164&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c32060b8-e8d5-42ba-8e31-c97ddc2e3c45?ts=1796651206646&disposition=inline"
+  },
+  {
+   "rotulo": "Decisão de Comissão",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b3b0c182-2a64-42b6-ba7e-14ee617717cb?ts=1796651205808&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 30/2026 - Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/68b89b2c-9aba-4794-8437-badba3e47e32?ts=1796651205953&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a7933027-0b46-4d37-a0ec-f8fd82aebcf8?ts=1796651206456&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3d71b8db-f157-487f-a5e7-8af333b16268?ts=1796651205657&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9f2623a0-2f2d-4e36-8577-8c8dedb617d5?ts=1796651207083&disposition=inline"
+  },
+  {
+   "rotulo": "Nota Informativa",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d3af22b2-e941-4d42-bb4f-8477d4330510?ts=1796651206250&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1b6ee4ed-84eb-4a43-ab56-33b321624bd4?ts=1796651206937&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1420e6ae-d66a-4eaa-ae46-a2b4ae3282f2?ts=1796651206840&disposition=inline"
+  },
+  {
+   "rotulo": "PLN 18/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9b67a33b-950a-4f7d-8c66-69abc25c8c06?ts=1796651206766&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a66402d5-04f5-4914-b630-215fedface30?ts=1796651206324&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.541 de 18/11/2026",
+  "situacao_oficial": "TRANSFORMADA EM NORMA JURÍDICA Ação: (PR) PRESIDÊNCIA DA REPÚBLICA.",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15541.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Altera o art. 4º da Lei nº 15.346, de 14 de\njaneiro de 2026, que estima a receita e fixa\na despesa da União para o exercício\nfinanceiro de 2026.\n\nO Congresso Nacional decreta:\n\nArt. 1º A Lei nº 15.346, de 14 de janeiro de 2026, passa a vigorar com as seguintes\nalterações:\n“Art. 4º ....................................................................................................\n..........................................................................................................................\n§ 1º ..........................................................................................................\n..........................................................................................................................\nIII – .........................................................................................................\n..........................................................................................................................\ne) equiparadas por decisão judicial às de que trata a alínea ‘d’;\nf) executadas no exterior, no âmbito do Ministério das Relações\nExteriores;\ng) relativas a projetos estratégicos em defesa nacional, de que trata a\nLei Complementar nº 221, de 18 de novembro de 2025, no âmbito do\nMinistério da Defesa; e\nh) com as subfunções 125 – Normatização e Fiscalização, 541 –\nPreservação e Conservação Ambiental, 542 – Controle Ambiental e 543 –\nRecuperação de Áreas Degradadas, no âmbito do Ministério do Meio\nAmbiente e Mudança do Clima; e\n..........................................................................................................................\n§ 2º ..........................................................................................................\n..........................................................................................................................\nII – anulação de dotações, na hipótese de atendimento das despesas\nprevistas nos incisos I, II e III, alínea ‘c’, do § 1º;\n..........................................................................................................................\n§ 3º ..........................................................................................................\n..........................................................................................................................\nVI – do Poder Executivo que não possam ser realizadas na forma e nos\nlimites dos demais incisos deste parágrafo, devendo os remanejamentos\nserem efetuados somente após a divulgação do relatório de avaliação de\nreceitas e despesas primárias referente ao quinto bimestre de 2026; e\nVII – das ações ‘0A81 – Financiamento de Operações no âmbito do\nPrograma Nacional de Fortalecimento da Agricultura Familiar – PRONAF\n(Lei nº 10.186, de 2001)’ e ‘0A84 – Financiamento de Operações no âmbito\n\ndo Programa de Financiamento às Exportações – PROEX (Lei nº 10.184, de\n2001)’.\n...............................................................................................................” (NR)\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente da Mesa do Congresso Nacional\n\nHTL/pln26-018",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/31ccb680-7e84-4a32-ac05-87a33707947b?ts=1796651206164&rendition_principal=S&disposition=inline",
+ "fonte_texto_rotulo": "Autógrafo (12/11/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 3203,
+ "sha256_texto": "6f886634f52ac29d8f473a81ad44bf0ca9c482002ca6f75c5b4ade604f681bc0"
+}

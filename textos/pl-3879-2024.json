@@ -1,0 +1,98 @@
+{
+ "dispositivo": "PL 3.879/2024",
+ "slug": "pl-3879-2024",
+ "sigla": "PL",
+ "numero": 3879,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2026-03-03-camara-pl-3879-2024-2462004-35"
+ ],
+ "titulo_simples": "Altera a Lei nº 13.316, de 20 de julho de 2016, que dispõe sobre as carreiras dos servidores do Ministério Público da União e as carreiras dos servidores do Conselho Nacional do Mi",
+ "ementa_oficial": "Estabelece o reajuste dos vencimentos básicos dos cargos efetivos, dos cargos em comissão e das funções comissionadas dos servidores do Ministério Público da União e do Conselho Nacional do Ministério Público; define a Polícia Institucional do Ministério Público da União como a unidade administrativa responsável pelas atividades de segurança institucional; e altera a Lei nº 13.316, de 20 de julho de 2016, para modificar a nomenclatura dos Técnicos do Ministério Público da União que exercem as funções de segurança institucional.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-3879-2024",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 3879/2024 (19/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e3bec99f-21e0-4a34-89cb-9e83d99f5015"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF262232000279 (09/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/13c678e0-d1c2-442a-b9bb-5dfbb732a58e"
+  },
+  {
+   "rotulo": "PL 3879/2024 (06/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/20a8e3ab-b70a-49b6-8713-a338ed7cfaa3"
+  },
+  {
+   "rotulo": "RQS 189/2026 (17/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/080285e8-3087-4b6a-83ef-7573200530e2"
+  },
+  {
+   "rotulo": "P.S 35/2026 - PLEN (18/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/15dd2f07-0c4e-4bda-8174-95fe80ad9034"
+  },
+  {
+   "rotulo": "OFSF 129/2026 (18/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/381baf56-e3ab-47ff-a878-cf8ca2efcebd"
+  },
+  {
+   "rotulo": "OFSF 130/2026 (18/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cecea054-903b-49f3-a31a-88a672a647e9"
+  },
+  {
+   "rotulo": "MPSF 30/2026 (18/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1e92e42a-8b6a-4747-b939-ff6eccdc49e9"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF261208507452 (18/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8ca7498b-d45d-4592-bdc5-3c07109fa8ac"
+  },
+  {
+   "rotulo": "OF 134/2026 - Gabinete do Senador Eduardo Girão (18/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/81137c99-da0f-4c3c-92a9-0bcccb672834"
+  },
+  {
+   "rotulo": "Minuta - SF260364518404 (19/03/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f074b437-5a2b-43c7-990b-30d2600835f2"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.373 de 01/04/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15373.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-03-03-camara-pl-3879-2024-2462004-35",
+   "data": "2026-03-03",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462004",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Estabelece o reajuste dos vencimentos\nbásicos dos cargos efetivos, dos cargos\nem comissão e das funções\ncomissionadas dos servidores do\nMinistério Público da União e do\nConselho Nacional do Ministério\nPúblico; define a Polícia Institucional do\nMinistério Público da União como a\nunidade administrativa responsável pelas\natividades de segurança institucional; e\naltera a Lei nº 13.316, de 20 de julho de\n2016, para modificar a nomenclatura dos\nTécnicos do Ministério Público da União\nque exercem as funções de segurança\ninstitucional.\n\nO Congresso Nacional decreta:\n\nArt. 1º Os valores dos vencimentos básicos dos cargos efetivos, dos cargos em\ncomissão e das funções comissionadas dos servidores do Ministério Público da União e do\nConselho Nacional do Ministério Público ficam reajustados da seguinte forma, em parcelas\nsucessivas e cumulativas:\nI – 8% (oito por cento), a partir de 1º de julho de 2026;\nII – 8% (oito por cento), a partir de 1º de julho de 2027;\nIII – 8% (oito por cento), a partir de 1º de julho de 2028.\nParágrafo único. A partir de 1º de julho de 2026, os Anexos III, IV, V e VI da\nLei nº 13.316, de 20 de julho de 2016, passam a vigorar, respectivamente, na forma dos\nAnexos I, II, III e IV desta Lei.\nArt. 2º O art. 27 da Lei nº 13.316, de 20 de julho de 2016, passa a vigorar com\nas seguintes alterações:\n“Art. 27. ..............................................................................................\n§ 1º Aos servidores do Ministério Público da União cujas atribuições\nestejam relacionadas às funções de segurança será conferida a\ndenominação de Inspetor e Agente de Polícia Institucional, para fins de\nidentificação funcional, nos termos do regulamento.\n.....................................................................................................................\n§ 3º A Polícia Institucional do Ministério Público da União é a\nunidade administrativa responsável pelas atividades de segurança\ninstitucional, cuja estrutura será definida em regulamento.” (NR)\n\nArt. 3º Fica revogado o Anexo II da Lei nº 13.316, de 20 de julho de 2016, com\nefeitos a partir de 1º de julho de 2026.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nHall/pl24-3879sanção\n\nANEXO I\n(Anexo III da Lei nº 13.316, de 20 de julho de 2016)\n\nVENCIMENTO BÁSICO\nCARGO CLASSE PADRÃO A partir de A partir de A partir de\n1º/7/2026 1º/7/2027 1º/7/2028\n13 10.035,51 10.838,35 11.705,42\n12 9.743,22 10.522,68 11.364,49\nC 11 9.459,43 10.216,18 11.033,48\n10 9.183,91 9.918,62 10.712,11\n9 8.916,43 9.629,74 10.400,12\n8 8.435,59 9.110,44 9.839,27\nANALISTA 7 8.189,89 8.845,08 9.552,69\nB 6 7.951,36 8.587,47 9.274,47\n5 7.719,75 8.337,33 9.004,32\n4 7.494,93 8.094,52 8.742,09\n3 7.090,74 7.658,00 8.270,64\nA 2 6.884,20 7.434,94 8.029,73\n1 6.683,70 7.218,39 7.795,87\n13 6.116,55 6.605,87 7.134,34\n12 5.938,39 6.413,46 6.926,54\nC 11 5.765,43 6.226,66 6.724,80\n10 5.597,51 6.045,31 6.528,94\n9 5.434,45 5.869,21 6.338,74\n8 5.141,40 5.552,72 5.996,93\nTÉCNICO 7 4.991,65 5.390,98 5.822,26\nB 6 4.846,27 5.233,98 5.652,69\n5 4.705,12 5.081,53 5.488,05\n4 4.568,07 4.933,51 5.328,19\n3 4.321,73 4.667,47 5.040,86\nA 2 4.195,86 4.531,53 4.894,06\n1 4.073,63 4.399,52 4.751,48\n\nANEXO II\n(Anexo IV da Lei nº 13.316, de 20 de julho de 2016)\n\nFUNÇÃO DE VALORES INTEGRAIS\nCONFIANÇA\nA partir de A partir de A partir de\n1º/7/2026 1º/7/2027 1º/7/2028\nFC-3 2.176,91 2.351,07 2.539,15\nFC-2 1.526,19 1.648,29 1.780,15\nFC-1 1.312,57 1.417,57 1.530,98\n\nANEXO III\n(Anexo V da Lei nº 13.316, de 20 de julho de 2016)\n\nVALORES INTEGRAIS\nCARGO EM\nCOMISSÃO A partir de A partir de A partir de\n1º/7/2026 1º/7/2027 1º/7/2028\nCC-7 18.812,93 20.317,96 21.943,40\nCC-6 16.665,13 17.998,35 19.438,21\nCC-5 14.659,71 15.832,49 17.099,09\nCC-4 11.870,00 12.819,61 13.845,17\nCC-3 7.061,39 7.626,30 8.236,40\nCC-2 6.390,68 6.901,94 7.454,09\nCC-1 4.458,57 4.815,26 5.200,48\n\nANEXO IV\n(Anexo VI da Lei nº 13.316, de 20 de julho de 2016)\n\nVALORES INTEGRAIS\nCARGOS DE NATUREZA\nESPECIAL A partir de A partir de A partir de\n1º/7/2026 1º/7/2027 1º/7/2028\nSecretário-Geral do 19.753,60 21.333,89 23.040,60\nMinistério Público da União\nChefe de Gabinete do 19.753,60 21.333,89 23.040,60\nProcurador-Geral da\nRepública\nSecretário-Geral do Conselho 19.753,60 21.333,89 23.040,60\nNacional do Ministério\nPúblico",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e3bec99f-21e0-4a34-89cb-9e83d99f5015",
+ "fonte_texto_rotulo": "Autógrafo - PL 3879/2024 (19/03/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 4346,
+ "sha256_texto": "b32c0d35aa4c35d09be1d77d27029fcb7292ca650a36a0720cb2cd49014575b6"
+}

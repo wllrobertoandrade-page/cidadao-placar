@@ -1,0 +1,114 @@
+{
+ "dispositivo": "PL 2.969/2022",
+ "slug": "pl-2969-2022",
+ "sigla": "PL",
+ "numero": 2969,
+ "ano": 2022,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2023-03-21-camara-pl-2969-2022-2342228-52"
+ ],
+ "titulo_simples": "Dispõe sobre a transformação de cargos de Analista do Ministério Público da União em cargos de Procurador de Justiça Militar, de Promotor de Justiça Militar e em cargos em comissão",
+ "ementa_oficial": "Dispõe sobre a transformação de cargos de Analista do Ministério Público da União em cargos de Procurador da Justiça Militar, em cargos de Promotor da Justiça Militar e em cargos em comissão que especifica, no âmbito do Ministério Público Militar; e altera a Lei nº 13.316, de 20 de julho de 2016.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-2969-2022",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 2969/2022 (05/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9c8ce1ba-7445-4d21-a200-c6e49466ba4b"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF239178465438 (24/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6a8b0c86-fec0-4f7d-8e5c-544948d0149d"
+  },
+  {
+   "rotulo": "PL 2969/2022 (23/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/79065819-c28c-4811-b9de-a146b8a0c6f5"
+  },
+  {
+   "rotulo": "Ofício - SF233854125329 (24/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aae216df-5180-4106-b515-f259fec4fa23"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF232970983583 (10/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ec790206-271c-4d5b-b14e-3fd37aa27759"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF234290937707 (26/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3aeef3dc-3677-42fd-a6ce-966225b57502"
+  },
+  {
+   "rotulo": "P.S 18/2023 - CCJ (26/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/27fb5bda-459a-4b88-a006-f05c9ab32261"
+  },
+  {
+   "rotulo": "REQ 8/2023 - CCJ (26/04/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/221720b2-f288-4f3f-9124-6cb157a9b8f7"
+  },
+  {
+   "rotulo": "Minuta - SF234812504950 (04/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a49d8773-53f1-4224-8ed1-bb210e1987fd"
+  },
+  {
+   "rotulo": "MPSF 60/2023 (05/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c48e5703-ae60-4caa-a508-b1ec6bb89e44"
+  },
+  {
+   "rotulo": "OFSF 297/2023 (05/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/56e96164-2ace-4820-95e2-81cce3a3379b"
+  },
+  {
+   "rotulo": "OFSF 298/2023 (05/05/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/074ffdb4-7a20-41b3-8faf-a3b0e8fe2825"
+  },
+  {
+   "rotulo": "MSG 727/2023 - Presidência da República (28/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/842b6747-94ea-47a3-9003-527cb002bec1"
+  },
+  {
+   "rotulo": "OF. 1012/2023 - Casa Civil (28/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ed298477-925e-490d-9463-379d22d982d3"
+  },
+  {
+   "rotulo": "OFCN 35/2024 (06/02/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c6ff7d6a-f6e1-43d3-b17b-a1828f340505"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 14.591 de 25/05/2023",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14591.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2023-03-21-camara-pl-2969-2022-2342228-52",
+   "data": "2023-03-21",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2342228",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "L14591\n\nPresidência\nda República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n14.591, DE 25 DE MAIO DE 2023\n\nMensagem de\nveto\n\n(Promulgação partes vetadas)\n\nDispõe sobre a transformação de cargos de Analista do Ministério Público\nda União em cargos de Procurador da Justiça Militar, em cargos de\nPromotor da Justiça Militar e em cargos em comissão que especifica, no\nâmbito do Ministério Público Militar; e altera a Lei nº 13.316, de 20 de\njulho de 2016 .\n\nO PRESIDENTE DA REPÚBLICA\nFaço\nsaber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:\n\nArt. 1º Ficam transformados 23 (vinte e três) cargos\nvagos de Analista do Ministério Público da União em 4 (quatro) cargos de\nProcurador da Justiça Militar, em 2 (dois) cargos de Promotor da Justiça\nMilitar e em 17 (dezessete) cargos em comissão código CC-1, no âmbito do\nMinistério Público Militar.\n\nParágrafo único. Os cargos em comissão de que trata o caput deste\nartigo serão preenchidos apenas por servidores efetivos.\n\nArt. 2º (VETADO).\n\nArt. 2º Os cargos de Analista e de Técnico do\nMinistério Público da União, ambos do quadro de pessoal efetivo do\nMinistério Público da União, são essenciais à atividade jurisdicional.\n(Promulgação partes vetadas)\n\nArt. 3º (VETADO).\n\nArt. 3º A\nLei nº 13.316, de 20 de\njulho de 2016 , passa a vigorar com as seguintes alterações:\n(Promulgação partes vetadas)\n\n‘Art. 2º\n.........................................................................................................................\n\n.............................................................................................................................................\n\nII -\nTécnico do Ministério Público da União, de nível superior.\n\n...................................................................................................................................’\n(NR)\n\n‘Art. 7º\n.........................................................................................................................\n\n.............................................................................................................................................\n\nII -\npara o cargo de Técnico, diploma de conclusão de curso superior, em\nnível de graduação, observada a disposição do parágrafo único do\nart. 3º desta Lei.\n\n...................................................................................................................................’\n(NR)\n\n‘Art. 15.\n........................................................................................................................\n\n.............................................................................................................................................\n\n§ 5º\nOs Técnicos do Ministério Público da União e do Conselho Nacional do\nMinistério Público que fizerem jus ao AQ em razão da aplicação do\ninciso IV do caput deste artigo terão a parcela\nautomaticamente transformada em Vantagem Pessoal Nominalmente\nIdentificada (VPNI), no valor de 5% (cinco por cento) sobre o\nvencimento básico do cargo efetivo do servidor.\n\n§ 6º A\nVPNI a que se refere o § 5º deste artigo será absorvida quando o\nservidor que a perceber enquadrar-se nos incisos I, II e III do\ncaput deste artigo.’ (NR)\n\n‘ Art.\n24 . As VPNIs de caráter permanente, incorporadas aos\nvencimentos, aos proventos e às pensões dos servidores do Ministério\nPúblico da União e do Conselho Nacional do Ministério Público,\ninclusive aquelas derivadas da incorporação de quintos ou décimos de\nfunção comissionada entre abril de 1998 e setembro de 2001, não\nserão reduzidas, absorvidas ou compensadas pelo reajuste dos anexos\ndesta Lei.’(NR)\n\n‘Art. 29\n.........................................................................................................................\n\n§ 1º\n...............................................................................................................................\n\n.............................................................................................................................................\n\nII\n- Técnico do Conselho Nacional do Ministério Público, de nível\nsuperior.\n\n..................................................................................................................................’\n(NR)”\n\nArt. 4º As despesas resultantes da execução desta Lei\ncorrerão à conta das dotações consignadas ao Ministério Público da União no\norçamento geral da União.\n\nParágrafo único. O provimento dos cargos criados por esta Lei observará o\ndisposto no § 1º\ndo art. 169 da Constituição Federal.\n\nArt.\n5º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, 25 de maio de 2023; 202º da Independência e 135º da República.\n\nLUIZ\nINÁCIO LULA DA SILVA\n\nFernando Haddad\n\nEsther Dweck\n\nFlávio Dino de Castro e Costa\n\nSimone Nassar Tebet\n\nFlavio José Roman\n\nEste texto não substitui o\npublicado no DOU de 26.5.2023.\n\n*\n\nPresidência\nda República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n14.591, DE 25 DE MAIO DE 2023\n\nDispõe sobre a transformação de cargos de Analista do Ministério Público\nda União em cargos de Procurador da Justiça Militar, em cargos de\nPromotor da Justiça Militar e em cargos em comissão que especifica, no\nâmbito do Ministério Público Militar; e altera a Lei nº 13.316, de 20 de\njulho de 2016 .\n\nO PRESIDENTE DA REPÚBLICA\nFaço saber que o Congresso Nacional decreta e eu promulgo, nos termos do\nparágrafo 5 o do art. 66 da Constituição Federal, as\nseguintes partes vetadas da Lei n o 14.591, de 25 de maio\nde 2023:\n\n“Art. 2º Os cargos de Analista e de Técnico do Ministério Público da União,\nambos do quadro de pessoal efetivo do Ministério Público da União, são\nessenciais à atividade jurisdicional.”\n\n“Art. 3º A Lei nº\n13.316, de 20 de julho de 2016, passa a vigorar com as seguintes alterações:\n\n‘Art. 2º\n.........................................................................................................................\n\n.............................................................................................................................................\n\nII - Técnico do\nMinistério Público da União, de nível superior.\n\n...................................................................................................................................’\n(NR)\n\n‘Art. 7º\n.........................................................................................................................\n\n.............................................................................................................................................\n\nII - para o cargo\nde Técnico, diploma de conclusão de curso superior, em nível de graduação,\nobservada a disposição do parágrafo único do art. 3º desta Lei.\n\n...................................................................................................................................’\n(NR)\n\n‘Art. 15.\n........................................................................................................................\n\n.............................................................................................................................................\n\n§ 5º Os Técnicos\ndo Ministério Público da União e do Conselho Nacional do Ministério Público\nque fizerem jus ao AQ em razão da aplicação do inciso IV do caput\ndeste artigo terão a parcela automaticamente transformada em Vantagem\nPessoal Nominalmente Identificada (VPNI), no valor de 5% (cinco por cento)\nsobre o vencimento básico do cargo efetivo do servidor.\n\n§ 6º A VPNI a que\nse refere o § 5º deste artigo será absorvida quando o servidor que a\nperceber enquadrar-se nos incisos I, II e III do caput deste artigo.’\n(NR)\n\n‘Art. 24. As\nVPNIs de caráter permanente, incorporadas aos vencimentos, aos proventos e\nàs pensões dos servidores do Ministério Público da União e do Conselho\nNacional do Ministério Público, inclusive aquelas derivadas da incorporação\nde quintos ou décimos de função comissionada entre abril de 1998 e setembro\nde 2001, não serão reduzidas, absorvidas ou compensadas pelo reajuste dos\nanexos desta Lei.’(NR)\n\n‘Art. 29\n.........................................................................................................................\n\n§ 1º\n...............................................................................................................................\n\n.............................................................................................................................................\n\nII - Técnico do\nConselho Nacional do Ministério Público, de nível superior.\n\n..................................................................................................................................’\n(NR)”\n\nBrasília, 26 de dezembro de 2023; 202 o   da Independência e\n135 o   da República.",
+ "versao_selo": "Lei nº 14.591 de 25/05/2023 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14591.htm",
+ "fonte_texto_rotulo": "Lei nº 14.591 de 25/05/2023",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 8767,
+ "sha256_texto": "b52a0732c9e6501784601673bf69138325d3e87589bd23dcb04f04752a585215"
+}

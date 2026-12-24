@@ -1,0 +1,106 @@
+{
+ "dispositivo": "PL 5.711/2023",
+ "slug": "pl-5711-2023",
+ "sigla": "PL",
+ "numero": 5711,
+ "ano": 2023,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2023-12-13-camara-pl-5711-2023-2406760-34"
+ ],
+ "titulo_simples": "Dispõe sobre a atuação do Tribunal de Contas da União como membro do Conselho de Auditores da Organização das  Nações Unidas.",
+ "ementa_oficial": "Dispõe sobre a atuação do Tribunal de Contas da União como membro do Conselho de Auditores da Organização das Nações Unidas.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-5711-2023",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 5711/2023 (27/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ecf1ff63-73ec-4ce9-95dc-1acf96a0cba6"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF239423884440 (20/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a2a03b10-2297-482f-8bea-b30a4f70abec"
+  },
+  {
+   "rotulo": "PL 5711/2023 (19/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/eaa06272-f766-418e-8ead-0ac62b96cbd4"
+  },
+  {
+   "rotulo": "P.S 241/2023 - PLEN (20/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cb8f54dd-19e3-461d-907e-7a8395a8e63c"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF239777878799 (20/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bccb9bf2-c2b1-4895-a7d8-cccc28ddb86f"
+  },
+  {
+   "rotulo": "RQS 1123/2023 (20/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0efe0012-e148-4fe5-91be-0539f9fcb0b6"
+  },
+  {
+   "rotulo": "MPSF 366/2023 (26/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c6fa1c39-7ec2-4e3a-98f4-07388cbaeb7f"
+  },
+  {
+   "rotulo": "OFSF 1367/2023 (26/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ee02c25a-4502-4ab1-9508-7d65202d4d77"
+  },
+  {
+   "rotulo": "OFSF 1368/2023 (26/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bd169081-2489-4ae7-8334-b88757455f04"
+  },
+  {
+   "rotulo": "Minuta - SF235616536787 (26/12/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/80188f67-2434-4e8f-a1d9-b56889ffab34"
+  },
+  {
+   "rotulo": "MSG 16/2024 - Presidência da República (10/01/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a8072e4b-da7c-46bb-8d49-9f6f36ed54d6"
+  },
+  {
+   "rotulo": "OF. 17/2024 - Casa Civil (11/01/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f4e6ccee-ffcd-4e61-b084-613a48a10714"
+  },
+  {
+   "rotulo": "OFSF 6/2024 (06/02/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7ef7ea7a-d736-4fe4-a2ef-f4cc90727673"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 14.804 de 10/01/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14804.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2023-12-13-camara-pl-5711-2023-2406760-34",
+   "data": "2023-12-13",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406760",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "L14804\n\nPresidência da República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n14.804, DE 10 DE JANEIRO DE 2024\n\nDispõe sobre a atuação do Tribunal de Contas da União (TCU) como membro\ndo Conselho de Auditores da Organização das Nações Unidas (ONU) .\n\nO PRESIDENTE DA REPÚBLICA\nFaço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:\n\nArt. 1º  Fica o Presidente do Tribunal de Contas da União\n(TCU) autorizado a atuar como membro do Conselho de Auditores da Organização\ndas Nações Unidas (ONU) durante o mandato para o qual o Brasil foi eleito\npela Assembleia Geral da ONU.\n\nParágrafo único. A atuação do Presidente do TCU no Conselho de Auditores da\nONU dar-se-á sem prejuízo de suas atribuições e obedecerá ao disposto nos\nregulamentos da ONU.\n\nArt. 2º A atuação de auditores federais de controle\nexterno do TCU em serviço no exterior, no desempenho das atribuições de\nDiretor de Auditoria Externa e de Diretor-Adjunto de Auditoria Externa, terá\ncomo base, no que couber, as regras de retribuição e os direitos previstos\nna Lei nº 5.809, de 10 de outubro de 1972 .\n\nArt. 3º Fica o TCU autorizado a criar temporariamente, no\nseu quadro de pessoal, funções de confiança (FC) escalonadas de FC-3 a FC-5,\na partir do bloqueio de cargos efetivos.\n\nParágrafo único. As funções a que se refere o caput deste artigo\ndevem ser exercidas exclusivamente por servidores ocupantes de cargo de\nprovimento efetivo da Secretaria do TCU e ser extintas ao final do mandato\ndo Presidente do TCU como membro do Conselho de Auditores da ONU.\n\nArt. 4º O Presidente do TCU fica autorizado a\nsolicitar, mediante acordo de cooperação ou instrumento congênere,\nservidores ocupantes de cargo efetivo da Controladoria-Geral da União e dos\ntribunais de contas dos Estados, do Distrito Federal e dos Municípios para\natuar nas auditorias da ONU.\n\nParágrafo único. Ficam assegurados aos servidores a que se refere o caput\ndeste artigo todos os direitos e vantagens a que fazem jus no órgão de\norigem, considerado o período de participação nas auditorias da ONU, para\ntodos os efeitos da vida funcional, como efetivo exercício no cargo que\nocupem no órgão de origem.\n\nArt. 5º O TCU editará atos de sua competência para\ndisciplinar a matéria no âmbito de suas atribuições.\n\nArt. 6º Esta Lei entra em vigor na data de sua\npublicação.\n\nBrasília, 10 de janeiro de 2024; 203 o da Independência e\n136 o da República.\n\nLUIZ\nINÁCIO LULA DA SILVA\n\nMauro Luiz Iecker Vieira\n\nFlavio José Roman\n\nEste texto não substitui o publicado no DOU de\n11.1.2024.\n\n*",
+ "versao_selo": "Lei nº 14.804 de 10/01/2024 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14804.htm",
+ "fonte_texto_rotulo": "Lei nº 14.804 de 10/01/2024",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 2550,
+ "sha256_texto": "2d3a4b1e5fc87549ea2bab246469d02b5d74aca36be7f760d6eff451e1899174"
+}

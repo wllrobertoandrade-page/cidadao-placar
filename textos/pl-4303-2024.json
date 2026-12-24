@@ -1,0 +1,114 @@
+{
+ "dispositivo": "PL 4.303/2024",
+ "slug": "pl-4303-2024",
+ "sigla": "PL",
+ "numero": 4303,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2025-04-22-camara-pl-4303-2024-2467641-34"
+ ],
+ "titulo_simples": "Transforma cargos vagos da carreira de Técnico Judiciário em novos cargos da carreira de Analista Judiciário no Quadro Permanente do Superior Tribunal de Justiça.",
+ "ementa_oficial": "Transforma cargos vagos da carreira de Técnico Judiciário em novos cargos da carreira de Analista Judiciário no quadro permanente do Superior Tribunal de Justiça.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4303-2024",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 4303/2024 (01/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8fe57ec0-ebb4-45d8-a9fc-12a62b77ecfe"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF253721217850 (25/04/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fdd01e3c-400a-4dd0-b325-25c578d91bd6"
+  },
+  {
+   "rotulo": "PL 4303/2024 (24/04/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/631b1bb7-411c-447d-b209-eb3b41d57184"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF251690615261 (10/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/47bd074b-0268-4497-9031-e5ba863114ab"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF251602619869 (01/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a480d00e-4cd0-4970-bb39-2bb9e8494de4"
+  },
+  {
+   "rotulo": "P.S 16/2025 - CCJ (01/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0ad4deb5-c17f-4099-9efd-8c79617e4a1f"
+  },
+  {
+   "rotulo": "MPSF 94/2025 (01/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ba6cbfe3-d909-4686-9fd1-c76f7ca9a6ff"
+  },
+  {
+   "rotulo": "OFSF 559/2025 (01/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3110d102-4ccd-4805-883a-7e5226a66344"
+  },
+  {
+   "rotulo": "OFSF 560/2025 (01/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fe837589-a669-4d2a-beec-76fb110243fe"
+  },
+  {
+   "rotulo": "REQ 15/2025 - CCJ (01/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/35c3ec66-a1bf-4414-9429-23bbf82b06dd"
+  },
+  {
+   "rotulo": "Minuta - SF259366494050 (01/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/103fb943-0d8b-4c57-84e3-eff9cf0c6f61"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF256232519052 (22/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/af081992-c0ab-4ed7-9a7d-34c1c7d6a694"
+  },
+  {
+   "rotulo": "MSG 979/2025 - Presidência da República (22/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b0daa9dd-6f5f-4ebc-a57d-a84bf682b01a"
+  },
+  {
+   "rotulo": "OF. 1135/2025 - Casa Civil (23/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/88e98830-3f3e-4945-b342-ef9ab74d9f2e"
+  },
+  {
+   "rotulo": "OFSF 673/2025 (04/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f5395c8b-b1d2-4c46-a82b-fe2c98ff0d09"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.173 de 22/07/2025",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15173.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2025-04-22-camara-pl-4303-2024-2467641-34",
+   "data": "2025-04-22",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467641",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Transforma cargos vagos da carreira de\nTécnico Judiciário em novos cargos da\ncarreira de Analista Judiciário no quadro\npermanente do Superior Tribunal de\nJustiça.\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei transforma cargos vagos da carreira de Técnico Judiciário em\nnovos cargos da carreira de Analista Judiciário no quadro permanente do Superior Tribunal\nde Justiça.\nArt. 2º Ficam transformados no quadro permanente do Superior Tribunal de\nJustiça 104 (cento e quatro) cargos vagos de provimento efetivo da carreira de Técnico\nJudiciário em 63 (sessenta e três) novos cargos de provimento efetivo da carreira de\nAnalista Judiciário, sem aumento de despesas.\nParágrafo único. O Presidente do Superior Tribunal de Justiça fica autorizado,\naté 31 de dezembro de 2026, a transformar até 150 (cento e cinquenta) cargos\nremanescentes de provimento efetivo da carreira de Técnico Judiciário que vierem a vagar\nem cargos de provimento efetivo da carreira de Analista Judiciário, observada a proporção\nprevista no caput deste artigo, desde que a medida não implique aumento de despesa.\nArt. 3º O Superior Tribunal de Justiça expedirá as instruções necessárias à\naplicação desta Lei.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nHall/pl24-4303sanção",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8fe57ec0-ebb4-45d8-a9fc-12a62b77ecfe",
+ "fonte_texto_rotulo": "Autógrafo - PL 4303/2024 (01/07/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1350,
+ "sha256_texto": "23544353e325cdda4d308f4cd51623fc33c8a397c192676e2807ad6841fff02d"
+}

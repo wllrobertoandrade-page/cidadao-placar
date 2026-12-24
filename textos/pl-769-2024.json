@@ -1,0 +1,116 @@
+{
+ "dispositivo": "PL 769/2024",
+ "slug": "pl-769-2024",
+ "sigla": "PL",
+ "numero": 769,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2025-10-21-senado-pl-769-2024-7016",
+  "2025-07-08-camara-pl-769-2024-2421211-88"
+ ],
+ "titulo_simples": "Cria funções comissionadas e cargos de provimento efetivo da carreira de Técnico Judiciário - Área Administrativa - Agente da Polícia Judicial no quadro de pessoal do Supremo Tribu",
+ "ementa_oficial": "Cria funções comissionadas e cargos de provimento efetivo da carreira de Técnico Judiciário - Área Administrativa - Agente da Polícia Judicial no quadro de pessoal do Supremo Tribunal Federal.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-769-2024",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 769/2024 (21/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4ab67eef-5930-49c8-9ee4-8237c9b764da"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF251433992434 (11/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0cfcd453-19d7-4552-a076-7a5aefc3b799"
+  },
+  {
+   "rotulo": "PL 769/2024 (11/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/88706b10-0369-4480-9d7e-2e3968f7fceb"
+  },
+  {
+   "rotulo": "RQS 782/2025 (20/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7d17cc60-e04d-4baf-94f5-24acee5920ab"
+  },
+  {
+   "rotulo": "OFSF 1009/2025 (21/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3b8a9fb3-c9d5-4f79-9baf-45aef887dbbb"
+  },
+  {
+   "rotulo": "P.S 144/2025 - PLEN (21/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cccd9e94-0098-4390-bf77-ade8e0b0becc"
+  },
+  {
+   "rotulo": "OFSF 1008/2025 (21/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4d4b65d4-cc00-4a94-9ab5-3a86d66c155e"
+  },
+  {
+   "rotulo": "MPSF 246/2025 (21/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1a1f79b7-cb91-45a9-b5de-a5f8f68b03db"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF257878741720 (21/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3585bfff-c1f0-4ce9-8b84-559b37809f95"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF251470249086 (21/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0e35cd32-546f-477d-872f-988e36e4bb0b"
+  },
+  {
+   "rotulo": "Minuta - SF252477305547 (21/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8158f67b-c8ea-458b-b6e4-621a9b35f438"
+  },
+  {
+   "rotulo": "MSG 1664/2025 - Presidência da República (05/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5b5b68a7-c5e7-46fb-a13c-25b594f81cd9"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF257826070171 (05/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c37ea8b0-f9eb-409b-85cb-c02009a8a978"
+  },
+  {
+   "rotulo": "OF. 1903/2025 - Casa Civil (10/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/316a480d-4563-4b35-b294-58ea669e2768"
+  },
+  {
+   "rotulo": "OFSF 1094/2025 (11/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c0bfee1f-d36e-4b6d-af9d-b0c14d645c36"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.253 de 05/11/2025",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15253.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2025-07-08-camara-pl-769-2024-2421211-88",
+   "data": "2025-07-08",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421211",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Cria funções comissionadas e cargos de\nprovimento efetivo da carreira de\nTécnico Judiciário – Área\nAdministrativa - Agente da Polícia\nJudicial no quadro de pessoal do\nSupremo Tribunal Federal.\n\nO Congresso Nacional decreta:\n\nArt. 1º Ficam criadas no quadro de pessoal do Supremo Tribunal Federal 160\n(cento e sessenta) funções comissionadas de nível FC-6.\nArt. 2º Ficam criados no quadro de pessoal do Supremo Tribunal Federal 40\n(quarenta) cargos de Técnico Judiciário - Área Administrativa - Agente da Polícia Judicial,\npertencentes à carreira dos servidores do Poder Judiciário da União.\nArt. 3º As despesas decorrentes da aplicação desta Lei correrão à conta das\ndotações orçamentárias consignadas ao Supremo Tribunal Federal no orçamento geral da\nUnião.\nParágrafo único. A criação das funções a que se refere o art. 1º desta Lei será\nimplementada no exercício financeiro do ano de 2025 e seguintes, em conformidade com\no anexo próprio da lei orçamentária anual e condicionada à sua expressa autorização, nos\ntermos da respectiva lei de diretrizes orçamentárias.\nArt. 4º A implementação do disposto nesta Lei observará o previsto no art. 169\nda Constituição Federal e as normas pertinentes da Lei Complementar nº 101, de 4 de maio\nde 2000 (Lei de Responsabilidade Fiscal).\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nivb/pl24-769sanção",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4ab67eef-5930-49c8-9ee4-8237c9b764da",
+ "fonte_texto_rotulo": "Autógrafo - PL 769/2024 (21/10/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1443,
+ "sha256_texto": "d3c876b73755633c0da6ebedfadf57fc7f1500cf9abf9b80c06342947a0282dd"
+}

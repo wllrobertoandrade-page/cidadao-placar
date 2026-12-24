@@ -1,0 +1,110 @@
+{
+ "dispositivo": "PL 3.540/2026",
+ "slug": "pl-3540-2026",
+ "sigla": "PL",
+ "numero": 3540,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2026-08-13-camara-pl-3540-2026-2637883-17"
+ ],
+ "titulo_simples": "Altera a Lei nº 7.689, de 15 de dezembro de 1988, e a Lei nº 8.981, de 20 de janeiro de 1995, para fixar alíquota de Contribuição Social sobre Lucro Líquido – CSLL das sociedades r",
+ "ementa_oficial": "Altera a Lei nº 7.689, de 15 de dezembro de 1988, a Lei nº 9.249, de 26 de dezembro de 1995, e a Lei nº 9.430, de 27 de dezembro de 1996, para fixar a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) das sociedades resseguradoras locais e para afastar a incidência do adicional do Imposto sobre a Renda da Pessoa Jurídica (IRPJ) sobre essas sociedades, e dispõe sobre a compensação de prejuízos fiscais e de bases de cálculo negativas da CSLL por elas apurados.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-3540-2026",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 3540/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c6778fcc-b1a7-47b2-9e72-1badb79fe2fb"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF263165831338 (13/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/16b56a7a-ff72-4668-89b8-26b7d2bc9a25"
+  },
+  {
+   "rotulo": "PL 3540/2026 (13/08/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dcbab03b-6620-4dfd-8518-cc68fbd7c4bc"
+  },
+  {
+   "rotulo": "P.S 201/2026 - PLEN (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/566126ff-a5d7-4d43-8697-c06e42155c28"
+  },
+  {
+   "rotulo": "RQS 669/2026 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ae2c487c-d35b-44a3-ba50-608d7938501d"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF268908518303 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8a3337be-b86f-4365-9f94-65be5afecc62"
+  },
+  {
+   "rotulo": "OFSF 1295/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/60f89b02-cd03-46ad-8f3c-6eea7202d631"
+  },
+  {
+   "rotulo": "MPSF 228/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/beaba12b-fc40-4306-842e-abaec2748877"
+  },
+  {
+   "rotulo": "OFSF 1296/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/332ac13a-b335-406a-8900-f4c4e1da2feb"
+  },
+  {
+   "rotulo": "Minuta - SF262460992575 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5a5b5444-7117-4920-98d4-5527e41ff153"
+  },
+  {
+   "rotulo": "MSG 789/2026 - Presidência da República (28/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7434b8ae-cb91-4a6b-ae4b-5075aef35e30"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF264847009707 (28/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b4f1e8e5-be22-48ba-9a62-6e938c4e02bc"
+  },
+  {
+   "rotulo": "OF. 873/2026 - Casa Civil (29/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2bd84c97-689d-4314-ba46-cebdcbfdcbf5"
+  },
+  {
+   "rotulo": "OFSF 1398/2026 (30/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/adfe1628-7d93-49b3-9749-2368e038512b"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.525 de 28/09/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15525.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-08-13-camara-pl-3540-2026-2637883-17",
+   "data": "2026-08-13",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637883",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 7.689, de 15 de dezembro\nde 1988, a Lei nº 9.249, de 26 de\ndezembro de 1995, e a Lei nº 9.430, de\n27 de dezembro de 1996, para fixar a\nalíquota da Contribuição Social sobre o\nLucro Líquido (CSLL) das sociedades\nresseguradoras locais e para afastar a\nincidência do adicional do Imposto sobre\na Renda da Pessoa Jurídica (IRPJ) sobre\nessas sociedades, e dispõe sobre a\ncompensação de prejuízos fiscais e de\nbases de cálculo negativas da CSLL por\nelas apurados.\n\nO Congresso Nacional decreta:\n\nArt. 1º Esta Lei fixa a alíquota da Contribuição Social sobre o Lucro Líquido\n(CSLL) das sociedades resseguradoras locais, afasta a incidência do adicional do Imposto\nsobre a Renda da Pessoa Jurídica (IRPJ) sobre essas sociedades e dispõe sobre a\ncompensação de seus prejuízos fiscais e bases de cálculo negativas da CSLL, com vistas à\ncorreção de assimetria tributária e ao fortalecimento do mercado ressegurador nacional.\nArt. 2º O art. 3º da Lei nº 7.689, de 15 de dezembro de 1988, passa a vigorar\ncom a seguinte redação:\n“Art. 3º ....................................................................................................\nI – 15% (quinze por cento), no caso das pessoas jurídicas de seguros\nprivados, ressalvado o disposto no inciso V deste artigo, e das referidas nos\nincisos II, III, V, VI, VII, IX e X do § 1º do art. 1º da Lei Complementar\nnº 105, de 10 de janeiro de 2001;\n..........................................................................................................................\nV – 9% (nove por cento), no caso das sociedades resseguradoras locais\nde que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15\nde janeiro de 2007.\n...............................................................................................................” (NR)\nArt. 3º O art. 3º da Lei nº 9.249, de 26 de dezembro de 1995, passa a vigorar\nacrescido do seguinte § 5º:\n“Art.3º......................................................................................................\n..........................................................................................................................\n§ 5º O disposto no § 1º não se aplica às sociedades resseguradoras locais\nde que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15\nde janeiro de 2007.” (NR)\n\nArt. 4º O art. 2º da Lei nº 9.430, de 27 de dezembro de 1996, passa a vigorar\nacrescido do seguinte § 5º:\n“Art.2º......................................................................................................\n..........................................................................................................................\n§ 5º O disposto no § 2º não se aplica às sociedades resseguradoras locais\nde que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15\nde janeiro de 2007.” (NR)\nArt. 5º Os limites de 30% (trinta por cento) previstos nos arts. 42 e 58 da Lei\nnº 8.981, de 20 de janeiro de 1995, e nos arts. 15 e 16 da Lei nº 9.065, de 20 de junho de\n1995, não se aplicam à compensação de prejuízos fiscais e de bases de cálculo negativas\nda CSLL que, apurados pelas sociedades resseguradoras locais de que trata o inciso I do\ncaput do art. 4º da Lei Complementar nº 126, de 15 de janeiro de 2007, não tenham sido\nintegralmente compensados no prazo de 3 (três) anos contados de sua apuração.\nParágrafo único. O disposto no caput aplica-se inclusive aos prejuízos fiscais e\nàs bases de cálculo negativas apurados anteriormente à data de publicação desta Lei e ainda\nnão integralmente compensados.\nArt. 6º Esta Lei entra em vigor na data de sua publicação, produzindo efeitos:\nI – quanto aos arts. 2º e 5º, a partir de 1º de janeiro de 2027; e\nII – quanto aos arts. 3º e 4º, a partir de 1º de janeiro de 2030.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\ngsl/pl26-3540sanção",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c6778fcc-b1a7-47b2-9e72-1badb79fe2fb",
+ "fonte_texto_rotulo": "Autógrafo - PL 3540/2026 (04/09/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 3878,
+ "sha256_texto": "032539e843e40838b5c64ef912010aab94634f8fcca6a94bd7b145b900c1e58c"
+}

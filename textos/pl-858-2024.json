@@ -1,0 +1,106 @@
+{
+ "dispositivo": "PL 858/2024",
+ "slug": "pl-858-2024",
+ "sigla": "PL",
+ "numero": 858,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2024-07-11-camara-pl-858-2024-2447183-59"
+ ],
+ "titulo_simples": "Dispõe sobre a criação do Fundo de Investimento em Infraestrutura Social (FIIS) e altera a Medida Provisória nº 2.156-5, de 24 de agosto de 2001, para autorizar os agentes operador",
+ "ementa_oficial": "Dispõe sobre a criação do Fundo de Investimento em Infraestrutura Social – FIIS.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-858-2024",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 858/2024 (08/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e957d23e-0ee6-4176-9ce7-5e3a933b4935"
+  },
+  {
+   "rotulo": "Texto final revisado - Projeto de Lei Ordinária - SF246887976909 (27/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/69907ec8-529c-4822-b6ee-4cd0a90d17b5"
+  },
+  {
+   "rotulo": "Texto final da Comissão - Projeto de Lei Ordinária - SF246421373208 (18/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/69d42714-d9ae-4009-ac27-3bdc158803aa"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF240744906051 (19/03/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/08cde8af-b960-4ca0-8bbd-e385756f76e1"
+  },
+  {
+   "rotulo": "PL 858/2024 (19/03/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aa60ac65-e2f3-42a4-af85-862b17ace296"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF241201489111 (21/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/58a89000-e900-4dbb-98d5-b15edcedfee5"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF248622746740 (05/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a02f086a-b481-4d58-8558-46bd002df9c6"
+  },
+  {
+   "rotulo": "P.S 22/2024 - CAS (05/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2ce3a624-0994-46b1-bfb9-1ddd80bf44cb"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF240778840883 (18/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e6361b3c-ea39-462d-8403-12569e728a72"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF242754363161 (18/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e5123198-4dd4-405b-9d14-8800f9950d72"
+  },
+  {
+   "rotulo": "P.S 56/2024 - CAE (18/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/06f4f53c-a0bd-4945-b03c-91ddf7fc6195"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF240570254696 (18/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/70de3d70-833e-4b0f-a4d0-e683822e42e8"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF249657713945 (18/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/158da213-a893-4a95-93d6-e1cd5efec5e3"
+  },
+  {
+   "rotulo": "Ofício - SF240620268101 (18/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2dee9e73-6882-4c0e-83f4-56a6ea1d0dc7"
+  },
+  {
+   "rotulo": "Minuta - SF244840367137 (27/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ece7c30e-e6d3-42d5-a95d-7441353d5322"
+  },
+  {
+   "rotulo": "OFSF 638/2024 (08/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ba6fe12f-fa07-4cf0-b211-c66038549442"
+  },
+  {
+   "rotulo": "OFC 361/2024 - Câmara dos Deputados (18/07/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d3c13753-8215-4a32-9b05-c3aff3931871"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 14.947 de 02/08/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14947.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "SENADO FEDERAL\n\nTEXTO FINAL REVISADO\npelo Núcleo de Redação Legislativa,\nnos termos do Regulamento Administrativo do Senado Federal\n\nPROJETO DE LEI Nº 858, DE 2024,\ndo Senador Confúcio Moura\n\nDispõe sobre a criação do Fundo de\nInvestimento em Infraestrutura Social\n(FIIS) e altera a Medida Provisória nº 2.156-\n5, de 24 de agosto de 2001, para autorizar\nos agentes operadores do Fundo de\nDesenvolvimento do Nordeste (FDNE) a\nrenegociar os termos, prazos e demais\ncondições financeiras das operações de\ncrédito cujos riscos são suportados, parcial\nou integralmente, pela União.\n\nO CONGRESSO NACIONAL decreta:\n\nArt. 1º É autorizada a criação, pelo Poder Executivo, do Fundo Nacional de\nInvestimento em Infraestrutura Social (FIIS), fundo contábil de natureza financeira, com a\nfinalidade de assegurar recursos para o financiamento de investimentos em infraestrutura\nsocial.\nParágrafo único. Os investimentos em infraestrutura social são definidos como\ninvestimentos em equipamentos e serviços públicos relacionados com a garantia dos direitos\nsociais fundamentais nas áreas de educação, saúde e segurança pública.\nArt. 2º Constituem recursos do FIIS:\nI – dotações consignadas na Lei Orçamentária Anual da União e em seus créditos\nadicionais;\n\nII – recursos decorrentes de acordos, ajustes, contratos e convênios celebrados com\nórgãos e entidades da administração pública federal, estadual, distrital ou municipal;\nIII – empréstimos de instituições financeiras nacionais e internacionais;\nIV – reversão de saldos anuais não aplicados;\nV – recursos de outras fontes.\nArt. 3º O FIIS será administrado por um Comitê Gestor coordenado pela Casa\nCivil da Presidência da República, cuja competência será estabelecida em regulamento.\nArt. 4º Os recursos do FIIS serão aplicados:\nI – em apoio financeiro reembolsável mediante os instrumentos financeiros\nutilizados pelo agente financeiro;\nII – em apoio financeiro, não reembolsável, a projetos de investimento em\neducação, saúde e segurança pública, aprovados pelo Comitê Gestor do FIIS, conforme\ndiretrizes do Comitê.\n§ 1º Cabe ao Comitê Gestor do FIIS definir, anualmente, a proporção de recursos\na serem aplicados em cada uma das modalidades previstas no caput.\n§ 2º Os recursos de que trata o inciso II do caput podem ser aplicados diretamente\npelos Ministérios da Educação, da Saúde e da Justiça e Segurança Pública ou transferidos\nmediante convênios, termos de parceria, acordos, ajustes ou outros instrumentos previstos em\nlei.\n§ 3º Até 2% (dois por cento) dos recursos do FIIS podem ser aplicados anualmente:\nI – no pagamento ao agente financeiro;\nII – em despesas relativas à administração do Fundo e à gestão e utilização dos\nrecursos.\n§ 4º A aplicação dos recursos poderá ser destinada às seguintes atividades:\nI – universalização da educação infantil, da educação fundamental e do ensino\nmédio;\nII – atenção à saúde pública primária e especializada;\nIII – segurança pública, em especial para melhoria de gestão e para prevenção;\nIV – outras atividades de relevante interesse social, segundo regulamentação de\nseu Comitê Gestor.\nArt. 5º O financiamento concedido com recursos do FIIS terá as garantias cabíveis\ndefinidas a critério do agente financeiro.\nArt. 6º O FIIS terá como agente financeiro o Banco Nacional de Desenvolvimento\nEconômico e Social (BNDES).\nParágrafo único. O BNDES poderá habilitar outros agentes financeiros ou\nfinancial technologies (fintechs), públicos ou privados, para atuar nas operações de\nfinanciamento com recursos do FIIS, desde que os riscos da atuação sejam suportados por\nesses agentes financeiros.\n\nArt. 7º A aprovação de financiamento com recursos do FIIS será comunicada\nimediatamente ao Comitê Gestor do FIIS.\nParágrafo único. Os agentes financeiros manterão o Comitê Gestor do FIIS\natualizado sobre os dados de todas as operações realizadas com recursos do Fundo.\nArt. 8º Constitui obrigação do BNDES apresentar, anualmente, ao Comitê Gestor\ndo FIIS relatório circunstanciado sobre as operações de financiamento com recursos do FIIS.\nParágrafo único. O BNDES manterá atualizadas, em sítio eletrônico de fácil acesso\nao cidadão, informações sobre as operações de financiamento com recursos do FIIS,\nobservados os princípios da transparência e da publicidade, nos termos do disposto na Lei nº\n12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação).\nArt. 9º A Medida Provisória nº 2.156-5, de 24 de agosto de 2001, passa a vigorar\nacrescida do seguinte art. 7º-B:\n“Art. 7º-B. Os agentes operadores de que trata o art. 6º estão\nautorizados, nos termos do regulamento do Fundo, a renegociar os\ntermos, prazos e demais condições financeiras das operações de crédito\ncujos riscos são suportados, parcial ou integralmente, pela União,\npodendo inclusive realizar novos desembolsos.\nParágrafo único. A situação prevista no caput não poderá resultar\nem aumento de risco para o agente operador além daquele já existente\nem decorrência de operação de crédito contratada até 3 de abril de\n2012.”\nArt. 10. O Poder Executivo regulamentará o disposto nesta Lei.\nArt. 11. Esta Lei entra em vigor na data de sua publicação.",
+ "versao_selo": "Texto final da comissão — versão votada (conferir destaques de plenário na fonte)",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/69907ec8-529c-4822-b6ee-4cd0a90d17b5",
+ "fonte_texto_rotulo": "Texto final revisado - Projeto de Lei Ordinária - SF246887976909 (27/06/2024)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 5101,
+ "sha256_texto": "7b028c0c998b0da996b97675fe0ad934f790517892ce9bf024d10083cbdedde0"
+}

@@ -1,0 +1,134 @@
+{
+ "dispositivo": "PL 454/2022",
+ "slug": "pl-454-2022",
+ "sigla": "PL",
+ "numero": 454,
+ "ano": 2022,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2024-10-16-camara-pl-454-2022-2317281-83"
+ ],
+ "titulo_simples": "Altera a Lei Geral de Proteção de Dados e a Lei de Diretrizes e Bases da Educação para autorizar o compartilhamento dos dados e microdados brutos do Censo Escolar.\r\nNOVA EMENTA: Al",
+ "ementa_oficial": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre compartilhamento e publicização de dados e microdados coletados no recenseamento anual a que se refere o inciso I do § 1º do art. 5º da referida Lei e na realização de censos educacionais.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-454-2022",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 454/2022 (13/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/412b924f-526a-4d85-a37f-08f8974f4bae"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF224391244485 (17/05/2022)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8d52a08f-796e-4a97-88e5-2640c7160479"
+  },
+  {
+   "rotulo": "PL 454/2022 (22/04/2022)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/65f6eff7-5f40-4adc-87f1-f594db3ab650"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF226769074484 (15/07/2022)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0d7d2228-710f-48a5-8539-534181280913"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF235375501200 (30/03/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7a4960cb-77e8-48f9-bf9d-d5c0439d4a60"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF236677748312 (26/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/34366e1f-77d1-47ff-a119-113488df940b"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF248513174932 (04/03/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/51053b92-3dfd-4364-9fdb-ce6698e325c7"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF242002064111 (05/03/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bb657169-539d-4ee8-b5e3-0db248892257"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF249337920257 (07/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/88bf5d82-5f8f-43a5-952e-c5b65897bbc9"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF248106872511 (17/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fc445ba6-fe82-4f54-af37-987621745fb4"
+  },
+  {
+   "rotulo": "P.S 51/2024 - CE (21/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/077d4f20-c3c2-4f8a-854e-9f48d9024eac"
+  },
+  {
+   "rotulo": "REQ 47/2024 - CE (21/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f27a9efe-3c8f-47e6-b135-5665c3c4c537"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF243794454209 (21/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/97f1dbb3-3763-4fa3-9982-0c9fc1503fa1"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF243329302092 (21/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/280f5bdb-c60e-415f-9fc0-8bf285a17631"
+  },
+  {
+   "rotulo": "P.S 76/2024 - PLEN (05/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6d1ca39f-6772-4f01-8668-11481f4d7f88"
+  },
+  {
+   "rotulo": "Minuta - SF245150071326 (11/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/16075964-d4dc-4488-8380-312a4272d7e0"
+  },
+  {
+   "rotulo": "OFSF 520/2024 (13/06/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0bbe7da1-fdc2-4529-9a14-236d80287ff7"
+  },
+  {
+   "rotulo": "OFC 528/2024 - Câmara dos Deputados (24/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c6737a1a-f071-4bf3-b6b5-31775e95c68a"
+  },
+  {
+   "rotulo": "OFC 652/2024 - Primeira Secretaria (19/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e8f7c39c-2139-4735-9a3b-a21f8552f462"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF251381915855 (06/02/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/84eb8ec9-00a7-461a-bde4-fd3dead9059c"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.017 de 12/11/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15017.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2024-10-16-camara-pl-454-2022-2317281-83",
+   "data": "2024-10-16",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317281",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "L15017\n\nPresidência da República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n15.017, DE 12 DE NOVEMBRO DE 2024\n\nAltera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e\nBases da Educação Nacional), para dispor sobre a publicização de dados e\nmicrodados coletados nos censos da educação básica e superior e nos\nrespectivos exames e sistemas de avaliação.\n\nO PRESIDENTE DA REPÚBLICA\nFaço\nsaber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:\n\nArt. 1º O art. 5º da\nLei\nnº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e\nBases da Educação Nacional), passa a vigorar acrescido dos seguintes §§ 6º a\n8º:\n\n“Art.\n5º.................................................................................................................\n\n.............................................................................................................................\n\n§ 6º Incumbe ao poder\npúblico promover, nos termos de regulamento, o acesso público às\ninformações educacionais do censo anual e dos exames e sistemas de\navaliação da educação básica, considerado todo o processo de\nrealização dessas atividades.\n\n§ 7º A organização e a manutenção de sistema de informações e\nestatísticas educacionais pela União, pelos Estados, pelo Distrito\nFederal e pelos Municípios, no âmbito da administração direta e\nindireta, sujeitar-se-ão ao dever de transparência e publicidade\ncomo preceitos gerais e ao direito fundamental de acesso à\ninformação de que trata a\n\nLei nº 12.527, de 18 de\nnovembro de 2011 (Lei de Acesso à Informação).\n\n§ 8º Dados e microdados, agregados e desagregados, coletados na\nexecução de políticas educacionais de caráter censitário, avaliativo\nou regulatório, serão tratados, divulgados e compartilhados, sempre\nque possível, de forma anonimizada, observados os parâmetros para\nanonimização previstos em regulamento.”(NR)\n\nArt. 2º A\nLei\nnº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e\nBases da Educação Nacional), passa a vigorar acrescida do seguinte art.\n5º-A:\n\n“Art. 5º-A Aplica-se o\ndisposto nos §§ 6º, 7º e 8º do art. 5º desta Lei às informações\neducacionais do censo, dos exames e do sistema de avaliação da\neducação superior.”\n\nArt. 3º Esta Lei entra em vigor na data de sua\npublicação.\n\nBrasília, 12 de novembro de 2024; 203º da Independência e 136º da República.\n\nLUIZ\nINÁCIO LULA DA SILVA\n\nCamilo Sobreira de Santana\n\nEste texto não substitui o publicado no DOU de\n13.11.2024.\n\n*",
+ "versao_selo": "Lei nº 15.017 de 12/11/2024 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15017.htm",
+ "fonte_texto_rotulo": "Lei nº 15.017 de 12/11/2024",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 2453,
+ "sha256_texto": "4879fa57e41cb1259269d212aa3cd6a90afa010b70c6b2e780f8196289bb35ac"
+}

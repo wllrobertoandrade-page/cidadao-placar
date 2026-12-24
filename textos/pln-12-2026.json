@@ -1,0 +1,225 @@
+{
+ "dispositivo": "PLN 12/2026",
+ "slug": "pln-12-2026",
+ "sigla": "PLN",
+ "numero": 12,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2026-11-12-congresso-nacional-pln-12-2026-metodo-nao-confirmado"
+ ],
+ "titulo_simples": "R$ 168,1 milhões para crédito oficial, Justiça, Comunicações, Cultura e Integração",
+ "ementa_oficial": "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Justiça e Segurança Pública, das Comunicações, da Cultura e da Integração e do Desenvolvimento Regional, e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 168.145.850,00, para reforço de dotações constantes da Lei Orçamentária vigente (alteração proposta pela Mensagem presidencial nº 763/2026).",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/174078",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Texto inicial",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9c0e0b83-0fdb-4f40-a9c3-2bb07b7ba612?ts=1796651214351&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/054ee64e-a989-44db-8854-2b801d15b3ff?ts=1796651214836&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Modificação do texto (23/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2aca299-40d5-4798-a203-09dbd1063f84?ts=1796651214601&disposition=inline"
+  },
+  {
+   "rotulo": "Projeto de lei (08/05/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83c2f82d-74cd-4414-b7d8-778c307839cb?ts=1796651214687&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro comparativo (08/07/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f6f28982-b141-45e4-93c9-152c066d60a1?ts=1796651214276&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial (23/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9c0e0b83-0fdb-4f40-a9c3-2bb07b7ba612?ts=1796651214351&disposition=inline"
+  },
+  {
+   "rotulo": "Nota informativa (15/05/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/747ce6ee-8b64-4478-8629-7e3bcff26376?ts=1796651215109&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer CMO (11/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/32bc3618-5286-45cd-ba27-e59c6f531c98?ts=1796651215352&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo (13/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/054ee64e-a989-44db-8854-2b801d15b3ff?ts=1796651214836&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83c2f82d-74cd-4414-b7d8-778c307839cb?ts=1796651214687&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2b877db1-c6ef-422d-b7d5-3eecbab1f7fa?ts=1796651215454&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ce3e7341-3cfd-43dc-8e69-9c46205f52e9?ts=1796651215528&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9c0e0b83-0fdb-4f40-a9c3-2bb07b7ba612?ts=1796651214351&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/054ee64e-a989-44db-8854-2b801d15b3ff?ts=1796651214836&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/32bc3618-5286-45cd-ba27-e59c6f531c98?ts=1796651215352&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/747ce6ee-8b64-4478-8629-7e3bcff26376?ts=1796651215109&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/76badac4-a353-4bdd-aec9-df3d797cbf9f?ts=1796651213991&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e39331aa-8158-4999-ac9c-6d627cf31870?ts=1796651215607&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f6f28982-b141-45e4-93c9-152c066d60a1?ts=1796651214276&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2aca299-40d5-4798-a203-09dbd1063f84?ts=1796651214601&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16b7dbc6-96db-4511-aa33-20d5d557e899?ts=1796651215188&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6ee70686-465b-4916-89e2-d93c2e543d98?ts=1796651215039&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/213c824d-f7f3-4c9b-8d9f-07989f515cd1?ts=1796651214504&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/57d429ed-d3a2-49df-9eaa-22cdb4f07bda?ts=1796651214761&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/87cc01a9-1058-4243-ba40-47233bf76886?ts=1796651214896&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c20a9ce0-bd44-49c6-bc1b-3b14c2916a64?ts=1796651214965&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/79d67653-d9ba-4d1e-aa18-f296b9ee0915?ts=1796651214419&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16011783-ffeb-4a3c-956d-0c7ceca79dda?ts=1796651214144&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/073123d6-f569-436e-9626-51f13e1ebcae?ts=1796651214201&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3efec707-f587-417e-87cc-66cc4a3ef53d?ts=1796651214064&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 308/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3efec707-f587-417e-87cc-66cc4a3ef53d?ts=1796651214064&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 89/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/87cc01a9-1058-4243-ba40-47233bf76886?ts=1796651214896&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 265/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c20a9ce0-bd44-49c6-bc1b-3b14c2916a64?ts=1796651214965&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - PLN 12/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/054ee64e-a989-44db-8854-2b801d15b3ff?ts=1796651214836&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/57d429ed-d3a2-49df-9eaa-22cdb4f07bda?ts=1796651214761&disposition=inline"
+  },
+  {
+   "rotulo": "Decisão de Comissão",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/213c824d-f7f3-4c9b-8d9f-07989f515cd1?ts=1796651214504&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 27/2026 - Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/32bc3618-5286-45cd-ba27-e59c6f531c98?ts=1796651215352&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6ee70686-465b-4916-89e2-d93c2e543d98?ts=1796651215039&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16b7dbc6-96db-4511-aa33-20d5d557e899?ts=1796651215188&disposition=inline"
+  },
+  {
+   "rotulo": "MSG 763/2026 - Presidência da República",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a2aca299-40d5-4798-a203-09dbd1063f84?ts=1796651214601&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9c0e0b83-0fdb-4f40-a9c3-2bb07b7ba612?ts=1796651214351&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f6f28982-b141-45e4-93c9-152c066d60a1?ts=1796651214276&disposition=inline"
+  },
+  {
+   "rotulo": "MSG 584/2026 - Presidência da República",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e39331aa-8158-4999-ac9c-6d627cf31870?ts=1796651215607&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/76badac4-a353-4bdd-aec9-df3d797cbf9f?ts=1796651213991&disposition=inline"
+  },
+  {
+   "rotulo": "Nota Informativa",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/747ce6ee-8b64-4478-8629-7e3bcff26376?ts=1796651215109&disposition=inline"
+  },
+  {
+   "rotulo": "PLN 12/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/83c2f82d-74cd-4414-b7d8-778c307839cb?ts=1796651214687&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2b877db1-c6ef-422d-b7d5-3eecbab1f7fa?ts=1796651215454&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.537 de 18/11/2026",
+  "situacao_oficial": "TRANSFORMADA EM NORMA JURÍDICA Ação: (PR) PRESIDÊNCIA DA REPÚBLICA.",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15537.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Abre ao Orçamento Fiscal da União, em\nfavor dos Ministérios da Justiça e Segurança\nPública, das Comunicações, da Cultura e da\nIntegração e do Desenvolvimento Regional,\ne de Operações Oficiais de Crédito, crédito\nsuplementar no valor de R$ 168.145.850,00,\npara reforço de dotações constantes da Lei\nOrçamentária vigente.\n\nO Congresso Nacional decreta:\n\nArt. 1º Fica aberto ao Orçamento Fiscal da União (Lei nº 15.346, de 14 de\njaneiro de 2026), em favor dos Ministérios da Justiça e Segurança Pública, das\nComunicações, da Cultura e da Integração e do Desenvolvimento Regional, e de Operações\nOficiais de Crédito, crédito suplementar no valor de R$ 168.145.850,00 (cento e sessenta\ne oito milhões cento e quarenta e cinco mil oitocentos e cinquenta reais), para atender às\nprogramações constantes do Anexo I.\nArt. 2º Os recursos necessários à abertura do crédito de que trata o art. 1º decorrem\nde:\nI – incorporação de superávit financeiro apurado no balanço patrimonial do exercício\nde 2025, relativo a Recursos Próprios Livres da UO, no valor de R$ 135.844.459,00 (cento e\ntrinta e cinco milhões oitocentos e quarenta e quatro mil quatrocentos e cinquenta e nove reais);\ne\nII – anulação de dotações orçamentárias, no valor de R$ 32.301.391,00 (trinta e dois\nmilhões trezentos e um mil trezentos e noventa e um reais), conforme indicado no Anexo II.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente da Mesa do Congresso Nacional\n\nphfm/pln26-012\n\nÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública\nUNIDADE: 30101 - Ministério da Justiça e Segurança Pública - Administração Direta\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n5116 Segurança Pública com Cidadania 150.000\nATIVIDADES\n5116 21BM Desenvolvimento de Políticas de Segurança Pública, Prevenção e 06 181 150.000\nEnfrentamento à Criminalidade\n5116 21BM 0001 Desenvolvimento de Políticas de Segurança Pública, Prevenção e Enfrentamento à 06 181 150.000\nCriminalidade - Nacional\nF 3-ODC 2 90 0 1000 150.000\nTOTAL – FISCAL 150.000\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 150.000\n\nÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública\nUNIDADE: 30912 - Fundo Nacional Antidrogas\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n5115 Promoção do Acesso à Justiça e da Defesa dos Direitos 13.247.803\nATIVIDADES\n5115 20IE Articulação de Política Pública sobre Drogas 06 422 13.247.803\n5115 20IE 0001 Articulação de Política Pública sobre Drogas - Nacional 06 422 13.247.803\nF 3-ODC 2 50 0 1050 13.247.803\nTOTAL – FISCAL 13.247.803\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 13.247.803\n\nÓRGÃO: 41000 - Ministério das Comunicações\nUNIDADE: 41101 - Ministério das Comunicações - Administração Direta\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0032 Programa de Gestão e Manutenção do Poder Executivo 9.776.899\nATIVIDADES\n0032 2000 Administração da Unidade 24 122 9.776.899\n0032 2000 0001 Administração da Unidade - Nacional 24 122 9.776.899\nF 3-ODC 2 90 0 1000 9.776.899\nTOTAL – FISCAL 9.776.899\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 9.776.899\n\nÓRGÃO: 42000 - Ministério da Cultura\nUNIDADE: 42101 - Ministério da Cultura - Administração Direta\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\nOperações Especiais: Gestão da Participação em Organismos e Entidades\n0910 631.633\nNacionais e Internacionais\nOPERAÇÕES ESPECIAIS\n0910 00UU Contribuições Regulares a Organismos Internacionais de Direito Privado 28 846 631.633\nsem Exigência de Programação Específica\n\n0910 00UU 0002 Contribuições Regulares a Organismos Internacionais de Direito Privado sem 28 846 631.633\nExigência de Programação Específica - Exterior\nF 3-ODC 2 80 0 1000 631.633\nTOTAL – FISCAL 631.633\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 631.633\n\nÓRGÃO: 42000 - Ministério da Cultura\nUNIDADE: 42902 - Fundo Nacional de Cultura\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n5125 Direito à Cultura 2.500.000\nATIVIDADES\n5125 20ZK Administração dos Investimentos, Financiamentos e Atividades do Fundo 13 392 2.500.000\nSetorial do Audiovisual (Lei nº 11.437, de 2006)\n5125 20ZK 0001 Administração dos Investimentos, Financiamentos e Atividades do Fundo Setorial 13 392 2.500.000\ndo Audiovisual (Lei nº 11.437, de 2006) - Nacional\nF 3-ODC 2 90 0 1000 2.500.000\nTOTAL – FISCAL 2.500.000\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 2.500.000\n\nÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento Regional\nUNIDADE: 53101 - Ministério da Integração e do Desenvolvimento Regional - Administração Direta\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n2317 Desenvolvimento Regional e Ordenamento Territorial 1.427.011\nATIVIDADES\n2317 214S Estruturação e Dinamização de Atividades Produtivas (Rotas de Integração 20 608 1.427.011\nNacional e Bioeconomia)\n2317 214S 0001 Estruturação e Dinamização de Atividades Produtivas (Rotas de Integração 20 608 1.427.011\nNacional e Bioeconomia) - Nacional\nF 3-ODC 2 90 0 1000 1.427.011\n\n2318 Gestão de Riscos e de Desastres 2.653.476\nATIVIDADES\n2318 8172 Coordenação e Fortalecimento do Sistema Nacional de Proteção e Defesa 06 182 2.486.831\nCivil - Sinpdec\n2318 8172 0001 Coordenação e Fortalecimento do Sistema Nacional de Proteção e Defesa Civil - 06 182 2.486.831\nSinpdec - Nacional\nAção desenvolvida (unidade): 309 (Acréscimo) F 4-INV 2 30 0 1000 2.486.831\n2318 8348 Apoio às Ações Emergenciais de Prevenção e Mitigação para a Redução de 06 182 166.645\nDesastres\n2318 8348 0001 Apoio às Ações Emergenciais de Prevenção e Mitigação para a Redução de 06 182 166.645\nDesastres - Nacional\nF 3-ODC 2 40 0 1000 166.645\nTOTAL – FISCAL 4.080.487\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 4.080.487\n\nÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento Regional\nUNIDADE: 53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n2321 Recursos Hídricos: Água em Quantidade e Qualidade para sempre 914.569\nATIVIDADES\n\n2321 20EY Operação e Manutenção de Projetos Públicos de Irrigação de Interesse 20 607 422.826\nSocial\n2321 20EY 0020 Operação e Manutenção de Projetos Públicos de Irrigação de Interesse Social - Na 20 607 422.826\nRegião Nordeste\nF 4-INV 2 90 0 1000 422.826\n2321 20N4 Operação e Manutenção de Infraestruturas Hídricas 18 544 386.036\n2321 20N4 0001 Operação e Manutenção de Infraestruturas Hídricas - Nacional 18 544 386.036\nF 3-ODC 2 90 0 1000 386.036\nOPERAÇÕES ESPECIAIS\n2321 00VB Apoio ao Desenvolvimento da Agricultura Irrigada no Centro-Oeste 20 607 105.707\n2321 00VB 0050 Apoio ao Desenvolvimento da Agricultura Irrigada no Centro-Oeste - Na Região 20 607 105.707\nCentro-Oeste\nF 4-INV 2 90 0 1000 105.707\nTOTAL – FISCAL 914.569\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 914.569\n\nÓRGÃO: 74000 - Operações Oficiais de Crédito\nUNIDADE: 74908 - Recursos sob Supervisão do Fundo Geral de Turismo/FUNGETUR - Ministério do Turismo\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n2323 Turismo, esse é o destino 135.844.459\nOPERAÇÕES ESPECIAIS\n2323 0454 Financiamento da Infraestrutura Turística Nacional 23 695 135.844.459\n2323 0454 0001 Financiamento da Infraestrutura Turística Nacional - Nacional 23 695 135.844.459\nF 5-IFI 0 90 0 3050 135.844.459\nTOTAL – FISCAL 135.844.459\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 135.844.459\n\nÓRGÃO: 74000 - Operações Oficiais de Crédito\nUNIDADE: 74912 - Recursos sob Supervisão do Fundo Nacional de Cultura\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n5125 Direito à Cultura 1.000.000\nATIVIDADES\n5125 20ZK Administração dos Investimentos, Financiamentos e Atividades do Fundo 13 392 1.000.000\nSetorial do Audiovisual (Lei nº 11.437, de 2006)\n5125 20ZK 0001 Administração dos Investimentos, Financiamentos e Atividades do Fundo Setorial 13 392 1.000.000\ndo Audiovisual (Lei nº 11.437, de 2006) - Nacional\nF 3-ODC 2 90 0 1000 1.000.000\nTOTAL – FISCAL 1.000.000\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 1.000.000\n\nÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública\nUNIDADE: 30101 - Ministério da Justiça e Segurança Pública - Administração Direta\nANEXO II Crédito Suplementar\nPROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n5116 Segurança Pública com Cidadania 150.000\nATIVIDADES\n5116 2B00 Atuação da Força Nacional de Segurança Pública 06 181 100.000\n5116 2B00 0001 Atuação da Força Nacional de Segurança Pública - Nacional 06 181 100.000\n\nServidor aprestado (unidade): 30 (Redução) F 3-ODC 2 90 0 1000 100.000\nOPERAÇÕES ESPECIAIS\n5116 00XM Concessão de Bolsa-Formação no âmbito do Programa Nacional de 06 128 50.000\nSegurança Pública com Cidadania - PRONASCI\n5116 00XM 0001 Concessão de Bolsa-Formação no âmbito do Programa Nacional de Segurança 06 128 50.000\nPública com Cidadania - PRONASCI - Nacional\nF 3-ODC 2 90 0 1000 50.000\nTOTAL – FISCAL 150.000\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 150.000\n\nÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública\nUNIDADE: 30912 - Fundo Nacional Antidrogas\nANEXO II Crédito Suplementar\nPROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0032 Programa de Gestão e Manutenção do Poder Executivo 13.247.803\nATIVIDADES\n0032 4641 Publicidade de Utilidade Pública 14 131 13.247.803\n0032 4641 0001 Publicidade de Utilidade Pública - Nacional 14 131 13.247.803\nF 3-ODC 2 90 0 1050 13.247.803\nTOTAL – FISCAL 13.247.803\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 13.247.803\n\nÓRGÃO: 41000 - Ministério das Comunicações\nUNIDADE: 41101 - Ministério das Comunicações - Administração Direta\nANEXO II Crédito Suplementar\nPROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0032 Programa de Gestão e Manutenção do Poder Executivo 9.776.899\nATIVIDADES\n0032 4641 Publicidade de Utilidade Pública 24 131 9.776.899\n0032 4641 0001 Publicidade de Utilidade Pública - Nacional 24 131 9.776.899\nF 3-ODC 2 90 0 1000 9.776.899\nTOTAL – FISCAL 9.776.899\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 9.776.899\n\nÓRGÃO: 42000 - Ministério da Cultura\nUNIDADE: 42101 - Ministério da Cultura - Administração Direta\nANEXO II Crédito Suplementar\nPROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n5125 Direito à Cultura 631.633\nATIVIDADES\n5125 215G Implementação da Política Nacional de Cultura Viva 13 392 631.633\n5125 215G 0001 Implementação da Política Nacional de Cultura Viva - Nacional 13 392 631.633\nF 3-ODC 2 90 0 1000 631.633\nTOTAL – FISCAL 631.633\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 631.633\n\nÓRGÃO: 42000 - Ministério da Cultura\n\nUNIDADE: 42206 - Agência Nacional do Cinema - ANCINE\nANEXO II Crédito Suplementar\nPROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n5125 Direito à Cultura 3.500.000\nATIVIDADES\n5125 20ZJ Fiscalização e Regulamentação do Setor Audiovisual 13 125 3.500.000\n5125 20ZJ 0001 Fiscalização e Regulamentação do Setor Audiovisual - Nacional 13 125 3.500.000\nF 3-ODC 2 90 0 1000 3.500.000\nTOTAL – FISCAL 3.500.000\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 3.500.000\n\nÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento Regional\nUNIDADE: 53101 - Ministério da Integração e do Desenvolvimento Regional - Administração Direta\nANEXO II Crédito Suplementar\nPROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n2317 Desenvolvimento Regional e Ordenamento Territorial 1.427.011\nOPERAÇÕES ESPECIAIS\n2317 00SX Apoio a Projetos de Desenvolvimento Sustentável Local Integrado 15 244 1.427.011\n2317 00SX 0001 Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Nacional 15 244 1.427.011\nF 4-INV 2 90 0 1000 1.427.011\n\n2318 Gestão de Riscos e de Desastres 2.653.476\nATIVIDADES\n2318 21HP Apoio à execução de estudos, planos, projetos e obras de prevenção e 06 182 1.853.476\nproteção à erosão costeira em áreas urbanizadas\n2318 21HP 0001 Apoio à execução de estudos, planos, projetos e obras de prevenção e proteção à 06 182 1.853.476\nerosão costeira em áreas urbanizadas - Nacional\nAção apoiada (unidade): 1 (Redução) F 3-ODC 2 90 0 1000 1.853.476\n2318 21HQ Aquisição de equipamentos para ações de proteção e defesa civil para a 06 182 800.000\nestruturação do órgão coordenador do Sistema Federal de Proteção e Defesa\nCivil\n2318 21HQ 5664 Aquisição de equipamentos para ações de proteção e defesa civil para a 06 182 800.000\nestruturação do órgão coordenador do Sistema Federal de Proteção e Defesa Civil\n- Em Brasília - DF\nEquipamento adquirido (unidade): 300 (Redução) F 4-INV 2 90 0 1000 800.000\nTOTAL – FISCAL 4.080.487\nTOTAL – SEGURIDADE 0\nTOTAL - GERAL 4.080.487\n\nÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento Regional\nUNIDADE: 53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF\nANEXO II Crédito Suplementar\nPROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n2321 Recursos Hídricos: Água em Quantidade e Qualidade para sempre 914.569\nATIVIDADES\n2321 20N4 Operação e Manutenção de Infraestruturas Hídricas 18 544 528.533\n2321 20N4 0001 Operação e Manutenção de Infraestruturas Hídricas - Nacional 18 544 528.533\nF 3-ODC 2 90 0 1000 528.533\n2321 21DK Gestão de Projetos Públicos de Irrigação 20 607 386.036\n2321 21DK 0001 Gestão de Projetos Públicos de Irrigação - Nacional 20 607 386.036\nF 3-ODC 2 90 0 1000 386.036\nTOTAL – FISCAL 914.569\nTOTAL – SEGURIDADE 0\n\nTOTAL - GERAL 914.569",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/054ee64e-a989-44db-8854-2b801d15b3ff?ts=1796651214836&rendition_principal=S&disposition=inline",
+ "fonte_texto_rotulo": "Autógrafo (13/11/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 15142,
+ "sha256_texto": "b9866908103e077e2ef0f8f627baaf53b3573f6c6d5ac9d1d8237381f50bb62a"
+}

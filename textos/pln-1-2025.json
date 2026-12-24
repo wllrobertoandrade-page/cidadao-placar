@@ -1,0 +1,162 @@
+{
+ "dispositivo": "PLN 1/2025",
+ "slug": "pln-1-2025",
+ "sigla": "PLN",
+ "numero": 1,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2025-10-30-congresso-pln-1-2025-pauta533580"
+ ],
+ "titulo_simples": ", da Presidência da República, que altera a Lei nº 15.080, de 30 de dezembro de 2024, que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2025. Par",
+ "ementa_oficial": "Altera a Lei nº 15.080, de 30 de dezembro de 2024, que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2025.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/167619",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLN 1/2025 (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6a20f4e2-df87-40ee-b4b9-da01a6ca06f1"
+  },
+  {
+   "rotulo": "Texto final da Comissão - Projeto de Lei Ordinária - SF254162039703 (12/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a9e89baa-7082-42da-8eb6-c948f57a40f0"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF255459024722 (19/03/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/41890ddb-a6d6-40d4-bdc1-620266ef82a6"
+  },
+  {
+   "rotulo": "PLN 1/2025 (18/03/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a71a4f6a-831e-4006-850c-965ed33b959f"
+  },
+  {
+   "rotulo": "Quadro Comparativo - SF259418726087 (19/03/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/93a7c710-896c-425b-8f4e-61385df43b0e"
+  },
+  {
+   "rotulo": "Nota Informativa - SF257449145178 (21/03/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/149710c4-6671-49cc-89a6-096e867bfd12"
+  },
+  {
+   "rotulo": "Calendário - SF258747818455 (09/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a4cd0479-745e-476d-a78d-b6bf6c5966aa"
+  },
+  {
+   "rotulo": "Ofício - SF256619223491 (10/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5dfd6351-a15e-468d-bc5d-e88715e498bb"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (11/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2252968e-0380-45a6-9899-33cc95f7a00c"
+  },
+  {
+   "rotulo": "Quadro Comparativo - SF250222708554 (12/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f893ed35-5b2b-45e2-9959-da5754fc8c60"
+  },
+  {
+   "rotulo": "PAR 11/2025 - Relatório sobre crédito adicional (12/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ea60f79b-c858-4476-92c4-693681404412"
+  },
+  {
+   "rotulo": "Decisão de Comissão - SF258152400918 (12/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/73e0accf-6d0e-4ada-8c84-40854650d703"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF251664128349 (12/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cda237ab-9d91-49c4-9876-6a17c79291db"
+  },
+  {
+   "rotulo": "RQN 8/2025 (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c11069fb-3829-4a21-9f8d-299a8ce45f5d"
+  },
+  {
+   "rotulo": "Parecer - SF250817988699 (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f0505e0c-9962-46de-87a6-645b0da6b9de"
+  },
+  {
+   "rotulo": "Declaração de Voto - SF254831390987 (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0b10d7ce-045a-4122-a83c-4db5b94a93c6"
+  },
+  {
+   "rotulo": "RQN 9/2025 (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3a900b11-4b3f-469a-89ce-1a2e01d8d42e"
+  },
+  {
+   "rotulo": "OFCN 263/2025 (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f41d3fdd-94c3-4255-9c43-ace08f1a95c8"
+  },
+  {
+   "rotulo": "MPCN 91/2025 (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f189145c-dd50-455c-b279-6b7b14fd3678"
+  },
+  {
+   "rotulo": "Relatório Geral (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/89b8d2a3-7b28-4ca8-be7e-161bb187c0ae"
+  },
+  {
+   "rotulo": "Minuta - SF256561971540 (30/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/221d8df6-203a-498a-830e-25dc8e8b9be8"
+  },
+  {
+   "rotulo": "OF. 1884/2025 - Casa Civil (31/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/298d9931-b10b-42aa-aaf2-a3d23318332e"
+  },
+  {
+   "rotulo": "MSG 1618/2025 - Presidência da República (31/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c9a3f459-d1ed-4597-87f1-a60a05737958"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF256093703679 (31/10/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/870fc2dd-ba1c-4286-bcbd-6cf18db3491a"
+  },
+  {
+   "rotulo": "Quadro Comparativo - SF250465405760 (04/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/139452b4-c6be-4994-9c30-681f097893ae"
+  },
+  {
+   "rotulo": "OFCN 268/2025 (05/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6af22de4-793e-46dc-96a5-cf3902619066"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF253850260672 (06/11/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/de5a1ed5-4ca4-49ae-ba4e-e2180ec593ab"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.246 de 31/10/2025",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15246.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2025-10-30-congresso-pln-1-2025-pauta533580",
+   "data": "2025-10-30",
+   "casa": "Congresso Nacional",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/533580",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 15.080, de 30 de dezembro\nde 2024, que dispõe sobre as diretrizes para\na elaboração e a execução da Lei\nOrçamentária de 2025.\n\nO Congresso Nacional decreta:\n\nArt. 1º A Lei nº 15.080, de 30 de dezembro de 2024, passa a vigorar com as\nseguintes alterações:\n“Art. 51. ..................................................................................................\n..........................................................................................................................\n§ 2º O prazo final para o encaminhamento dos projetos referidos\nno caput é 29 de novembro de 2025.\n...............................................................................................................” (NR)\n“Art. 69. Se for necessário efetuar a limitação de empenho e\nmovimentação financeira de que trata o art. 9º da Lei Complementar nº 101,\nde 2000 – Lei de Responsabilidade Fiscal, o Poder Executivo federal apurará\no montante necessário, considerado o limite inferior do intervalo de\ntolerância, de que trata o inciso II do § 1º do art. 2º desta Lei, e o disposto no\n§ 3º do art. 2º e no § 3º do art. 5º da Lei Complementar nº 200, de 2023, e\ninformará a cada órgão orçamentário dos Poderes Legislativo e Judiciário, do\nMinistério Público da União e da Defensoria Pública da União, até o\nvigésimo segundo dia após o encerramento do bimestre, observado o disposto\nno § 4º deste artigo.\n...............................................................................................................” (NR)\n“Art. 78. ..................................................................................................\n§ 1º Em caso de alteração do titular do mandato parlamentar decorrente\nde decisão judicial ou legislativa que importe em perda de mandato e\nconvocação de novo parlamentar, as dotações oriundas de emendas\nindividuais do parlamentar substituído observarão as seguintes regras:\nI – permanecerão vinculadas ao autor originário, quando já\nempenhadas, sem possibilidade de modificação;\nII – quando não empenhadas, e com impedimento de ordem técnica, nos\ntermos do § 13 do art. 166 da Constituição, serão vinculadas ao novo titular,\nque exercerá as prerrogativas de autor quanto aos remanejamentos e\nindicações; e\nIII – quando não empenhadas e sem impedimento de ordem técnica, na\neventualidade de novos impedimentos, aplica-se o disposto no inciso II,\ndesde que haja prazo legal para processamento das medidas cabíveis.\n\n§ 2º A sucessão de autoria de que trata este artigo deverá ser\ncomunicada pelo Congresso Nacional ao Poder Executivo, para fins de\noperacionalização nos sistemas competentes.\n§ 3º Os órgãos competentes deverão realizar os ajustes operacionais\nnecessários nos sistemas de planejamento, orçamento e execução financeira\npara assegurar a sucessão de autoria comunicada na forma do § 2º,\naplicando-se às dotações alteradas as disposições desta Lei, da Lei\nOrçamentária Anual e demais normas orçamentárias aplicáveis.\n§ 4º Serão considerados nulos quaisquer atos ou solicitações de medidas\nsaneadoras relativas a impedimentos de ordem técnica atribuídos a\nex-parlamentares, após a perda do mandato.\n§ 5º Para fins de atendimento do disposto nos § 9º do art. 166 e § 5º do\nart. 166-A da Constituição, será computada a soma das dotações ou\nprogramações incluídas ou acrescidas por emendas tanto do ex-parlamentar\nquanto do novo titular.” (NR)\n“Art. 92. ..................................................................................................\n..........................................................................................................................\n§ 5º Os instrumentos de transferências firmados até 31 de dezembro de\n2023, vigentes no exercício de 2025, terão o prazo para cumprimento das\ncláusulas suspensivas prorrogado até 30 de setembro de 2026.” (NR)\n“Art. 139. ................................................................................................\n..........................................................................................................................\n§ 2º ..........................................................................................................\n..........................................................................................................................\nIV – benefícios tributários previstos na Lei nº 8.248, de 23 de outubro\nde 1991, na Lei nº 11.484, de 31 de maio de 2007, na Lei nº 13.969, de 26 de\ndezembro de 2019, e na Lei nº 14.968, de 11 de setembro de 2024;\nV – benefícios tributários de proposições legislativas apresentadas pelo\nPoder Executivo federal associados à redução do imposto sobre a renda das\npessoas físicas, a fim de atender ao critério da progressividade tributária de\nque trata o art. 153, § 2º, inciso I, da Constituição; e\nVI – benefícios tributários para incentivo ao esporte previstos na Lei\nnº 11.438, de 29 de dezembro de 2006, ou outra lei que vier a substituí-la.”\n(NR)\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente da Mesa do Congresso Nacional\nphfm/pln25-001",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6a20f4e2-df87-40ee-b4b9-da01a6ca06f1",
+ "fonte_texto_rotulo": "Autógrafo - PLN 1/2025 (30/10/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 5109,
+ "sha256_texto": "853a194758a366ca7d839bdf6804d72692037b434bdc59afc77f2c23d1baa7d6"
+}

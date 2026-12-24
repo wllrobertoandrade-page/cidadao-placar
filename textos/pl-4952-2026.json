@@ -1,0 +1,110 @@
+{
+ "dispositivo": "PL 4.952/2026",
+ "slug": "pl-4952-2026",
+ "sigla": "PL",
+ "numero": 4952,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2026-09-02-camara-pl-4952-2026-2642329-22"
+ ],
+ "titulo_simples": "Transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de Ciência e Inovação de Minas Gerais e na Univ",
+ "ementa_oficial": "Transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de Ciência e Inovação de Minas Gerais e na Universidade Federal de Ciência e Inovação do Rio de Janeiro; e altera a Lei nº 11.892, de 29 de dezembro de 2008.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4952-2026",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 4952/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/68c97c2d-5b5f-497f-bebc-f210d622a716"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF264330419858 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2bdfdd63-f444-4174-afec-20b82b380d31"
+  },
+  {
+   "rotulo": "P.S 197/2026 - PLEN (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9ce5ccea-ec8f-4fc9-a85c-a1b9ec180437"
+  },
+  {
+   "rotulo": "PL 4952/2026 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/eb58d626-cc93-4f70-98c8-42984263e69f"
+  },
+  {
+   "rotulo": "RQS 668/2026 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6116c168-8fe2-4f09-92f4-14a730d40e60"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF267611870115 (03/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ce1a73b1-b387-45f5-a68b-d72e7879b505"
+  },
+  {
+   "rotulo": "OFSF 1301/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ef05577a-6b13-458d-a9c7-f8920cfe18d7"
+  },
+  {
+   "rotulo": "MPSF 230/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a63e7c08-72be-495a-89d9-48753e3b8587"
+  },
+  {
+   "rotulo": "OFSF 1300/2026 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bc292226-d53c-4252-9fb8-14061c37522e"
+  },
+  {
+   "rotulo": "Minuta - SF269189291271 (04/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ba616977-0eb5-44af-920d-e3161fed4fa2"
+  },
+  {
+   "rotulo": "MSG 782/2026 - Presidência da República (24/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/05ca1a87-b25f-428b-ba44-79a49dbc1a42"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF265931895105 (24/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/299b4460-29dc-4192-a567-42bd24c512c1"
+  },
+  {
+   "rotulo": "OF. 864/2026 - Casa Civil (25/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f1253f27-7e58-43ab-92f7-6b5f0425417d"
+  },
+  {
+   "rotulo": "OFSF 1396/2026 (29/09/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dc2e2dd9-5346-4dfc-b230-7a524e1aeb60"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.521 de 24/09/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15521.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-09-02-camara-pl-4952-2026-2642329-22",
+   "data": "2026-09-02",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642329",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Transforma os Centros Federais de\nEducação Tecnológica de Minas Gerais e\ndo Rio de Janeiro, respectivamente, na\nUniversidade Federal de Ciência e\nInovação de Minas Gerais (UFCI/MG) e\nna Universidade Federal de Ciência e\nInovação do Rio de Janeiro (UFCI/RJ); e\naltera a Lei nº 11.892, de 29 de dezembro\nde 2008.\n\nO Congresso Nacional decreta:\n\nArt. 1º Ficam transformados os Centros Federais de Educação Tecnológica de\nMinas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de Ciência e\nInovação de Minas Gerais (UFCI/MG) e na Universidade Federal de Ciência e Inovação\ndo Rio de Janeiro (UFCI/RJ).\nParágrafo único. A UFCI/MG e a UFCI/RJ são autarquias vinculadas ao\nMinistério da Educação, com sede e foro no Município de Belo Horizonte, Estado de Minas\nGerais, e no Município do Rio de Janeiro, Estado do Rio de Janeiro, respectivamente.\nArt. 2º A UFCI/MG e a UFCI/RJ têm por finalidade a oferta de educação de\nnível médio e superior.\nArt. 3º São objetivos da UFCI/MG e da UFCI/RJ:\nI – ministrar cursos de graduação e de pós-graduação, com vistas à formação de\nprofissionais e especialistas na área tecnológica e de professores especializados para as\ndisciplinas específicas do ensino técnico e tecnológico;\nII – ministrar cursos de educação profissional técnica de nível médio;\nIII – ministrar cursos de educação continuada, com vistas à atualização e ao\naperfeiçoamento de profissionais na área tecnológica; e\nIV – realizar pesquisas básicas e aplicadas na área tecnológica e estender seus\nbenefícios à comunidade, mediante projetos de extensão, inovação e prestação de serviços.\nParágrafo único. A UFCI/MG e a UFCI/RJ deverão garantir a oferta de\neducação profissional técnica de nível médio, na forma de ato do Ministro de Estado da\nEducação.\nArt. 4º A estrutura organizacional e a forma de funcionamento da UFCI/MG e\nda UFCI/RJ, observado o princípio constitucional da indissociabilidade entre ensino,\npesquisa e extensão, serão definidas nos termos do disposto nesta Lei, nos respectivos\nestatutos e na legislação aplicável.\n\nArt. 5º Passam a integrar a UFCI/MG e a UFCI/RJ, independentemente de\nqualquer formalidade, as unidades acadêmicas, incluídas aquelas fora da sede, e os cursos\nde todos os níveis integrantes dos Centros Federais de Educação Tecnológica de Minas\nGerais e do Rio de Janeiro, respectivamente.\nParágrafo único. Os alunos regularmente matriculados nos cursos transferidos\npassam automaticamente, independentemente de qualquer outra exigência, a integrar o\ncorpo discente da UFCI/MG e da UFCI/RJ.\nArt. 6º Ficam redistribuídos para a UFCI/MG e para a UFCI/RJ todos os cargos\ne funções, ocupados e vagos, pertencentes ao quadro de pessoal dos Centros Federais de\nEducação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente.\nArt. 7º O patrimônio da UFCI/MG e da UFCI/RJ será constituído por:\nI – instalações, áreas, prédios e equipamentos que constituem os bens\npatrimoniais dos Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de\nJaneiro, respectivamente;\nII – bens e direitos que vierem a adquirir ou incorporar;\nIII – incorporações que resultem de serviços realizados pelas universidades,\nobservados os limites previstos na legislação aplicável; e\nIV – bens e direitos doados pela União, por Estados, pelo Distrito Federal, por\nMunicípios e por entidades públicas e privadas.\n§ 1º Somente será admitida doação à UFCI/MG e à UFCI/RJ de bens livres e\ndesembaraçados de quaisquer ônus.\n§ 2º Os bens e os direitos da UFCI/MG e da UFCI/RJ serão utilizados ou\naplicados exclusivamente para a consecução de seus objetivos e não poderão ser alienados,\nexceto nas hipóteses previstas em lei.\nArt. 8º Os recursos financeiros da UFCI/MG e da UFCI/RJ serão\nprovenientes de:\nI – dotações consignadas no orçamento da União;\nII – auxílios e subvenções concedidos por entidades públicas e privadas;\nIII receitas eventuais, a título de remuneração por serviços prestados,\ncompatíveis com a finalidade da UFCI/MG e da UFCI/RJ, nos termos do disposto no\nestatuto e no regimento geral;\nIV – convênios, acordos e contratos firmados com entidades e organismos\nnacionais e internacionais; e\nV – outras receitas eventuais.\nArt. 9º A administração superior da UFCI/MG e da UFCI/RJ será exercida pelo\nReitor e pelo Conselho Universitário, no âmbito de suas competências, a serem\nestabelecidas em seus estatutos e regimentos gerais.\n§ 1º A Presidência do Conselho Universitário será exercida pelo Reitor.\n§ 2º O Vice-Reitor substituirá o Reitor em suas ausências e seus impedimentos\nlegais.\n§ 3º Os estatutos da UFCI/MG e da UFCI/RJ disporão sobre a composição e as\ncompetências do Conselho Universitário.\n\n§ 4º Os primeiros Reitores e Vice-Reitores serão nomeados pro tempore, em\nato do Ministro de Estado da Educação, até que a UFCI/MG e a UFCI/RJ sejam\norganizadas na forma prevista em seus estatutos.\n§ 5° Caberá aos Reitores pro tempore estabelecer as condições para a escolha\ndos Reitores da UFCI/MG e da UFCI/RJ, nos termos da legislação.\nArt. 10. Os Reitores e Vice-Reitores de universidade federal criada por\ntransformação de Centro Federal de Educação Tecnológica serão nomeados pelo\nPresidente da República, observadas as disposições do art. 105 da Lei nº 15.367, de 30 de\nmarço de 2026.\nParágrafo único. Poderão candidatar-se ao cargo de Reitor e de Vice-Reitor de\nuniversidade referida no caput deste artigo os docentes:\nI – ocupantes de cargo efetivo da Carreira de Magistério Superior, em exercício,\nque atendam aos seguintes requisitos:\na) possuam o título de doutor; ou\nb) estejam posicionados na Classe D, com a denominação de Professor Titular,\nou na Classe C, com a denominação de Professor Associado, nível 4;\nII – ocupantes de cargo efetivo da Carreira de Magistério do Ensino Básico,\nTécnico e Tecnológico, em exercício, que possuam o título de doutor;\nIII – ocupantes de cargo efetivo isolado de Professor Titular-Livre da Carreira\ndo Magistério Superior, em exercício; e\nIV – ocupantes de cargo efetivo isolado de Professor Titular-Livre do Ensino\nBásico, Técnico e Tecnológico, em exercício.\nArt. 11. A implantação da UFCI/MG e da UFCI/RJ fica sujeita à existência de\ndotação específica no orçamento geral da União.\nArt. 12. A UFCI/MG e a UFCI/RJ encaminharão ao Ministério da Educação,\nno prazo de 180 (cento e oitenta) dias, contado da data de nomeação do Reitor e do Vice-\nReitor pro tempore, as respectivas propostas de estatuto para aprovação pelas instâncias\ncompetentes.\nArt. 13. A Lei nº 11.892, de 29 de dezembro de 2008, passa a vigorar com as\nseguintes alterações:\n“Art. 1º ....................................................................................................\n..........................................................................................................................\nIII – (revogado);\n..........................................................................................................................\nParágrafo único. As instituições previstas nos incisos I, II e V do caput\ndeste artigo possuem natureza jurídica de autarquia, detentoras de autonomia\nadministrativa, patrimonial, financeira, didático-pedagógica e\ndisciplinar.” (NR)\nArt. 14. O Anexo III da Lei nº 11.892, de 29 de dezembro de 2008, passa a\nvigorar acrescido das seguintes unidades:\n\n“Escolas Técnicas Vinculadas às Universidades Federais\n.................................................................................................................\n\nEscola Técnica Universidade Federal\nVinculada\nCentro de Formação e Universidade Federal de\nEnsino Técnico da Ciência e Inovação de Minas\nUniversidade Federal de Gerais (UFCI/MG)\nCiência e Inovação de\nMinas Gerais\nCentro de Formação e Universidade Federal de Ciência\nEnsino Técnico da e Inovação do Rio de Janeiro\nUniversidade Federal de (UFCI/RJ)\nCiência e Inovação do Rio\nde Janeiro\n” (NR)\nArt. 15. Ficam revogados os seguintes dispositivos da Lei nº 11.892, de 29 de\ndezembro de 2008:\nI – o inciso III do caput do art. 1º; e\nII – o art. 18.\nArt. 16. Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\ngsl/pl26-4952sanção",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/68c97c2d-5b5f-497f-bebc-f210d622a716",
+ "fonte_texto_rotulo": "Autógrafo - PL 4952/2026 (04/09/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 8158,
+ "sha256_texto": "e9b268b0633d10d2eaf473177874bcda296a82db13db4144e7228d8d8f390bd1"
+}

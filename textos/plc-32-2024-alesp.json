@@ -1,0 +1,51 @@
+{
+ "dispositivo": "PLC 32/2024",
+ "slug": "plc-32-2024-alesp",
+ "sigla": "PLC",
+ "numero": 32,
+ "ano": 2024,
+ "esfera": "estadual",
+ "casas_eventos": [
+  "ALESP"
+ ],
+ "eventos": [
+  "2024-06-25-alesp-plc-32-2024-plc-32-24",
+  "2024-06-19-alesp-plc-32-2024-plc-32-24"
+ ],
+ "titulo_simples": "Altera a Lei Complementar nº 939, de 3 de abril de 2003, que institui o código de direitos, garantias e obrigações do contribuinte no Estado de São Paulo.",
+ "ementa_oficial": "Altera a Lei Complementar nº 939, de 3 de abril de 2003, que institui o código de direitos, garantias e obrigações do contribuinte no Estado de São Paulo.",
+ "link_oficial": "https://www.al.sp.gov.br/propositura/1000553236",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo nº 33.854 (2024-07-01)",
+   "url": "https://www.al.sp.gov.br/spl/2024/06/Acessorio/1000556288_1000696767_Acessorio.pdf"
+  },
+  {
+   "rotulo": "Lei Complementar nº 1.405 (2024-07-22)",
+   "url": "https://www.al.sp.gov.br/spl/2024/07/Acessorio/1000556730_1000697196_Acessorio.pdf"
+  },
+  {
+   "rotulo": "Propositura (texto inicial)",
+   "url": "https://www.al.sp.gov.br/spl/2024/05/Propositura/1000553236_1000693697_Propositura.pdf"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei Complementar nº 1.405",
+  "situacao_oficial": "Arquivo",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp1405.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Assembleia Legislativa do Estado de São Paulo\nAv. Pedro Álvares Cabral, 201 – Ibirapuera – São Paulo – SP – 04097–900\nPalácio 9 de Julho\n\nAutógrafo nº 33.854\n\nProjeto de lei complementar nº 32, de 2024\n\nAltera a Lei Complementar nº 939, de 3 de abril de 2003, que institui o\ncódigo de direitos, garantias e obrigações do contribuinte no Estado de São\nPaulo.\n\nA ASSEMBLEIA LEGISLATIVA DO\nESTADO DE SÃO PAULO DECRETA:\n\nArtigo 1º – Os incisos VIII, IX, X, XI, XIII e XX do artigo 22 da Lei\nComplementar nº 939, de 3 de abril de 2003, passam a vigorar com a seguinte redação:\n“VIII – a Associação dos Auditores Fiscais da Receita Estadual de São\nPaulo - AFRESP;\nIX – o Sindicato dos Auditores Fiscais da Receita Estadual de São Paulo -\nSINAFRESP;\nX – a Subsecretaria da Receita Estadual - SRE;\nXI – a Corregedoria da Fiscalização Tributária - CORFISP;\nXIII – a Escola de Governo do Estado de São Paulo - EGESP;\nXX – a Coordenadoria de Fiscalização, Cobrança, Arrecadação, Inteligência\nde Dados e Atendimento - CFIS;” (NR)\n\nArtigo 2º – Ficam acrescentados ao artigo 22 da Lei Complementar nº 939,\nde 3 de abril de 2003, os incisos XXI e XXII com a seguinte redação:\n“XXI – o Sindicato das Empresas de Serviços Contábeis e das Empresas de\nAssessoramento, Perícias, Informações e Pesquisas no Estado de São Paulo - SESCON-\nSP;\nXXII – a Coordenadoria de Consultoria Tributária e Contencioso\nAdministrativo Tributário - CCON.” (NR)\nAssembleia Legislativa do Estado de São Paulo\nAv. Pedro Álvares Cabral, 201 – Ibirapuera – São Paulo – SP – 04097–900\nPalácio 9 de Julho\n\nArtigo 3º – Esta lei complementar entra em vigor na data de sua publicação.\n\nAssembleia Legislativa do Estado de São Paulo, em",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação (ALESP)",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://www.al.sp.gov.br/spl/2024/06/Acessorio/1000556288_1000696767_Acessorio.pdf",
+ "fonte_texto_rotulo": "Autógrafo nº 33.854 (2024-07-01)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1687,
+ "sha256_texto": "7d0d29007e9414883074d2a59abce18f369b39623daf8d6a04a74bc33c3bb4bd"
+}

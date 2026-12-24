@@ -1,0 +1,102 @@
+{
+ "dispositivo": "PL 4.932/2023",
+ "slug": "pl-4932-2023",
+ "sigla": "PL",
+ "numero": 4932,
+ "ano": 2023,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2024-11-12-camara-pl-4932-2023-2395230-35"
+ ],
+ "titulo_simples": "Estabelece requisitos para a autorização do funcionamento de prestadores de serviços de ativos virtuais, obriga a transferência de recursos entre usuários e prestadores de serviços",
+ "ementa_oficial": "Altera a Lei nº 14.478, de 21 de dezembro de 2022, para estabelecer a obrigatoriedade de transferência de recursos entre usuários e prestadoras de serviços de ativos virtuais por meio de contas de depósito ou de pagamento individualizadas, e para determinar a segregação patrimonial entre prestadoras de serviços de ativos virtuais e seus usuários; e altera a Lei nº 13.506, de 13 de novembro de 2017, para proibir a oferta ou a admissão a negociação ou registro de derivativos por prestadoras de serviços de ativos virtuais sem autorização da Comissão de Valores Mobiliários.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4932-2023",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PL 4932/2023 (18/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/43399bf9-2c02-4718-86f6-7d8aced77cf0"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF246228643622 (19/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b4521c0b-7009-4c0a-8b72-741a0c9e2f1a"
+  },
+  {
+   "rotulo": "PL 4932/2023 (18/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/37c70706-a70f-47fd-9a0e-6c06ac9cfee3"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF260241049433 (30/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0d306ab2-8605-4695-85f3-c9e5f367a0bb"
+  },
+  {
+   "rotulo": "P.S 294/2026 - PLEN (15/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8e558d98-2069-4d23-8569-b58d1642b45d"
+  },
+  {
+   "rotulo": "P.S 295/2026 - PLEN (15/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/20f53a2c-b58d-48b8-b677-90c51b0f9c40"
+  },
+  {
+   "rotulo": "RQS 914/2026 (15/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1f39042e-40ab-466c-bb6c-96fac6bab44c"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF268600645808 (15/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ea2eef6e-6973-4a5c-851f-71df2bb3067e"
+  },
+  {
+   "rotulo": "MPSF 307/2026 (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4fbf0e18-c42c-44b4-8769-a23d63329be9"
+  },
+  {
+   "rotulo": "OFSF 1910/2026 (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/def0e5ef-d6c0-4e51-b315-382aaa072920"
+  },
+  {
+   "rotulo": "OFSF 1909/2026 (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d8b4cec3-ddae-4e9d-bd55-2a79e2f86e58"
+  },
+  {
+   "rotulo": "Minuta - SF261762027021 (18/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3217f98b-31b2-455a-b094-d00c6e8559dd"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2024-11-12-camara-pl-4932-2023-2395230-35",
+   "data": "2024-11-12",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395230",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 14.478, de 21 de\ndezembro de 2022, para estabelecer a\nobrigatoriedade de transferência de\nrecursos entre usuários e prestadoras de\nserviços de ativos virtuais por meio de\ncontas de depósito ou de pagamento\nindividualizadas, e para determinar a\nsegregação patrimonial entre prestadoras\nde serviços de ativos virtuais e seus\nusuários; e altera a Lei nº 13.506, de 13\nde novembro de 2017, para proibir a\nprestação de serviços de ativos virtuais\nem desacordo com princípios previstos\nem normas legais e regulamentares.\n\nO Congresso Nacional decreta:\n\nArt. 1º A Lei nº 14.478, de 21 de dezembro de 2022, passa a vigorar acrescida\ndos seguintes arts. 7º-A e 7º-B:\n“Art. 7º-A. Qualquer transferência de moeda nacional ou\nestrangeira entre usuário e prestadora de serviços de ativos virtuais, ou\nentre esta e aquele, deverá ser feita por meio de conta mantida em nome\ndo usuário em instituição autorizada a operar no País pelo Banco Central\ndo Brasil, resguardada a possibilidade de os usuários utilizarem essas\ncontas para receber e remeter recursos de e para titulares diversos,\nobservada a disciplina estabelecida pelos órgãos ou entidades de que\ntrata o art. 6º desta Lei.”\n“Art. 7º-B. Os recursos disponíveis em conta e os ativos virtuais\ntitularizados pelos clientes que se encontrem em depósito ou em\ncustódia, direta ou indireta, das prestadoras de serviços de ativos virtuais:\nI – constituem patrimônio separado, o qual não se confunde com o\npatrimônio da prestadora de serviços de ativos virtuais;\nII – não respondem, direta ou indiretamente, por nenhuma\nobrigação da prestadora de serviços de ativos virtuais nem podem ser\nobjeto de arresto, de sequestro, de busca e apreensão ou de qualquer\noutro ato de constrição judicial em função de obrigações de\nresponsabilidade da prestadora de serviços de ativos virtuais;\nIII – não compõem o ativo da prestadora de serviços de ativos\nvirtuais, para efeito de falência ou de liquidação judicial ou extrajudicial;\nIV – não podem ser dados em garantia, interna ou externa, em\nobrigações assumidas pela prestadora de serviços de ativos virtuais; e\n\nV – devem ser restituídos aos titulares nas hipóteses de falência ou\nde liquidação judicial ou extrajudicial ou em qualquer regime de\nconcurso de credores, na forma prevista na legislação vigente.\nParágrafo único. A totalidade do patrimônio da prestadora de\nserviços de ativos virtuais responderá pelos prejuízos que ela causar por\ndescumprimento de disposição legal ou regulamentar, por negligência ou\npor administração temerária ou, ainda, por desvio da finalidade do\npatrimônio separado.”\nArt. 2º O inciso I do caput do art. 3º da Lei nº 13.506, de 13 de novembro de\n2017, passa a vigorar com a seguinte redação:\n“Art. 3º ...............................................................................................\nI – realizar operações no Sistema Financeiro Nacional, no Sistema\nde Consórcios e no Sistema de Pagamentos Brasileiro ou prestar serviços\nde ativos virtuais em desacordo com princípios previstos em normas\nlegais e regulamentares que regem a atividade autorizada pelo Banco\nCentral do Brasil ou pela Comissão de Valores Mobiliários;\n..........................................................................................................” (NR)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/pl23-4932sanção",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/43399bf9-2c02-4718-86f6-7d8aced77cf0",
+ "fonte_texto_rotulo": "Autógrafo - PL 4932/2023 (18/12/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 3441,
+ "sha256_texto": "c967b702ea4a54d1770b517d2c0e76efbc15174d681816aa9442fa4ce4bbbbaa"
+}

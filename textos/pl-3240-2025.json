@@ -1,0 +1,78 @@
+{
+ "dispositivo": "PL 3.240/2025",
+ "slug": "pl-3240-2025",
+ "sigla": "PL",
+ "numero": 3240,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2026-05-21-camara-pl-3240-2025-2531924-53",
+  "2026-05-21-camara-pl-3240-2025-2531924-56"
+ ],
+ "titulo_simples": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), e a Lei nº 8.429, de 2 de junho de 1992 (Lei de Improbidade Administrativa), para vedar a imposição",
+ "ementa_oficial": "Altera as Leis nºs 12.527, de 18 de novembro de 2011, 8.429, de 2 de junho de 1992, e 1.079, de 10 de abril de 1950, para dispor sobre a classificação de informação pertinente à despesa de custeio ou de representação e caracterizar como ato de improbidade administrativa e crime de responsabilidade a imposição de sigilo à informação, na forma que especifica.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-3240-2025",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Avulso inicial da matéria - SF261054125479 (10/06/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a6287e18-9cea-43ab-8b5c-926032c71abe"
+  },
+  {
+   "rotulo": "PL 3240/2025 (09/06/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c75928af-f85c-43bf-9a49-89d710f348f9"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-05-21-camara-pl-3240-2025-2531924-53",
+   "data": "2026-05-21",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531924",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  },
+  {
+   "evento_id": "2026-05-21-camara-pl-3240-2025-2531924-56",
+   "data": "2026-05-21",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531924",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "SENADO FEDERAL\nPROJETO DE LEI\nN° 3240, DE 2025\nAltera as Leis nºs 12.527, de 18 de novembro de 2011, 8.429, de 2 de junho de 1992, e\n1.079, de 10 de abril de 1950, para dispor sobre a classificação de informação pertinente\nà despesa de custeio ou de representação e caracterizar como ato de improbidade\nadministrativa e crime de responsabilidade a imposição de sigilo à informação, na forma\nque especifica.\n\nAUTORIA: Câmara dos Deputados\n\nDOCUMENTOS:\n- Texto do projeto de lei da Câmara\n- Legislação citada\n- Projeto original\nhttp://www.camara.gov.br/proposicoesWeb/prop_mostrarintegra?codteor=2948982&filename=PL-3240-2025\n\nPágina da matéria\n\nAvulso do PL 3240/2025 [1 de 7]\nCÂMARA DOS DEPUTADOS\nData do Documento: 09/06/2026\n\nAltera as Leis nºs 12.527, de 18 de\nnovembro de 2011, 8.429, de 2 de\njunho de 1992, e 1.079, de 10 de\nabril de 1950, para dispor sobre a\nclassificação de informação\npertinente à despesa de custeio ou\nde representação e caracterizar como\nato de improbidade administrativa e\ncrime de responsabilidade a\nimposição de sigilo à informação, na\nforma que especifica.\n\nO CONGRESSO NACIONAL decreta:\n\nArt. 1º A Lei nº 12.527, de 18 de novembro de 2011,\npassa a vigorar com as seguintes alterações:\n“Art. 7º ................................\n...................................................\nIX – informação pertinente à despesa de\ncusteio ou de representação, inclusive com diária,\nalimentação, hospedagem, passagem, aquisição de\nbem, locomoção, e à despesa paga via suprimento de\nfundos.\n..............................................”(NR)\n“Art. 23. ...............................\n§ 1º A classificação de informação de que\ntrata o inciso VII do caput deste artigo não\ncompreende informação pertinente a montantes\nrelativos à despesa de custeio ou de representação,\ninclusive com diária, alimentação, hospedagem,\npassagem, aquisição de bem, locomoção, e à despesa\npaga via suprimento de fundos, observado o disposto\n\nno § 2º do art. 7º desta Lei.\n\nAssinado por chancela eletrônica do(a) Dep. Hugo Motta.\nAvulso do PL 3240/2025 [2 de 7]\nhttps://infoleg-autenticidade-assinatura.camara.leg.br/3142606\nData do Documento: 09/06/2026\n\nCÂMARA DOS DEPUTADOS\n\n§ 2º Em caso de deslocamento, seja por\nvia terrestre, aérea ou aquática, a proteção à\nsegurança de altas autoridades nacionais ou\nestrangeiras e de seus familiares dar-se-á pela\nrestrição de acesso a informações estritamente\noperacionais, vedada a ocultação das informações\nrelativas à despesa em si e observado o disposto no\n§ 2º do art. 7º desta Lei.”(NR)\n“Art. 24. ...............................\n...................................................\n§ 2º As informações que puderem colocar\nem risco a segurança do Presidente e Vice-\nPresidente da República e respectivos cônjuges e\nfilhos serão classificadas como reservadas e\nficarão sob sigilo até o término do mandato em\nexercício ou do último mandato, em caso de\nreeleição, sem prejuízo do disposto no inciso IX do\ncaput e no § 2º do art. 7º e nos §§ 1º e 2º do art.\n23 desta Lei.\n..............................................”(NR)\n“Art. 31. ...............................\n...................................................\n§ 6º Não se aplica o disposto neste\nartigo à informação pertinente à despesa de custeio\nou de representação, inclusive com diária,\nalimentação, hospedagem, passagem, aquisição de\nbem, locomoção, e à despesa paga via suprimento de\nfundos.”(NR)\n\n“Art. 35. ...............................\n\nAssinado por chancela eletrônica do(a) Dep. Hugo Motta.\nAvulso do PL 3240/2025 [3 de 7]\nhttps://infoleg-autenticidade-assinatura.camara.leg.br/3142606\nData do Documento: 09/06/2026\n\nCÂMARA DOS DEPUTADOS\n\n...................................................\n§ 6º Na hipótese de revisão por\nprovocação de pessoa interessada de que trata o §\n1º deste artigo, a não deliberação pela Comissão\nMista de Reavaliação de Informações em até 120\n(cento e vinte) dias contados do requerimento de\nrevisão implicará a desclassificação automática das\ninformações.”(NR)\n“Art. 35-A. O Congresso Nacional poderá\nrever a classificação de informações e as decisões\nproferidas pela Comissão Mista de Reavaliação de\nInformações no âmbito da administração pública\nfederal, mediante decreto legislativo aprovado em\nambas as Casas.”\nArt. 2º O caput do art. 11 da Lei nº 8.429, de 2 de\njunho de 1992, passa a vigorar acrescido do seguinte inciso\nXIII:\n“Art. 11. ...............................\n...................................................\nXIII – impor sigilo à informação para\nobter proveito pessoal ou de terceiro, ou para fins\nde ocultação de ato ilegal cometido por si ou por\noutrem.\n..............................................”(NR)\nArt. 3º O art. 9º da Lei nº 1.079, de 10 de abril\nde 1950, passa a vigorar com a seguinte alteração:\n“Art. 9º ................................\n...................................................\n\nAssinado por chancela eletrônica do(a) Dep. Hugo Motta.\nAvulso do PL 3240/2025 [4 de 7]\nhttps://infoleg-autenticidade-assinatura.camara.leg.br/3142606\nData do Documento: 09/06/2026\n\nCÂMARA DOS DEPUTADOS\n\n8 – impor sigilo à informação para obter\nproveito pessoal ou de terceiro, ou para fins de\nocultação de ato ilegal cometido por si ou por\noutrem.”(NR)\nArt. 4º Esta Lei entra em vigor na data de sua\npublicação.\nCÂMARA DOS DEPUTADOS, 21 de maio de 2026.\n\nHUGO MOTTA\nPresidente\n\nAssinado por chancela eletrônica do(a) Dep. Hugo Motta.\nAvulso do PL 3240/2025 [5 de 7]\nhttps://infoleg-autenticidade-assinatura.camara.leg.br/3142606\nCÂMARA DOS DEPUTADOS\nData do Documento: 09/06/2026\n\nOf. nº 150/2026/SGM-P\n\nBrasília, 8 de junho de 2026.\n\nA Sua Excelência o Senhor\nSenador DAVI ALCOLUMBRE\nPresidente do Senado Federal\n\nAssunto: Envio de proposição para apreciação\n\nSenhor Presidente,\n\nEncaminho a Vossa Excelência, a fim de ser submetido à apreciação do\nSenado Federal, nos termos do caput do art. 65 da Constituição Federal\ncombinado com o art. 134 do Regimento Comum, o Projeto de Lei nº 3.240, de\n2025, da Câmara dos Deputados, que “Altera as Leis nºs 12.527, de 18 de\nnovembro de 2011, 8.429, de 2 de junho de 1992, e 1.079, de 10 de abril de 1950,\npara dispor sobre a classificação de informação pertinente à despesa de custeio\nou de representação e caracterizar como ato de improbidade administrativa e\ncrime de responsabilidade a imposição de sigilo à informação, na forma que\nespecifica”.\n\nAtenciosamente,\n\nHUGO MOTTA\nPresidente\n\nAssinado por chancela eletrônica do(a) Dep. Hugo Motta.\nAvulso do PL 3240/2025 [6 de 7]\nhttps://infoleg-autenticidade-assinatura.camara.leg.br/3142607\nLEGISLAÇÃO CITADA\n- Lei nº 1.079, de 10 de Abril de 1950 - Lei dos Crimes de Responsabilidade (1950) -\n1079/50\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:1950;1079\n\n- art9\n- Lei nº 8.429, de 2 de Junho de 1992 - Lei da Improbidade Administrativa (1992) -\n8429/92\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:1992;8429\n\n- art11_cpt\n- Lei nº 12.527, de 18 de Novembro de 2011 - Lei de Acesso à Informação (2011) -\n12527/11\nhttps://normas.leg.br/?urn=urn:lex:br:federal:lei:2011;12527\n\nAvulso do PL 3240/2025 [7 de 7]",
+ "versao_selo": "Texto original/inicial da proposição — autógrafo/texto aprovado não localizado na fonte oficial acessível; não é necessariamente a versão votada",
+ "versao_classe": "original",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a6287e18-9cea-43ab-8b5c-926032c71abe",
+ "fonte_texto_rotulo": "Avulso inicial da matéria - SF261054125479 (10/06/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 7070,
+ "sha256_texto": "fb81ea5038a2f932b31ad9ab700ce035a256c1de65060441a292e9dab84e5155"
+}
