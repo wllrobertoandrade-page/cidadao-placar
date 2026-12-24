@@ -1,0 +1,2718 @@
+{
+ "atualizadoEm": "2026-12-18T07:04:57-03:00",
+ "criterio": "Presença = votou (Sim, Não, abstenção ou obstrução) dividido por votou + ausente registrado, só nas casas que registram ausência (ALESP e Senado). Na Câmara a fonte só registra quem votou: sem percentual. Registros de outro tipo (licença, presidência, presente sem voto) ficam fora da conta.",
+ "totalVotacoes": 1478,
+ "totalRegistros": 69062,
+ "casas": {
+  "Câmara dos Deputados": {
+   "votacoes": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "parlamentares": 70,
+   "presente": 56477,
+   "ausente": null,
+   "outro": 112,
+   "registros": 56589
+  },
+  "ALESP": {
+   "votacoes": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "parlamentares": 94,
+   "presente": 10831,
+   "ausente": 493,
+   "outro": 555,
+   "registros": 11879
+  },
+  "Senado Federal": {
+   "votacoes": 198,
+   "periodo": [
+    "2023-03-28",
+    "2026-11-18"
+   ],
+   "parlamentares": 3,
+   "presente": 401,
+   "ausente": 166,
+   "outro": 27,
+   "registros": 594
+  }
+ },
+ "parlamentares": {
+  "adilson-barroso": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 967,
+   "ausente": null,
+   "outro": 0,
+   "registros": 967,
+   "semRegistro": 178,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "adriana-ventura": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1060,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1060,
+   "semRegistro": 85,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "agente-federal-danilo-balas": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 127,
+   "ausente": 2,
+   "outro": 4,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.45,
+   "presideSessoes": false
+  },
+  "alencar-santana": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1006,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1006,
+   "semRegistro": 139,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "alex-madureira": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 128,
+   "ausente": 2,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.46,
+   "presideSessoes": false
+  },
+  "alex-manente": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 491,
+   "ausente": null,
+   "outro": 0,
+   "registros": 491,
+   "semRegistro": 654,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "alexandre-leite": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 493,
+   "ausente": null,
+   "outro": 0,
+   "registros": 493,
+   "semRegistro": 652,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "alfredinho": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1092,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1092,
+   "semRegistro": 53,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "altair-moraes": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 128,
+   "ausente": 2,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.46,
+   "presideSessoes": false
+  },
+  "ana-carolina-serra": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 126,
+   "ausente": 2,
+   "outro": 5,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.44,
+   "presideSessoes": false
+  },
+  "ana-perugini": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 122,
+   "ausente": 4,
+   "outro": 7,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.83,
+   "presideSessoes": false
+  },
+  "analice-fernandes": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 116,
+   "ausente": 1,
+   "outro": 16,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.15,
+   "presideSessoes": false
+  },
+  "andre-bueno": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 79,
+   "ausente": 3,
+   "outro": 17,
+   "registros": 99,
+   "semRegistro": 36,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.34,
+   "presideSessoes": false
+  },
+  "andre-do-prado": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 12,
+   "ausente": 121,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 9.02,
+   "presideSessoes": true
+  },
+  "andrea-werner": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 122,
+   "ausente": 4,
+   "outro": 7,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.83,
+   "presideSessoes": false
+  },
+  "antonio-carlos-rodrigues": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1067,
+   "ausente": null,
+   "outro": 1,
+   "registros": 1068,
+   "semRegistro": 77,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "arlindo-chinaglia": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1012,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1012,
+   "semRegistro": 133,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "arnaldo-jardim": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 783,
+   "ausente": null,
+   "outro": 0,
+   "registros": 783,
+   "semRegistro": 362,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "astronauta-marcos-pontes": {
+   "casa": "Senado Federal",
+   "votacoesCasa": 198,
+   "periodo": [
+    "2023-03-28",
+    "2026-11-18"
+   ],
+   "presente": 160,
+   "ausente": 33,
+   "outro": 5,
+   "registros": 198,
+   "semRegistro": 0,
+   "ausenciaRegistrada": true,
+   "presencaPct": 82.9,
+   "presideSessoes": false
+  },
+  "atila-jacomussi": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 120,
+   "ausente": 6,
+   "outro": 7,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 95.24,
+   "presideSessoes": false
+  },
+  "baleia-rossi": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 658,
+   "ausente": null,
+   "outro": 0,
+   "registros": 658,
+   "semRegistro": 487,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "barros-munhoz": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 128,
+   "ausente": 0,
+   "outro": 5,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "beth-sahao": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 126,
+   "ausente": 4,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.92,
+   "presideSessoes": false
+  },
+  "bruna-furlan": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 130,
+   "ausente": 0,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "bruno-ganem": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1057,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1057,
+   "semRegistro": 88,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "bruno-zambelli": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 127,
+   "ausente": 1,
+   "outro": 5,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.22,
+   "presideSessoes": false
+  },
+  "caio-franca": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 120,
+   "ausente": 5,
+   "outro": 8,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.0,
+   "presideSessoes": false
+  },
+  "capitao-augusto": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1028,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1028,
+   "semRegistro": 117,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "capitao-telhada": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 126,
+   "ausente": 6,
+   "outro": 1,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 95.45,
+   "presideSessoes": false
+  },
+  "carla-morando": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 132,
+   "ausente": 0,
+   "outro": 1,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "carlos-giannazi": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 115,
+   "ausente": 5,
+   "outro": 13,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 95.83,
+   "presideSessoes": false
+  },
+  "carlos-sampaio": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 962,
+   "ausente": null,
+   "outro": 0,
+   "registros": 962,
+   "semRegistro": 183,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "carlos-zarattini": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1002,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1002,
+   "semRegistro": 143,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "carlao-pignatari": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 107,
+   "ausente": 0,
+   "outro": 26,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "celso-russomanno": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 856,
+   "ausente": null,
+   "outro": 7,
+   "registros": 863,
+   "semRegistro": 282,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "cezinha-de-madureira": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 939,
+   "ausente": null,
+   "outro": 0,
+   "registros": 939,
+   "semRegistro": 206,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "clarice-ganem": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 121,
+   "ausente": 2,
+   "outro": 10,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.37,
+   "presideSessoes": false
+  },
+  "conte-lopes": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 133,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "dani-alonso": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 130,
+   "ausente": 0,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "daniel-soares": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 120,
+   "ausente": 10,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 92.31,
+   "presideSessoes": false
+  },
+  "david-soares": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 645,
+   "ausente": null,
+   "outro": 0,
+   "registros": 645,
+   "semRegistro": 500,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "delegada-graciela": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 116,
+   "ausente": 1,
+   "outro": 16,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.15,
+   "presideSessoes": false
+  },
+  "delegado-bruno-lima": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 661,
+   "ausente": null,
+   "outro": 0,
+   "registros": 661,
+   "semRegistro": 484,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "delegado-da-cunha": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 797,
+   "ausente": null,
+   "outro": 0,
+   "registros": 797,
+   "semRegistro": 348,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "delegado-olim": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 118,
+   "ausente": 5,
+   "outro": 10,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 95.93,
+   "presideSessoes": false
+  },
+  "delegado-palumbo": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1133,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1133,
+   "semRegistro": 12,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "delegado-paulo-bilynskyj": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1115,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1115,
+   "semRegistro": 30,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "dirceu-dalben": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 133,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "donato": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 127,
+   "ausente": 4,
+   "outro": 2,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.95,
+   "presideSessoes": false
+  },
+  "dr-eduardo-nobrega": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 126,
+   "ausente": 4,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.92,
+   "presideSessoes": false
+  },
+  "dr-elton": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 118,
+   "ausente": 12,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 90.77,
+   "presideSessoes": false
+  },
+  "dr-jorge-do-carmo": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 129,
+   "ausente": 4,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.99,
+   "presideSessoes": false
+  },
+  "dra-damaris-moura": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 20,
+   "ausente": 3,
+   "outro": 0,
+   "registros": 23,
+   "semRegistro": 112,
+   "ausenciaRegistrada": true,
+   "presencaPct": 86.96,
+   "presideSessoes": false
+  },
+  "ediane-maria": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 125,
+   "ausente": 5,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.15,
+   "presideSessoes": false
+  },
+  "edna-macedo": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 133,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "edson-giriboni": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 55,
+   "ausente": 2,
+   "outro": 0,
+   "registros": 57,
+   "semRegistro": 78,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.49,
+   "presideSessoes": false
+  },
+  "eduardo-suplicy": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 109,
+   "ausente": 4,
+   "outro": 20,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.46,
+   "presideSessoes": false
+  },
+  "emidio-de-souza": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 127,
+   "ausente": 4,
+   "outro": 2,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.95,
+   "presideSessoes": false
+  },
+  "enio-tatto": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 129,
+   "ausente": 4,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.99,
+   "presideSessoes": false
+  },
+  "erika-hilton": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 822,
+   "ausente": null,
+   "outro": 0,
+   "registros": 822,
+   "semRegistro": 323,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "fabiana-bolsonaro": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 90,
+   "ausente": 0,
+   "outro": 25,
+   "registros": 115,
+   "semRegistro": 20,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "fausto-pinato": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 897,
+   "ausente": null,
+   "outro": 0,
+   "registros": 897,
+   "semRegistro": 248,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "felipe-becari": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 736,
+   "ausente": null,
+   "outro": 0,
+   "registros": 736,
+   "semRegistro": 409,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "felipe-franco": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 131,
+   "ausente": 1,
+   "outro": 1,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.24,
+   "presideSessoes": false
+  },
+  "fabio-faria-de-sa": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 57,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 57,
+   "semRegistro": 78,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "fabio-teruel": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1015,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1015,
+   "semRegistro": 130,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "gil-diniz-bolsonaro": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 113,
+   "ausente": 1,
+   "outro": 19,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.12,
+   "presideSessoes": false
+  },
+  "gilberto-nascimento": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 325,
+   "ausente": null,
+   "outro": 53,
+   "registros": 378,
+   "semRegistro": 767,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "gilmaci-santos": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 128,
+   "ausente": 5,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.24,
+   "presideSessoes": false
+  },
+  "giordano": {
+   "casa": "Senado Federal",
+   "votacoesCasa": 198,
+   "periodo": [
+    "2023-03-28",
+    "2026-11-18"
+   ],
+   "presente": 103,
+   "ausente": 77,
+   "outro": 18,
+   "registros": 198,
+   "semRegistro": 0,
+   "ausenciaRegistrada": true,
+   "presencaPct": 57.22,
+   "presideSessoes": false
+  },
+  "guilherme-cortez": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 119,
+   "ausente": 5,
+   "outro": 9,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 95.97,
+   "presideSessoes": false
+  },
+  "guilherme-derrite": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 137,
+   "ausente": null,
+   "outro": 0,
+   "registros": 137,
+   "semRegistro": 1008,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "guto-zacarias": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 120,
+   "ausente": 10,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 92.31,
+   "presideSessoes": false
+  },
+  "itamar-borges": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 119,
+   "ausente": 8,
+   "outro": 6,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 93.7,
+   "presideSessoes": false
+  },
+  "jefferson-campos": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1021,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1021,
+   "semRegistro": 124,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "jilmar-tatto": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 894,
+   "ausente": null,
+   "outro": 0,
+   "registros": 894,
+   "semRegistro": 251,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "jonas-donizette": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1039,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1039,
+   "semRegistro": 106,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "jorge-caruso": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 125,
+   "ausente": 8,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 93.98,
+   "presideSessoes": false
+  },
+  "jorge-wilson-xerife-do-consumidor": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 132,
+   "ausente": 1,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.25,
+   "presideSessoes": false
+  },
+  "joao-cury": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 395,
+   "ausente": null,
+   "outro": 0,
+   "registros": 395,
+   "semRegistro": 750,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "juliana-cardoso": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 929,
+   "ausente": null,
+   "outro": 0,
+   "registros": 929,
+   "semRegistro": 216,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "kiko-celeguim": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 938,
+   "ausente": null,
+   "outro": 0,
+   "registros": 938,
+   "semRegistro": 207,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "kim-kataguiri": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 912,
+   "ausente": null,
+   "outro": 0,
+   "registros": 912,
+   "semRegistro": 233,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "leci-brandao": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 108,
+   "ausente": 4,
+   "outro": 21,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.43,
+   "presideSessoes": false
+  },
+  "leonardo-siqueira": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 76,
+   "ausente": 47,
+   "outro": 10,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 61.79,
+   "presideSessoes": false
+  },
+  "leticia-aguiar": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 126,
+   "ausente": 2,
+   "outro": 5,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.44,
+   "presideSessoes": false
+  },
+  "lucas-bove": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 130,
+   "ausente": 1,
+   "outro": 2,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.24,
+   "presideSessoes": false
+  },
+  "luiz-carlos-motta": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 948,
+   "ausente": null,
+   "outro": 1,
+   "registros": 949,
+   "semRegistro": 196,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "luiz-claudio-marcolino": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 129,
+   "ausente": 4,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.99,
+   "presideSessoes": false
+  },
+  "luiz-fernando-t-ferreira": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 119,
+   "ausente": 4,
+   "outro": 10,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.75,
+   "presideSessoes": false
+  },
+  "luiz-philippe-de-orleans-e-braganca": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 933,
+   "ausente": null,
+   "outro": 0,
+   "registros": 933,
+   "semRegistro": 212,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "luiza-erundina": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 913,
+   "ausente": null,
+   "outro": 0,
+   "registros": 913,
+   "semRegistro": 232,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "leo-oliveira": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 123,
+   "ausente": 10,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 92.48,
+   "presideSessoes": false
+  },
+  "major-mecca": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 132,
+   "ausente": 1,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.25,
+   "presideSessoes": false
+  },
+  "mara-gabrilli": {
+   "casa": "Senado Federal",
+   "votacoesCasa": 198,
+   "periodo": [
+    "2023-03-28",
+    "2026-11-18"
+   ],
+   "presente": 138,
+   "ausente": 56,
+   "outro": 4,
+   "registros": 198,
+   "semRegistro": 0,
+   "ausenciaRegistrada": true,
+   "presencaPct": 71.13,
+   "presideSessoes": false
+  },
+  "marangoni": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 816,
+   "ausente": null,
+   "outro": 0,
+   "registros": 816,
+   "semRegistro": 329,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "marcelo-aguiar": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 55,
+   "ausente": 0,
+   "outro": 2,
+   "registros": 57,
+   "semRegistro": 78,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "marcio-alvino": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1021,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1021,
+   "semRegistro": 124,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "marcio-nakashima": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 61,
+   "ausente": 72,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 45.86,
+   "presideSessoes": false
+  },
+  "marcos-damasio": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 133,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "marcos-pereira": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 658,
+   "ausente": null,
+   "outro": 47,
+   "registros": 705,
+   "semRegistro": 440,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "maria-lucia-amary": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 124,
+   "ausente": 0,
+   "outro": 9,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "maria-rosas": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1011,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1011,
+   "semRegistro": 134,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "marina-helou": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 105,
+   "ausente": 0,
+   "outro": 28,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "marina-silva": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 71,
+   "ausente": null,
+   "outro": 0,
+   "registros": 71,
+   "semRegistro": 1074,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "mario-frias": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 876,
+   "ausente": null,
+   "outro": 0,
+   "registros": 876,
+   "semRegistro": 269,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "marta-costa": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 128,
+   "ausente": 2,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.46,
+   "presideSessoes": false
+  },
+  "maurici": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 120,
+   "ausente": 4,
+   "outro": 9,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.77,
+   "presideSessoes": false
+  },
+  "mauricio-neves": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 656,
+   "ausente": null,
+   "outro": 0,
+   "registros": 656,
+   "semRegistro": 489,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "mauro-bragato": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 133,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "miguel-lombardi": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1019,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1019,
+   "semRegistro": 126,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "milton-leite-filho": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 133,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "milton-vieira": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 122,
+   "ausente": null,
+   "outro": 0,
+   "registros": 122,
+   "semRegistro": 1023,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "missionario-jose-olimpio": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 331,
+   "ausente": null,
+   "outro": 0,
+   "registros": 331,
+   "semRegistro": 814,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "monica-seixas-do-movimento-pretas": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 128,
+   "ausente": 5,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.24,
+   "presideSessoes": false
+  },
+  "marcia-lia": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 115,
+   "ausente": 4,
+   "outro": 14,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.64,
+   "presideSessoes": false
+  },
+  "nilto-tatto": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1053,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1053,
+   "semRegistro": 92,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "orlando-silva": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 883,
+   "ausente": null,
+   "outro": 1,
+   "registros": 884,
+   "semRegistro": 261,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "oseias-de-madureira": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 122,
+   "ausente": 2,
+   "outro": 9,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.39,
+   "presideSessoes": false
+  },
+  "paula-da-bancada-feminista": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 109,
+   "ausente": 4,
+   "outro": 20,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.46,
+   "presideSessoes": false
+  },
+  "paulinho-da-forca": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 416,
+   "ausente": null,
+   "outro": 0,
+   "registros": 416,
+   "semRegistro": 729,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "paulo-alexandre-barbosa": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 994,
+   "ausente": null,
+   "outro": 0,
+   "registros": 994,
+   "semRegistro": 151,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "paulo-correa-jr": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 130,
+   "ausente": 2,
+   "outro": 1,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.48,
+   "presideSessoes": false
+  },
+  "paulo-fiorilo": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 118,
+   "ausente": 4,
+   "outro": 11,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.72,
+   "presideSessoes": false
+  },
+  "paulo-freire-costa": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1002,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1002,
+   "semRegistro": 143,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "paulo-mansur": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 129,
+   "ausente": 3,
+   "outro": 1,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 97.73,
+   "presideSessoes": false
+  },
+  "paulo-teixeira": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 74,
+   "ausente": null,
+   "outro": 0,
+   "registros": 74,
+   "semRegistro": 1071,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "pr-marco-feliciano": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 891,
+   "ausente": null,
+   "outro": 0,
+   "registros": 891,
+   "semRegistro": 254,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "professora-bebel": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 125,
+   "ausente": 4,
+   "outro": 4,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.9,
+   "presideSessoes": false
+  },
+  "professora-luciene-cavalcante": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1013,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1013,
+   "semRegistro": 132,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "profa-camila-godoi": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 49,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 49,
+   "semRegistro": 86,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "rafa-zimbaldi": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 124,
+   "ausente": 1,
+   "outro": 8,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 99.2,
+   "presideSessoes": false
+  },
+  "rafael-saraiva": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 127,
+   "ausente": 0,
+   "outro": 6,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "rafael-silva": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 114,
+   "ausente": 2,
+   "outro": 17,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.28,
+   "presideSessoes": false
+  },
+  "reis": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 129,
+   "ausente": 4,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.99,
+   "presideSessoes": false
+  },
+  "renata-abreu": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 723,
+   "ausente": null,
+   "outro": 0,
+   "registros": 723,
+   "semRegistro": 422,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "ribamar-silva": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 456,
+   "ausente": null,
+   "outro": 0,
+   "registros": 456,
+   "semRegistro": 689,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "ricardo-franca": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 128,
+   "ausente": 2,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.46,
+   "presideSessoes": false
+  },
+  "ricardo-madalena": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 116,
+   "ausente": 3,
+   "outro": 14,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 97.48,
+   "presideSessoes": false
+  },
+  "ricardo-salles": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 748,
+   "ausente": null,
+   "outro": 0,
+   "registros": 748,
+   "semRegistro": 397,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "rodrigo-gambale": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1048,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1048,
+   "semRegistro": 97,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "rodrigo-moraes": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 133,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "rogerio-nogueira": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 121,
+   "ausente": 0,
+   "outro": 12,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "rogerio-santos": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 121,
+   "ausente": 12,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 90.98,
+   "presideSessoes": false
+  },
+  "rosana-valle": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 1009,
+   "ausente": null,
+   "outro": 0,
+   "registros": 1009,
+   "semRegistro": 136,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "rosangela-moro": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 952,
+   "ausente": null,
+   "outro": 0,
+   "registros": 952,
+   "semRegistro": 193,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "rui-alves": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 62,
+   "ausente": 0,
+   "outro": 0,
+   "registros": 62,
+   "semRegistro": 73,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "rui-falcao": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 961,
+   "ausente": null,
+   "outro": 0,
+   "registros": 961,
+   "semRegistro": 184,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "romulo-fernandes": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 129,
+   "ausente": 4,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.99,
+   "presideSessoes": false
+  },
+  "saulo-pedroso": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 704,
+   "ausente": null,
+   "outro": 0,
+   "registros": 704,
+   "semRegistro": 441,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "sebastiao-santos": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 130,
+   "ausente": 0,
+   "outro": 3,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "simone-marquetto": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 762,
+   "ausente": null,
+   "outro": 0,
+   "registros": 762,
+   "semRegistro": 383,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "solange-freitas": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 132,
+   "ausente": 0,
+   "outro": 1,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "samia-bomfim": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 895,
+   "ausente": null,
+   "outro": 0,
+   "registros": 895,
+   "semRegistro": 250,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "sonia-guajajara": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 78,
+   "ausente": null,
+   "outro": 0,
+   "registros": 78,
+   "semRegistro": 1067,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "tabata-amaral": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 974,
+   "ausente": null,
+   "outro": 1,
+   "registros": 975,
+   "semRegistro": 170,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "tenente-coimbra": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 121,
+   "ausente": 2,
+   "outro": 10,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 98.37,
+   "presideSessoes": false
+  },
+  "teonilio-barba": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 129,
+   "ausente": 4,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.99,
+   "presideSessoes": false
+  },
+  "thainara-faria": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 125,
+   "ausente": 4,
+   "outro": 4,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.9,
+   "presideSessoes": false
+  },
+  "thiago-auricchio": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 119,
+   "ausente": 0,
+   "outro": 14,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "tiririca": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 913,
+   "ausente": null,
+   "outro": 0,
+   "registros": 913,
+   "semRegistro": 232,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "tome-abduch": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 119,
+   "ausente": 0,
+   "outro": 14,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "valdomiro-lopes": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 128,
+   "ausente": 5,
+   "outro": 0,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 96.24,
+   "presideSessoes": false
+  },
+  "valeria-bolsonaro": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 54,
+   "ausente": 0,
+   "outro": 1,
+   "registros": 55,
+   "semRegistro": 80,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  },
+  "vinicius-carvalho": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 747,
+   "ausente": null,
+   "outro": 0,
+   "registros": 747,
+   "semRegistro": 398,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "vitor-lippi": {
+   "casa": "Câmara dos Deputados",
+   "votacoesCasa": 1145,
+   "periodo": [
+    "2023-03-14",
+    "2026-12-03"
+   ],
+   "presente": 922,
+   "ausente": null,
+   "outro": 1,
+   "registros": 923,
+   "semRegistro": 222,
+   "ausenciaRegistrada": false,
+   "presencaPct": null,
+   "presideSessoes": false
+  },
+  "vitao-do-cachorrao": {
+   "casa": "ALESP",
+   "votacoesCasa": 135,
+   "periodo": [
+    "2023-03-15",
+    "2026-12-16"
+   ],
+   "presente": 116,
+   "ausente": 0,
+   "outro": 17,
+   "registros": 133,
+   "semRegistro": 2,
+   "ausenciaRegistrada": true,
+   "presencaPct": 100.0,
+   "presideSessoes": false
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "dispositivo": "MPV 1.253/2024",
+ "slug": "mpv-1253-2024",
+ "sigla": "MPV",
+ "numero": 1253,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados"
+ ],
+ "eventos": [
+  "2024-12-12-camara-mpv-1253-2024-2453607-35"
+ ],
+ "titulo_simples": "Abre crédito extraordinário, em favor do Ministério da Saúde, no valor de R$ 308.250.000,00, para os fins que especifica.",
+ "ementa_oficial": "Abre crédito extraordinário, em favor do Ministério da Saúde, no valor de R$ 308.250.000,00, para os fins que especifica.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/165075",
+ "documentos_oficiais": [
+  {
+   "rotulo": "MPV 1253/2024 (15/08/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/19747b97-3c00-41ca-9c66-ab829b3038aa"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF248391528605 (16/08/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/60c9d2ac-63de-47db-bede-7a5b467c555f"
+  },
+  {
+   "rotulo": "Calendário - SF243274018100 (16/08/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/449abdc3-ea7e-4a5d-9b92-cff388e0f72b"
+  },
+  {
+   "rotulo": "Ofício - CD245314866400 (29/08/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/139ad827-0169-458c-b92a-fa58dbe10c63"
+  },
+  {
+   "rotulo": "Ofício - CD243630150200 (29/08/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/82e5737f-9fbd-4429-a3b8-1d58b03b1c92"
+  },
+  {
+   "rotulo": "ATCN 93/2024 (09/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/046fa573-7417-4de3-b3ca-aacfa34332dd"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (16/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e322f083-d416-4c11-9ec7-eeea62ac0b0a"
+  },
+  {
+   "rotulo": "PAR 34/2024 - Relatório sobre crédito adicional (12/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4ce9258c-9357-44e0-a188-d23596f48619"
+  },
+  {
+   "rotulo": "Decisão de Comissão - CD243141706200 (12/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/54622d8c-7dd8-4d00-9b7e-e908672d5681"
+  },
+  {
+   "rotulo": "OFCN 320/2024 (13/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/01a5727f-037e-4caa-a3af-f345d65ee8be"
+  },
+  {
+   "rotulo": "ATCN 132/2024 (19/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/65be850f-a2a0-4e94-8bad-31210f2e2b3f"
+  },
+  {
+   "rotulo": "OFCN 401/2024 (20/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cc8c19e8-dcec-42ef-96a3-3aeace9860ab"
+  },
+  {
+   "rotulo": "MPCN 146/2024 (20/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0837aff0-0511-4e3a-ba32-389ecf06d57e"
+  },
+  {
+   "rotulo": "OFCN 402/2024 (20/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/86939eba-c574-4423-9bc1-09147a84f785"
+  },
+  {
+   "rotulo": "OFCN 55/2025 (24/03/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/203a21aa-bc29-4820-97b7-a9334a62e9d8"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF259174894786 (08/04/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/68dcf488-ac82-45d4-a80d-2b18795c6fb2"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "",
+  "situacao_oficial": "",
+  "link_norma": "",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2024-12-12-camara-mpv-1253-2024-2453607-35",
+   "data": "2024-12-12",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453607",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "MEDIDA PROVISÓRIA Nº 1.253, DE 15 DE AGOSTO DE 2024\n\nAbre crédito extraordinário, em favor do\nMinistério da Saúde, no valor de R$\n308.250.000,00, para os fins que especifica.\n\nO PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 62,\ncombinado com o art. 167, § 3º, da Constituição, adota a seguinte Medida Provisória, com força\nde lei:\n\nArt. 1º Fica aberto crédito extraordinário, em favor do Ministério da Saúde,\nno valor de R$ 308.250.000,00 (trezentos e oito milhões duzentos e cinquenta mil reais), para\natender às programações constantes do Anexo.\nArt. 2º Esta Medida Provisória entra em vigor na data de sua publicação.\nBrasília, 15 de agosto de 2024; 203º da Independência e 136º da República.\n\nMP-CRÉD EXTRAORD MS R$ 308.250.000,00 1\nÓRGÃO: 36000 - Ministério da Saúde\nUNIDADE: 36901 - Fundo Nacional de Saúde\nANEXO Crédito Extraordinário\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n5118 Atenção Especializada à Saúde 115.650.000\nATIVIDADES\n5118 8535 Estruturação de Unidades de Atenção Especializada em Saúde 10 302 115.650.000\n5118 8535 6507 Estruturação de Unidades de Atenção Especializada em Saúde - No Estado do 10 302 115.650.000\nRio Grande do Sul (Crédito Extraordinário - Calamidade Pública)\nS 3-ODC 2 31 6 3000 50.150.000\nS 4-INV 2 41 6 3000 65.500.000\n\n5119 Atenção Primária à Saúde 192.600.000\nATIVIDADES\n5119 8581 Estruturação da Rede de Serviços de Atenção Primária à Saúde 10 301 192.600.000\n5119 8581 6500 Estruturação da Rede de Serviços de Atenção Primária à Saúde - No Estado do 10 301 192.600.000\nRio Grande do Sul (Crédito Extraordinário - Calamidade Pública)\nS 3-ODC 2 41 6 3000 145.250.000\nS 4-INV 2 41 6 3000 47.350.000\nTOTAL - FISCAL 0\nTOTAL - SEGURIDADE 308.250.000\nTOTAL - GERAL 308.250.000\n\nMP-CRÉD EXTRAORD MS R$ 308.250.000,00 2\nEM nº 00066/2024 MPO\n\nBrasília, 15 de Agosto de 2024\n\nSenhor Presidente da República,\n\n1. Proponho a edição de Medida Provisória que abre crédito extraordinário, no valor de\nR$ 308.250.000,00 (trezentos e oito milhões, duzentos e cinquenta mil reais), em favor do Ministério\nda Saúde, conforme Quadro Anexo a esta Exposição de Motivos.\n2. Cumpre reforçar, inicialmente, que o Estado do Rio Grande do Sul está enfrentando os\nreflexos da grande calamidade decorrente dos desastres naturais de enormes proporções verificados\nna região, com o cenário das chuvas intensas ocorridas entre os meses de abril e maio. A situação\nexige do Governo uma ação urgente para o atendimento das famílias atingidas por esses eventos\nclimáticos extremos, assim como aos danos à infraestrutura dos serviços públicos, com forte impacto\nsocial e na economia local.\n3. Vale frisar que a ocorrência de desastres naturais de grandes proporções interrompe a\natividade econômica na região em que ocorrem, danifica infraestruturas, destrói estabelecimentos e\nestoques, prejudicando e desestruturando sua economia. Ademais, a ocorrência de eventos climáticos\nextremos prejudica parte expressiva da população, principalmente com a privação de suas condições\nde habitação e de seu patrimônio material mais relevante, bem como dos serviços públicos essenciais.\n4. Nesse contexto, diante da abrangência do mencionado evento climático, embasou-se a\nadoção de mais um pedido de crédito extraordinário para garantir a oferta de infraestrutura e de\nserviços de saúde à população daquele Estado, visando atender às seguintes necessidades no âmbito\ndo Fundo Nacional de Saúde:\na) a estruturação de Unidades de Atenção Especializada em Saúde, por meio\nde reforma e reconstrução de várias unidades de saúde de média e alta complexidades, e aquisição de\nequipamentos para que possam retornar com os atendimentos. Vale esclarecer que os recursos para\nequipamentos irão atender 30 estabelecimentos, sendo 1 unidade do “Melhor em Casa”, 3\nambulatórios, 1 hospital de alta complexidade, 7 hospitais gerais, 12 centros de atenção psicossocial\n- CAPS, 3 locais de pronto atendimento, 1 veículo da rede de urgência e emergência - SAMU 192, e\n2 unidades de pronto atendimento - UPA 24h. Já os recursos para construção atenderão a 4 CAPS, e\nos destinados a reformas de unidades de atenção especializada em saúde serão distribuídos para 1\nhospital de alta complexidade e 5 hospitais gerais; e\nb) a estruturação da Rede de Serviços de Atenção Primária à Saúde, mediante\nreforma e reconstrução de várias Unidades Básicas de Saúde - UBS, bem como aquisição de\nequipamentos para que possam retornar com os atendimentos. Informa-se que desde o início da\nsituação de emergência o Ministério da Saúde recebeu, para as UBS, 51 propostas de reformas, 27\npropostas de construção, 1 proposta de UBS Fluvial, e 161 propostas de aquisição de equipamentos.\n5. Ressalta-se a edição do Decreto Legislativo nº 36, de 7 de maio de 2024, que reconhece,\npara os fins do disposto no art. 65 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal), a ocorrência do estado de calamidade pública em parte do território\nnacional, até 31 de dezembro de 2024, para atendimento às consequências derivadas de eventos\nclimáticos no Estado do Rio Grande do Sul, destacando o seu art. 2º, a seguir transcrito:\n“Art. 2º A União fica autorizada a não computar exclusivamente as despesas autorizadas\npor meio de crédito extraordinário e as renúncias fiscais necessárias para o enfrentamento da\ncalamidade pública e das suas consequências sociais e econômicas, no atingimento dos resultados\nfiscais e na realização de limitação de empenho prevista no art. 9º da Lei Complementar nº 101, de\n4 de maio de 2000 (Lei de Responsabilidade Fiscal).” (grifo nosso)\n6. A urgência e relevância deste crédito extraordinário são justificadas pela exigência\npremente de atendimento às consequências do mencionado desastre, que gerou prejuízos sem\nprecedentes, em sua extensão, prejudicando de forma intensa e inesperada a população e as atividades\neconômicas da região. Portanto, a situação gera a necessidade de resposta imediata das autoridades\npúblicas, visto que, além de atingir todos os aspectos da vida dos moradores dos locais afetados,\ntambém se reflete na oferta do serviço público e na economia local.\n7. Em relação ao quesito imprevisibilidade desta Medida, deve-se à ocorrência de desastres\nnaturais graves, principalmente resultantes de chuvas intensas, de consequências imprevisíveis para\na ordem pública e a paz social, haja vista o reconhecimento da ocorrência de calamidade pública pelo\nDecreto Legislativo nº 36, de 2024, elevando, assim, a demanda por ações de resposta e recuperação\nem volume inesperado.\n8. Ressalta-se, portanto, que a proposição está em conformidade com as prescrições do art.\n62, combinado com o § 3º do art. 167, da Constituição.\n9. Cabe frisar que os recursos da presente Medida serão totalmente utilizados para atender\na atual situação de emergência, e, desse modo, adstritos à calamidade pública de que trata o citado\nDecreto Legislativo nº 36, de 2024.\n10. Em atendimento ao disposto no § 15 do art. 54 da Lei nº 14.791, de 29 de dezembro de\n2023, Lei de Diretrizes Orçamentárias para 2024, LDO-2024, segue, em anexo, o demonstrativo do\nsuperávit financeiro apurado no balanço patrimonial de 2023, relativo a “Recursos Livres da União”,\nutilizado nesta Medida.\n11. Nessas condições, submeto à sua consideração, em anexo, proposta de Medida Provisória,\nque visa efetivar a abertura do referido crédito extraordinário.\nRespeitosamente,\n\nQUADRO ANEXO À EXPOSIÇÃO DE MOTIVOS DO MINISTÉRIO DO PLANEJAMENTO E\nORÇAMENTO Nº 66, DE 15/08/2024.\n\nR$ 1,00\nOrigem dos\nDiscriminação Aplicação\nRecursos\n\nMinistério da Saúde 308.250.000 0\n- Fundo Nacional de Saúde 308.250.000 0\n\nSuperávit financeiro apurado no balanço\npatrimonial do exercício de 2023, relativo a\nRecursos Livres da União 0 308.250.000\n\nTotal 308.250.000 308.250.000\nDEMONSTRATIVO DE SUPERÁVIT FINANCEIRO\n(Art.54, §6º, da Lei nº 14.791, de 29 de dezembro de 2023)\nFonte: 000 - RECURSOS LIVRES DA UNIAO\nR$ 1,00\n(A) Superávit Financeiro apurado no balanço patrimonial do exercício de 70.198.287.728\n(B) Remanejamentos de saldo do superávit financeiro entre unidades, 0\ncompatíveis com o parágrafo único do art. 8º da LRF\n(C) Créditos Especiais e Extraordinários Reabertos 405.228.053\nAbertos 405.228.053\nEm Tramitação 0\nValor deste crédito 0\n(D) Créditos Extraordinários 32.127.590.717\nAbertos 31.819.340.717\nEm Tramitação 0\nValor deste crédito 308.250.000\n(E) Créditos Suplementares e Especiais 5.461.534.422\nAbertos 4.862.482.866\nEm Tramitação 599.051.556\nValor deste crédito 0\n(F) Outras alterações orçamentárias 10.173.963.680\nAbertos 10.173.963.680\nEm Tramitação 0\nValor deste crédito 0\n(G) Saldo = (A) + (B) - (C) - (D) - (E) - (F) 22.029.970.856\nA) Portaria STN/MF nº 292, de 22 de fevereiro de 2024. 14/08/2024\nMENSAGEM Nº 823\n\nSenhores Membros do Congresso Nacional,\n\nNos termos do art. 62 da Constituição, submeto à elevada deliberação de\nVossas Excelências o texto da Medida Provisória nº 1.253, de 15 de agosto de 2024,\nque “Abre crédito extraordinário, em favor do Ministério da Saúde, no valor de R$\n308.250.000,00, para os fins que especifica.”.\n\nBrasília, 15 de agosto de 2024.\n10080.001269/2024-08\n\nPRESIDÊNCIA DA REPÚBLICA\nCasa Civil\n\nOFÍCIO Nº 891/2024/CC/PR\nBrasília, na data da assinatura digital.\nA Sua Excelência o Senhor\nSenador Rogério Carvalho\nPrimeiro Secretário\nSenado Federal Bloco 2 – 2º Pavimento\n70165-900 Brasília/DF\n\nAssunto: Medida Provisória.\n\nSenhor Primeiro Secretário,\n\nEncaminho Mensagem com a qual o Senhor Presidente da República submete à\ndeliberação do Congresso Nacional o texto da Medida Provisória nº 1.253, de 15 de agosto de\n2024, que “Abre crédito extraordinário, em favor do Ministério da Saúde, no valor de R$\n308.250.000,00, para os fins que especifica.”.\n\nAtenciosamente,\n\nRUI COSTA\nMinistro de Estado\n\nPresidência da República, em 15/08/2024, às 19:13, conforme horário oficial de Brasília, com\nfundamento no § 3º do art. 4º, do Decreto nº 10.543, de 13 de novembro de 2020.\n\nA autenticidade do documento pode ser conferida informando o código verificador 6006208 e o código\nCRC A99CFC80 no site:\nhttps://super.presidencia.gov.br/controlador_externo.php?\nacao=documento_conferir&id_orgao_acesso_externo=0\n\nReferência: Caso responda este Ofício, indicar expressamente o Processo nº 10080.001269/2024-08 SEI nº 6006208\n\nPalácio do Planalto - 4º andar - Sala: 426 - Telefone: 61-3411-1121\nCEP 70150-900 - Brasília/DF - https://www.gov.br/planalto/pt-br",
+ "versao_selo": "Medida Provisória original (texto editado) — texto aprovado do PLV não localizado na fonte oficial acessível; não é necessariamente a versão votada",
+ "versao_classe": "original",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/19747b97-3c00-41ca-9c66-ab829b3038aa",
+ "fonte_texto_rotulo": "MPV 1253/2024 (15/08/2024)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 10528,
+ "sha256_texto": "1d534201995b5bd5c159ac9d10faca69c135a0576c1e7d7332e141c12062c18b"
+}
