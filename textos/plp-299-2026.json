@@ -1,0 +1,552 @@
+{
+ "dispositivo": "PLP 299/2026",
+ "slug": "plp-299-2026",
+ "sigla": "PLP",
+ "numero": 299,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-11-23-camara-dos-deputados-plp-299-2026-nominal",
+  "2026-11-18-senado-federal-plp-299-2026-turno-suplementar-nominal",
+  "2026-11-18-senado-federal-plp-299-2026-art-6o-f-destacado-nominal",
+  "2026-11-18-senado-federal-plp-299-2026-art-6o-destacado-nominal",
+  "2026-11-18-senado-federal-plp-299-2026-emenda-40-destacada-nominal",
+  "2026-11-12-senado-federal-plp-299-2026-rqs-770-2026-urgencia-nominal",
+  "2026-11-12-senado-federal-plp-299-2026-emenda-75-substitutivo-texto-base-nominal"
+ ],
+ "titulo_simples": "Ajuste fiscal que trava gastos e dobra o corte de benefícios tributários",
+ "ementa_oficial": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico; e dá outras providências.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-299-2026",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/46304094-1115-4948-849e-42143cf1a841?ts=1797272250033"
+  },
+  {
+   "rotulo": "PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/38df22dd-1022-46cf-ac9d-d24f038d1d0d?ts=1797272254719&rendition_principal=S"
+  },
+  {
+   "rotulo": "RQS 770/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8a003dc2-086e-43c2-af8f-4cbc01a12535?ts=1797272246763"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/93095d38-67e6-437d-9cd4-6cfc2cc5a3fb?ts=1797272249283&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 1 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/531a5911-8467-42a5-9fd7-71e8c13c5edf?ts=1797272252476"
+  },
+  {
+   "rotulo": "EMENDA 2 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a458955c-c8a3-43c4-8c09-ebc36c87cfd2?ts=1797272252552"
+  },
+  {
+   "rotulo": "EMENDA 3 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e3b6a8ca-d8f9-497c-82a2-9cb53919aa32?ts=1797272252633"
+  },
+  {
+   "rotulo": "EMENDA 4 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e685deb8-e4de-43cf-93cd-f0c6fa1b868d?ts=1797272250985"
+  },
+  {
+   "rotulo": "EMENDA 6 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6aa142a2-39b3-4f9f-a85e-8b98cbf8aec3?ts=1797272246486"
+  },
+  {
+   "rotulo": "EMENDA 7 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/06dc1991-5c10-4a75-84a1-435738f6e2a9?ts=1797272246572"
+  },
+  {
+   "rotulo": "EMENDA 5 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e9df6fc5-44a4-44dc-98a6-49dc50c45ace?ts=1797272249205"
+  },
+  {
+   "rotulo": "EMENDA 9 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8e2d8afd-b541-4ca1-814f-f1600a211d8c?ts=1797272250317"
+  },
+  {
+   "rotulo": "EMENDA 8 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a25802c9-59a4-4a84-8b80-a23506260067?ts=1797272250445"
+  },
+  {
+   "rotulo": "RQS 772/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/843ab68d-e042-4b18-a19b-7e4e269a9aae?ts=1797272251779"
+  },
+  {
+   "rotulo": "EMENDA 10 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0bf13181-bbc3-4ab4-9070-48a1a1fe2198?ts=1797272246913"
+  },
+  {
+   "rotulo": "EMENDA 11 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4857a76c-a52c-4e21-abfc-6a15bf32b642?ts=1797272249769"
+  },
+  {
+   "rotulo": "EMENDA 12 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/42aa6801-d706-4d20-b6b9-01a1cace9058?ts=1797272252714"
+  },
+  {
+   "rotulo": "EMENDA 13 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d8921f76-5ceb-439a-b2cd-d4e97ed434e1?ts=1797272250736"
+  },
+  {
+   "rotulo": "EMENDA 14 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5fb7d64a-7e77-403c-9380-4da1fd7ba1a8?ts=1797272253255"
+  },
+  {
+   "rotulo": "EMENDA 15 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cdf04bf6-3915-4996-8f79-94887d76ced5?ts=1797272247603"
+  },
+  {
+   "rotulo": "EMENDA 16 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eb8118fe-5962-4aec-bcbb-a6f3deda2daa?ts=1797272247685"
+  },
+  {
+   "rotulo": "EMENDA 17 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/69290f95-d702-405b-9cf0-6c300033a5a9?ts=1797272254396"
+  },
+  {
+   "rotulo": "EMENDA 18 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/687fd34e-2d8a-4aef-b045-6300e912fb14?ts=1797272255401"
+  },
+  {
+   "rotulo": "EMENDA 19 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e68e0959-46d2-4ff7-9038-ab7a74e582ea?ts=1797272255497"
+  },
+  {
+   "rotulo": "EMENDA 21 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/19c39b45-9d57-431e-8729-2e4e459821fb?ts=1797272252240"
+  },
+  {
+   "rotulo": "EMENDA 22 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/51e112bb-e0fe-4d60-9587-681d8bcff8ec?ts=1797272252318"
+  },
+  {
+   "rotulo": "EMENDA 25 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a7c58727-e7b1-4176-ba69-80e8557890a4?ts=1797272252395"
+  },
+  {
+   "rotulo": "EMENDA 20 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b5212d3e-668c-4be1-959f-0b1adc2ecdb8?ts=1797272255570"
+  },
+  {
+   "rotulo": "EMENDA 24 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a36fc49-0b68-47a3-bcf2-6652e68af812?ts=1797272255657"
+  },
+  {
+   "rotulo": "EMENDA 23 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dfb0af6e-e8fc-4c50-98c2-d5e1fdcba41e?ts=1797272256775"
+  },
+  {
+   "rotulo": "EMENDA 26 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/78158404-c6cf-4fb1-8b83-d34b96ca9696?ts=1797272247259"
+  },
+  {
+   "rotulo": "EMENDA 27 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9a958fdc-1e33-4217-875a-0c450b8730fc?ts=1797272247770"
+  },
+  {
+   "rotulo": "EMENDA 28 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5bc62191-b2cc-42b9-aaa2-30d8c00e6fd2?ts=1797272248898"
+  },
+  {
+   "rotulo": "EMENDA 29 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b7159940-f460-4be1-b1d7-3eced4133d01?ts=1797272248202"
+  },
+  {
+   "rotulo": "EMENDA 30 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1b01add9-375e-4a13-919d-bce95472cc07?ts=1797272254146"
+  },
+  {
+   "rotulo": "EMENDA 31 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/582ed286-09f6-445a-82bb-d578995653c8?ts=1797272248981"
+  },
+  {
+   "rotulo": "EMENDA 32 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f3fd7ce0-bd33-4634-9553-e72844181aee?ts=1797272251870"
+  },
+  {
+   "rotulo": "EMENDA 33 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4f621e39-c372-4b30-8edd-55dd32d82420?ts=1797272248294"
+  },
+  {
+   "rotulo": "EMENDA 36 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dd77978c-51d5-49df-a6a4-c83755923737?ts=1797272245986"
+  },
+  {
+   "rotulo": "EMENDA 35 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ec48680a-e884-4dec-a5e9-d86134aab0f0?ts=1797272247337"
+  },
+  {
+   "rotulo": "EMENDA 37 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7cb1cea5-f04f-4b3f-9f92-5eff9a3cd231?ts=1797272247409"
+  },
+  {
+   "rotulo": "EMENDA 34 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a33074c5-3afe-44a3-86d7-5ff44c5ea83c?ts=1797272253101"
+  },
+  {
+   "rotulo": "EMENDA 39 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e874655d-8e86-43b7-89a0-0b3af3348ef7?ts=1797272247521"
+  },
+  {
+   "rotulo": "EMENDA 38 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a595c595-8c5b-4227-9971-b591aff91d28?ts=1797272256435"
+  },
+  {
+   "rotulo": "EMENDA 40 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5633ec95-0274-45a0-a09b-ea11e6c5cfee?ts=1797272254807"
+  },
+  {
+   "rotulo": "EMENDA 41 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/db3171bd-feef-4e88-86c9-6458df5daf77?ts=1797272249362"
+  },
+  {
+   "rotulo": "RQS 773/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d0cd5052-e02e-4ee7-84c4-9585847cda55?ts=1797272249870"
+  },
+  {
+   "rotulo": "RQS 774/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/43f92b65-fc25-4648-a5df-a92b9dc2fcc0?ts=1797272247026"
+  },
+  {
+   "rotulo": "EMENDA 42 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cbe05856-2f12-4688-988a-1943555fabf3?ts=1797272253794"
+  },
+  {
+   "rotulo": "EMENDA 43 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ad19e9e4-8667-48d2-8c88-4bd37d1db6df?ts=1797272252145"
+  },
+  {
+   "rotulo": "EMENDA 44 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d0e9c502-4b4e-4e2e-94ca-4660e044cd36?ts=1797272248758"
+  },
+  {
+   "rotulo": "EMENDA 45 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ee196793-723b-4289-81af-04f12c8aa0de?ts=1797272248826"
+  },
+  {
+   "rotulo": "EMENDA 47 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5b540015-5bcb-4b18-8492-33f6f08435aa?ts=1797272251602"
+  },
+  {
+   "rotulo": "EMENDA 46 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/417ca4cf-80ac-4e7f-bd98-f6d60630d1ab?ts=1797272254044"
+  },
+  {
+   "rotulo": "EMENDA 48 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fb3df20e-abe8-4e07-97ca-86e76eb9d8a2?ts=1797272257001"
+  },
+  {
+   "rotulo": "RQS 775/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/85322d3a-bbc2-41f5-b8ad-cdb22481adb7?ts=1797272251538"
+  },
+  {
+   "rotulo": "EMENDA 49 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2b31efff-bd45-49b9-9190-b809870ccd9f?ts=1797272247867"
+  },
+  {
+   "rotulo": "EMENDA 50 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/94294644-3354-4d43-97bd-f3afab0bd271?ts=1797272251678"
+  },
+  {
+   "rotulo": "RQS 776/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2ec76665-1e78-4e21-8bef-d22549210816?ts=1797272256707"
+  },
+  {
+   "rotulo": "EMENDA 52 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/82d2f636-bc77-41b9-8fc9-a425ee0d3864?ts=1797272250908"
+  },
+  {
+   "rotulo": "EMENDA 51 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cefb3ab9-40d2-4a12-87d2-e5c598dce19e?ts=1797272253867"
+  },
+  {
+   "rotulo": "EMENDA 53 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b40c6d34-cd7d-403e-89f6-5fff71c48f91?ts=1797272247941"
+  },
+  {
+   "rotulo": "EMENDA 54 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3506eb53-d320-4a2a-ab0a-6d8ff78198e3?ts=1797272254473"
+  },
+  {
+   "rotulo": "EMENDA 55 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/44a19368-03c9-4678-8df3-97ae0179341e?ts=1797272254561"
+  },
+  {
+   "rotulo": "EMENDA 56 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c33018fb-7467-498b-b1ff-e39a863a0d21?ts=1797272255753"
+  },
+  {
+   "rotulo": "EMENDA 57 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a24407b3-3a48-43a5-bff9-431a2fff7c98?ts=1797272253636"
+  },
+  {
+   "rotulo": "RQS 777/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8307f5e9-0951-4c1d-9b67-44c6906853ee?ts=1797272248405"
+  },
+  {
+   "rotulo": "EMENDA 58 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4353c7c0-2ef7-4d15-ac96-0ffa7fe60657?ts=1797272255845"
+  },
+  {
+   "rotulo": "EMENDA 59 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3ba13df9-4a11-4e2d-96e5-e900c8f7e859?ts=1797272253710"
+  },
+  {
+   "rotulo": "RQS 778/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b9dd94e4-b166-4474-97c3-c541722cfec0?ts=1797272252884"
+  },
+  {
+   "rotulo": "RQS 779/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8b0bb3bd-c512-4343-9b3e-32493c19bd1d?ts=1797272248506"
+  },
+  {
+   "rotulo": "EMENDA 60 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/abc0fd6a-d7db-4ff5-80fc-a5716fc043b5?ts=1797272255167"
+  },
+  {
+   "rotulo": "EMENDA 61 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/958bf568-7908-4f3c-a531-8ed3264664f7?ts=1797272256039"
+  },
+  {
+   "rotulo": "EMENDA 62 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4c1fd3d9-1905-4ca5-beea-5b1fb2e0c44f?ts=1797272257079"
+  },
+  {
+   "rotulo": "RQS 780/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d65e59b1-f1e4-4e5a-873a-48d92fc97cd7?ts=1797272250565"
+  },
+  {
+   "rotulo": "EMENDA 64 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8013585d-2c3f-42f3-9cdf-46b033ced623?ts=1797272249443"
+  },
+  {
+   "rotulo": "EMENDA 63 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/118973ca-7cbc-436a-81b6-a2d79de39c62?ts=1797272251227"
+  },
+  {
+   "rotulo": "EMENDA 67 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/93f64118-5356-4b36-8aac-fa4599934f6d?ts=1797272249519"
+  },
+  {
+   "rotulo": "EMENDA 66 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4cb4c7fd-4b3d-4469-95df-10e083c185f1?ts=1797272249942"
+  },
+  {
+   "rotulo": "EMENDA 65 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/df488721-d3fa-4b41-b7a8-f86e35dcd5ca?ts=1797272256111"
+  },
+  {
+   "rotulo": "EMENDA 68 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9c1f7e2a-8bff-4b2b-82e0-d26909a2957a?ts=1797272257184"
+  },
+  {
+   "rotulo": "EMENDA 69 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/da6ae74e-1028-4eaa-b68e-f06f4add492f?ts=1797272251303"
+  },
+  {
+   "rotulo": "EMENDA 70 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4882c6ce-4cdb-40cf-8332-a77df07790ae?ts=1797272249602"
+  },
+  {
+   "rotulo": "EMENDA 71 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ddfab1ea-1100-41ee-802f-fd5d70638627?ts=1797272253469"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/36361027-80b5-453d-9116-a3b9eade1374?ts=1797272253560&rendition_principal=S"
+  },
+  {
+   "rotulo": "EMENDA 72 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5cb00d9c-25fa-4123-a253-8443bc25bf3e?ts=1797272250118"
+  },
+  {
+   "rotulo": "EMENDA 73 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/1d79f213-5f87-4765-8250-bf5c67fd7a52?ts=1797272254297"
+  },
+  {
+   "rotulo": "RQS 782/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/770631c0-044a-4780-98e7-f60ba0db9440?ts=1797272254657"
+  },
+  {
+   "rotulo": "EMENDA 74 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/72a5cb4f-6d3c-4d83-b646-6d00cd2913f7?ts=1797272248583"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9085c41c-5734-40ec-ba13-0f3e46ecdc13?ts=1797272251062&rendition_principal=S"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/70484c39-3b26-4fb8-aa90-7bebaf720172?ts=1797272246082"
+  },
+  {
+   "rotulo": "EMENDA 76 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/85c07405-2274-43ac-aed7-95f43415dac9?ts=1797272246832"
+  },
+  {
+   "rotulo": "RQS 783/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/99b723dc-2f23-441e-8eac-a5143717238b?ts=1797272253978"
+  },
+  {
+   "rotulo": "RQS 784/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/52920f52-8ed7-4d63-9149-3e3dd6f24d10?ts=1797272245579"
+  },
+  {
+   "rotulo": "EMENDA 75 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d262286e-9b74-4b02-9dcb-c15a08f194b2?ts=1797272248044"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/df9ee0e4-835e-4506-9cc2-a2a025e6a3cd?ts=1797272252775"
+  },
+  {
+   "rotulo": "P.S 221/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e4b23c0b-5465-4e0c-a80d-d4f656468969?ts=1797272253329"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fcfc26e0-1dbb-4e0d-b3c2-2e88a0d93d4d?ts=1797272253397"
+  },
+  {
+   "rotulo": "EMENDA 77 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0523e918-a813-44b5-ae43-06167edfa514?ts=1797272249057"
+  },
+  {
+   "rotulo": "EMENDA 78 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4fb8cd7c-98d1-4a84-9f8e-f9489c4ed5b4?ts=1797272256356"
+  },
+  {
+   "rotulo": "EMENDA 79 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a6433a92-1458-4363-9748-1bd6cd9a7da2?ts=1797272249134"
+  },
+  {
+   "rotulo": "RQS 789/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9add106a-d8bb-4023-895b-06fdacc67e20?ts=1797272254926"
+  },
+  {
+   "rotulo": "EMENDA 80 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a9c44af1-2429-4bd7-8026-8a1d3ef46bc6?ts=1797272250643"
+  },
+  {
+   "rotulo": "EMENDA 81 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c6c021d9-df7b-49b9-9957-8d8ca0f95305?ts=1797272247106"
+  },
+  {
+   "rotulo": "EMENDA 82 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e4086634-435b-4ba9-be7c-de3d8e483b95?ts=1797272251958"
+  },
+  {
+   "rotulo": "EMENDA 83 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ad65e8cb-bb2f-48fa-bdf9-7094b7595766?ts=1797272253029"
+  },
+  {
+   "rotulo": "EMENDA 84 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f250a41c-53d8-4927-aac7-63788d66e64d?ts=1797272251408"
+  },
+  {
+   "rotulo": "EMENDA 85 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ee8f8991-7586-4119-96e7-51b91ae60dd5?ts=1797272256522"
+  },
+  {
+   "rotulo": "EMENDA 86 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0f17bea9-5169-4a8b-8582-efd0fc40ded8?ts=1797272246181"
+  },
+  {
+   "rotulo": "EMENDA 88 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/20a8a3d8-581e-4dd5-8844-6b71e7c7efae?ts=1797272245668"
+  },
+  {
+   "rotulo": "EMENDA 87 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/d514c22d-fbbe-40d6-895a-7adba94eabc1?ts=1797272249678"
+  },
+  {
+   "rotulo": "EMENDA 89 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/376ccb17-7dea-4d3c-90c5-7572cd988e57?ts=1797272252955"
+  },
+  {
+   "rotulo": "EMENDA 90 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8dd8ff9b-e91b-47db-af6d-631067af9082?ts=1797272251150"
+  },
+  {
+   "rotulo": "Avulso de emendas",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/7d4f291d-7ce1-45b2-8341-264fd05407b7?ts=1797272248112"
+  },
+  {
+   "rotulo": "EMENDA 91 PLEN - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/56da5244-1b50-4c78-9380-3aa11ee0d558?ts=1797272255935"
+  },
+  {
+   "rotulo": "RQS 792/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/aba13f38-4aa9-40b6-9ff2-1d1f7fbc0df7?ts=1797272252068"
+  },
+  {
+   "rotulo": "RQS 793/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8ae7ff43-b3ba-4d77-ab51-d4e41a616c51?ts=1797272246377"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/40ba287c-7dd7-427c-a533-c1d4d5407150?ts=1797272245805"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/59ac88a2-92be-4871-980d-418e8d67811c?ts=1797272245865"
+  },
+  {
+   "rotulo": "P.S 223/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/851b5ce7-4a1d-45ce-b229-672fc925c87a?ts=1797272246260"
+  },
+  {
+   "rotulo": "P.S 224/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/33500687-96ba-4158-9e3c-9b050ec5e479?ts=1797272250819&rendition_principal=S"
+  },
+  {
+   "rotulo": "P.S 222/2026 - PLEN",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0972ec27-3790-4dda-854f-3996b77b553f?ts=1797272253184&rendition_principal=S"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fa095989-bd6e-4de4-9145-bcc1a864696f?ts=1797272254220"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f37db35b-eda2-4a98-9082-a05215ae142d?ts=1797272254994"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b0a67330-938f-4aa1-a917-1c28579dd563?ts=1797272246652"
+  },
+  {
+   "rotulo": "OFSF 1503/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0164f276-1cb9-4c66-bc67-dae7ff40946f?ts=1797272255079&rendition_principal=S"
+  },
+  {
+   "rotulo": "Autógrafo - PLP 299/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fbcb6261-9de0-468f-bb86-0d68883ae790?ts=1797272256284&rendition_principal=S"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei Complementar nº 239 de 24/11/2026",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Altera a Lei Complementar nº 200, de 30 de\nagosto de 2023, a Lei Complementar\nnº 176, de 29 de dezembro de 2020, a Lei\nComplementar nº 235, de 27 de agosto de\n2026, a Lei Complementar nº 224, de 26 de\ndezembro de 2025, a Lei nº 11.540, de 12 de\nnovembro de 2007, e a Lei nº 9.796, de 5 de\nmaio de 1999, para conferir ao Poder\nExecutivo federal novos instrumentos de\ngestão, com vistas a garantir a estabilidade\nmacroeconômica do País e criar as\ncondições adequadas ao desenvolvimento\nsocioeconômico; e dá outras providências.\n\nO Congresso Nacional decreta:\n\nArt. 1º A Lei Complementar nº 200, de 30 de agosto de 2023, passa a vigorar com\nas seguintes alterações:\n“Art. 2º ....................................................................................................\n..........................................................................................................................\n§ 5º Quando o resultado primário do Governo Central, apurado na\nforma do § 4º deste artigo, relativo ao exercício anterior, for inferior a 0,5%\n(cinco décimos por cento) do PIB, o Poder Executivo apresentará, na\naudiência pública de que trata o § 4º do art. 9º da Lei Complementar nº 101,\nde 4 de maio de 2000 (Lei de Responsabilidade Fiscal), as causas do resultado\ne as medidas previstas para a sua melhoria.” (NR)\n“Art. 5º ....................................................................................................\n..........................................................................................................................\n§ 5º A partir de 2027, no exercício em que forem adotadas as medidas\nde que tratam o art. 9º da Lei Complementar nº 101, de 4 de maio de 2000\n(Lei de Responsabilidade Fiscal), e o art. 6º-C desta Lei Complementar, o\ncrescimento real de que trata o § 1º não será superior a 2% a.a. (dois inteiros\npor cento ao ano).\n§ 6º A limitação do crescimento real da despesa de que trata o § 5º será\npromovida mediante contingenciamento de despesas, inclusive, podendo-se\naplicar o disposto no art. 6º-D.” (NR)\n“Art. 6º-C. É o Poder Executivo federal autorizado, com fundamento na\nalínea “d” do inciso VIII do art. 163 da Constituição Federal, a estabelecer\nlimitação de empenho e movimentação financeira quando o Relatório de\nAvaliação de Receitas e Despesas Primárias (RARDP) apurar que o resultado\nprimário, para efeito de cumprimento da meta, situa-se dentro do intervalo\ninferior de tolerância de que trata o inciso IV do § 5º do art. 4º da Lei\n\nComplementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade\nFiscal), desde que mantido o resultado dentro do referido intervalo.\nParágrafo único. Na hipótese de adoção das medidas de\ncontingenciamento de que trata o art. 9º da Lei Complementar nº 101, de 4\nmaio de 2000 (Lei de Responsabilidade Fiscal), fica autorizada,\nadicionalmente, a adoção das medidas de que trata o caput deste artigo.”\n“Art. 6º-D. Para efeito do art. 6º-C desta Lei Complementar e do art. 9º\nda Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade\nFiscal), as despesas primárias do Poder Executivo que estejam legalmente\nsujeitas à disponibilidade orçamentária e financeira ou a limite de dotação\norçamentária estabelecido em legislação específica ou na lei orçamentária\nanual poderão ser objeto de limitação de empenho e movimentação\nfinanceira, ressalvadas as obrigações constitucionais e as despesas destinadas\nao pagamento do serviço da dívida, as relativas à inovação e ao\ndesenvolvimento científico e tecnológico custeadas por fundo criado para tal\nfinalidade e as ressalvadas pela lei de diretrizes orçamentárias para este fim.\nParágrafo único. A redução ou o cancelamento de dotações de que trata\no caput, para os fins deste artigo, ocorrerá nos termos da lei orçamentária\nanual, sendo indicadas as dotações alcançadas e os respectivos valores.”\n“Art. 6º-E. Na hipótese em que a adoção das medidas de que trata o\nart. 6º-C superar o contingenciamento de despesa necessário para o\ncumprimento do § 5º do art. 5º, o montante excedente será reduzido do limite\nindividualizado de que trata o inciso I do caput do art. 3º desta Lei\nComplementar, no respectivo exercício.\n§ 1º A redução de limite de que tratam este artigo e o § 5º do art. 5º não\nse incorporará à base de cálculo dos exercícios seguintes, para os fins de que\ntrata o art. 4º.\n§ 2º A redução de limite referida no § 1º deste artigo não será utilizada\npara a recomposição de dotação orçamentária no mesmo exercício\nfinanceiro, sendo operacionalizada na forma do § 6º do art. 5º.”\n“Art. 6º-F. Fica o Poder Executivo federal autorizado, com fundamento\nna alínea “d” do inciso VIII, do art. 163 da Constituição Federal, a reduzir a\ncompensação de débitos de tributos administrados pela Secretaria da Receita\nFederal do Brasil com créditos relativos a outros tributos administrados por\naquele órgão, de que trata o art. 74 da Lei nº 9.430, de 27 de dezembro de\n1996, até o montante equivalente àquele decorrente da redução de limite total\nde que trata o § 1º do art. 6º-E somado à limitação de empenho e\nmovimentação financeira a que se refere o art. 9º da Lei Complementar\nnº 101, de 4 maio de 2000 (Lei de Responsabilidade Fiscal), desde que\nadotadas as medidas de que trata o art. 6º-C.\n§ 1º Ato do Poder Executivo federal definirá os percentuais de redução\nda compensação tributária de que trata o caput deste artigo, que poderão ser\n\ndiferenciados em função do valor total ou do tipo de crédito utilizado para\ncompensação.\n§ 2º O disposto no caput deste artigo não se aplica à compensação de\ncréditos da Contribuição para os Programas de Integração Social e de\nFormação do Patrimônio do Servidor Público (Contribuição para o\nPIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social\n(Cofins), de que tratam os incisos I, alínea “b”, e IV do art. 195 da\nConstituição Federal, com débitos da Contribuição Social sobre Bens e\nServiços (CBS), prevista no art. 195, inciso V, da Constituição Federal.”\nArt. 2º O art. 1º da Lei Complementar nº 176, de 29 de dezembro de 2020, passa\na vigorar acrescido do seguinte § 6º:\n“Art. 1º ....................................................................................................\n..........................................................................................................................\n§ 6º Até o exercício de 2030, a entrega de que trata o inciso I do caput\nfica limitada a R$ 2.000.000.000,00 (dois bilhões de reais) por exercício,\nsendo o saldo remanescente recomposto, em partes iguais, nos exercícios de\n2028 a 2030, sem prejuízo do montante de que trata o caput.” (NR)\nArt. 3º O art. 14 da Lei Complementar nº 235, de 27 de agosto de 2026, passa a\nvigorar com a seguinte redação:\n“Art. 14. Até o exercício financeiro de 2030, ficam vedadas:\n..........................................................................................................................\nIII – a contabilização, para efeito de cálculo de obrigações de\nprogramação de despesa previstas em legislação específica, indexadas ao\ndisposto no inciso IV do art. 2º da Lei Complementar nº 101, de 4 de maio\nde 2000 (Lei de Responsabilidade Fiscal), da receita do imposto sobre a\nexportação de óleos brutos de petróleo ou de minerais betuminosos.\n§ 1º A partir de 2028, as hipóteses dispostas nos incisos I e II do caput\nserão acompanhadas de bloqueio equivalente no limite de que trata o inciso\nI do caput do art. 3º da Lei Complementar nº 200, de 30 de agosto de 2023.\n§ 2º O bloqueio de limite de que trata o § 1º não se incorporará à base\nde cálculo dos exercícios seguintes, para os fins de que trata o art. 4º da Lei\nComplementar nº 200, de 30 de agosto de 2023.\n§ 3º O disposto neste artigo não se aplica ao aporte anual de recursos\norçamentários destinados ao Fundo Constitucional do Distrito Federal, que\nserá corrigido pela variação da receita corrente líquida da União na forma do\nart. 2º da Lei nº 10.633, de 27 de dezembro de 2002, inclusive no exercício\nfinanceiro de 2027.” (NR)\nArt. 4º O art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025, passa\na vigorar com a seguinte redação:\n“Art. 4º ....................................................................................................\n..........................................................................................................................\n§ 2º ..........................................................................................................\n\nI – discriminados no demonstrativo de gastos tributários a que se refere\no § 6º do art. 165 da Constituição Federal, anexo à lei orçamentária anual do\nrespectivo exercício; ou\n..........................................................................................................................\n§ 4º ..........................................................................................................\nI – isenção e alíquota 0 (zero): aplicação de alíquota correspondente a\n20% (vinte por cento) da alíquota do sistema padrão de tributação;\nII – alíquota reduzida: aplicação de alíquota correspondente à soma de\n80% (oitenta por cento) da alíquota reduzida e 20% (vinte por cento) da\nalíquota do sistema padrão de tributação;\nIII – redução de base de cálculo: aplicação de 80% (oitenta por cento)\nda redução da base de cálculo prevista na legislação específica do benefício;\nIV – crédito financeiro ou tributário, incluído crédito presumido ou\nfictício: aproveitamento limitado a 80% (oitenta por cento) do valor original\ndo crédito, cancelando-se o valor não aproveitado;\nV – redução de tributo devido: aplicação de 80% (oitenta por cento) da\nredução do tributo prevista na legislação específica do benefício;\nVI – regimes especiais ou favorecidos opcionais em que os tributos são\ncobrados como porcentagem da receita bruta: elevação em 20% (vinte por\ncento) da porcentagem da receita bruta, exceto quanto à contribuição de que\ntratam os arts. 7º e 8º da Lei nº 12.546, de 14 de dezembro de 2011; e\nVII – regimes de tributação em que a base de cálculo seja presumida:\nacréscimo de 20% (vinte por cento) nos percentuais de presunção.\n..........................................................................................................................\n§ 8º ..........................................................................................................\n..........................................................................................................................\nXIV – incentivos, isenções ou benefícios tributários federais relativos à\naquisição de veículos automotores por pessoas com deficiência ou com\ntranstorno do espectro autista, observados os requisitos e as condições\nestabelecidos na legislação específica.\n...............................................................................................................” (NR)\nArt. 5º A Lei nº 11.540, de 12 de novembro de 2007, passa a vigorar acrescida do\nseguinte art. 12-A:\n“Art. 12-A. A lei orçamentária anual poderá destinar, a cada exercício,\nparcela dos recursos de que trata o inciso I do art. 12 como fonte de custeio\npara concessão e pagamento de bolsas de estudo e de pesquisa no ensino\nsuperior e demais auxílios a ela vinculados, bem como para formação,\ncapacitação e fixação de recursos humanos para o desenvolvimento\ncientífico.”\nArt. 6º O art. 8º-C da Lei nº 9.796, de 5 de maio de 1999, passa a vigorar acrescido\ndo seguinte parágrafo único:\n\n“Art. 8º-C. ...............................................................................................\nParágrafo único. Entre os exercícios de 2027 e 2030, a despesa de que\ntrata o caput fica limitada a R$ 3.000.000.000,00 (três bilhões de reais) ao\nano, corrigidos pelo crescimento anual do limite de despesa a que se refere o\nart. 3º da Lei Complementar nº 200, de 30 de agosto de 2023.” (NR)\nArt. 7º A aplicação do disposto nesta Lei Complementar não constituirá obrigação\nfutura para a União e não afetará benefícios já concedidos nos termos da legislação.\nArt. 8º Para efeito das medidas decorrentes da Lei nº 10.823, de 19 de dezembro\nde 2003, que tenham sido aprovadas até a data de publicação desta Lei Complementar,\nconsidera-se atendido o art. 17 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de\nResponsabilidade Fiscal), em função do disposto nesta Lei Complementar.\nParágrafo único. Não se aplica o art. 29 da Lei nº 15.321, de 31 de dezembro de\n2025, ao disposto neste artigo.\nArt. 9º O regime especial fiscal de que trata o art. 106 da Lei Complementar\nnº 214, de 16 de janeiro de 2025, fica limitado ao valor previsto no demonstrativo de gastos\ntributários a que se refere o § 6º do art. 165 da Constituição Federal anexo à Lei Orçamentária\nAnual de 2026, corrigido anualmente pelo Índice Nacional de Preços ao Consumidor Amplo\n(IPCA).\nParágrafo único. Comitê instituído por ato do Poder Executivo definirá os projetos\nbeneficiados pelo disposto no caput, observado o referido limite.\nArt. 10. O Congresso Nacional apreciará no prazo de até 60 (sessenta) dias,\ncontado da data de publicação desta Lei Complementar, o projeto de lei que disciplinará o\n§ 11 do art. 37 da Constituição Federal.\n§ 1º A lei de diretrizes orçamentárias conterá demonstrativo da redução dos valores\ndecorrentes da aplicação do § 11 do art. 37 da Constituição Federal, discriminando o\nmontante que será:\nI – reduzido do limite de que trata o inciso I do art. 3º da Lei Complementar nº 200,\nde 30 de agosto de 2023, na parcela correspondente ao Poder Executivo federal; e\nII – destinado a despesas com investimentos ou com o financiamento de atividades\nfinalísticas do Sistema Único de Segurança Pública e do Sistema Nacional de Atendimento\nSocioeducativo, exclusivamente quando apurado no âmbito do Poder Executivo federal.\n§ 2º É vedado o remanejamento de limite ou de recursos de Poderes e órgãos\nautônomos para as finalidades de que trata o inciso II do § 1º, em razão da autonomia\nadministrativa e orçamentária que lhes é assegurada pela Constituição Federal, nos termos\ndos arts. 99, 127, § 2º, e 134, § 2º.\n§ 3º A economia decorrente da aplicação do § 11 do art. 37 da Constituição Federal\nno âmbito dos Poderes e órgãos autônomos será destinada à reestruturação e recomposição\ndos quadros do respectivo Poder ou órgão, nos termos da legislação aplicável, vedada a\nredução ou o remanejamento de suas dotações orçamentárias e limites individualizados de\ndespesas primárias, inclusive com repercussão sobre as bases de cálculo dos exercícios\nsubsequentes.\n\nArt. 11. Até o exercício de 2030, fica limitada a R$ 1.000.000.000,00 (um bilhão\nde reais) ao ano a despesa com operações de equalização vinculadas à exportação de bens ou\nserviços nacionais, no âmbito do Programa de Financiamento às Exportações (Proex), de que\ntrata a Lei nº 10.184, de 12 de fevereiro de 2001.\nArt. 12. Se o resultado primário do exercício anterior, apurado nos termos do § 4º\ndo art. 2º da Lei Complementar nº 200, de 30 de agosto de 2023, for superior ao intervalo\ninferior de que trata o inciso IV do § 5º do art. 4º da Lei Complementar nº 101, de 4 de maio\nde 2000 (Lei de Responsabilidade Fiscal), computadas as eventuais deduções à meta, e desde\nque no exercício anterior tenham sido adotadas as medidas de que trata o art. 6º-C da Lei\nComplementar nº 200, de 30 de agosto de 2023, fica autorizada a abertura, por ato do Poder\nExecutivo, de crédito adicional para investimentos estruturantes, levando-se em conta,\ninclusive, os definidos pelas bancadas estaduais no processo legislativo orçamentário.\nParágrafo único. O crédito adicional de que trata o caput é limitado ao montante\nde contingenciamento de despesas resultante da adoção das medidas a que se refere o\nart. 6º-C da Lei Complementar nº 200, de 30 de agosto de 2023, e não será contabilizado no\nlimite de que trata o art. 3º da referida Lei Complementar, observada a meta de resultado\nprimário estabelecida para o exercício a que se referir a abertura do crédito.\nArt. 13. Em caráter excepcional, é autorizada, no exercício financeiro de 2026, a\ndedução das despesas decorrentes de créditos extraordinários para estabilizar preços de\ncombustíveis, mediante a concessão de subvenção econômica aos produtores e importadores\nde óleo diesel e suas correntes, de que trata a Medida Provisória nº 1.391, de 11 de setembro\nde 2026, das metas de resultado primário de que trata o art. 4º da Lei Complementar nº 101,\nde 4 de maio de 2000 (Lei de Responsabilidade Fiscal), até o limite de R$ 10.500.000.000,00\n(dez bilhões e quinhentos milhões de reais).\nArt. 14. Os restos a pagar relativos a contratos, convênios, acordos, ajustes de\nvigência plurianual ou termos de execução descentralizada, vigentes em novembro de 2026,\nsomente poderão ter seus saldos bloqueados ou cancelados após 31 de dezembro de 2027,\nficando prorrogados pelo mesmo período os prazos para cumprimento da respectiva cláusula\nsuspensiva.\nArt. 15. Esta Lei Complementar entra em vigor na data de sua publicação e\nproduzirá efeitos, em relação ao disposto nos arts. 4º:\nI – a partir do primeiro dia do quarto mês subsequente ao de sua publicação, para\nos tributos que estejam sujeitos ao disposto na alínea “c” do inciso III do caput do art. 150\nou no § 6º do art. 195 da Constituição Federal; e\nII – a partir de 1º de janeiro de 2027, em relação aos demais tributos.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\nHall/plp26-299",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fbcb6261-9de0-468f-bb86-0d68883ae790?ts=1797272256284&rendition_principal=S",
+ "fonte_texto_rotulo": "Autógrafo - PLP 299/2026",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 17394,
+ "sha256_texto": "adae53aaead2e3eb2ec770eb994aef21499083616e9426c691f3f22b9944ca06"
+}

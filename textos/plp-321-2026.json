@@ -1,0 +1,165 @@
+{
+ "dispositivo": "PLP 321/2026",
+ "slug": "plp-321-2026",
+ "sigla": "PLP",
+ "numero": 321,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Câmara dos Deputados",
+  "Senado Federal"
+ ],
+ "eventos": [
+  "2026-12-16-senado-federal-plp-321-2026-nominal",
+  "2026-12-15-camara-dos-deputados-plp-321-2026-nominal"
+ ],
+ "titulo_simples": "Incentivo à reciclagem cresce e cultura sai do corte fiscal",
+ "ementa_oficial": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar n° 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/plp-321-2026",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLP 321/2026 (17/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e9d9f350-4707-4812-b113-b5a6db097f61"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF264037343099 (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/03fa0fe3-f5d2-4361-b70e-e9e3997b4c5b"
+  },
+  {
+   "rotulo": "PLP 321/2026 (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ac242e7c-bb45-4541-b093-a9c5fcb404ec"
+  },
+  {
+   "rotulo": "P.S 305/2026 - PLEN (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ae1542a9-9c9e-4c24-bdd5-9afb78869374"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF263583006824 (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e58e1ac2-6aa0-46e2-9d51-6267956998d8"
+  },
+  {
+   "rotulo": "P.S 306/2026 - PLEN (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/50a503cd-3b09-4e0d-bab9-20c78fa63fca"
+  },
+  {
+   "rotulo": "RQS 952/2026 (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d2762a56-9bd5-4cfd-b640-b4b1cf60435a"
+  },
+  {
+   "rotulo": "Relatório Legislativo - SF265266590705 (16/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d5568b72-6f14-4724-b785-44a7e5d2d540"
+  },
+  {
+   "rotulo": "MPSF 314/2026 (17/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/691a7738-e736-4920-8363-638e73270d3f"
+  },
+  {
+   "rotulo": "OFSF 1928/2026 (17/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fec07942-182d-423a-b792-9446605c2974"
+  },
+  {
+   "rotulo": "OFSF 1929/2026 (17/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c2928c9b-7211-4b89-a00b-62f36ab5d022"
+  },
+  {
+   "rotulo": "Minuta - SF266517800349 (18/12/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7f486ead-e8c9-44b7-98bc-b5226996d506"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei Complementar nº 242, de 18 de dezembro de 2026 — sanção integral, sem veto",
+  "situacao_oficial": "vigência: arts. 4º e 6º desde a publicação; demais dispositivos a partir de 01/01/2027",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-21",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-12-16-senado-federal-plp-321-2026-nominal",
+   "data": "2026-12-16",
+   "casa": "Senado Federal",
+   "estado_radar": "suspeito",
+   "descricao_radar": "Aviação regional, cultura/esporte/Rouanet, Copa Feminina e PDPs do SUS em projeto que nasceu para incentivo tributário à reciclagem",
+   "quem_pos": "Arnaldo Jardim, relator do substitutivo na Câmara",
+   "quem_pos_partido": "Cidadania-SP",
+   "quando": "Substitutivo na Câmara em dezembro/2026",
+   "impacto": "Benefícios setoriais e renúncia bilionária sem votação separada de cada tema",
+   "fonte_radar_url": "https://www.chicapublica.com.br/blog/lei-rouanet-2026-senado-aprova-plp-321-cultura-fora-do-corte-sancao",
+   "termos_busca_no_texto": [
+    "Copa do Mundo Feminina",
+    "transporte aéreo",
+    "resíduos sólidos",
+    "cultura",
+    "esporte"
+   ],
+   "ocorrencias_no_texto_exibido": [
+    {
+     "termo": "transporte aéreo",
+     "trecho_literal_contexto": "e Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributo"
+    },
+    {
+     "termo": "resíduos sólidos",
+     "trecho_literal_contexto": "e 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminin"
+    },
+    {
+     "termo": "cultura",
+     "trecho_literal_contexto": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Be"
+    },
+    {
+     "termo": "esporte",
+     "trecho_literal_contexto": "ento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências.  O Congresso Nacional decreta:  Art. 1º Poderão ser deduzidas do Imposto sobre a Renda das Pessoas Jurídica"
+    }
+   ],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  },
+  {
+   "evento_id": "2026-12-15-camara-dos-deputados-plp-321-2026-nominal",
+   "data": "2026-12-15",
+   "casa": "Câmara dos Deputados",
+   "estado_radar": "confirmado",
+   "descricao_radar": "Renúncias de R$ 700 milhões para Rouanet, R$ 100 milhões para audiovisual, R$ 240 milhões para esporte e paradesporto e R$ 500 milhões para PDPs do SUS, além de aviação regional e dispensa de compensação incluída pelo relator menos de duas horas antes da votação, fontes chamam expressamente de jabutis",
+   "quem_pos": "Arnaldo Jardim",
+   "quem_pos_partido": "Cidadania-SP",
+   "quando": "Substitutivo votado em 15/12/2026",
+   "impacto": "R$ 1,54 bilhão em renúncia para setores sem relação com reciclagem aprovado junto, sem voto separado",
+   "fonte_radar_url": "https://portaldasradios.com.br/noticias/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara-1797450998368-860",
+   "termos_busca_no_texto": [
+    "Copa do Mundo Feminina",
+    "transporte aéreo",
+    "resíduos sólidos",
+    "cultura",
+    "esporte"
+   ],
+   "ocorrencias_no_texto_exibido": [
+    {
+     "termo": "transporte aéreo",
+     "trecho_literal_contexto": "e Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributo"
+    },
+    {
+     "termo": "resíduos sólidos",
+     "trecho_literal_contexto": "e 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminin"
+    },
+    {
+     "termo": "cultura",
+     "trecho_literal_contexto": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Be"
+    },
+    {
+     "termo": "esporte",
+     "trecho_literal_contexto": "ento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências.  O Congresso Nacional decreta:  Art. 1º Poderão ser deduzidas do Imposto sobre a Renda das Pessoas Jurídica"
+    }
+   ],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Dispõe sobre o tratamento tributário das\nreceitas de empresas decorrentes de\nParcerias para o Desenvolvimento\nProdutivo (PDP) no âmbito do Sistema\nÚnico de Saúde e dos recursos de\nfomento cultural; altera a Lei\nComplementar nº 214, de 16 de janeiro\nde 2025, para modificar o regime\naplicável ao transporte aéreo brasileiro e\nao crédito presumido de Imposto sobre\nBens e Serviços (IBS) e Contribuição\nSocial sobre Bens e Serviços (CBS) nas\naquisições de resíduos sólidos de\ncoletores incentivados e instituir\ndiferimento dos tributos no\nfornecimento de resíduos sólidos e de\nserviços por eles realizados; dispõe\nsobre a CBS nas operações das\nentidades beneficiárias da Copa do\nMundo Feminina FIFA 2027; exclui\nincentivos à cultura e ao esporte da\nredução prevista no art. 4º da Lei\nComplementar nº 224, de 26 de\ndezembro de 2025; e dá outras\nprovidências.\n\nO Congresso Nacional decreta:\n\nArt. 1º Poderão ser deduzidas do Imposto sobre a Renda das Pessoas Jurídicas\n(IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) as receitas não\noperacionais de empresas decorrentes do reconhecimento contábil de investimentos de\nparceiro privado realizados como contrapartida prevista em contrato firmado no âmbito\nde Parceria para o Desenvolvimento Produtivo (PDP), com o objetivo de orientar o\nesforço nacional de investimento em inovação e produção, público e privado, por meio de\ntransferências tecnológicas de produtos estratégicos para a redução da vulnerabilidade do\nSistema Único de Saúde (SUS) e a ampliação do acesso à saúde.\nArt. 2º Não integram a receita bruta de que tratam os arts. 3º, 18 e 18-A da Lei\nComplementar nº 123, de 14 de dezembro de 2006 (Lei do Simples Nacional), nem a\nbase de cálculo do Imposto sobre a Renda das Pessoas Físicas (IRPF), do Imposto sobre a\nRenda das Pessoas Jurídicas (IRPJ), inclusive na sistemática do lucro presumido, e da\nContribuição Social sobre o Lucro Líquido (CSLL), os recursos recebidos:\n\nI – por agentes culturais, independentemente de sua natureza jurídica, por\nmeio dos instrumentos de fomento previstos no inciso I do caput do art. 4º da Lei\nnº 14.903, de 27 de junho de 2024;\nII – por proponentes de projetos culturais aprovados no âmbito do Programa\nNacional de Apoio à Cultura (Pronac), independentemente de sua natureza jurídica,\nprovenientes:\na) do Fundo Nacional da Cultura, a título não reembolsável; ou\nb) de doações ou patrocínios, nos termos dos arts. 18 e 26 da Lei nº 8.313, de\n23 de dezembro de 1991; ou\nIII – por proponentes de projetos audiovisuais aprovados pela Agência\nNacional do Cinema (Ancine), provenientes:\na) dos investimentos, patrocínios e aportes de que tratam os arts. 1º, 1º-A, 3º e\n3º-A da Lei nº 8.685, de 20 de julho de 1993, o inciso X do caput do art. 39 e o art. 43 da\nMedida Provisória nº 2.228-1, de 6 de setembro de 2001; e\nb) de investimentos retornáveis ou valores não reembolsáveis concedidos no\nâmbito do Fundo Setorial do Audiovisual (FSA), de que trata a Lei nº 11.437, de 28 de\ndezembro de 2006.\n§ 1º O disposto no caput aplica-se também aos rendimentos de aplicações\nfinanceiras auferidos sobre recursos nele referidos, desde que mantidos na conta\nespecífica vinculada ao instrumento ou ao projeto e integralmente destinados à sua\nexecução.\n§ 2º Os valores empregados na consecução dos projetos ou ações culturais\ncusteados com os recursos de que trata este artigo são indedutíveis na apuração do lucro\nreal, da base de cálculo da CSLL e do IRPF.\n§ 3º O disposto neste artigo não se aplica à parcela destinada à remuneração\nprópria do agente cultural ou do proponente pela prestação de serviços ou execução\npessoal de atividades no projeto, inclusive de seus dirigentes e sócios, a qual se sujeita à\ntributação regular conforme o regime aplicável ao beneficiário.\nArt. 3º A Lei Complementar nº 214, de 16 de janeiro de 2025, passa a vigorar\ncom as seguintes alterações:\n“Art. 10-A. Nas operações de transporte aéreo regular de\npassageiros, a alíquota aplicável ao IBS e à CBS será aquela vigente na\ndata da confirmação da emissão do bilhete de passagem aérea, ainda que\nhaja pagamento antecipado, integral ou parcial, e independentemente da\ndata do início do transporte, vedada a exigência de complementação ou\nrestituição exclusivamente em razão de alterações supervenientes das\nalíquotas.\n§ 1º Para fins do disposto no caput:\nI – considera-se data da confirmação da emissão do bilhete a data\nda emissão do documento fiscal eletrônico que corresponda ao\npagamento;\nII – a alíquota vigente é aquela aplicável à operação na data de que\ntrata o inciso I, consideradas as reduções de alíquotas previstas nesta Lei\n\nComplementar, cuja alteração superveniente também não enseja\ncomplementação ou restituição; e\nIII – não se aplica o disposto no item 2 da alínea ‘a’ do inciso II do\n§ 4º do art. 10 desta Lei Complementar.\n§ 2º Na remarcação, reemissão, substituição ou reacomodação,\npermanece aplicável ao valor originalmente cobrado a alíquota de que\ntrata o caput.\n§ 3º Os valores adicionais cobrados após a data de que trata o\ncaput, inclusive diferença tarifária, multas e serviços acessórios,\nsujeitam-se, quando tributáveis, à alíquota vigente na data da respectiva\ncobrança, observado o disposto no inciso II do § 1º deste artigo.\n§ 4º No cancelamento, total ou parcial, e nos demais ajustes de\npreço por motivo diverso de alteração de alíquota, observar-se-á o\ndisposto no § 5º do art. 10, no § 7º do art. 12 e no art. 17 desta Lei\nComplementar, considerada a alíquota de que trata o caput.\n§ 5º Quando o preço estiver expresso em moeda estrangeira, a\nconversão de que trata o § 5º do art. 12 desta Lei Complementar será\nfeita pela taxa de câmbio da data de que trata o caput e, quanto aos\nvalores adicionais de que trata o § 3º deste artigo, pela taxa da data da\nrespectiva cobrança.”\n“Art. 12. .............................................................................................\n.....................................................................................................................\n§ 8º No transporte internacional de passageiros, caso os trechos de\nida e volta sejam vendidos em conjunto, a base de cálculo será a metade\ndo valor cobrado, ressalvada a hipótese de reciprocidade de que trata o\ninciso III do § 1º do art. 80.\n..........................................................................................................” (NR)\n“Art. 80. .............................................................................................\n§ 1º .....................................................................................................\n.....................................................................................................................\nIII – o transporte internacional de passageiros, em sua totalidade,\ndesde que observada a reciprocidade pelo país de destino final.\n..........................................................................................................” (NR)\n“Art. 170. ...........................................................................................\n.....................................................................................................................\n§ 2º Os créditos presumidos de que trata o caput deste artigo\nsomente poderão ser utilizados para dedução, respectivamente, do valor\ndo IBS e da CBS devidos pelo contribuinte, e serão calculados sobre o\nvalor da aquisição registrado em documento admitido pela administração\ntributária na forma do regulamento, mediante aplicação dos seguintes\npercentuais:\nI – para o crédito presumido de IBS:\na) em 2029, 1,7% (um inteiro e sete décimos por cento);\n\nb) em 2030, 3,4% (três inteiros e quatro décimos por cento);\nc) em 2031, 5,1% (cinco inteiros e um décimo por cento);\nd) em 2032, 6,8% (seis inteiros e oito décimos por cento);\ne) a partir de 2033, 17% (dezessete por cento); e\nII – para o crédito presumido de CBS, 9,5% (nove inteiros e cinco\ndécimos por cento) a partir de 2027.\n..........................................................................................................” (NR)\n“Art. 170-A. Fica diferido o recolhimento do IBS e da CBS no\nfornecimento, para contribuinte do IBS e da CBS sujeito ao regime\nregular, de resíduos sólidos, conforme definidos no inciso I do § 1º do\nart. 170 desta Lei Complementar, bem como no fornecimento de serviços\nde coleta, triagem, transporte e logística reversa desses resíduos, quando\nfornecidos por coletores incentivados de que trata o inciso II do § 1º do\nart. 170 desta Lei Complementar.\n§ 1º O diferimento de que trata o caput deste artigo aplica-se\nexclusivamente à operação realizada por coletores incentivados, não se\nestendendo às operações subsequentes de fornecimento do mesmo\nresíduo sólido ou dos serviços mencionados no caput, as quais se\nsujeitam à tributação regular do IBS e da CBS.\n§ 2º Os valores do IBS e da CBS diferidos nos termos do caput\ndeste artigo deverão ser registrados pelo contribuinte em campos\npróprios do documento fiscal que acobertar a operação.\n§ 3º O diferimento nas operações referidas no caput deste artigo\nencerra-se quando:\nI – a operação subsequente:\na) não esteja alcançada pelo diferimento, por não se tratar de\nfornecimento realizado por coletor incentivado, nos termos do inciso II\ndo § 1º do art. 170 desta Lei Complementar; ou\nb) seja isenta ou não tributada, inclusive em razão de suspensão do\npagamento, ou sujeita à alíquota zero; ou\nII – a operação seja realizada sem emissão do documento fiscal.\n§ 4º Nas hipóteses do inciso I do § 3º:\nI – o fornecedor do resíduo sólido ou dos serviços mencionados no\ncaput fica dispensado do recolhimento de IBS e CBS; e\nII – o adquirente do resíduo sólido ou do serviço, conforme o caso,\ndeverá recolher, mediante ajuste nas apurações do IBS e da CBS do\nperíodo em que ocorrer o encerramento, os valores do IBS e da CBS\ndiferidos, calculados com base nas alíquotas vigentes na data da\nocorrência do fato gerador da operação diferida.\n§ 5º É dispensado o recolhimento do IBS e da CBS a que se refere\no inciso II do § 4º deste artigo caso seja permitida a apropriação de\ncréditos pelo adquirente do resíduo sólido ou do serviço, nos termos\nprevistos nos arts. 47 a 56 desta Lei Complementar.\n\n§ 6º O disposto no caput deste artigo não se aplica ao fornecimento\ndos resíduos referidos no § 3º do art. 170 desta Lei Complementar,\nressalvada a hipótese de que trata o § 4º do referido artigo.\n§ 7º O disposto neste artigo aplica-se às sociedades cooperativas\nreferidas nas alíneas ‘b’ e ‘c’ do inciso II do § 1º do art. 170, inclusive as\noptantes pelo regime específico de que trata o art. 271, ambos desta Lei\nComplementar.”\n“Art. 283. ...........................................................................................\nParágrafo único. O disposto no caput deste artigo e no art. 57 desta\nLei Complementar não se aplica aos serviços de hotelaria adquiridos por\nempresa de transporte aéreo para a acomodação de tripulantes e de\npassageiros a que esteja obrigada por legislação específica.” (NR)\n“Art. 284. ...........................................................................................\n.....................................................................................................................\n§ 1º .....................................................................................................\n.....................................................................................................................\nVIII – transporte aéreo regional a aviação doméstica de passageiros\ne de carga prestada por empresa aérea cuja oferta de voos com origem ou\ndestino na Amazônia Legal, na Região Nordeste ou em capitais\nregionais, centros sub-regionais, centros de zona ou centros locais, assim\ndefinidos pelo IBGE, corresponda a parcela predominante da capacidade\ndoméstica ofertada, conforme critérios de aferição estabelecidos pelo\nMinistério de Portos e Aeroportos.\n§ 2º São permitidas a apropriação e a utilização de créditos de IBS\ne de CBS para os adquirentes dos serviços de transporte, obedecido o\ndisposto nos arts. 47 a 56 desta Lei Complementar, exceto no caso de\ntransporte aéreo regional de passageiros de que trata o inciso VIII do § 1º\ndeste artigo, que observará o disposto no § 2º do art. 287.\n§ 3º Ato conjunto do CGIBS e da RFB estabelecerá as empresas\naéreas que prestam transporte aéreo regional, observada a\nregulamentação prevista no inciso VIII do § 1º deste artigo, vedada a\nexclusão em prazo inferior a 2 (dois) anos.\n.....................................................................................................................\n§ 5º A regulamentação de que trata o inciso VIII do § 1º deste\nartigo poderá ser diferenciada para a empresa aérea que inicie a prestação\ndo serviço após a data de publicação da referida regulamentação, pelo\nprazo de até 5 (cinco) anos, contado do início da prestação.” (NR)\n“Art. 287. ...........................................................................................\n§ 1º A redução de alíquotas de que trata o caput aplica-se à\ntotalidade da malha aérea doméstica da empresa aérea que atenda ao\ndisposto no inciso VIII do § 1º do art. 284 desta Lei Complementar.\n\n§ 2º É vedada a apropriação de créditos de IBS e de CBS pelo\nadquirente dos serviços de transporte aéreo de passageiros sujeitos à\nredução de alíquotas de que trata este artigo.” (NR)\nArt. 4º O § 3º do art. 6º da Lei nº 15.164, de 14 de julho de 2025, passa a\nvigorar com a seguinte redação:\n“Art. 6º ...............................................................................................\n.....................................................................................................................\n§ 3º No exercício de 2026, fica o Poder Executivo federal\nautorizado a antecipar até R$ 3.000.000.000,00 (três bilhões de reais) da\ndestinação de que trata o caput, relativos ao exercício de 2029, não se\naplicando às despesas de que trata este artigo, nos exercícios de 2026 e\nde 2027, o disposto no inciso II do art. 14-A da Lei Complementar\nnº 200, de 30 de agosto de 2023.” (NR)\nArt. 5º O tratamento tributário aplicável à Contribuição Social sobre Bens e\nServiços (CBS), relativamente às operações realizadas pelas entidades beneficiárias da\nLei que dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do\nMundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na\nRepública Federativa do Brasil, observará, no período de vigência da referida Lei, as\nseguintes disposições:\nI – os créditos da CBS poderão ser apurados e utilizados nos casos previstos\nna Lei Complementar nº 214, de 16 de janeiro de 2025, observado seu regulamento;\nII – no caso de apuração de saldo a recuperar da CBS pelas entidades\nbeneficiárias de que trata o caput, o valor será ressarcido mediante procedimento\nespecial, conforme disciplinado pela Secretaria Especial da Receita Federal do Brasil; e\nIII – no caso de apuração de saldo a recolher da CBS, o valor devido que tenha\nsido efetivamente recolhido pelas entidades beneficiadas de que trata o caput será objeto\nde indenização pela União, em relação aos fatos geradores decorrentes das atividades\npróprias e diretamente vinculadas à organização ou realização dos eventos oficiais, na\nforma disciplinada por regulamento.\nArt. 6º As medidas previstas nesta Lei Complementar ficam compensadas\npelos efeitos da Lei Complementar nº 239, de 24 de novembro de 2026, e da Lei\nnº 15.588, de 15 de dezembro de 2026.\nParágrafo único. Não se aplica às medidas previstas nesta Lei Complementar o\ndisposto nos arts. 29 e 149 da Lei nº 15.321, de 31 de dezembro de 2025, e no art. 14-A\nda Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).\nArt. 7º Não se aplica às deduções de que tratam os arts. 18 e 26 da Lei\nnº 8.313, de 23 de dezembro de 1991, e os arts. 1º, 1º-A, 3º e 3º-A da Lei nº 8.685, de 20\nde julho de 1993, bem como aos incentivos e benefícios tributários previstos na Lei\nComplementar nº 222, de 26 de novembro de 2025, o disposto no art. 4º da Lei\nComplementar nº 224, de 26 de dezembro de 2025.\n\nArt. 8º Esta Lei Complementar entra em vigor:\nI – na data de sua publicação, quanto aos arts. 4º e 6º; e\nII – a partir de 1º de janeiro de 2027, quanto aos demais dispositivos.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/plp26-321sanção",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e9d9f350-4707-4812-b113-b5a6db097f61",
+ "fonte_texto_rotulo": "Autógrafo - PLP 321/2026 (17/12/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 16379,
+ "sha256_texto": "ee04c50ac54d16544231c3017edc6e59676feb71fa0292d2274db6dc00b6fb73"
+}

@@ -1,0 +1,181 @@
+{
+ "dispositivo": "PLN 35/2026",
+ "slug": "pln-35-2026",
+ "sigla": "PLN",
+ "numero": 35,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2026-11-12-congresso-nacional-pln-35-2026-metodo-nao-confirmado"
+ ],
+ "titulo_simples": "R$ 115 milhões para TCU, Justiças, DPU e MPU",
+ "ementa_oficial": "Abre ao Orçamento Fiscal da União, em favor do TCU, das Justiças Federal, Eleitoral e do Trabalho, da DPU, e do MPU crédito especial no valor de R$ 114.969.959,00, para os fins que especifica.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/175981",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Texto inicial",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34b4ee4d-7531-4d5b-93aa-f230e212d4be?ts=1796651210600&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9383869c-425f-4ba9-9840-0d4926741996?ts=1796651209919&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Projeto de lei (15/10/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/553cdcf7-c02d-4875-b089-6229d17493ba?ts=1796651209560&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial (15/10/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34b4ee4d-7531-4d5b-93aa-f230e212d4be?ts=1796651210600&disposition=inline"
+  },
+  {
+   "rotulo": "Nota informativa (22/10/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/74410814-efb4-45f6-87b1-ca61d3bd6a6b?ts=1796651209715&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer CMO (11/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c3c10f76-08df-4f9e-a069-6e3297a78947?ts=1796651210667&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo (13/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9383869c-425f-4ba9-9840-0d4926741996?ts=1796651209919&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/553cdcf7-c02d-4875-b089-6229d17493ba?ts=1796651209560&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34b4ee4d-7531-4d5b-93aa-f230e212d4be?ts=1796651210600&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9383869c-425f-4ba9-9840-0d4926741996?ts=1796651209919&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c3c10f76-08df-4f9e-a069-6e3297a78947?ts=1796651210667&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/74410814-efb4-45f6-87b1-ca61d3bd6a6b?ts=1796651209715&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2f2a4f1e-f45a-46f0-99e0-17769cb1283d?ts=1796651210538&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/01e3556d-ecad-4af8-be9b-83eeff3cc7ab?ts=1796651210213&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/695aa2e8-7038-457f-a810-ac10c241edf5?ts=1796651209848&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a54b262-0c7e-49d5-b42d-0b6cc3be3897?ts=1796651210091&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5695a3a1-ed29-4207-8f6a-0b02bf1ff6c9?ts=1796651209638&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a99910c-dafa-41dc-9222-14e34bf538f2?ts=1796651209778&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ce7627c5-3ab8-4186-afbc-2c86fff6adb3?ts=1796651209400&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/0ed24649-7cf9-442c-9c76-b7e233a1b152?ts=1796651210414&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a371fc44-e6d5-4aba-ac0e-23c3fdc0c99e?ts=1796651209472&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a3526c8f-9aba-4274-906f-7bb88fccd65b?ts=1796651210005&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34d65d85-1d05-4507-b8e2-3783876a7ada?ts=1796651210741&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 319/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34d65d85-1d05-4507-b8e2-3783876a7ada?ts=1796651210741&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 276/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a99910c-dafa-41dc-9222-14e34bf538f2?ts=1796651209778&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 101/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ce7627c5-3ab8-4186-afbc-2c86fff6adb3?ts=1796651209400&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - PLN 35/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9383869c-425f-4ba9-9840-0d4926741996?ts=1796651209919&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5695a3a1-ed29-4207-8f6a-0b02bf1ff6c9?ts=1796651209638&disposition=inline"
+  },
+  {
+   "rotulo": "Decisão de Comissão",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6a54b262-0c7e-49d5-b42d-0b6cc3be3897?ts=1796651210091&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 15/2026 - Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/c3c10f76-08df-4f9e-a069-6e3297a78947?ts=1796651210667&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/695aa2e8-7038-457f-a810-ac10c241edf5?ts=1796651209848&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/2f2a4f1e-f45a-46f0-99e0-17769cb1283d?ts=1796651210538&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/01e3556d-ecad-4af8-be9b-83eeff3cc7ab?ts=1796651210213&disposition=inline"
+  },
+  {
+   "rotulo": "Nota Informativa",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/74410814-efb4-45f6-87b1-ca61d3bd6a6b?ts=1796651209715&disposition=inline"
+  },
+  {
+   "rotulo": "PLN 35/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/553cdcf7-c02d-4875-b089-6229d17493ba?ts=1796651209560&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/34b4ee4d-7531-4d5b-93aa-f230e212d4be?ts=1796651210600&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.545 de 18/11/2026",
+  "situacao_oficial": "TRANSFORMADA EM NORMA JURÍDICA Ação: (PR) PRESIDÊNCIA DA REPÚBLICA.",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15545.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Abre ao Orçamento Fiscal da União, em\nfavor do Tribunal de Contas da União,\ndas Justiças Federal, Eleitoral e do\nTrabalho, da Defensoria Pública da\nUnião, e do Ministério Público da\nUnião, crédito especial no valor de\nR$ 114.969.959,00, para os fins que\nespecifica.\n\nO Congresso Nacional decreta:\n\nArt. 1º Fica aberto ao Orçamento Fiscal da União (Lei nº 15.346, de 14 de\njaneiro de 2026), em favor do Tribunal de Contas da União, das Justiças Federal, Eleitoral\ne do Trabalho, da Defensoria Pública da União, e do Ministério Público da União, crédito\nespecial no valor de R$ 114.969.959,00 (cento e quatorze milhões novecentos e sessenta e\nnove mil novecentos e cinquenta e nove reais), para atender às programações constantes\ndo Anexo I.\nArt. 2º Os recursos necessários à abertura do crédito de que trata o art. 1º\ndecorrem de anulação de dotações orçamentárias, conforme indicado no Anexo II.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente da Mesa do Congresso Nacional\n\nalucg/pln26-035\n\nÓRGÃO: 03000 - Tribunal de Contas da União\nUNIDADE: 03101 - Tribunal de Contas da União\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0034 Programa de Gestão e Manutenção do Poder Legislativo 3.000.000\nPROJETOS\n0034 16CY Aquisição de imóvel para a Secretaria do TCU no Estado do Rio Grande do Norte – 01 122 3.000.000\nSEC-RN\n0034 16CY 0024 Aquisição de imóvel para a Secretaria do TCU no Estado do Rio Grande do Norte – SEC- 01 122 3.000.000\nRN - No Estado do Rio Grande do Norte\nImóvel adquirido (unidade): 1 (Acréscimo) F 5-IFI 2 90 0 1000 3.000.000\nTOTAL - FISCAL 3.000.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 3.000.000\n\nÓRGÃO: 12000 - Justiça Federal\nUNIDADE: 12107 - Tribunal Regional Federal da 6ª Região\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 380\nATIVIDADES\n0033 219I Publicidade Institucional e de Utilidade Pública 02 131 380\n0033 219I 6044 Publicidade Institucional e de Utilidade Pública - Na 6ª Região da Justiça Federal - MG 02 131 380\nConteúdo divulgado (unidade): 1 (Acréscimo) F 3-ODC 2 90 0 1000 380\nTOTAL - FISCAL 380\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 380\n\nÓRGÃO: 14000 - Justiça Eleitoral\nUNIDADE: 14109 - Tribunal Regional Eleitoral de Goiás\n\nPLN 35 - 2026.docx 2\n\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 41.000.000\nPROJETOS\n0033 16CZ Aquisição de Imóvel para Cartórios Eleitorais e Unidades Administrativas do TRE-GO 02 122 41.000.000\n0033 16CZ 5512 Aquisição de Imóvel para Cartórios Eleitorais e Unidades Administrativas do TRE-GO - 02 122 41.000.000\nNo Município de Goiânia - GO\nImóvel adquirido (unidade): 1 (Acréscimo) F 5-IFI 2 90 0 1000 41.000.000\nTOTAL - FISCAL 41.000.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 41.000.000\n\nÓRGÃO: 14000 - Justiça Eleitoral\nUNIDADE: 14118 - Tribunal Regional Eleitoral do Piauí\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 20.293\nPROJETOS\n0033 16CX Construção de Cartório Eleitoral em Pedro II - PI 02 122 20.293\n0033 16CX 0922 Construção de Cartório Eleitoral em Pedro II - PI - No Município de Pedro II - PI 02 122 20.293\nCartório construído (percentual de execução física): 1 (Acréscimo) F 4-INV 2 90 0 1000 20.293\nTOTAL - FISCAL 20.293\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 20.293\n\nÓRGÃO: 15000 - Justiça do Trabalho\nUNIDADE: 15104 - Tribunal Regional do Trabalho da 3a. Região - Minas Gerais\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E G R M I F VALOR\n\nPLN 35 - 2026.docx 3\n\nS N P O U T\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 46.639.283\nPROJETOS\n0033 16CW Aquisição de Imóvel contínuo ao Edifício-Sede do Tribunal Regional do Trabalho da 02 122 46.639.283\n3ª Região\n0033 16CW 2408 Aquisição de Imóvel contínuo ao Edifício-Sede do Tribunal Regional do Trabalho da 3ª 02 122 46.639.283\nRegião - No Município de Belo Horizonte - MG\nImóvel adquirido (unidade): 1 (Acréscimo) F 5-IFI 2 90 0 1000 46.639.283\nTOTAL - FISCAL 46.639.283\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 46.639.283\n\nÓRGÃO: 29000 - Defensoria Pública da União\nUNIDADE: 29901 - Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da DPU - FDPU\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0030 Programa de Gestão e Manutenção da Defensoria Pública da União 8.185.514\nATIVIDADES\n0030 21CZ Apoio à Assistência Jurídica ao Cidadão 03 122 3.685.514\n0030 21CZ 0001 Apoio à Assistência Jurídica ao Cidadão - Nacional 03 122 3.685.514\nF 3-ODC 2 90 0 1027 3.685.514\n0030 2725 Prestação de Assistência Jurídica ao Cidadão 03 422 4.500.000\n0030 2725 0001 Prestação de Assistência Jurídica ao Cidadão - Nacional 03 422 4.500.000\nAtendimento realizado (unidade): 8.340 (Acréscimo) F 3-ODC 1 90 0 1027 4.500.000\nTOTAL - FISCAL 8.185.514\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 8.185.514\n\nÓRGÃO: 34000 - Ministério Público da União\nUNIDADE: 34901 - Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União - FMPU\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\n\nPLN 35 - 2026.docx 4\n\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0031 Programa de Gestão e Manutenção do Ministério Público 16.124.489\nATIVIDADES\n0031 21JD Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União 03 122 16.124.489\n0031 21JD 0001 Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União - 03 122 16.124.489\nNacional\nAção de apoio implementada (unidade): 10 (Acréscimo) F 3-ODC 2 90 0 1027 8.124.489\nF 4-INV 2 90 0 1027 8.000.000\nTOTAL - FISCAL 16.124.489\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 16.124.489\n\nÓRGÃO: 03000 - Tribunal de Contas da União\nUNIDADE: 03101 - Tribunal de Contas da União\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0034 Programa de Gestão e Manutenção do Poder Legislativo 3.000.000\nPROJETOS\n0034 7Y25 Modernização da Infraestrutura de Apoio Institucional do TCU 01 122 3.000.000\n0034 7Y25 0001 Modernização da Infraestrutura de Apoio Institucional do TCU - Nacional 01 122 3.000.000\nÁrea construída/ampliada/reformada (metro quadrado): 286 (Redução) F 4-INV 2 90 0 1000 3.000.000\nTOTAL - FISCAL 3.000.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 3.000.000\n\nÓRGÃO: 12000 - Justiça Federal\nUNIDADE: 12101 - Justiça Federal de Primeiro Grau\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G R M I F\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL VALOR\nS N P O U T\n\nPLN 35 - 2026.docx 5\n\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 3.451.530\nATIVIDADES\n0033 4257 Julgamento de Causas na Justiça Federal 02 061 3.451.530\n0033 4257 0001 Julgamento de Causas na Justiça Federal - Nacional 02 061 3.451.530\nF 3-ODC 2 90 0 1027 3.451.530\nTOTAL - FISCAL 3.451.530\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 3.451.530\n\nÓRGÃO: 12000 - Justiça Federal\nUNIDADE: 12107 - Tribunal Regional Federal da 6ª Região\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 380\nATIVIDADES\n0033 4257 Julgamento de Causas na Justiça Federal 02 061 380\n0033 4257 6044 Julgamento de Causas na Justiça Federal - Na 6ª Região da Justiça Federal - MG 02 061 380\nF 3-ODC 2 90 0 1000 380\nTOTAL - FISCAL 380\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 380\n\nÓRGÃO: 14000 - Justiça Eleitoral\nUNIDADE: 14101 - Tribunal Superior Eleitoral\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 41.020.293\nATIVIDADES\n\nPLN 35 - 2026.docx 6\n\n0033 20GP Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral 02 122 12.238.790\n0033 20GP 5664 Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - Em Brasília - DF 02 122 12.238.790\nF 3-ODC 2 90 0 1000 1.238.293\nF 4-INV 2 90 0 1000 11.000.497\n0033 21CN Gestão e Manutenção da Identificação Civil Nacional 02 126 6.000.000\n0033 21CN 0001 Gestão e Manutenção da Identificação Civil Nacional - Nacional 02 126 6.000.000\nF 3-ODC 2 90 0 1000 1.000.000\nF 4-INV 2 90 0 1000 5.000.000\n0033 21EE Gestão da Política de Segurança da Informação e Cibernética na Justiça Eleitoral 02 122 22.781.503\n0033 21EE 0001 Gestão da Política de Segurança da Informação e Cibernética na Justiça Eleitoral - 02 122 22.781.503\nNacional\nF 3-ODC 2 90 0 1000 16.646.028\nF 4-INV 2 90 0 1000 6.135.475\nTOTAL - FISCAL 41.020.293\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 41.020.293\n\nÓRGÃO: 15000 - Justiça do Trabalho\nUNIDADE: 15101 - Tribunal Superior do Trabalho\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 49.007.328\nATIVIDADES\n0033 20TP Ativos Civis da União 02 122 19.634.417\n0033 20TP 0001 Ativos Civis da União - Nacional 02 122 19.634.417\nF 1-PES 1 90 0 1027 19.634.417\n0033 4256 Apreciação de Causas na Justiça do Trabalho 02 122 29.372.911\n0033 4256 0001 Apreciação de Causas na Justiça do Trabalho - Nacional 02 122 29.372.911\nF 3-ODC 2 90 0 1000 29.372.911\nTOTAL - FISCAL 49.007.328\nTOTAL - SEGURIDADE 0\n\nPLN 35 - 2026.docx 7\n\nTOTAL - GERAL 49.007.328\n\nÓRGÃO: 15000 - Justiça do Trabalho\nUNIDADE: 15112 - Tribunal Regional do Trabalho da 11a. Região - Amazonas/Roraima\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 17.266.372\nPROJETOS\n0033 10WS Construção do Edifício-Sede do Fórum Trabalhista de Manaus - AM 02 122 17.266.372\n0033 10WS 0211 Construção do Edifício-Sede do Fórum Trabalhista de Manaus - AM - No Município de 02 122 17.266.372\nManaus - AM\nF 4-INV 2 90 0 1000 17.266.372\nTOTAL - FISCAL 17.266.372\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 17.266.372\n\nÓRGÃO: 16000 - Justiça do Distrito Federal e dos Territórios\nUNIDADE: 16101 - Tribunal de Justiça do Distrito Federal\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 1.224.056\nATIVIDADES\n0033 4234 Apreciação e Julgamento de Causas no Distrito Federal 02 061 1.224.056\n0033 4234 0053 Apreciação e Julgamento de Causas no Distrito Federal - No Distrito Federal 02 061 1.224.056\nF 3-ODC 2 90 0 1027 1.224.056\nTOTAL - FISCAL 1.224.056\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 1.224.056\n\nPLN 35 - 2026.docx 8\n\nPLN 35 - 2026.docx 9",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9383869c-425f-4ba9-9840-0d4926741996?ts=1796651209919&rendition_principal=S&disposition=inline",
+ "fonte_texto_rotulo": "Autógrafo (13/11/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 11994,
+ "sha256_texto": "8325994c5afb1c23cbccdec4752dec9dfa81a065c5239c140f7b101c58d41bbd"
+}

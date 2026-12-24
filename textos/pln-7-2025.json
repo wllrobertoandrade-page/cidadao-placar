@@ -1,0 +1,110 @@
+{
+ "dispositivo": "PLN 7/2025",
+ "slug": "pln-7-2025",
+ "sigla": "PLN",
+ "numero": 7,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2025-12-19-congresso-pln-7-2025-pauta548771"
+ ],
+ "titulo_simples": ", que abre ao Orçamento Fiscal da União, em favor das Justiças Eleitoral e do Trabalho, crédito especial no valor de R$ 4.730.282,00. Parecer nº 15, de 2025, da Comissão Mista de P",
+ "ementa_oficial": "Abre ao Orçamento Fiscal da União, em favor das Justiças Eleitoral e do Trabalho, crédito especial no valor de R$ 4.730.282,00.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/169444",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLN 7/2025 (22/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/925a651f-9ecf-4022-9d78-7ce7976d1428"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF255826121451 (04/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5e08de52-d080-4b7f-a66d-40a91ceaecb0"
+  },
+  {
+   "rotulo": "PLN 7/2025 (04/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/16090e68-ab80-41cd-9162-a7ff649cc48a"
+  },
+  {
+   "rotulo": "Nota Informativa - SF258970096350 (10/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/abc261cc-1cf4-4409-8729-8f13a8b6986d"
+  },
+  {
+   "rotulo": "Ofício - SF256483858533 (22/07/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9a4805c6-5dd8-4265-b1a8-e106a40b6093"
+  },
+  {
+   "rotulo": "Calendário - SF256389233013 (18/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/91e23bd7-db74-400d-9050-411452d4602a"
+  },
+  {
+   "rotulo": "Ofício - CD259631797400 (19/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b6aa1a50-c513-4316-bf12-6fefa32e25b6"
+  },
+  {
+   "rotulo": "Ofício - SF253361389014 (21/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9b15aa26-0f77-41d2-899b-9f506e7f5ebb"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (26/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e9b5f206-d194-4b2e-8d16-87150cb92b9e"
+  },
+  {
+   "rotulo": "PAR 15/2025 - Relatório sobre crédito adicional (02/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3e767733-bc6a-44f4-bc96-61c414117d07"
+  },
+  {
+   "rotulo": "Decisão de Comissão - SF253127906700 (02/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/514a8daa-e623-47d8-b8b4-e4320a97c5fb"
+  },
+  {
+   "rotulo": "MPCN 118/2025 (19/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e9686706-6a46-4f9a-bb42-9f978e7df6a8"
+  },
+  {
+   "rotulo": "OFCN 324/2025 (19/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/74836109-1159-4f67-83de-47e0087979ad"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF266768787790 (22/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3577f7a6-9a3a-444e-874f-08716a6585f1"
+  },
+  {
+   "rotulo": "MSG 1.881/2025 - Presidência da República (22/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/870996ba-3bc9-419b-a3a4-b9163720fb5a"
+  },
+  {
+   "rotulo": "Minuta - SF255209199661 (22/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/85c98f5f-68ae-4e91-b3a7-4289fac8e4ce"
+  },
+  {
+   "rotulo": "OF. 2.195/2025 - Casa Civil (23/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/43541b90-f7f9-4ab8-a8db-63665d5884f6"
+  },
+  {
+   "rotulo": "OFCN 17/2026 (03/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4f854b88-fa3e-4097-92db-d3be33c0bfa0"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.297 de 22/12/2025",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15297.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Abre ao Orçamento Fiscal da União, em\nfavor das Justiças Eleitoral e do\nTrabalho, crédito especial no valor de\nR$ 4.730.282,00, para os fins que\nespecifica.\n\nO Congresso Nacional decreta:\n\nArt. 1º Fica aberto ao Orçamento Fiscal da União (Lei nº 15.121, de 10 de abril\nde 2025), em favor das Justiças Eleitoral e do Trabalho, crédito especial no valor de\nR$ 4.730.282,00 (quatro milhões setecentos e trinta mil duzentos e oitenta e dois reais),\npara atender às programações constantes do Anexo I.\nArt. 2º Os recursos necessários à abertura do crédito de que trata o art. 1º\ndecorrem de anulação de dotações orçamentárias, conforme indicado no Anexo II.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente da Mesa do Congresso Nacional\n\nHTL/pln25-007\n\nÓRGÃO: 14000 - Justiça Eleitoral\nUNIDADE: 14107 - Tribunal Regional Eleitoral do Distrito Federal\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 1.800.000\nATIVIDADES\n0033 219Z Conservação e Recuperação de Ativos de Infraestrutura da União 02 122 1.800.000\n0033 219Z 0053 Conservação e Recuperação de Ativos de Infraestrutura da União - No 02 122 1.800.000\nDistrito Federal\nInfraestrutura mantida (unidade): 1 (Acréscimo) F 4-INV 2 90 0 1000 1.800.000\nTOTAL - FISCAL 1.800.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 1.800.000\n\nÓRGÃO: 14000 - Justiça Eleitoral\nUNIDADE: 14112 - Tribunal Regional Eleitoral de Mato Grosso do Sul\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 640.000\nATIVIDADES\n0033 219Z Conservação e Recuperação de Ativos de Infraestrutura da União 02 122 400.000\n0033 219Z 0054 Conservação e Recuperação de Ativos de Infraestrutura da União - No 02 122 400.000\nEstado de Mato Grosso do Sul\nInfraestrutura mantida (unidade): 1 (Acréscimo) F 3-ODC 2 90 0 1000 400.000\nPROJETOS\n0033 15YZ Ampliação de Cartório Eleitoral em Nova Andradina - MS 02 122 240.000\n0033 15YZ 5253 Ampliação de Cartório Eleitoral em Nova Andradina - MS - No Município 02 122 240.000\nde Nova Andradina - MS\nCartório ampliado (percentual de execução física): 38 (Acréscimo) F 4-INV 2 90 0 1000 240.000\nTOTAL - FISCAL 640.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 640.000\n\nÓRGÃO: 14000 - Justiça Eleitoral\nUNIDADE: 14114 - Tribunal Regional Eleitoral do Pará\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n\n0033 Programa de Gestão e Manutenção do Poder Judiciário 990.282\nATIVIDADES\n0033 219Z Conservação e Recuperação de Ativos de Infraestrutura da União 02 122 990.282\n0033 219Z 0015 Conservação e Recuperação de Ativos de Infraestrutura da União - No 02 122 990.282\nEstado do Pará\nInfraestrutura mantida (unidade): 1 (Acréscimo) F 3-ODC 2 90 0 1000 990.282\nTOTAL - FISCAL 990.282\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 990.282\n\nÓRGÃO: 15000 - Justiça do Trabalho\nUNIDADE: 15119 - Tribunal Regional do Trabalho da 18a. Região - Goiás\nANEXO I Crédito Especial\nPROGRAMA DE TRABALHO (APLICAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 1.300.000\nPROJETOS\n0033 167S Construção do Edifício da nova Sede da Vara do Trabalho de Goiás - GO 02 122 1.300.000\n0033 167S 5514 Construção do Edifício da nova Sede da Vara do Trabalho de Goiás - GO - 02 122 1.300.000\nNo Município de Goiás - GO\nEdifício construído (percentual de execução física): 100 (Acréscimo) F 4-INV 2 90 0 1000 1.300.000\nTOTAL - FISCAL 1.300.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 1.300.000\n\nÓRGÃO: 14000 - Justiça Eleitoral\nUNIDADE: 14101 - Tribunal Superior Eleitoral\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 1.630.282\nATIVIDADES\n0033 20GP Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral 02 122 1.630.282\n0033 20GP 5664 Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - Em 02 122 1.630.282\nBrasília - DF\nF 3-ODC 2 90 0 1000 1.630.282\nTOTAL - FISCAL 1.630.282\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 1.630.282\n\nÓRGÃO: 14000 - Justiça Eleitoral\n\nUNIDADE: 14107 - Tribunal Regional Eleitoral do Distrito Federal\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 1.800.000\nATIVIDADES\n0033 20GP Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral 02 122 1.800.000\n0033 20GP 0053 Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - No 02 122 1.800.000\nDistrito Federal\nF 3-ODC 2 90 0 1000 1.800.000\nTOTAL - FISCAL 1.800.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 1.800.000\n\nÓRGÃO: 15000 - Justiça do Trabalho\nUNIDADE: 15119 - Tribunal Regional do Trabalho da 18a. Região - Goiás\nANEXO II Crédito Especial\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\n0033 Programa de Gestão e Manutenção do Poder Judiciário 1.300.000\nATIVIDADES\n0033 4256 Apreciação de Causas na Justiça do Trabalho 02 122 1.300.000\n0033 4256 0052 Apreciação de Causas na Justiça do Trabalho - No Estado de Goiás 02 122 1.300.000\nF 3-ODC 2 90 0 1000 1.300.000\nTOTAL - FISCAL 1.300.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 1.300.000",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/925a651f-9ecf-4022-9d78-7ce7976d1428",
+ "fonte_texto_rotulo": "Autógrafo - PLN 7/2025 (22/12/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 6022,
+ "sha256_texto": "1394490d71dfe9be3cbfd15ad72330214ee93e42744c48d8d7928dcb1a88677f"
+}

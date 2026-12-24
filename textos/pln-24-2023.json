@@ -1,0 +1,154 @@
+{
+ "dispositivo": "PLN 24/2023",
+ "slug": "pln-24-2023",
+ "sigla": "PLN",
+ "numero": 24,
+ "ano": 2023,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2023-10-04-congresso-pln-24-2023-pauta25845"
+ ],
+ "titulo_simples": ", de autoria do(a) Presidente da República Presidência da República, que abre ao Orçamento Fiscal da União, em favor dos Ministérios da Defesa e da Integração e do Desenvolvimento ",
+ "ementa_oficial": "Abre ao Orçamento Fiscal da União, em favor dos Ministérios da Defesa e da Integração e do Desenvolvimento Regional, crédito especial no valor de R$ 892.145.545,00, para os fins que especifica (nova ementa após Mensagem modificativa).",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/158912",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLN 24/2023 (11/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b8696e0c-37c4-4bf7-85ac-f0b93b16e52d"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF239200488128 (29/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b9f48881-2d09-4e27-bc1b-d2ac7db5d57d"
+  },
+  {
+   "rotulo": "PLN 24/2023 (02/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8e455f78-8ca5-479a-a0af-cc9fe132c314"
+  },
+  {
+   "rotulo": "Ofício - SF237912698986 (08/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/81f9dcee-6c66-4d06-bb92-9c97b67279e1"
+  },
+  {
+   "rotulo": "Ofício - CD239704891700 (25/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f7d24bcb-35a0-44b0-a222-a1c9f3098f72"
+  },
+  {
+   "rotulo": "MSG 424/2023 - Presidência da República (28/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/472f9b02-97e5-4fb6-afbd-f978ea15ecd7"
+  },
+  {
+   "rotulo": "Calendário - SF234055029255 (29/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/149d9458-a97e-4e63-83bb-d8ba1a85ea1d"
+  },
+  {
+   "rotulo": "Ofício - CD233491972200 (30/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/204e7fd7-a140-464e-9cca-44f37ba9946b"
+  },
+  {
+   "rotulo": "Ofício - CD235003670900 (30/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e5ea7773-6906-45b1-b32c-94759128a9a3"
+  },
+  {
+   "rotulo": "Ofício - CD237071001800 (31/08/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7b5711d7-0c6e-438f-ac27-4d5ec2b0dc03"
+  },
+  {
+   "rotulo": "Ofício - CD233704362000 (13/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/38e0ee40-d173-48cb-9b3b-0e4481edb863"
+  },
+  {
+   "rotulo": "Ofício - CD235484051600 (19/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/52476c46-7fd0-41a3-8412-baa5085f95b8"
+  },
+  {
+   "rotulo": "Ofício - SF238717303834 (21/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a455f98a-c118-4653-bac5-7386af0c6593"
+  },
+  {
+   "rotulo": "Ofício - SF231230088104 (26/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ef897649-e4d6-4141-bc50-7570a0a97c7c"
+  },
+  {
+   "rotulo": "PAR 24/2023 - Relatório sobre crédito adicional (27/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6fbd968e-9a6d-41c4-a9e1-eab6271c8c69"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (27/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/91fc0e63-35be-4b27-8f70-749c7cc7fd35"
+  },
+  {
+   "rotulo": "Requerimento - SF234791384190 (27/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1cd52c98-fdf4-42b7-b0af-e34d026606bd"
+  },
+  {
+   "rotulo": "Requerimento - SF239146905917 (27/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/654dae36-9620-45e6-9d56-45e559e51cf0"
+  },
+  {
+   "rotulo": "Requerimento - SF232294531243 (27/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4d9aaa48-ecdc-4884-92f7-b1de013f14bc"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF237556236609 (27/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aa195944-f930-46f8-a8e2-5973c1a183a1"
+  },
+  {
+   "rotulo": "Decisão de Comissão - SF230484609161 (27/09/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/09ad1273-e234-41d2-ac7c-73c246530fca"
+  },
+  {
+   "rotulo": "Declaração de Voto - SF237045985891 (04/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7296d5c6-c3ec-4fe6-b8e8-4dde8cf4ca14"
+  },
+  {
+   "rotulo": "Minuta - SF231481383801 (05/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/83092ce4-6bbf-4ce1-9f7e-2dd20e27a940"
+  },
+  {
+   "rotulo": "OFCN 264/2023 (10/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b1613e56-a5ea-4f24-949e-296da816f4c7"
+  },
+  {
+   "rotulo": "MPCN 87/2023 (10/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/79e71262-3318-4d4e-8f59-f402af18cc42"
+  },
+  {
+   "rotulo": "RQN 11/2023 (10/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d7a010c7-e90f-4b66-8111-88d2484e7878"
+  },
+  {
+   "rotulo": "OFCN 275/2023 (24/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9d99dc84-7b48-45e1-b5b4-31ab7baf476a"
+  },
+  {
+   "rotulo": "MSG 538/2023 - Presidência da República (24/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/14e7aaed-35f3-4c6f-a531-ff50d858dc08"
+  },
+  {
+   "rotulo": "Ofício - SF239306186050 (24/10/2023)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/974af8c2-8623-4931-990a-b5703ad9eef8"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 14.703 de 20/10/2023",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14703.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "L14703\n\nPresidência da República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n14.703, DE 20 DE OUTUBRO DE 2023\n\nAbre ao Orçamento Fiscal da União, em favor dos Ministérios da Defesa e\nda Integração e do Desenvolvimento Regional, crédito especial no valor\nde R$ 892.145.545,00, para os fins que especifica.\n\nO PRESIDENTE DA REPÚBLICA\nFaço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:\n\nArt. 1º  Fica aberto ao Orçamento Fiscal da União\n\n(Lei nº 14.535, de 17 de janeiro de\n2023) ,\nem favor dos Ministérios da Defesa e da Integração e do Desenvolvimento\nRegional, crédito especial no valor de R$ 892.145.545,00 (oitocentos e\nnoventa e dois milhões cento e quarenta e cinco mil quinhentos e quarenta e\ncinco reais), para atender às programações constantes do Anexo I.\n\nArt. 2º  Os recursos necessários à abertura do crédito de\nque trata o art. 1º decorrem de anulação de dotações orçamentárias, conforme\nindicado no Anexo II.\n\nArt. 3º  Esta Lei entra em vigor na data de sua\npublicação.\n\nBrasília, 20 de outubro de 2023; 202 o da Independência e\n135 o da República.\n\nLUIZ\nINÁCIO LULA DA SILVA\n\nSimone Nassar Tebet\n\nEste texto não substitui o\npublicado no DOU de 23 .10.2023.\n\nÓRGÃO: 52000 - Ministério da Defesa\n\nUNIDADE: 52101 - Ministério da Defesa - Administração Direta\n\nANEXO I\n\nCrédito Especial\n\nPROGRAMA DE TRABALHO (APLICAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nCooperação com o Desenvolvimento Nacional\n\n80.000.000\n\nProjetos\n\n6011 1211\n\nImplementação de Infraestrutura Básica nos Municípios da Região do\nCalha Norte\n\n05 244\n\n80.000.000\n\n6011 1211 0001\n\nImplementação de\nInfraestrutura Básica nos Municípios da Região do Calha Norte -\nNacional\n\n05 244\n\n80.000.000\n\nProjeto apoiado (unidade):\n\nF\n\n3-ODC\n\n3.200.000\n\nF\n\n4-INV\n\n76.800.000\n\nTOTAL - FISCAL\n\n80.000.000\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n80.000.000\n\nÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento\nRegional\n\nUNIDADE: 53201 - Companhia de Desenvolvimento dos Vales do São\nFrancisco e do Parnaíba - CODEVASF\n\nANEXO I\n\nCrédito Especial\n\nPROGRAMA DE TRABALHO (APLICAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nDesenvolvimento Regional, Territorial e Urbano\n\n632.145.545\n\nOperações Especiais\n\n2217 00VH\n\nApoio a Projetos para Desenvolvimento Regional\n\n15 451\n\n632.145.545\n\n2217 00VH 0001\n\nApoio a Projetos para\nDesenvolvimento Regional - Nacional\n\n15 451\n\n632.145.545\n\nProjeto apoiado (unidade): 41\n\nF\n\n4-INV\n\n632.145.545\n\nTOTAL - FISCAL\n\n632.145.545\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n632.145.545\n\nÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento\nRegional\n\nUNIDADE: 53204 - Departamento Nacional de Obras Contra as Secas -\nDNOCS\n\nANEXO I\n\nCrédito Especial\n\nPROGRAMA DE TRABALHO (APLICAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nDesenvolvimento Regional, Territorial e Urbano\n\n180.000.000\n\nOperações Especiais\n\n2217 00SX\n\nApoio a Projetos de Desenvolvimento Sustentável Local Integrado\n\n20 608\n\n180.000.000\n\n2217 00SX 0001\n\nApoio a Projetos de\nDesenvolvimento Sustentável Local Integrado - Nacional\n\n20 608\n\n180.000.000\n\nProjeto apoiado (unidade): 20\n\nF\n\n4-INV\n\n180.000.000\n\nTOTAL - FISCAL\n\n180.000.000\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n180.000.000\n\nÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento\nRegional\n\nUNIDADE: 53101 - Ministério da Integração e do Desenvolvimento\nRegional - Administração Direta\n\nANEXO II\n\nCrédito Especial\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nDesenvolvimento Regional, Territorial e Urbano\n\n246.000.000\n\nOperações Especiais\n\n2217 00SX\n\nApoio a Projetos de Desenvolvimento Sustentável Local Integrado\n\n20 608\n\n246.000.000\n\n2217 00SX 0001\n\nApoio a Projetos de\nDesenvolvimento Sustentável Local Integrado - Nacional\n\n20 608\n\n246.000.000\n\nProjeto apoiado (unidade): 1\n\nF\n\n4-INV\n\n246.000.000\n\nTOTAL - FISCAL\n\n246.000.000\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n246.000.000\n\nÓRGÃO: 55000 - Ministério do Desenvolvimento e Assistência Social,\nFamília e Combate à Fome\n\nUNIDADE: 55901 - Fundo Nacional de Assistência Social\n\nANEXO II\n\nCrédito Especial\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nProteção Social no âmbito do Sistema Único de Assistência Social\n(SUAS)\n\n44.000.000\n\nAtividades\n\n5031 219G\n\nEstruturação da Rede de Serviços do Sistema Único de Assistência\nSocial (SUAS)\n\n08 244\n\n44.000.000\n\n5031 219G 0001\n\nEstruturação da Rede de\nServiços do Sistema Único de Assistência Social (SUAS) - Nacional\n\n08 244\n\n44.000.000\n\nS\n\n3-ODC\n\n44.000.000\n\nTOTAL - FISCAL\n\nTOTAL - SEGURIDADE\n\n44.000.000\n\nTOTAL - GERAL\n\n44.000.000\n\nÓRGÃO: 56000 - Ministério das Cidades\n\nUNIDADE: 56101 - Ministério das Cidades - Administração Direta\n\nANEXO II\n\nCrédito Especial\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nMobilidade Urbana\n\n602.145.545\n\nOperações Especiais\n\n2219 00T1\n\nApoio à Política Nacional de Desenvolvimento Urbano Voltado à\nImplantação e Qualificação Viária\n\n15 451\n\n602.145.545\n\n2219 00T1 0001\n\nApoio à Política Nacional de\nDesenvolvimento Urbano Voltado à Implantação e Qualificação Viária -\nNacional\n\n15 451\n\n602.145.545\n\nProjeto apoiado (unidade):\n1.000\n\nF\n\n4-INV\n\n602.145.545\n\nTOTAL - FISCAL\n\n602.145.545\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n602.145.545\n\n*",
+ "versao_selo": "Lei nº 14.703 de 20/10/2023 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14703.htm",
+ "fonte_texto_rotulo": "Lei nº 14.703 de 20/10/2023",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 5908,
+ "sha256_texto": "b9882bd746a21aaf22ba07a6177d2720468c8c1320a88f1e2d7e291b9f652b1f"
+}

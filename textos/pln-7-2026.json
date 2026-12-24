@@ -1,0 +1,181 @@
+{
+ "dispositivo": "PLN 7/2026",
+ "slug": "pln-7-2026",
+ "sigla": "PLN",
+ "numero": 7,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2026-11-12-congresso-nacional-pln-7-2026-metodo-nao-confirmado"
+ ],
+ "titulo_simples": "Exceções na LDO para Copa Feminina 2027 e Hospital Inteligente",
+ "ementa_oficial": "Altera a Lei nº 15.321, de 31 de dezembro de 2025, que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2026.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/173743",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Texto inicial",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a10c807-3e6d-42e3-ad98-9bdb5596d957?ts=1796651197536&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/19313c1a-55b3-4f22-a49d-d73aa2692e6c?ts=1796651197042&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Projeto de lei (24/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fabb0284-3447-4e86-917f-ea738b3a3c92?ts=1796651197688&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro comparativo (07/05/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bf0b8f0d-ec77-44fb-b2c1-1ef88d65b613?ts=1796651197459&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial (24/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a10c807-3e6d-42e3-ad98-9bdb5596d957?ts=1796651197536&disposition=inline"
+  },
+  {
+   "rotulo": "Nota informativa (30/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/41331e44-397e-41a7-a085-3e87ba1977b0?ts=1796651197379&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo (12/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/19313c1a-55b3-4f22-a49d-d73aa2692e6c?ts=1796651197042&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fabb0284-3447-4e86-917f-ea738b3a3c92?ts=1796651197688&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a10c807-3e6d-42e3-ad98-9bdb5596d957?ts=1796651197536&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/19313c1a-55b3-4f22-a49d-d73aa2692e6c?ts=1796651197042&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/df8f0462-5c69-41d4-b2e6-5de85d43fbb7?ts=1796651196971&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/41331e44-397e-41a7-a085-3e87ba1977b0?ts=1796651197379&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bf0b8f0d-ec77-44fb-b2c1-1ef88d65b613?ts=1796651197459&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dcbfa2e4-6115-4b97-8277-13de176bd085?ts=1796651197633&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ee5c74a1-5c3e-4925-babc-1d44ba0165e6?ts=1796651197178&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e630126a-a2ce-4d24-9fd9-cb47999a0682?ts=1796651196898&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3b356602-3fa3-40d0-b3d5-fe144813b481?ts=1796651196759&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/8d927123-4189-4f70-a25d-3d281dfcb95a?ts=1796651196818&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/217ce7f7-6f8a-4654-99e6-1b48911ddb66?ts=1796651197307&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ef501025-aaea-4d2a-af23-36d12ffb1f32?ts=1796651197109&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/91a70571-12ad-440f-aacc-35a14b080c52?ts=1796651197248&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 323/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/91a70571-12ad-440f-aacc-35a14b080c52?ts=1796651197248&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 256/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/ee5c74a1-5c3e-4925-babc-1d44ba0165e6?ts=1796651197178&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 80/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e630126a-a2ce-4d24-9fd9-cb47999a0682?ts=1796651196898&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - PLN 7/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/19313c1a-55b3-4f22-a49d-d73aa2692e6c?ts=1796651197042&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3b356602-3fa3-40d0-b3d5-fe144813b481?ts=1796651196759&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório Legislativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/df8f0462-5c69-41d4-b2e6-5de85d43fbb7?ts=1796651196971&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/dcbfa2e4-6115-4b97-8277-13de176bd085?ts=1796651197633&disposition=inline"
+  },
+  {
+   "rotulo": "Quadro Comparativo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/bf0b8f0d-ec77-44fb-b2c1-1ef88d65b613?ts=1796651197459&disposition=inline"
+  },
+  {
+   "rotulo": "Nota Informativa",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/41331e44-397e-41a7-a085-3e87ba1977b0?ts=1796651197379&disposition=inline"
+  },
+  {
+   "rotulo": "PLN 7/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fabb0284-3447-4e86-917f-ea738b3a3c92?ts=1796651197688&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/4a10c807-3e6d-42e3-ad98-9bdb5596d957?ts=1796651197536&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.534 de 18/11/2026",
+  "situacao_oficial": "TRANSFORMADA EM NORMA JURÍDICA Ação: (PR) PRESIDÊNCIA DA REPÚBLICA.",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15534.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2026-11-12-congresso-nacional-pln-7-2026-metodo-nao-confirmado",
+   "data": "2026-11-12",
+   "casa": "Congresso Nacional",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "",
+   "impacto": "",
+   "fonte_radar_url": "",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 15.321, de 31 de dezembro\nde 2025, que dispõe sobre as diretrizes para\na elaboração e a execução da Lei\nOrçamentária de 2026.\n\nO Congresso Nacional decreta:\n\nArt. 1º A Lei nº 15.321, de 31 de dezembro de 2025, passa a vigorar com as\nseguintes alterações:\n“Art. 29. ..................................................................................................\n..........................................................................................................................\n§ 1º ..........................................................................................................\n§ 2º As vedações contidas neste artigo não se aplicam às medidas\nnecessárias para a realização da Copa do Mundo Feminina da Fédération\nInternationale de Football Association – FIFA 2027 na República\nFederativa do Brasil.” (NR)\n“Art. 94. ..................................................................................................\n..........................................................................................................................\n§ 12. A exigência prevista no inciso VIII do caput, relativa à\napresentação de declaração de funcionamento contínuo nos últimos três anos,\nnão se aplica às transferências destinadas ao Primeiro Hospital Inteligente do\nBrasil, de que trata a Resolução nº 39, de 18 de dezembro de 2025, do Senado\nFederal.” (NR)\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente do Senado Federal\n\nphfm/pln26-007",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/19313c1a-55b3-4f22-a49d-d73aa2692e6c?ts=1796651197042&rendition_principal=S&disposition=inline",
+ "fonte_texto_rotulo": "Autógrafo (12/11/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1546,
+ "sha256_texto": "69515ee5630e1576ecfb1143e47ac616e8075f7c92adaae97bd52bcbce4c523e"
+}

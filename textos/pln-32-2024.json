@@ -1,0 +1,110 @@
+{
+ "dispositivo": "PLN 32/2024",
+ "slug": "pln-32-2024",
+ "sigla": "PLN",
+ "numero": 32,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2024-12-18-congresso-pln-32-2024-pauta444468"
+ ],
+ "titulo_simples": ", da Presidência da República, que abre ao Orçamento Fiscal da União, em favor das Justiças Federal e Eleitoral, crédito suplementar no valor de R$ 13.261.923,00, para reforço de d",
+ "ementa_oficial": "Abre ao Orçamento Fiscal da União, em favor das Justiças Federal e Eleitoral, crédito suplementar no valor de R$ 13.261.923,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/165720",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLN 32/2024 (19/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e6c471f1-37e7-4bb6-945d-394d6e7a8a4b"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF244750002987 (11/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/67ed4ae3-8de3-4821-9fbf-98fbdc349cd5"
+  },
+  {
+   "rotulo": "PLN 32/2024 (11/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8e8c595c-bb49-4a2c-a70e-caad1196d422"
+  },
+  {
+   "rotulo": "Nota Informativa - SF242401645707 (21/10/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2fffdcf4-1c62-4e34-9972-9dcdc8563ea4"
+  },
+  {
+   "rotulo": "Calendário - SF240092745670 (25/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1c4f9616-e275-41f4-b122-fa56d83d9c0b"
+  },
+  {
+   "rotulo": "Ofício - CD247758420900 (02/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bafe3345-7fea-4ebf-8fdc-43cb47e9af75"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (10/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2f9d06e1-2a7e-46de-b025-5e3608d39f49"
+  },
+  {
+   "rotulo": "PAR 71/2024 - Relatório sobre crédito adicional (17/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c22ebc2e-1752-46e6-bf23-878c381c5fec"
+  },
+  {
+   "rotulo": "Decisão de Comissão - CD245809670300 (17/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4b86099b-db63-4c2b-874f-a420d96076fa"
+  },
+  {
+   "rotulo": "Minuta - SF248070319757 (18/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ce50a520-2dec-45a5-90fb-511990dbcc49"
+  },
+  {
+   "rotulo": "MPCN 130/2024 (19/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/12311919-b26f-467c-8249-88a689346d01"
+  },
+  {
+   "rotulo": "OFCN 377/2024 (19/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bd5a5717-7fe2-4352-ba6d-957eeaf4cbf4"
+  },
+  {
+   "rotulo": "MSG 1681/2024 - Presidência da República (23/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d7dc0dc1-89dc-46f9-855e-7a3008d36b36"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF259566024884 (23/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6e1236e9-dd5d-43f8-9ef1-86068d93e54d"
+  },
+  {
+   "rotulo": "OF. 1904/2024 - Casa Civil (24/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0bb6f070-be2d-4730-923e-1b0781214faa"
+  },
+  {
+   "rotulo": "OFCN 13/2025 (05/02/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/189ef037-ecc8-48ed-801b-a077a1f21e43"
+  },
+  {
+   "rotulo": "Ofício - SF253769878306 (12/02/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/37e66dbc-2713-497f-b2b0-d3f0b076ec6e"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF268798819403 (06/01/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3ef707e0-c347-4433-a2f8-3933937e236a"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.062 de 23/12/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15062.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "L15062\n\nPresidência da República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n15.062, DE 23 DE DEZEMBRO DE 2024\n\nAbre ao Orçamento Fiscal da União, em favor das Justiças Federal e\nEleitoral, crédito suplementar no valor de R$ 13.261.923,00, para reforço de\ndotações constantes da Lei Orçamentária vigente.\n\nO PRESIDENTE DA REPÚBLICA\n\nFaço saber que o Congresso Nacional decreta e eu sanciono a\nseguinte\nLei:\n\nArt. 1º   Fica\naberto ao Orçamento Fiscal da União (Lei nº 14.822, de 22 de janeiro de\n2024) , em favor das Justiças Federal e Eleitoral, crédito suplementar no\nvalor de R$ 13.261.923,00 (treze milhões duzentos e sessenta e um mil\nnovecentos e vinte e três reais), para atender às programações constantes do\nAnexo I.\n\nArt.\n2º  Os recursos necessários à abertura do crédito de que trata o art. 1º\ndecorrem de anulação de dotações orçamentárias, conforme indicado no\nAnexo\nII.\n\nArt. 3º  Esta Lei entra em vigor na data de sua publicação .\n\nBrasília, 23 de\ndezembro de 2024; 203 o da Independência e 136 o\nda República.\n\nLUIZ\nINÁCIO LULA DA SILVA\n\nSimone Nassar Tebet\n\nEste texto não substitui o publicado no DOU de\n23.12.2024 - Edição extra\n\nÓRGÃO: 12000 - Justiça Federal\n\nUNIDADE: 12101 - Justiça Federal de Primeiro Grau\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n7.498.000\n\nAtividades\n\n0033 219Z\n\nConservação e Recuperação de Ativos de Infraestrutura da União\n\n02 122\n\n4.998.000\n\n0033 219Z 6012\n\nConservação e Recuperação de\nAtivos de Infraestrutura da União - Na 1ª Região da Justiça Federal\n- AC, AM, AP, BA, DF, GO, MA, MT, PA, PI, RO, RR, TO\n\n02 122\n\n498.000\n\nF\n\n4-INV\n\n498.000\n\n0033 219Z 6015\n\nConservação e Recuperação de\nAtivos de Infraestrutura da União - Na 4ª Região da Justiça Federal\n- PR, RS, SC\n\n02 122\n\n4.500.000\n\nF\n\n4-INV\n\n4.500.000\n\nProjetos\n\n0033 12R9\n\nConstrução do Edifício-Sede II da Seção Judiciária em Salvador - BA\n(Juizados Especiais Federais)\n\n02 122\n\n2.500.000\n\n0033 12R9 2261\n\nConstrução do Edifício-Sede\nII da Seção Judiciária em Salvador - BA (Juizados Especiais\nFederais) - No Município de Salvador - BA\n\n02 122\n\n2.500.000\n\nEdifício-sede construído\n(percentual de execução física): 8\n\nF\n\n4-INV\n\n2.500.000\n\nTOTAL - FISCAL\n\n7.498.000\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n7.498.000\n\nÓRGÃO: 12000 - Justiça Federal\n\nUNIDADE: 12105 - Tribunal Regional Federal da 4ª Região\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n2.260.000\n\nAtividades\n\n0033 219Z\n\nConservação e Recuperação de Ativos de Infraestrutura da União\n\n02 122\n\n2.260.000\n\n0033 219Z 6015\n\nConservação e Recuperação de\nAtivos de Infraestrutura da União - Na 4ª Região da Justiça Federal\n- PR, RS, SC\n\n02 122\n\n2.260.000\n\nF\n\n4-INV\n\n2.260.000\n\nTOTAL - FISCAL\n\n2.260.000\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n2.260.000\n\nÓRGÃO: 12000 - Justiça Federal\n\nUNIDADE: 12107 - Tribunal Regional Federal da 6ª Região\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n1.000.922\n\nAtividades\n\n0033 4257\n\nJulgamento de Causas na Justiça Federal\n\n02 061\n\n1.000.922\n\n0033 4257 6044\n\nJulgamento de Causas na\nJustiça Federal - Na 6ª Região da Justiça Federal - MG\n\n02 061\n\n1.000.922\n\nF\n\n3-ODC\n\n1.000.922\n\nTOTAL - FISCAL\n\n1.000.922\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n1.000.922\n\nÓRGÃO: 14000 - Justiça Eleitoral\n\nUNIDADE: 14111 - Tribunal Regional Eleitoral de Mato Grosso\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n326.099\n\nAtividades\n\n0033 20GP\n\nJulgamento de Causas e Gestão Administrativa na Justiça Eleitoral\n\n02 122\n\n326.099\n\n0033 20GP 0051\n\nJulgamento de Causas e Gestão\nAdministrativa na Justiça Eleitoral - No Estado de Mato Grosso\n\n02 122\n\n326.099\n\nF\n\n4-INV\n\n326.099\n\nTOTAL - FISCAL\n\n326.099\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n326.099\n\nÓRGÃO: 14000 - Justiça Eleitoral\n\nUNIDADE: 14119 - Tribunal Regional Eleitoral do Rio de Janeiro\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n2.176.902\n\nAtividades\n\n0033 20GP\n\nJulgamento de Causas e Gestão Administrativa na Justiça Eleitoral\n\n02 122\n\n2.176.902\n\n0033 20GP 0033\n\nJulgamento de Causas e Gestão\nAdministrativa na Justiça Eleitoral - No Estado do Rio de Janeiro\n\n02 122\n\n2.176.902\n\nF\n\n4-INV\n\n2.176.902\n\nTOTAL - FISCAL\n\n2.176.902\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n2.176.902\n\nÓRGÃO: 12000 - Justiça Federal\n\nUNIDADE: 12101 - Justiça Federal de Primeiro Grau\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n6.760.000\n\nAtividades\n\n0033 219Z\n\nConservação e Recuperação de Ativos de Infraestrutura da União\n\n02 122\n\n437.000\n\n0033 219Z 6044\n\nConservação e Recuperação de\nAtivos de Infraestrutura da União - Na 6ª Região da Justiça Federal\n- MG\n\n02 122\n\n437.000\n\nF\n\n4-INV\n\n437.000\n\n0033 4257\n\nJulgamento de Causas na Justiça Federal\n\n02 061\n\n6.323.000\n\n0033 4257 0001\n\nJulgamento de Causas na\nJustiça Federal - Nacional\n\n02 061\n\n6.323.000\n\nF\n\n3-ODC\n\n6.323.000\n\nTOTAL - FISCAL\n\n6.760.000\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n6.760.000\n\nÓRGÃO: 12000 - Justiça Federal\n\nUNIDADE: 12102 - Tribunal Regional Federal da 1ª Região\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n2.998.000\n\nProjetos\n\n0033 11RV\n\nConstrução do Edifício-Sede do Tribunal Regional Federal da 1ª\nRegião em Brasília - DF\n\n02 122\n\n2.998.000\n\n0033 11RV 5664\n\nConstrução do Edifício-Sede\ndo Tribunal Regional Federal da 1ª Região em Brasília - DF - Em\nBrasília - DF\n\n02 122\n\n2.998.000\n\nF\n\n4-INV\n\n2.998.000\n\nTOTAL - FISCAL\n\n2.998.000\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n2.998.000\n\nÓRGÃO: 12000 - Justiça Federal\n\nUNIDADE: 12107 - Tribunal Regional Federal da 6ª Região\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n1.000.922\n\nAtividades\n\n0033 219Z\n\nConservação e Recuperação de Ativos de Infraestrutura da União\n\n02 122\n\n1.000.922\n\n0033 219Z 6044\n\nConservação e Recuperação de\nAtivos de Infraestrutura da União - Na 6ª Região da Justiça Federal\n- MG\n\n02 122\n\n1.000.922\n\nF\n\n4-INV\n\n1.000.922\n\nTOTAL - FISCAL\n\n1.000.922\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n1.000.922\n\nÓRGÃO: 14000 - Justiça Eleitoral\n\nUNIDADE: 14111 - Tribunal Regional Eleitoral de Mato Grosso\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n326.099\n\nAtividades\n\n0033 219Z\n\nConservação e Recuperação de Ativos de Infraestrutura da União\n\n02 122\n\n326.099\n\n0033 219Z 0051\n\nConservação e Recuperação de\nAtivos de Infraestrutura da União - No Estado de Mato Grosso\n\n02 122\n\n326.099\n\nInfraestrutura mantida\n(unidade): 2\n\nF\n\n3-ODC\n\n326.099\n\nTOTAL - FISCAL\n\n326.099\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n326.099\n\nÓRGÃO: 14000 - Justiça Eleitoral\n\nUNIDADE: 14119 - Tribunal Regional Eleitoral do Rio de Janeiro\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nFUNCIONAL\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção do Poder Judiciário\n\n2.176.902\n\nAtividades\n\n0033 219Z\n\nConservação e Recuperação de Ativos de Infraestrutura da União\n\n02 122\n\n2.176.902\n\n0033 219Z 0033\n\nConservação e Recuperação de\nAtivos de Infraestrutura da União - No Estado do Rio de Janeiro\n\n02 122\n\n2.176.902\n\nF\n\n3-ODC\n\n330.000\n\nF\n\n4-INV\n\n1.846.902\n\nTOTAL - FISCAL\n\n2.176.902\n\nTOTAL - SEGURIDADE\n\nTOTAL - GERAL\n\n2.176.902\n\n*",
+ "versao_selo": "Lei nº 15.062 de 23/12/2024 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15062.htm",
+ "fonte_texto_rotulo": "Lei nº 15.062 de 23/12/2024",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 9049,
+ "sha256_texto": "08958be28c5bce5472b82f5bb0739c5adbf276f5e4f9b3e4efc5356fcb5c0fb5"
+}

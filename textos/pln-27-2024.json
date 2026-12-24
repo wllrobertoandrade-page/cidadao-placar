@@ -1,0 +1,110 @@
+{
+ "dispositivo": "PLN 27/2024",
+ "slug": "pln-27-2024",
+ "sigla": "PLN",
+ "numero": 27,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2024-12-18-congresso-pln-27-2024-pauta444468"
+ ],
+ "titulo_simples": ", da Presidência da República, que abre ao Orçamento de Investimento da União, em favor da Companhia Docas do Rio Grande do Norte, crédito suplementar no valor de R$ 16.089.714,00,",
+ "ementa_oficial": "Abre ao Orçamento de Investimento da União, em favor da Companhia Docas do Rio Grande do Norte, crédito suplementar no valor de R$ 16.089.714,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/165380",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLN 27/2024 (19/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8bd02a84-aa7e-43eb-9149-67c686d86bdc"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF246863961305 (18/09/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c8e47266-7f1d-442b-8177-1bd1363c9153"
+  },
+  {
+   "rotulo": "PLN 27/2024 (11/09/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4b20cb3f-0c8c-4d2a-b5c7-1dfac291bcda"
+  },
+  {
+   "rotulo": "Nota Informativa - SF240694750500 (19/09/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/899a32fb-bc0b-470c-bc9f-71efea42f593"
+  },
+  {
+   "rotulo": "Calendário - SF249036016067 (25/11/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5616e43d-9498-432f-9707-7b87c5c0021f"
+  },
+  {
+   "rotulo": "Ofício - CD247451348700 (02/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c99ecb6a-8770-4746-9a1e-e96937234bd0"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (09/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1c005fee-2fd0-4e5f-b567-c605eeb7c87d"
+  },
+  {
+   "rotulo": "PAR 70/2024 - Relatório sobre crédito adicional (17/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/496b4e15-5613-4279-ad92-3ca4d0e4d37e"
+  },
+  {
+   "rotulo": "Decisão de Comissão - CD244430092500 (17/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/589bd29d-3003-4af2-991c-485df73e182b"
+  },
+  {
+   "rotulo": "Minuta - SF243640299367 (18/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3e03eeb2-f89f-4910-8287-de93e2e4c037"
+  },
+  {
+   "rotulo": "MPCN 127/2024 (19/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/18eb00d1-c571-46d8-bf4d-87f02068e23b"
+  },
+  {
+   "rotulo": "OFCN 374/2024 (19/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/373293b5-f935-4708-850d-e5314677cba5"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF258939919087 (23/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/55ec72db-64dd-46cc-8629-210c9c95ebb9"
+  },
+  {
+   "rotulo": "MSG 1678/2024 - Presidência da República (23/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1f549cd5-ec9d-4c28-b63f-58ec2bf7af71"
+  },
+  {
+   "rotulo": "OF. 1901/202 - Casa Civil (24/12/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/61134f07-72a9-4188-ab76-30ec6c4d60cc"
+  },
+  {
+   "rotulo": "OFCN 8/2025 (05/02/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5d31b6ae-4b05-426e-b001-dbec36c0fcc6"
+  },
+  {
+   "rotulo": "Ofício - SF258227467044 (12/02/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9a6e25a5-ef54-403b-950f-a85dad522ac6"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF264080105325 (06/01/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/90b2afa8-eacd-41b2-a3f6-e8ac11f273fd"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.059 de 23/12/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15059.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "L15059\n\nPresidência da República\n\nCasa Civil\n\nSecretaria Especial para Assuntos Jurídicos\n\nLEI Nº\n15.059, DE 23 DE DEZEMBRO DE 2024\n\nAbre ao Orçamento de Investimento da União, em favor da Companhia Docas do\nRio Grande do Norte, crédito suplementar no valor de R$ 16.089.714,00, para\nreforço de dotações constantes da Lei Orçamentária vigente.\n\nO PRESIDENTE DA REPÚBLICA\n\nFaço saber que o Congresso Nacional decreta e eu sanciono a\nseguinte\nLei:\n\nArt. 1º   Fica\naberto ao Orçamento de Investimento da União (Lei nº 14.822, de 22 de\njaneiro de 2024) , em favor da Companhia Docas do Rio Grande do Norte – Codern, crédito suplementar no valor de R$ 16.089.714,00 (dezesseis milhões\noitenta e nove mil setecentos e catorze reais), para atender à programação\nconstante do Anexo I.\n\nArt.\n2º  Os recursos necessários à abertura do crédito de que trata o art. 1º\ndecorrem de anulação parcial de dotações orçamentárias, conforme indicado no\nAnexo II.\n\nArt.\n3º  Esta Lei entra em vigor na data de sua publicação .\n\nBrasília, 23 de\ndezembro de 2024; 203 o da Independência e 136 o\nda República.\n\nLUIZ\nINÁCIO LULA DA SILVA\n\nEsther Dweck\n\nEste texto não substitui o publicado no DOU de\n23.12.2024 - Edição extra\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nQUADRO SÍNTESE POR FUNÇÃO\n\n26- Transporte\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR SUBFUNÇÃO\n\n122- Administração Geral\n\n387.318\n\n784- Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO\n\n26- Transporte\n\n16.089.714\n\n122- Administração Geral\n\n387.318\n\n784- Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR PROGRAMA\n\n0035- Programa de Gestão e Manutenção das Empresas Estatais Federais\n\n387.318\n\n3105- Portos e Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR ÓRGÃO\n\n68000- Ministério de Portos e Aeroportos\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS\n\n1495- Recursos do Orçamento de Investimento\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nÓRGÃO:  68000 - Ministério de\nPortos e Aeroportos\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nQUADRO SÍNTESE POR FUNÇÃO\n\n26 - Transporte\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR SUBFUNÇÃO\n\n122 - Administração Geral\n\n387.318\n\n784 - Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO\n\n26 - Transporte\n\n16.089.714\n\n122- Administração Geral\n\n387.318\n\n784- Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR PROGRAMA\n\n0035 - Programa de Gestão e Manutenção das Empresas Estatais\nFederais\n\n387.318\n\n3105 - Portos e Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS\n\n68212 - Companhia Docas do Rio Grande do Norte – CODERN\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS\n\n1495 - Recursos do Orçamento de Investimento\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nÓRGÃO:  68000 - Ministério de\nPortos e Aeroportos\n\nUNIDADE: 68212 - Companhia\nDocas do Rio Grande do Norte – CODERN\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nQUADRO SÍNTESE POR FUNÇÃO\n\n26 - Transporte\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR SUBFUNÇÃO\n\n122 - Administração Geral\n\n387.318\n\n784 - Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO\n\n26 - Transporte\n\n16.089.714\n\n122- Administração Geral\n\n387.318\n\n784- Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR PROGRAMA\n\n0035 - Programa de Gestão e Manutenção das Empresas Estatais\nFederais\n\n387.318\n\n3105 - Portos e Transporte Aquaviário\n\n15.702.396\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS\n\n1495 - Recursos do Orçamento de Investimento\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nÓRGÃO: 68000 -\nMinistério de Portos e Aeroportos\n\nUNIDADE: 68212 -\nCompanhia Docas do Rio Grande do Norte\n– CODERN\n\nANEXO I\n\nCrédito Suplementar\n\nPROGRAMA DE\nTRABALHO (SUPLEMENTAÇÃO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nFUNCIONAL\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPrograma de Gestão e Manutenção das Empresas Estatais Federais\n\n387.318\n\nAtividades\n\n26 122\n\n0035 4102\n\nManutenção e Adequação de Bens Móveis, Veículos, Máquinas e\nEquipamentos\n\n387.318\n\n26 122\n\n0035  4102 0024\n\nManutenção e Adequação de Bens Móveis, Veículos, Máquinas e\nEquipamentos - No Estado do Rio Grande do Norte\n\n387.318\n\nI\n\n4-INV\n\n387.318\n\nPortos e Transporte Aquaviário\n\n15.702.396\n\nProjetos\n\n26 784\n\n3105 145H\n\nAdequação de Instalações Gerais e de Suprimentos do Porto de Natal\n(RN)\n\n337.899\n\n26 784\n\n3105  145H 0024\n\nAdequação de Instalações Gerais e de Suprimentos do Porto de Natal\n(RN) - No Estado do Rio Grande do Norte\n\n337.899\n\nI\n\n4-INV\n\n337.899\n\n26 784\n\n3105 14N0\n\nAdequação de Instalações Gerais e de Suprimentos no Porto de Maceió\n(AL)\n\n6.000.000\n\n26 784\n\n3105  14N0 0027\n\nAdequação de Instalações Gerais e de Suprimentos no Porto de Maceió\n(AL) - No Estado de Alagoas\n\n6.000.000\n\nObra executada (percentual de execução física): 4\n\nI\n\n4-INV\n\n6.000.000\n\n26 784\n\n3105 15V4\n\nSubstituição de Defensas do Porto de Maceió\n\n6.958.227\n\n26 784\n\n3105  15V4 0027\n\nSubstituição de Defensas do Porto de Maceió - No Estado de Alagoas\n\n6.958.227\n\nInstalação atendida (percentual de execução física): 45\n\nI\n\n4-INV\n\n6.958.227\n\n26 784\n\n3105 160U\n\nConstrução da Nova Sede no Porto de Maceió - AL\n\n2.406.270\n\n26 784\n\n3105  160U 1795\n\nConstrução da Nova Sede no Porto de Maceió - AL - No Município de\nMaceió - AL\n\n2.406.270\n\nObra executada (percentual de execução): 7\n\nI\n\n4-INV\n\n2.406.270\n\nTOTAL - INVESTIMENTOS\n\n16.089.714\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nQUADRO SÍNTESE POR FUNÇÃO\n\n26- Transporte\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR SUBFUNÇÃO\n\n784- Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO\n\n26- Transporte\n\n16.089.714\n\n784- Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR PROGRAMA\n\n3105- Portos e Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR ÓRGÃO\n\n68000- Ministério de Portos e Aeroportos\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS\n\n1495- Recursos do Orçamento de Investimento\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nÓRGÃO:  68000 - Ministério de\nPortos e Aeroportos\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nQUADRO SÍNTESE POR FUNÇÃO\n\n26 - Transporte\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR SUBFUNÇÃO\n\n784 - Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO\n\n26 - Transporte\n\n16.089.714\n\n784- Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR PROGRAMA\n\n3105 - Portos e Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS\n\n68212 - Companhia Docas do Rio Grande do Norte – CODERN\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS\n\n1495 - Recursos do Orçamento de Investimento\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nÓRGÃO:  68000 - Ministério de\nPortos e Aeroportos\n\nUNIDADE: 68212 - Companhia\nDocas do Rio Grande do Norte – CODERN\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE TRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nQUADRO SÍNTESE POR FUNÇÃO\n\n26 - Transporte\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR SUBFUNÇÃO\n\n784 - Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO\n\n26 - Transporte\n\n16.089.714\n\n784- Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR PROGRAMA\n\n3105 - Portos e Transporte Aquaviário\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nQUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS\n\n1495 - Recursos do Orçamento de Investimento\n\n16.089.714\n\nTOTAL GERAL\n\n16.089.714\n\nÓRGÃO: 68000 -\nMinistério de Portos e Aeroportos\n\nUNIDADE: 68212 -\nCompanhia Docas do Rio Grande do Norte\n– CODERN\n\nANEXO II\n\nCrédito Suplementar\n\nPROGRAMA DE\nTRABALHO (CANCELAMENTO)\n\nRecurso de Todas as Fontes R$ 1,00\n\nFUNCIONAL\n\nPROGRAMÁTICA\n\nPROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO\n\nE\n\nS\n\nF\n\nG\n\nN\n\nD\n\nR\n\nP\n\nM\n\nO\n\nD\n\nI\n\nU\n\nF\n\nT\n\nE\n\nVALOR\n\nPortos e Transporte Aquaviário\n\n16.089.714\n\nAtividades\n\n26 784\n\n3105 20HL\n\nEstudos e Projetos para Infraestrutura Portuária\n\n725.217\n\n26 784\n\n3105  20HL 0001\n\nEstudos e Projetos para Infraestrutura Portuária - Nacional\n\n725.217\n\nEstudo realizado (unidade): 4\n\nI\n\n4-INV\n\n725.217\n\nProjetos\n\n26 784\n\n3105 15V5\n\nRecuperação do Terminal de Granéis Líquidos – TGL no Porto de Maceió\n\n10.958.227\n\n26 784\n\n3105  15V5 0027\n\nRecuperação do Terminal de Granéis Líquidos – TGL no Porto de Maceió\n- No Estado de Alagoas\n\n10.958.227\n\nObra executada (percentual de execução física): 55\n\nI\n\n4-INV\n\n10.958.227\n\n26 784\n\n3105 15V6\n\nPavimentação e Implementação de Melhorias na Malha Viária no Porto\nde Maceió\n\n4.406.270\n\n26 784\n\n3105  15V6 0027\n\nPavimentação e Implementação de Melhorias na Malha Viária no Porto\nde Maceió - No Estado de Alagoas\n\n4.406.270\n\nObra executada (percentual de execução física): 55\n\nI\n\n4-INV\n\n4.406.270\n\nTOTAL - INVESTIMENTOS\n\n16.089.714\n\n*",
+ "versao_selo": "Lei nº 15.059 de 23/12/2024 — texto sancionado/promulgado no Planalto (o que vale hoje); versão votada não coletada",
+ "versao_classe": "lei",
+ "versao_votada_disponivel": false,
+ "fonte_texto_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15059.htm",
+ "fonte_texto_rotulo": "Lei nº 15.059 de 23/12/2024",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 9487,
+ "sha256_texto": "dd74893e0ff6838f4d5a484789ea7b241b28414cbc85b220dd8cec9404f29517"
+}

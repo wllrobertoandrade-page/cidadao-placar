@@ -1,0 +1,201 @@
+{
+ "dispositivo": "PLN 4/2026",
+ "slug": "pln-4-2026",
+ "sigla": "PLN",
+ "numero": 4,
+ "ano": 2026,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2026-11-12-congresso-nacional-pln-4-2026-metodo-nao-confirmado"
+ ],
+ "titulo_simples": "R$ 34 milhões para a Fazenda, Profisco III",
+ "ementa_oficial": "Abre ao Orçamento Fiscal da União, em favor do Ministério da Fazenda, crédito suplementar no valor de R$ 34.000.000,00, para reforço de dotação constante da Lei Orçamentária vigente. (alteração proposta pela Mensagem presidencial nº 803/2026)",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/173740",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Texto inicial",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/28076008-d091-4cdc-8dce-2841615bc4b2?ts=1796651168287&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b67dc502-a4ad-406e-b662-5d2b1ac96820?ts=1796651167807&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Modificação do texto (14/10/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b7de1c3c-0e61-4b07-b476-0abbdb443b3e?ts=1796651168596&disposition=inline"
+  },
+  {
+   "rotulo": "Projeto de lei (24/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/08f28fdc-7f42-4a22-bcca-7f13470c59a8?ts=1796651167878&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial (24/04/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cb70cc39-a149-415e-817a-3dd666038b74?ts=1796651168011&disposition=inline"
+  },
+  {
+   "rotulo": "Nota informativa (06/05/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fe4b00f6-10e3-4541-b1a9-417d7daf92ac?ts=1796651168901&disposition=inline"
+  },
+  {
+   "rotulo": "Parecer CMO (10/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6803f825-23a6-46cc-934b-8ff99368060e?ts=1796651167715&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo (12/11/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b67dc502-a4ad-406e-b662-5d2b1ac96820?ts=1796651167807&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/08f28fdc-7f42-4a22-bcca-7f13470c59a8?ts=1796651167878&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cb70cc39-a149-415e-817a-3dd666038b74?ts=1796651168011&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/28076008-d091-4cdc-8dce-2841615bc4b2?ts=1796651168287&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b67dc502-a4ad-406e-b662-5d2b1ac96820?ts=1796651167807&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6803f825-23a6-46cc-934b-8ff99368060e?ts=1796651167715&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fe4b00f6-10e3-4541-b1a9-417d7daf92ac?ts=1796651168901&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a19a45d5-117a-4f7b-bebc-81f304ebd5f6?ts=1796651167638&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b7de1c3c-0e61-4b07-b476-0abbdb443b3e?ts=1796651168596&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3cda9ca0-7801-40be-be28-3f35ab533fd0?ts=1796651168500&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5f1b0450-fee7-4130-af53-fd89fdfaff29?ts=1796651167502&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/557b0955-e133-45f7-8da0-8c6c7441824d?ts=1796651168669&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cbf293ca-2e67-45cf-ac6e-d32972f1bb3e?ts=1796651168150&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fb9f197a-b2ab-41a1-af56-44be5a1e52f8?ts=1796651168209&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eac617dd-a71b-4af0-9496-b44b7e88920b?ts=1796651168756&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/13c4103b-bbfc-4668-a866-5c5bf7c761d4?ts=1796651168816&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/e5cbb19d-d106-4192-b3b4-813898dcb5fa?ts=1796651168085&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/f2aebecb-92dc-4f00-8451-2601356c1d31?ts=1796651167945&disposition=inline"
+  },
+  {
+   "rotulo": "PDF",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16929c72-9f68-499b-8eed-1fdaea50e23b?ts=1796651168380&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 320/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/16929c72-9f68-499b-8eed-1fdaea50e23b?ts=1796651168380&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "MPCN 85/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cbf293ca-2e67-45cf-ac6e-d32972f1bb3e?ts=1796651168150&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "OFCN 261/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fb9f197a-b2ab-41a1-af56-44be5a1e52f8?ts=1796651168209&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Autógrafo - PLN 4/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b67dc502-a4ad-406e-b662-5d2b1ac96820?ts=1796651167807&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Minuta",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/eac617dd-a71b-4af0-9496-b44b7e88920b?ts=1796651168756&disposition=inline"
+  },
+  {
+   "rotulo": "Decisão de Comissão",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/557b0955-e133-45f7-8da0-8c6c7441824d?ts=1796651168669&disposition=inline"
+  },
+  {
+   "rotulo": "PAR 14/2026 - Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/6803f825-23a6-46cc-934b-8ff99368060e?ts=1796651167715&disposition=inline"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/5f1b0450-fee7-4130-af53-fd89fdfaff29?ts=1796651167502&rendition_principal=S&disposition=inline"
+  },
+  {
+   "rotulo": "Ofício",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/3cda9ca0-7801-40be-be28-3f35ab533fd0?ts=1796651168500&disposition=inline"
+  },
+  {
+   "rotulo": "MSG 803/2026 - Presidência da República",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b7de1c3c-0e61-4b07-b476-0abbdb443b3e?ts=1796651168596&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/28076008-d091-4cdc-8dce-2841615bc4b2?ts=1796651168287&disposition=inline"
+  },
+  {
+   "rotulo": "Calendário",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/a19a45d5-117a-4f7b-bebc-81f304ebd5f6?ts=1796651167638&disposition=inline"
+  },
+  {
+   "rotulo": "Nota Informativa",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fe4b00f6-10e3-4541-b1a9-417d7daf92ac?ts=1796651168901&disposition=inline"
+  },
+  {
+   "rotulo": "PLN 4/2026",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/08f28fdc-7f42-4a22-bcca-7f13470c59a8?ts=1796651167878&disposition=inline"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria",
+   "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/cb70cc39-a149-415e-817a-3dd666038b74?ts=1796651168011&disposition=inline"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.532 de 18/11/2026",
+  "situacao_oficial": "TRANSFORMADA EM NORMA JURÍDICA Ação: (PR) PRESIDÊNCIA DA REPÚBLICA.",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15532.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-19",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Abre ao Orçamento Fiscal da União, em\nfavor do Ministério da Fazenda, crédito\nsuplementar no valor de R$ 34.000.000,00,\npara reforço de dotação constante da Lei\nOrçamentária vigente.\n\nO Congresso Nacional decreta:\n\nArt. 1º Fica aberto ao Orçamento Fiscal da União (Lei nº 15.346, de 14 de\njaneiro de 2026), em favor do Ministério da Fazenda, crédito suplementar no valor de\nR$ 34.000.000,00 (trinta e quatro milhões de reais), para atender à programação constante\ndo Anexo I.\nArt. 2º Os recursos necessários à abertura do crédito de que trata o art. 1º\ndecorrem de anulação de dotação orçamentária, conforme indicado no Anexo II.\nArt. 3º Fica autorizada, em atendimento ao disposto no art. 32, § 1º, inciso I,\nda Lei Complementar nº 101, de 4 de maio de 2000, a contratação de operação de crédito\nexterna para o financiamento do Programa de Modernização da Gestão Fiscal do\nMinistério da Fazenda – PROFISCO-III, de que trata a programação a que se refere o\nart. 1º, sem prejuízo da competência privativa do Senado Federal, nos termos do disposto\nno art. 52, caput e inciso V, da Constituição.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente da Mesa do Congresso Nacional\n\nphfm/pln26-004\n\nÓRGÃO: 25000 - Ministério da Fazenda\nUNIDADE: 25101 - Ministério da Fazenda - Administração Direta\nANEXO I Crédito Suplementar\nPROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\nPolítica Econômica para o Crescimento e Desenvolvimento Socioeconômico\n2315 34.000.000\nSustentável e Inclusivo\nPROJETOS\n2315 166O Implantação das Soluções Tecnológicas Decorrentes da Reforma Tributária 04 123 34.000.000\n2315 166O 0001 Implantação das Soluções Tecnológicas Decorrentes da Reforma Tributária - Nacional 04 123 34.000.000\nF 4-INV 2 90 0 1448 34.000.000\nTOTAL - FISCAL 34.000.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 34.000.000\n\nÓRGÃO: 25000 - Ministério da Fazenda\nUNIDADE: 25101 - Ministério da Fazenda - Administração Direta\nANEXO II Crédito Suplementar\nPROGRAMA DE TRABALHO (CANCELAMENTO) Recurso de Todas as Fontes R$ 1,00\nE G M F\nR I\nPROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL S N O T VALOR\nP U\nF D D E\nPolítica Econômica para o Crescimento e Desenvolvimento Socioeconômico\n2315 34.000.000\nSustentável e Inclusivo\nPROJETOS\n2315 166O Implantação das Soluções Tecnológicas Decorrentes da Reforma Tributária 04 123 34.000.000\n2315 166O 0001 Implantação das Soluções Tecnológicas Decorrentes da Reforma Tributária - Nacional 04 123 34.000.000\nF 4-INV 2 90 0 1000 34.000.000\nTOTAL - FISCAL 34.000.000\nTOTAL - SEGURIDADE 0\nTOTAL - GERAL 34.000.000",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/documento/download/b67dc502-a4ad-406e-b662-5d2b1ac96820?ts=1796651167807&rendition_principal=S&disposition=inline",
+ "fonte_texto_rotulo": "Autógrafo (12/11/2026)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 2735,
+ "sha256_texto": "ee442ba0478753e39afadc5bea5c82673ba01690406b1819a697993915bf5174"
+}

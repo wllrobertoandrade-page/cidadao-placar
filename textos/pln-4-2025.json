@@ -1,0 +1,106 @@
+{
+ "dispositivo": "PLN 4/2025",
+ "slug": "pln-4-2025",
+ "sigla": "PLN",
+ "numero": 4,
+ "ano": 2025,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2025-12-19-congresso-pln-4-2025-pauta548771"
+ ],
+ "titulo_simples": ", que altera a Lei nº 15.080, de 30 de dezembro de 2024, que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2025. Parecer nº 36, de 2025, da Comis",
+ "ementa_oficial": "Altera a Lei nº 15.080, de 30 de dezembro de 2024, que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2025.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/169260",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLN 4/2025 (22/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0b0821d4-a29d-4187-8099-785ea2f860fb"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF256512995560 (23/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a2ae02cd-deac-4d25-833b-9b8d7970e3d4"
+  },
+  {
+   "rotulo": "PLN 4/2025 (23/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5f44c29e-3fac-4dc1-8acd-4b69f787964a"
+  },
+  {
+   "rotulo": "Quadro Comparativo - SF258548824943 (23/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4eabdaf9-19b7-46de-a9fd-96e765645ea7"
+  },
+  {
+   "rotulo": "Nota Informativa - SF251709142407 (30/06/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/de577493-c9c8-4658-8079-113f124aedb5"
+  },
+  {
+   "rotulo": "Calendário - SF255056640791 (18/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f987f426-88e5-4713-9f6e-fa267ba9900c"
+  },
+  {
+   "rotulo": "Ofício - SF250451109708 (21/08/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fb2f2941-06ab-47eb-b6ca-76e4c4be5189"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (23/09/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1cf34e60-c6a0-4379-a23f-15fd9817db86"
+  },
+  {
+   "rotulo": "PAR 36/2025 - Relatório sobre crédito adicional (03/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/86f15873-4e57-4fcd-af48-26065c2e4110"
+  },
+  {
+   "rotulo": "Decisão de Comissão - SF258624490840 (03/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bc800c0e-0207-473a-a5d0-71b7d6007132"
+  },
+  {
+   "rotulo": "OFCN 320/2025 (19/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6fc78abd-d87b-4192-804b-2001c44ffba2"
+  },
+  {
+   "rotulo": "MPCN 114/2025 (19/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bb0b41e1-e4ee-4192-ac1c-dd392ed78e2b"
+  },
+  {
+   "rotulo": "Minuta - SF255225932877 (22/12/2025)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/deda8641-3d2c-4485-873d-9699beeec312"
+  },
+  {
+   "rotulo": "MSG 1887/2025 - Presidência da República (06/01/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/003179d9-77d4-42fb-bb65-5970b9798a94"
+  },
+  {
+   "rotulo": "OF. 2201/2025 - Casa Civil (06/01/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9dba978b-68df-49fe-b5a5-49735e324e8c"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF269221604902 (06/01/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e58e6c34-9712-4a98-a141-4a41292ba424"
+  },
+  {
+   "rotulo": "OFCN 15/2026 (03/02/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/820a87ad-2d9b-4334-a60b-522ef4b7a9b7"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 15.302 de 22/12/2025",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15302.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [],
+ "tem_integral": true,
+ "texto": "Altera a Lei nº 15.080, de 30 de\ndezembro de 2024, que dispõe sobre as\ndiretrizes para a elaboração e a execução\nda Lei Orçamentária de 2025.\n\nO Congresso Nacional decreta:\n\nArt. 1º A Lei nº 15.080, de 30 de dezembro de 2024, passa a vigorar com as\nseguintes alterações:\n“Art. 85. ..................................................................................................\nI – estejam incumbidas, em seus estatutos ou regimentos, de atuar\ndiretamente no desenvolvimento ou na produção de fármacos,\nmedicamentos, produtos de terapia celular, de engenharia tecidual ou de\nterapia gênica, dispositivos médicos definidos em legislação específica ou de\noutros produtos e serviços considerados prioritários para o Complexo\nEconômico-Industrial da Saúde, destinados ao SUS; ou\n...............................................................................................................” (NR)\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília, na data da assinatura.\n\nSenador Davi Alcolumbre\nPresidente da Mesa do Congresso Nacional\n\nHTL/pln25-004",
+ "versao_selo": "Autógrafo — texto aprovado enviado à sanção/promulgação",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0b0821d4-a29d-4187-8099-785ea2f860fb",
+ "fonte_texto_rotulo": "Autógrafo - PLN 4/2025 (22/12/2025)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 1068,
+ "sha256_texto": "e2e0dd8f66dd2461c50b85e38bc69af94e3a637942500aa2a746e1246b7700fd"
+}

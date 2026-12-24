@@ -1,0 +1,174 @@
+{
+ "dispositivo": "PLN 4/2024",
+ "slug": "pln-4-2024",
+ "sigla": "PLN",
+ "numero": 4,
+ "ano": 2024,
+ "esfera": "federal",
+ "casas_eventos": [
+  "Congresso Nacional"
+ ],
+ "eventos": [
+  "2024-05-09-congresso-pln-4-2024-pauta26174"
+ ],
+ "titulo_simples": ", que altera a Lei nº 14.791, de 29 de dezembro de 2023, que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2024. (Não revisado) Resultado: Result",
+ "ementa_oficial": "Altera a Lei nº 14.791, de 29 de dezembro de 2023, que dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2024.",
+ "link_oficial": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/163205",
+ "documentos_oficiais": [
+  {
+   "rotulo": "Autógrafo - PLN 4/2024 (14/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/61de81dd-9c86-4c70-8bdd-1b864365285f"
+  },
+  {
+   "rotulo": "Texto final da Comissão - Projeto de Lei Ordinária - SF245924862177 (08/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b55ec94c-ef70-4e94-9e9f-f55db2090516"
+  },
+  {
+   "rotulo": "Avulso inicial da matéria - SF245787344054 (27/04/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b7617860-ff63-496a-81ad-c3e605fef26a"
+  },
+  {
+   "rotulo": "PLN 4/2024 (24/04/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1a538696-ecd1-4d51-8c4e-fb5aff4e13c4"
+  },
+  {
+   "rotulo": "Calendário - SF240472087141 (27/04/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/afadd72d-90af-4ddb-9bac-373292457615"
+  },
+  {
+   "rotulo": "Quadro Comparativo - SF247477132028 (29/04/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dee422b6-57eb-439a-ac52-ce8789fb2866"
+  },
+  {
+   "rotulo": "Ofício - SF249376411952 (03/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b1dba17c-3028-44ed-9ce9-701e17fcaa58"
+  },
+  {
+   "rotulo": "Nota Informativa - SF248731673783 (06/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0d22d846-21ac-4d0d-9456-9c24013c44b3"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (06/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2017216d-60cf-479d-9628-afcef54f3d0f"
+  },
+  {
+   "rotulo": "PAR 2/2024 - Relatório sobre crédito adicional (08/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/02ba3e17-4a14-4bd5-924d-2bcd50f9d2b4"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (08/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/45552bd3-aebc-4062-aa01-eae4b4a994cb"
+  },
+  {
+   "rotulo": "Relatório sobre crédito adicional (08/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8383c3f0-71ad-410e-82d0-124ca7cb4bea"
+  },
+  {
+   "rotulo": "Decisão de Comissão - CD249788821400 (08/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d0ed1064-e7a8-48ff-aa48-6488f0da41d0"
+  },
+  {
+   "rotulo": "OFCN 87/2024 (09/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a7dbd4fe-7411-49ae-8dce-fac7c8189726"
+  },
+  {
+   "rotulo": "RQN 1/2024 (09/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f9fab6a6-a71b-4889-beea-d54d83f0de50"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF244122618431 (09/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a514e165-576e-446c-8042-2f0570e9bb4f"
+  },
+  {
+   "rotulo": "MPCN 20/2024 (09/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bf77d1e8-f49b-4fb2-9210-adaa2bee4747"
+  },
+  {
+   "rotulo": "Requerimento - SF246528093433 (09/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3b71d118-ccc9-48a3-887e-afae7fbcbb4a"
+  },
+  {
+   "rotulo": "Parecer - SF246416139931 (09/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8f05e928-30f3-444a-a6f1-ce8b5847cbad"
+  },
+  {
+   "rotulo": "Minuta - SF241303223903 (13/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/734d02d2-e8a9-44e4-bac4-f907cb72e303"
+  },
+  {
+   "rotulo": "MSG 193/2024 - Presidência da República (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6074f37c-25fd-4e67-8428-04b7b20aee0d"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF243771721404 (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cce919cb-30ab-4914-b6db-e53c374f484b"
+  },
+  {
+   "rotulo": "Autógrafo restituído após sanção - SF244446956207 (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/97075edd-4f59-4ba0-b963-c1bbbb5c7f21"
+  },
+  {
+   "rotulo": "MSG 193/2024 - Presidência da República (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bca6d462-25f9-4cd0-a6cd-c5c3b7f20386"
+  },
+  {
+   "rotulo": "Quadro Comparativo - SF248233081441 (16/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/739d7cc9-8344-4527-a71d-11e2d3ef975d"
+  },
+  {
+   "rotulo": "OF. 230/2024 - Casa Civil (17/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3888f847-d854-4787-99c6-3daaf92234df"
+  },
+  {
+   "rotulo": "OF. 230/2024 - Casa Civil (17/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ce47453b-e6f2-4ed3-88b2-85aff5f8b03d"
+  },
+  {
+   "rotulo": "OFCN 135/2024 (21/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0ea00ad7-a682-4860-aa0a-b96e878aa12b"
+  },
+  {
+   "rotulo": "OFCN 144/2024 (27/05/2024)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2cdd42b5-bef1-4cff-9bd9-b254bf473e28"
+  },
+  {
+   "rotulo": "Listagem ou relatório descritivo - SF263689774453 (06/01/2026)",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/333f6eaf-8111-410f-b19e-e76b77e11bb8"
+  }
+ ],
+ "o_que_vale_hoje": {
+  "norma_gerada": "Lei nº 14.855 de 16/05/2024",
+  "situacao_oficial": "",
+  "link_norma": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14855.htm",
+  "nota": "conferir vigência/vetos na fonte oficial"
+ },
+ "coletado_em": "2026-12-20",
+ "trechos_destaque_jabuti": [
+  {
+   "evento_id": "2024-05-09-congresso-pln-4-2024-pauta26174",
+   "data": "2024-05-09",
+   "casa": "Congresso Nacional",
+   "estado_radar": "analise_pendente",
+   "descricao_radar": "Evento de alto risco (pacote/substitutivo/orçamento/MPV/PEC/PLP/PLN) sem diff original × substitutivo × aprovado conferido nesta expansão; não marcado como limpo",
+   "quem_pos": "",
+   "quem_pos_partido": "",
+   "quando": "Radar de jabutis em 19/12/2026 (triagem por script)",
+   "impacto": "Análise pendente: reanalisar com inteiro teor original × substitutivo × aprovado antes de qualquer selo de limpo. Ausência de tag não é certidão",
+   "fonte_radar_url": "https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/26174",
+   "termos_busca_no_texto": [],
+   "ocorrencias_no_texto_exibido": [],
+   "nota": "trecho literal é contexto da versão exibida; termo ausente pode significar jabuti retirado ou fora desta versão — ver descrição do radar"
+  }
+ ],
+ "tem_integral": true,
+ "texto": "CONGRESSO NACIONAL\nComissão Mista de Planos, Orçamentos Públicos e Fiscalização\n\nPROJETO DE LEI\n\nAltera a Lei nº 14.791, de 29 de dezembro de\n2023, que dispõe sobre as diretrizes para a\nelaboração e a execução da Lei Orçamentária de\n2024.\n\nO CONGRESSO NACIONAL decreta:\n\nArt. 1º A Lei nº 14.791, de 29 de dezembro de 2023, passa a vigorar com as\nseguintes alterações:\n“Art. 6. ....................................................................................................\n...................................................................................................................\n§ 4º Na hipótese de aprovação do plano de sustentabilidade econômica\ne financeira de que trata o § 2º, a empresa pública ou sociedade de\neconomia mista o encaminhará à Comissão Mista a que se refere o § 1º\ndo art. 166 da Constituição no prazo de 30 (trinta) dias corridos após a\naprovação.” (NR)\n“Art. 16. ....................................................................................................\n...................................................................................................................\n§ 5º O Poder Executivo federal, no exercício financeiro de 2024, apoiará\no fortalecimento das ações de saúde mental voltadas ao atendimento das\npessoas com transtorno do espectro autista, incluído o apoio à\nestruturação e ao custeio de equipamentos de saúde pública que\natendam a essa finalidade, nos termos pactuados na Comissão\nIntergestores Tripartite do Sistema Único de Saúde.” (NR)\n“Art. 69. ....................................................................................................\n...................................................................................................................\n§ 2º Para fins do disposto no inciso I do § 11 do art. 165 da Constituição,\nos Poderes Executivo, Legislativo e Judiciário, o Ministério Público da\nUnião e a Defensoria Pública da União ficam autorizados a realizar o\nbloqueio de dotações orçamentárias discricionárias de que tratam as\nalíneas “b” e “c” do inciso II do § 4º do art. 7º desta Lei, no montante\nnecessário ao cumprimento dos limites individualizados estabelecidos na\nLei Complementar nº 200, de 2023, com base nas informações constantes\ndos relatórios de avaliação de receitas e despesas, referidos no art.71\ndesta Lei.\n..........................................................................................................” (NR)\nCONGRESSO NACIONAL\nComissão Mista de Planos, Orçamentos Públicos e Fiscalização\n\n“Art. 77. ....................................................................................................\n...................................................................................................................\n§ 6º As despesas financiadas por recursos oriundos das emendas\nindividuais impositivas previstas no art. 166-A da Constituição terão\nprioridade na execução quando destinadas a municípios em situação de\ncalamidade ou de emergência em saúde pública reconhecida pelo Poder\nExecutivo federal.” (NR)\n“Art. 157. ..................................................................................................\n§ 1º ...........................................................................................................\nI - ...............................................................................................................\n...................................................................................................................\nr) até 30 de abril, os relatórios anuais referentes ao exercício anterior,\nrelativos à participação no orçamento das Agendas Transversais e\nMultissetoriais selecionadas, de modo a contemplar, no mínimo, a\nparticipação da mulher nas despesas do orçamento e a Agenda\nTransversal e Multissetorial da Igualdade Racial, sem prejuízo do disposto\nna alínea “s”; e\ns) até 30 de abril, o relatório anual referente ao exercício anterior,\nrelativo à Agenda Transversal e Multissetorial de Crianças e Adolescentes,\nincluídas as programações orçamentárias destinadas à prevenção da\nviolência e à Primeira Infância.\n...........................................................................................................” (NR)\nArt. 2º Ficam revogados os incisos I e II do § 2º e o § 3º do art. 6º e o § 14 do art.\n130 da Lei nº 14.791, de 29 de dezembro de 2023.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\n\nBrasília,",
+ "versao_selo": "Texto final da comissão — versão votada (conferir destaques de plenário na fonte)",
+ "versao_classe": "votada",
+ "versao_votada_disponivel": true,
+ "fonte_texto_url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b55ec94c-ef70-4e94-9e9f-f55db2090516",
+ "fonte_texto_rotulo": "Texto final da Comissão - Projeto de Lei Ordinária - SF245924862177 (08/05/2024)",
+ "anexos_cortados": false,
+ "anexos_link": "",
+ "caracteres": 4407,
+ "sha256_texto": "ca691cd01ee3ab1dfcc67a1f0154f3ccd993e75b4c335bc848b0c9d8b562af7d"
+}
